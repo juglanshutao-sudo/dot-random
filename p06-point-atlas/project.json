@@ -1,0 +1,28 @@
+{
+  "project_id": "20261230-dot-random-P06",
+  "batch_id": "20261230-dot-01",
+  "slot": "P06",
+  "title": "点群排版研究室",
+  "category": "F",
+  "core_mechanism": "固定种子下随机、分层、最大最小距离候选采样的可重复空间指标比较",
+  "version": "0.1.0",
+  "status": "independently_reviewed_delivery_snapshot",
+  "exploration": true,
+  "demand_driven": false,
+  "review": "作者测试；独立评审待安排",
+  "demo": "index.html",
+  "run": "离线打开 index.html",
+  "evidence": [
+    "evidence/test.log",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "author_batch_label": "20261230-dot-random",
+  "independent_review_reports": [
+    "_lab/reviews/mechanics/P06.md",
+    "_lab/reviews/systems/p06.md",
+    "_lab/reviews/utility/P06.md"
+  ],
+  "entry_sha256": "b1bced63ef1295b99d1711867ba355f46956731473c9c8171f3dcedba34c4acf",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

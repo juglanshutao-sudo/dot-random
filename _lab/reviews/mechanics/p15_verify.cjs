@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),crypto=require('node:crypto');const p=path.resolve(__dirname,'../../../p15-table-contract'),M=require(p+'/model.js');
+const input='id,note,day,value\r\n01,"a\r\nb",2024-02-29,10\r\n1,"a""b",2023-02-29,5\r\n2,"=SUM(A1)",2020-12-31,0';
+const schema={fields:[{name:'id',type:'integer',unique:true},{name:'note',type:'string'},{name:'day',type:'date'},{name:'value',type:'number',min:0,max:10}],allowExtra:false};
+let r=M.checkCSV(input,schema);assert.equal(r.badRows,2);assert.equal(r.goodRows.length,1);assert(r.errors.some(e=>e.record===2&&e.code==='UNIQUE'));assert(r.errors.some(e=>e.record===3&&e.code==='TYPE'));assert.deepEqual(M.parseCSV(input)[1],['01','a\r\nb','2024-02-29','10']);assert(M.safeCSV([r.goodRows[0]]).includes("'=SUM(A1)"));assert(M.checkCSV('a,b\n1,2',{fields:[{name:'a',type:'number'}],allowExtra:false}).headerFailed);
+let malformed={fields:[{name:'x',type:'string'}],allowExtrra:true};let unknownRootAccepted=false;try{M.validateSchema(malformed);unknownRootAccepted=true}catch(_){}
+console.log(JSON.stringify({duplicateTypeSafety:'PASS',CSVQuotation:'PASS',formulaPrefix:'PASS',schemaUnknownRootAccepted:unknownRootAccepted,hash:crypto.createHash('sha256').update(fs.readFileSync(p+'/model.js')).digest('hex')},null,2));

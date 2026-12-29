@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ correct edges (2.942624ms)
+✔ swapped wires (1.889486ms)
+✔ same network chained; no false open (1.910282ms)
+✔ NC and unknown endpoints (0.483205ms)
+✔ duplicate pins hard error (1.850519ms)
+✔ unobserved pins imply open across expected group (0.52713ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 439.662151
+
+$ python browser_test.py
+Chromium end-to-end: fault detection, clean example, actual JSON download and reopen, duplicate rejection, 390px no overflow; pageerror=0

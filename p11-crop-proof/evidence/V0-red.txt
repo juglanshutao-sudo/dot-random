@@ -1,0 +1,88 @@
+✖ cover crop exact 16:9 (2.125435ms)
+✖ safe box shifts crop to protect subject (0.269589ms)
+✖ too wide reports unavoidable loss (0.117354ms)
+✖ all crops remain bounded with ratio (0.145715ms)
+✖ invalid dimensions reject (1.786203ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 343.789838
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ cover crop exact 16:9 (2.125435ms)
+  TypeError [Error]: crop is not a function
+      at TestContext.<anonymous> ([batch-root]/p11-crop-proof/model.test.cjs:2:41)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:3:1
+✖ safe box shifts crop to protect subject (0.269589ms)
+  TypeError [Error]: crop is not a function
+      at TestContext.<anonymous> ([batch-root]/p11-crop-proof/model.test.cjs:3:59)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:4:1
+✖ too wide reports unavoidable loss (0.117354ms)
+  TypeError [Error]: crop is not a function
+      at TestContext.<anonymous> ([batch-root]/p11-crop-proof/model.test.cjs:4:79)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:5:1
+✖ all crops remain bounded with ratio (0.145715ms)
+  TypeError [Error]: crop is not a function
+      at TestContext.<anonymous> ([batch-root]/p11-crop-proof/model.test.cjs:5:113)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:6:1
+✖ invalid dimensions reject (1.786203ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /尺寸/. Input:
+  
+  'TypeError: crop is not a function'
+  
+      at TestContext.<anonymous> ([batch-root]/p11-crop-proof/model.test.cjs:6:40)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: crop is not a function
+        at [batch-root]/p11-crop-proof/model.test.cjs:6:51
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch-root]/p11-crop-proof/model.test.cjs:6:40)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /尺寸/,
+    operator: 'throws',
+    diff: 'simple'
+  }

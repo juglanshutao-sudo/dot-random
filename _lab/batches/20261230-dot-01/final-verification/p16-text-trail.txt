@@ -1,0 +1,48 @@
+$ node --test test.cjs
+{
+  "tests": "NFKC/CJK, exact ranking, line citations, score decomposition, stable order, no matches, original evidence roundtrip, invalid input",
+  "top": {
+    "id": "D2-L5",
+    "title": "电机",
+    "text": "电机转速和扭矩",
+    "start": 5,
+    "end": 5,
+    "length": 16,
+    "score": 2.9672608084564303,
+    "contributions": [
+      {
+        "term": "扭",
+        "tf": 1,
+        "df": 1,
+        "idf": 0.9808292530117264,
+        "score": 0.9890869361521435
+      },
+      {
+        "term": "矩",
+        "tf": 1,
+        "df": 1,
+        "idf": 0.9808292530117264,
+        "score": 0.9890869361521435
+      },
+      {
+        "term": "扭矩",
+        "tf": 1,
+        "df": 1,
+        "idf": 0.9808292530117264,
+        "score": 0.9890869361521435
+      }
+    ]
+  }
+}
+✔ test.cjs (259.154006ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 293.0739
+
+$ python browser_test.py
+{"chromium": "158.0.8127.0", "result": "PASS", "page_errors": [], "mobile_no_horizontal_overflow": true}

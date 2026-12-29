@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ analytic central load and boundary (51.295569ms)
+✔ consistent load recovers reaction resultants off-grid (103.780399ms)
+✔ node loads exact Hermite piecewise cubic (1.704922ms)
+✔ convergence on unaligned load positions and same physical metric (131.567553ms)
+✔ snap to support may give zero deflection (1.505287ms)
+✔ invalid mesh and locations rejected (5.772179ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1426.944798
+
+$ python browser_test.py
+{"browser": "158.0.8127.0", "desktop": 1280, "mobile": 390, "pageErrors": [], "entryMetrics": "解析峰值\n\n0.18271\n\nmm\n一致载荷误差\n\n0.4261\n\n%\n最近节点误差\n\n24.1\n\n%", "result": "PASS: true entry, parameter changes, export, errors, responsive"}

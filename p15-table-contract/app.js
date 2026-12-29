@@ -1,0 +1,19 @@
+"use strict";const $=id=>document.getElementById(id);let result=null;
+const sampleCSV='id,date,temperature,status,note\nA01,2026-12-29,23.6,ok,"case, with comma"\nA02,2026-12-31,28.0,ok,good\nA01,2026-02-30,81.0,fault,"quoted ""alarm"""\n,2026-12-29,-40,other,missing';
+const sampleRules={fields:[{name:"id",type:"string",required:true,unique:true},{name:"date",type:"date",required:true},{name:"temperature",type:"number",min:-20,max:60,required:true},{name:"status",type:"string",enum:["ok","fault"]},{name:"note",type:"string"}],allowExtra:false};
+function el(t,txt){let e=document.createElement(t);if(txt!==undefined)e.textContent=txt;return e;}
+function stale(){result=null;$("metrics").textContent="";$("errors").textContent="输入已修改，请重新验证。";$("report").disabled=$("clean").disabled=true;$("filter").replaceChildren(new Option("全部",""));$("paging").textContent="";}
+$("csv").oninput=$("schema").oninput=stale;
+$("example").onclick=()=>{$("csv").value=sampleCSV;$("schema").value=JSON.stringify(sampleRules,null,2);run();};
+async function fileInput(e,target){let f=e.target.files?.[0];if(!f)return;if(f.size>1000000){$("status").textContent="文件超过 1 MB";e.target.value="";return;}try{$(target).value=await f.text();stale();$("status").textContent="已读取本地文件";}catch(err){$("status").textContent=err.message;}}
+$("file").onchange=e=>fileInput(e,"csv");$("schemaFile").onchange=e=>fileInput(e,"schema");
+$("infer").onclick=()=>{try{$("schema").value=JSON.stringify(infer(parseCSV($("csv").value)[0]),null,2);stale();$("status").textContent="默认生成字符串类型，请设置具体规则";}catch(e){$("status").textContent=e.message;}};
+function run(){try{let schema=JSON.parse($("schema").value);result=checkCSV($("csv").value,schema);$("status").textContent=result.headerFailed?"表头错误，未验证数据行":result.errors.length?"发现 "+result.errors.length+" 项错误。":"全部记录符合契约。";$("metrics").replaceChildren();for(let [label,n] of [["数据记录",result.total],["不合规记录",result.badRows??"—"],["合法记录",result.headerFailed?"—":result.goodRows.length]]){let d=el("div");d.append(el("small",label),el("strong",String(n)));$("metrics").append(d);}
+ $("filter").replaceChildren(new Option("全部",""),...[...new Set(result.errors.map(x=>x.code))].map(k=>new Option(k,k)));$("page").value=1;$("report").disabled=false;$("clean").disabled=result.headerFailed||!result.goodRows.length;render();
+}catch(e){stale();$("status").textContent=e.message;}}
+$("run").onclick=run;$("filter").onchange=()=>{$("page").value=1;render();};$("page").onchange=render;
+function render(){if(!result)return;let list=result.errors.filter(e=>!$("filter").value||e.code===$("filter").value),last=Math.max(1,Math.ceil(list.length/100)),page=Math.min(last,Math.max(1,Math.trunc(Number($("page").value)||1))); $("page").value=page;$("page").max=last;$("paging").textContent=page+" / "+last+" · "+list.length+" 项";
+ if(!list.length){$("errors").replaceChildren(el("p","当前无错误"));return;}let t=el("table"),head=el("tr");for(let x of ["记录","字段","代码","原因","原始值"])head.append(el("th",x));t.append(head);for(let r of list.slice((page-1)*100,page*100)){let tr=el("tr");for(let v of [r.record,r.column,r.code,r.detail,r.value])tr.append(el("td",String(v)));t.append(tr);}$("errors").replaceChildren(t);}
+function dl(name,body,type){let a=el("a"),u=URL.createObjectURL(new Blob([body],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
+$("report").onclick=()=>result&&dl("table-contract-report.json",JSON.stringify({schema:JSON.parse($("schema").value),...result},null,2),"application/json");$("clean").onclick=()=>result&&!result.headerFailed&&dl("valid-rows.csv",safeCSV([result.header,...result.goodRows]),"text/csv");
+$("saveSchema").onclick=()=>{try{let schema=JSON.parse($("schema").value);validateSchema(schema);dl("contract.json",JSON.stringify(schema,null,2),"application/json");}catch(e){$("status").textContent=e.message;}};$("example").click();

@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:"><title>表格契约</title><style>
+:root{--ink:#202832;--line:#c5cbd1;--dim:#596573;--accent:#315572;--warn:#a23e38}*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:var(--ink);font:15px/1.6 system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:25px clamp(12px,4vw,42px) 30px}header{display:flex;align-items:center;gap:22px;justify-content:space-between;border-bottom:1px solid var(--line);margin-bottom:20px;flex-wrap:wrap}h1{font-size:clamp(34px,5vw,62px);margin:0;letter-spacing:-.05em}h2,h3{margin:0 0 8px;line-height:1.3}p{margin:6px 0 12px}.tag{color:#315572;font:700 12px monospace;letter-spacing:.12em}.muted{color:var(--dim);font-size:13px}.editor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}section{background:#fff;border:1px solid var(--line);padding:16px;border-radius:4px;margin-bottom:14px}label{display:block;margin:6px 0}input,button,textarea,select{font:inherit;color:inherit;border:1px solid #8998a4;background:white;border-radius:4px;padding:7px;max-width:100%}button{cursor:pointer}button.primary{background:var(--accent);color:white;font-weight:bold}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b68536}textarea{width:100%;height:260px;resize:vertical;font:13px/1.5 ui-monospace,monospace}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:15px 0}.metrics div{border-left:3px solid var(--accent);padding:5px 9px;background:#f2f4f5}.metrics strong{display:block;font:bold 26px ui-monospace,monospace}.scroll{overflow:auto;max-height:600px}table{width:100%;border-collapse:collapse;font:13px/1.5 system-ui,sans-serif}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}th{position:sticky;top:0;background:#e9edf0;z-index:1}td:nth-child(3){color:var(--warn);font:12px ui-monospace,monospace}#status{color:var(--warn)}footer{font-size:13px;color:var(--dim)}@media(max-width:780px){.editor{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.scroll{max-height:450px}section{padding:12px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body><main><header><div><div class="tag">DOT RANDOM / DATA QUALITY • 015</div><h1>表格契约</h1><p>先查错误，再导入。可复用的本地 CSV 校验规则。</p></div><button id="example">加载示例</button></header><div class="editor"><section><h2>① CSV 原始数据</h2><label for="file">导入文件 (UTF-8 CSV)</label><input id="file" type="file" accept=".csv,text/csv"><textarea id="csv" aria-label="CSV 原始数据"></textarea><p class="muted">解析双引号、逗号、换行、转义引号与 BOM，最多 1 MB / 5 万记录。</p></section><section><h2>② 字段契约 JSON</h2><textarea id="schema" aria-label="字段契约 JSON"></textarea><div class="actions"><button id="infer">从表头生成</button><button id="saveSchema">导出契约</button><label>导入契约 <input id="schemaFile" type="file" accept=".json,application/json"></label></div><p class="muted">fields 中 name、type、required、unique；数值类型支持 min/max；enum 是允许的原始字符串列表； allowExtra 控制额外列。</p></section></div><section><div class="actions"><button id="run" class="primary">验证数据</button><button id="report" disabled>下载完整报告 JSON</button><button id="clean" disabled>导出合法行 CSV</button></div><p id="status" role="alert"></p><div id="metrics" class="metrics"></div><div class="actions"><label>按错误类型筛选 <select id="filter"><option value="">全部</option></select></label><label>页码 <input id="page" type="number" value="1" min="1" style="width:70px"></label><span id="paging" class="muted"></span></div><div id="errors" class="scroll" aria-live="polite"></div></section><footer>记录编号包含表头（=1），不是物理行号。重复值的首条和后续行都会标错。合法 CSV 导出为防止电子表格执行公式会给可疑前缀加单引号，因此不是原始字节副本；完整报告保留原值。无上传，不存入云端；仅实现 README 所列规则，不声称完整兼容 Frictionless Table Schema。</footer></main><script>"use strict";
+function parseCSV(input) {
+ if(typeof input!=="string"||input.length>1000000)throw Error("仅支持 1 MB 以内的文本");
+ const text=input.replace(/^\uFEFF/,"");let rows=[],row=[],field="",state=0;
+ function pushField(){row.push(field);field="";state=0;}
+ function pushRow(){pushField();rows.push(row);row=[];if(rows.length>50001)throw Error("最多 50000 条数据");}
+ for(let i=0;i<text.length;i++){
+   const c=text[i];
+   if(state===1){if(c==='"'){if(text[i+1]==='"'){field+='"';i++;}else state=2;}else field+=c;continue;}
+   if(state===2&&c!==','&&c!=='\r'&&c!=='\n')throw Error("闭合引号后出现非法字符（记录 "+(rows.length+1)+"）");
+   if(c===','){pushField();continue;}
+   if(c==='\r'||c==='\n'){if(c==='\r'&&text[i+1]==='\n')i++;pushRow();continue;}
+   if(c==='"'){if(field||state!==0)throw Error("字段内部非法引号（记录 "+(rows.length+1)+"）");state=1;continue;}
+   field+=c;
+ }
+ if(state===1)throw Error("引号未闭合");
+ if(row.length||field||state===2||(text.length&&!/[\r\n]$/.test(text)))pushRow();
+ if(rows.length===0)throw Error("空 CSV");
+ return rows;
+}
+const TYPES=["string","integer","number","date","boolean"];
+function infer(header){return {fields:header.map(name=>({name,type:"string",required:false,unique:false})),allowExtra:false};}
+function validateSchema(schema){
+ if(!schema||typeof schema!=="object"||Array.isArray(schema)||!Array.isArray(schema.fields)||!schema.fields.length||schema.fields.length>100)throw Error("规则需要 fields 数组（1–100 项）");
+ const unknownTop=Object.keys(schema).filter(k=>!["fields","allowExtra"].includes(k));if(unknownTop.length)throw Error("不支持的契约根规则："+unknownTop.join(","));
+ if(schema.allowExtra!==undefined&&typeof schema.allowExtra!=="boolean")throw Error("allowExtra 必须为布尔值");
+ let names=new Set;
+ for(let r of schema.fields){
+  if(!r||typeof r!=="object"||Array.isArray(r))throw Error("字段规则必须是对象");
+  if(typeof r.name!=="string"||!r.name.trim()||names.has(r.name)||!TYPES.includes(r.type))throw Error("字段名唯一且非空，类型支持 "+TYPES.join(" / "));
+  names.add(r.name);for(let k of ["required","unique"])if(r[k]!==undefined&&typeof r[k]!=="boolean")throw Error(r.name+" 的 "+k+" 必须是布尔值");
+  for(let k of ["min","max"])if(r[k]!==undefined&&(!Number.isFinite(r[k])||!["integer","number"].includes(r.type)))throw Error(r.name+" 的 min/max 仅支持有限数值");
+  if(r.min!==undefined&&r.max!==undefined&&r.min>r.max)throw Error(r.name+" 的 min>max");
+  if(r.enum!==undefined&&(!Array.isArray(r.enum)||r.enum.length===0||r.enum.some(x=>typeof x!=="string")))throw Error("enum 必须为非空字符串数组");
+  const unknown=Object.keys(r).filter(k=>!["name","type","required","unique","min","max","enum"].includes(k));if(unknown.length)throw Error("不支持的字段规则："+unknown.join(","));
+ }
+}
+function dateOK(s){let m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s);if(!m)return false;let y=+m[1],d=+m[3],mo=+m[2],leap=y%4===0&&(y%100!==0||y%400===0),len=[31,leap?29:28,31,30,31,30,31,31,30,31,30,31];return y>0&&mo>=1&&mo<=12&&d>=1&&d<=len[mo-1];}
+function convert(value,type){
+ if(type==="string")return {ok:true,v:value};
+ if(type==="date")return {ok:dateOK(value),v:value};
+ if(type==="boolean")return {ok:/^(true|false)$/i.test(value),v:value.toLowerCase()};
+ let ok=(type==="integer"?/^[+-]?\d+$/:/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/).test(value),v=Number(value);
+ ok=ok&&Number.isFinite(v)&&(type!=="integer"||Number.isSafeInteger(v));return{ok,v};
+}
+function checkCSV(input,schema){
+ validateSchema(schema);let rows=parseCSV(input),header=rows[0],errors=[],bad=new Set,seen=new Map;
+ function err(record,column,code,detail,value=""){errors.push({record,column,code,detail,value});if(record>1)bad.add(record);}
+ if(header.some(h=>!h.trim()))err(1,"","HEADER_EMPTY","表头存在空字段");
+ if(new Set(header).size!==header.length)err(1,"","HEADER_DUPLICATE","表头字段重复");
+ let fieldNames=new Set(schema.fields.map(r=>r.name));
+ for(let rule of schema.fields)if(!header.includes(rule.name))err(1,rule.name,"MISSING_COLUMN","契约中声明的列不存在");
+ if(!schema.allowExtra)for(let h of header)if(!fieldNames.has(h))err(1,h,"EXTRA_COLUMN","契约未声明的列");
+ if(errors.length)return{header,errors,total:rows.length-1,badRows:null,goodRows:[],headerFailed:true};
+ rows.slice(1).forEach((row,i)=>{
+  let record=i+2;
+  if(row.length!==header.length){err(record,"","WIDTH","列数 "+row.length+" ≠ "+header.length);return;}
+  for(let rule of schema.fields){
+   let raw=row[header.indexOf(rule.name)],s=raw;
+   if(!s.trim()){if(rule.required)err(record,rule.name,"REQUIRED","缺少必填值",raw);continue;}
+   let {ok,v}=convert(s,rule.type);if(!ok){err(record,rule.name,"TYPE","不符合 "+rule.type,raw);continue;}
+   if(rule.min!==undefined&&v<rule.min)err(record,rule.name,"MIN","小于下限 "+rule.min,raw);
+   if(rule.max!==undefined&&v>rule.max)err(record,rule.name,"MAX","大于上限 "+rule.max,raw);
+   if(rule.enum&&!rule.enum.includes(s))err(record,rule.name,"ENUM","不在许可列表",raw);
+   if(rule.unique){
+    if(!seen.has(rule.name))seen.set(rule.name,new Map);
+    const map=seen.get(rule.name);
+    if(map.has(v)){const entry=map.get(v),prior=entry.record;err(record,rule.name,"UNIQUE","重复，首次出现在记录 "+prior,raw);if(!entry.alerted){entry.alerted=true;err(prior,rule.name,"UNIQUE","与记录 "+record+" 重复（首条）",rows[prior-1][header.indexOf(rule.name)]);}}
+    else map.set(v,{record,alerted:false});
+   }
+  }
+ });
+ errors.sort((a,b)=>a.record-b.record||a.column.localeCompare(b.column));
+ return{header,errors,total:rows.length-1,badRows:bad.size,goodRows:rows.slice(1).filter((_,i)=>!bad.has(i+2)),headerFailed:false};
+}
+function safeCSV(rows){return rows.map(row=>row.map(v=>{let s=String(v);if(/^\s*[=+\-@\t\r]/.test(s))s="'"+s;return '"' + s.replace(/"/g,'""') + '"';}).join(",")).join("\r\n");}
+if(typeof module!=="undefined")module.exports={parseCSV,infer,validateSchema,checkCSV,dateOK,safeCSV};
+</script><script>"use strict";const $=id=>document.getElementById(id);let result=null;
+const sampleCSV='id,date,temperature,status,note\nA01,2026-12-29,23.6,ok,"case, with comma"\nA02,2026-12-31,28.0,ok,good\nA01,2026-02-30,81.0,fault,"quoted ""alarm"""\n,2026-12-29,-40,other,missing';
+const sampleRules={fields:[{name:"id",type:"string",required:true,unique:true},{name:"date",type:"date",required:true},{name:"temperature",type:"number",min:-20,max:60,required:true},{name:"status",type:"string",enum:["ok","fault"]},{name:"note",type:"string"}],allowExtra:false};
+function el(t,txt){let e=document.createElement(t);if(txt!==undefined)e.textContent=txt;return e;}
+function stale(){result=null;$("metrics").textContent="";$("errors").textContent="输入已修改，请重新验证。";$("report").disabled=$("clean").disabled=true;$("filter").replaceChildren(new Option("全部",""));$("paging").textContent="";}
+$("csv").oninput=$("schema").oninput=stale;
+$("example").onclick=()=>{$("csv").value=sampleCSV;$("schema").value=JSON.stringify(sampleRules,null,2);run();};
+async function fileInput(e,target){let f=e.target.files?.[0];if(!f)return;if(f.size>1000000){$("status").textContent="文件超过 1 MB";e.target.value="";return;}try{$(target).value=await f.text();stale();$("status").textContent="已读取本地文件";}catch(err){$("status").textContent=err.message;}}
+$("file").onchange=e=>fileInput(e,"csv");$("schemaFile").onchange=e=>fileInput(e,"schema");
+$("infer").onclick=()=>{try{$("schema").value=JSON.stringify(infer(parseCSV($("csv").value)[0]),null,2);stale();$("status").textContent="默认生成字符串类型，请设置具体规则";}catch(e){$("status").textContent=e.message;}};
+function run(){try{let schema=JSON.parse($("schema").value);result=checkCSV($("csv").value,schema);$("status").textContent=result.headerFailed?"表头错误，未验证数据行":result.errors.length?"发现 "+result.errors.length+" 项错误。":"全部记录符合契约。";$("metrics").replaceChildren();for(let [label,n] of [["数据记录",result.total],["不合规记录",result.badRows??"—"],["合法记录",result.headerFailed?"—":result.goodRows.length]]){let d=el("div");d.append(el("small",label),el("strong",String(n)));$("metrics").append(d);}
+ $("filter").replaceChildren(new Option("全部",""),...[...new Set(result.errors.map(x=>x.code))].map(k=>new Option(k,k)));$("page").value=1;$("report").disabled=false;$("clean").disabled=result.headerFailed||!result.goodRows.length;render();
+}catch(e){stale();$("status").textContent=e.message;}}
+$("run").onclick=run;$("filter").onchange=()=>{$("page").value=1;render();};$("page").onchange=render;
+function render(){if(!result)return;let list=result.errors.filter(e=>!$("filter").value||e.code===$("filter").value),last=Math.max(1,Math.ceil(list.length/100)),page=Math.min(last,Math.max(1,Math.trunc(Number($("page").value)||1))); $("page").value=page;$("page").max=last;$("paging").textContent=page+" / "+last+" · "+list.length+" 项";
+ if(!list.length){$("errors").replaceChildren(el("p","当前无错误"));return;}let t=el("table"),head=el("tr");for(let x of ["记录","字段","代码","原因","原始值"])head.append(el("th",x));t.append(head);for(let r of list.slice((page-1)*100,page*100)){let tr=el("tr");for(let v of [r.record,r.column,r.code,r.detail,r.value])tr.append(el("td",String(v)));t.append(tr);}$("errors").replaceChildren(t);}
+function dl(name,body,type){let a=el("a"),u=URL.createObjectURL(new Blob([body],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
+$("report").onclick=()=>result&&dl("table-contract-report.json",JSON.stringify({schema:JSON.parse($("schema").value),...result},null,2),"application/json");$("clean").onclick=()=>result&&!result.headerFailed&&dl("valid-rows.csv",safeCSV([result.header,...result.goodRows]),"text/csv");
+$("saveSchema").onclick=()=>{try{let schema=JSON.parse($("schema").value);validateSchema(schema);dl("contract.json",JSON.stringify(schema,null,2),"application/json");}catch(e){$("status").textContent=e.message;}};$("example").click();
+</script></body></html>

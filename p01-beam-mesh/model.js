@@ -1,0 +1,11 @@
+/* Non-dimensional Euler–Bernoulli model; positive w is down. */
+(function(exports){
+const shape=(r,h)=>[1-3*r*r+2*r*r*r,h*(r-2*r*r+r*r*r),3*r*r-2*r*r*r,h*(-r*r+r*r*r)];
+function solve(A,b){let n=b.length,x=b.slice(),a=A.map(r=>r.slice());for(let k=0;k<n;k++){let p=k;for(let i=k+1;i<n;i++)if(Math.abs(a[i][k])>Math.abs(a[p][k]))p=i;[a[k],a[p]]=[a[p],a[k]];[x[k],x[p]]=[x[p],x[k]];if(Math.abs(a[k][k])<1e-13)throw Error("singular");for(let i=k+1;i<n;i++){let m=a[i][k]/a[k][k];if(m===0)continue;for(let j=k+1;j<n;j++)a[i][j]-=m*a[k][j];x[i]-=m*x[k];a[i][k]=0}}for(let i=n-1;i>=0;i--){for(let j=i+1;j<n;j++)x[i]-=a[i][j]*x[j];x[i]/=a[i][i]}return x}
+function exact(x,a){let b=1-a;if(x<=a)return b*x*(1-b*b-x*x)/6;let y=1-x;return a*y*(1-a*a-y*y)/6}
+function fem(n,a,method){if(!Number.isInteger(n)||n<1||n>128||!(a>0&&a<1)||!["consistent","snap"].includes(method))throw Error("invalid mesh/load");let h=1/n,N=2*(n+1),K=Array.from({length:N},()=>Array(N).fill(0)),F=Array(N).fill(0);let k=[[12,6*h,-12,6*h],[6*h,4*h*h,-6*h,2*h*h],[-12,-6*h,12,-6*h],[6*h,2*h*h,-6*h,4*h*h]];for(let e=0;e<n;e++)for(let i=0;i<4;i++)for(let j=0;j<4;j++)K[2*e+i][2*e+j]+=k[i][j]/h**3;
+let load=a;if(method==="snap"){let j=Math.round(n*a);load=j/n;F[2*j]=1}else{let e=Math.min(n-1,Math.floor(n*a)),r=n*a-e;shape(r,h).forEach((v,i)=>F[2*e+i]=v)}
+let free=Array.from({length:N},(_,i)=>i).filter(i=>i!==0&&i!==N-2),u=Array(N).fill(0);let v=solve(free.map(i=>free.map(j=>K[i][j])),free.map(i=>F[i]));free.forEach((i,j)=>u[i]=v[j]);let evalAt=x=>{let e=Math.min(n-1,Math.floor(x*n)),r=x*n-e;return shape(r,h).reduce((s,w,i)=>s+w*u[2*e+i],0)};let rea=[0,N-2].map(i=>F[i]-K[i].reduce((s,v,j)=>s+v*u[j],0));return {evalAt,u,rea,load}}
+function compare(n,a){let c=fem(n,a,"consistent"),s=fem(n,a,"snap");let points=Array.from({length:401},(_,i)=>i/400).concat([a]).sort((a,b)=>a-b);let y=points.map(x=>({x,exact:exact(x,a),consistent:c.evalAt(x),snap:s.evalAt(x)}));let peak=Math.max(...y.map(p=>p.exact));let err=k=>Math.max(...y.map(p=>Math.abs(p[k]-p.exact)))/peak*100;return {y,cError:err("consistent"),sError:err("snap"),cR:c.rea,sR:s.rea,load:s.load,peak}}
+Object.assign(exports,{shape,exact,fem,compare});
+})(typeof module!=="undefined"?module.exports:(globalThis.Model={}));

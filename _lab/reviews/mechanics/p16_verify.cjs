@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),crypto=require('node:crypto');const p=path.resolve(__dirname,'../../../p16-text-trail'),M=require(p+'/model.js');
+let source='# ＡＢＣ测试\r\n电机速度，motor speed。\r\n\r\n传感器 数据。\r\n# Mixed\r\nMOTOR motor and data\r\n\r\nOther';
+let lines=source.split(/\r?\n/),idx=M.build(source);for(let i of idx.items)assert.equal(i.text,lines.slice(i.start-1,i.end).join('\n'));
+let rows=M.search(idx,'ＭＯＴＯＲ 电机',1.2,.75);for(let r of rows){let total=0;for(let c of r.contributions){let idf=Math.log(1+(idx.items.length-c.df+.5)/(c.df+.5)),v=idf*c.tf*2.2/(c.tf+1.2*(.25+.75*r.length/idx.avg));assert(Math.abs(v-c.score)<1e-12);total+=v}assert(Math.abs(total-r.score)<1e-12)}
+let selected=JSON.parse(M.exportEvidence(rows,'ＭＯＴＯＲ 电机'));for(let r of selected.selected)assert.equal(r.original,lines.slice(r.lines[0]-1,r.lines[1]).join('\n'));assert(M.search(idx,'totallynotfound').length===0);assert.throws(()=>M.search(idx,'motor',0,.75));
+console.log(JSON.stringify({passages:idx.items.length,matched:rows.length,sourceLineRoundtrip:'PASS',scoreFormula:'PASS',hash:crypto.createHash('sha256').update(fs.readFileSync(p+'/model.js')).digest('hex')},null,2));

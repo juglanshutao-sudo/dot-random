@@ -1,0 +1,17 @@
+14286ce071daf0fb1e3d5f4a88482a325995e519f8047726ad97f3349d0c184a  index.html
+61498cf0933a2f485f465f38299be0a94cef54151d7742e3b885e0cee73ee8aa  model.js
+✔ quadratic derivatives exact including edges and irregular timestamps (11.72464ms)
+✔ central difference and 5-point formula agree with known weights (4.643862ms)
+✔ same seed deterministic, different seed differs (29.163855ms)
+✔ slower noisy signal improves but fast noiseless can worsen (145.267656ms)
+✔ invalid duplicate t and nonfinite CSV rejected (4.142701ms)
+✔ extreme finite times and positions reject unstable derived results (1.370098ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 213.78082
+{"browser": "158.0.8127.0", "desktop": 1280, "mobile": 390, "pageErrors": [], "entryMetrics": "三点 RMSE\n\n11.21\n\nmm/s\n拟合 RMSE\n\n1.618\n\nmm/s\n拟合/三点\n\n14.43\n\n%", "result": "PASS: true entry, parameter changes, export, errors, responsive"}

@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ closure across full rotation / both branches (90.996237ms)
+✔ same circle geometry alternate branches reflect about A-D (0.359672ms)
+✔ unreachable pose and no full revolution (0.37203ms)
+✔ change-point tangent circles and coincident circles handled (0.186826ms)
+✔ invalid impossible lengths or input rejected (2.246283ms)
+✔ concentric unequal circles cannot close (0.240926ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 926.30585
+
+$ python browser_test.py
+{"browser": "158.0.8127.0", "desktop": 1280, "mobile": 390, "pageErrors": [], "entryMetrics": "位形\n\n可达\n\n传动角\n\n52.23°\n\n锐角\n摇杆绝对角\n\n86.09°\n\n相对 +x", "result": "PASS: true entry, parameter changes, export, errors, responsive"}

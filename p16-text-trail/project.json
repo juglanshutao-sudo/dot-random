@@ -1,0 +1,31 @@
+{
+  "slot": "P16",
+  "title": "文本寻径",
+  "slug": "text-trail",
+  "kind": "utility",
+  "description": "可解释 BM25 本地索引与原段落证据导出",
+  "entry": "index.html",
+  "source": [
+    "model.js",
+    "app.js",
+    "index.in.html",
+    "build.cjs"
+  ],
+  "version": "0.1.1",
+  "review": "fix_implemented_independent_recheck_pending",
+  "evidence": [
+    "evidence/model-test.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "author": "Dot / systems",
+  "batch_id": "20261230-dot-01",
+  "status": "independently_reviewed_delivery_snapshot",
+  "independent_review_reports": [
+    "_lab/reviews/mechanics/P16.md",
+    "_lab/reviews/mechanics/P16-v011.md"
+  ],
+  "entry_sha256": "f444b807bc7db644d82ae73d566f2e70843384bd5c4aa86b5fb4a795fa0066d1",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

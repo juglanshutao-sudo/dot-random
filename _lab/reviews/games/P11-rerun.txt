@@ -1,0 +1,18 @@
+=== p11-crop-proof
+ee830c5a7180a4fb5cac7ae8061d04c4fcf5ab813f063174c10415e7d145ac70  index.html
+56f3e53480c4717962a2d9b53a0c7af77ef38477e98c27e49478c7e871358bbc  model.cjs
+2c3a623bfc03dc49e1a87b2317b7c97ded8b2909910bf6e4a0f2ef3e09632133  model.test.cjs
+✔ cover crop exact 16:9 (10.609412ms)
+✔ safe box shifts crop to protect subject (0.460271ms)
+✔ too wide reports unavoidable loss (0.176922ms)
+✔ all crops remain bounded with ratio (2.930296ms)
+✔ invalid dimensions reject (0.734928ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 719.33001
+Chromium end-to-end: 3 preset crops, actual 1080×1920 PNG verified via Pillow, local file open and JSON recipe reload, 390px no overflow; pageerror=0

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "mapping": [
+    [
+      "a.txt",
+      "b.txt"
+    ],
+    [
+      "b.txt",
+      "a.txt"
+    ],
+    [
+      "x.txt",
+      "y.txt"
+    ],
+    [
+      "y.txt",
+      "z.txt"
+    ]
+  ],
+  "ops": [
+    [
+      "y.txt",
+      "z.txt"
+    ],
+    [
+      "x.txt",
+      "y.txt"
+    ],
+    [
+      "a.txt",
+      "__pathharbor_temp_1"
+    ],
+    [
+      "b.txt",
+      "a.txt"
+    ],
+    [
+      "__pathharbor_temp_1",
+      "b.txt"
+    ]
+  ],
+  "baseline": 8,
+  "baselineOps": [
+    [
+      "a.txt",
+      "__pathharbor_stage_1"
+    ],
+    [
+      "b.txt",
+      "__pathharbor_stage_2"
+    ],
+    [
+      "x.txt",
+      "__pathharbor_stage_3"
+    ],
+    [
+      "y.txt",
+      "__pathharbor_stage_4"
+    ],
+    [
+      "__pathharbor_stage_1",
+      "b.txt"
+    ],
+    [
+      "__pathharbor_stage_2",
+      "a.txt"
+    ],
+    [
+      "__pathharbor_stage_3",
+      "y.txt"
+    ],
+    [
+      "__pathharbor_stage_4",
+      "z.txt"
+    ]
+  ]
+}

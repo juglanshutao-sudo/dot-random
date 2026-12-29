@@ -1,0 +1,19 @@
+=== p12-print-packet
+389da426c7e2fb3393e8fba7e814f95f3d377717d605c49d7d52b160366a2825  index.html
+617cb60e5f6c2641a94950745272fa284d7ab28dc8125316b4a09c9f72c83503  model.cjs
+b7ba50482e9892e0ed5864041bd67f360203afefdca0de3512a432ee083001dd  model.test.cjs
+✔ ordered range parsing (11.528763ms)
+✔ all and limits (2.989024ms)
+✔ recto start adds one blank; ending blank included (3.167808ms)
+✔ single sheets and flow preserve reading order (2.747696ms)
+✔ cross-line repeat noted (not silently dropped) (1.895776ms)
+✔ malformed row and excessive pages reject (2.599447ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 445.318607
+Chromium end-to-end: demo 8 sheets, single+flow 3 sheets, source map CSV verified, bounds reject, JSON reopen, 390px no overflow, print PDF; pageerror=0

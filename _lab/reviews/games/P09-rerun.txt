@@ -1,0 +1,19 @@
+=== p09-wire-ledger
+835f33d9cc3f111969987209cb5843da8f59da5f248040692605511a350fb123  index.html
+881dd3f86aed524b0677301f7cdbe062185e91719545234f71182bd98a1bb7f1  model.cjs
+1adf547c19590af21e1f245a36fe4705a7377e6c921e0baeee3e18c384524aad  model.test.cjs
+✔ correct edges (4.130353ms)
+✔ swapped wires (1.19579ms)
+✔ same network chained; no false open (0.532658ms)
+✔ NC and unknown endpoints (0.707507ms)
+✔ duplicate pins hard error (0.748758ms)
+✔ unobserved pins imply open across expected group (0.774566ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 732.737318
+Chromium end-to-end: fault detection, clean example, actual JSON download and reopen, duplicate rejection, 390px no overflow; pageerror=0

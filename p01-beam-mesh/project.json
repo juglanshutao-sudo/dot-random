@@ -1,0 +1,44 @@
+{
+  "id": "P01",
+  "batch_id": "20261230-dot-01",
+  "title": "梁网格诊断台",
+  "name": "梁网格诊断台",
+  "category": "F",
+  "mechanism": "Euler–Bernoulli 离散点载荷对比，精确解、反力与受控网格实验",
+  "summary": "Euler–Bernoulli 离散点载荷对比，精确解、反力与受控网格实验",
+  "keywords": [
+    "Euler–Bernoulli 离散点载荷对比，精确解",
+    "反力与受控网格实验"
+  ],
+  "path": "p01-beam-mesh",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/grid.csv",
+    "evidence/experiment.json"
+  ],
+  "exploration": true,
+  "demand_evidence": false,
+  "tests_passed": 6,
+  "review_status": "initial_issues_fixed_pending_independent_retest",
+  "remote_status": "main delivery snapshot; verify against manifest",
+  "author_batch_label": "dot-random-20261230",
+  "slot": "P01",
+  "independent_review_reports": [
+    "_lab/reviews/games/P01.md",
+    "_lab/reviews/systems/p01.md",
+    "_lab/reviews/utility/P01.md",
+    "_lab/reviews/games/P01-retest.md",
+    "_lab/reviews/systems/p01-recheck.md",
+    "_lab/reviews/utility/P01-retest.md"
+  ],
+  "entry_sha256": "e0edf5b451dceef3f657d89808b33cf5900d0ee83e0ca16058a782a72595b22f"
+}

@@ -1,0 +1,54 @@
+=== p13-deadline-lab
+0d2f7f79359b46f1ce33a7ac496a4911bf110e9645e22899fa00d8afeabfa6cc  index.html
+31c169cc73bbeda2f8c0e0a97631149fb9595ed0388fc40a0185565fef281fa9  model.js
+{
+  "test": "single, witness, invalid input, deterministic seed, feasible EDF sample, invariants",
+  "knownWitness": {
+    "edf": 0,
+    "rm": 1
+  },
+  "benchmark": [
+    {
+      "name": "U≤0.77976",
+      "edf": 0,
+      "rm": 0,
+      "n": 40
+    },
+    {
+      "name": "0.77976<U≤1",
+      "edf": 0,
+      "rm": 4,
+      "n": 19
+    },
+    {
+      "name": "U>1",
+      "edf": 21,
+      "rm": 21,
+      "n": 21
+    }
+  ],
+  "witness": {
+    "i": 4,
+    "tasks": [
+      {
+        "name": "T1",
+        "period": 7,
+        "cost": 1
+      },
+      {
+        "name": "T2",
+        "period": 7,
+        "cost": 2
+      },
+      {
+        "name": "T3",
+        "period": 10,
+        "cost": 5
+      }
+    ],
+    "u": 0.9285714285714286,
+    "edf": 0,
+    "rm": 6
+  }
+}
+{"chromium": "158.0.8127.0", "result": "PASS", "page_errors": [], "mobile_no_horizontal_overflow": true}

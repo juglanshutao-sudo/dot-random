@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "expected": "J1.1,VCC\nJ1.2,GND\nJ1.3,DATA\nJ1.4,DATA\nJ2.1,VCC\nJ2.2,GND\nJ2.3,DATA\nJ2.4,NC",
+  "observed": "J1.1,J2.1\nJ1.2,J2.2\nJ1.3,J2.3\nJ1.4,J1.3",
+  "audit": {
+    "pins": [
+      {
+        "pin": "J1.1",
+        "net": "VCC",
+        "component": "J2.1"
+      },
+      {
+        "pin": "J1.2",
+        "net": "GND",
+        "component": "J2.2"
+      },
+      {
+        "pin": "J1.3",
+        "net": "DATA",
+        "component": "J2.3"
+      },
+      {
+        "pin": "J1.4",
+        "net": "DATA",
+        "component": "J2.3"
+      },
+      {
+        "pin": "J2.1",
+        "net": "VCC",
+        "component": "J2.1"
+      },
+      {
+        "pin": "J2.2",
+        "net": "GND",
+        "component": "J2.2"
+      },
+      {
+        "pin": "J2.3",
+        "net": "DATA",
+        "component": "J2.3"
+      },
+      {
+        "pin": "J2.4",
+        "net": "NC",
+        "component": "J2.4"
+      }
+    ],
+    "groups": [
+      [
+        "J1.1",
+        "J2.1"
+      ],
+      [
+        "J1.2",
+        "J2.2"
+      ],
+      [
+        "J1.3",
+        "J1.4",
+        "J2.3"
+      ]
+    ],
+    "edges": [
+      {
+        "a": "J1.1",
+        "b": "J2.1",
+        "i": 1,
+        "status": "good"
+      },
+      {
+        "a": "J1.2",
+        "b": "J2.2",
+        "i": 2,
+        "status": "good"
+      },
+      {
+        "a": "J1.3",
+        "b": "J2.3",
+        "i": 3,
+        "status": "good"
+      },
+      {
+        "a": "J1.4",
+        "b": "J1.3",
+        "i": 4,
+        "status": "good"
+      }
+    ],
+    "issues": []
+  }
+}

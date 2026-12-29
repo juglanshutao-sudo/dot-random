@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>裁幅校样 · Crop Proof</title>
+<style>
+:root{--ink:#252b24;--muted:#626d61;--accent:#334e25;--border:#c4cdbd;--paper:#f2f4e9;--hot:#cf4c22}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:20px clamp(12px,2vw,30px)}header{border-top:5px solid var(--accent);border-bottom:1px solid var(--border);padding:18px 0;margin-bottom:18px}h1{font-size:clamp(32px,6vw,66px);margin:0;line-height:1.05;letter-spacing:-.05em}h2{font-size:19px;margin:0 0 12px}p{margin:0;color:var(--muted)}.tag{font:bold 12px monospace;letter-spacing:.1em;color:var(--accent)}.layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(290px,1fr);gap:18px}.panel{border:1px solid var(--border);background:#fff;padding:16px;min-width:0}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}button,input,select{font:inherit}button{min-height:42px;border:1px solid var(--border);background:white;color:var(--ink);padding:8px 12px;font-weight:600;cursor:pointer}button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}button:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}button:disabled{opacity:.4;cursor:not-allowed}input[type=file]{min-width:0;max-width:100%}input[type=range]{width:100%;accent-color:var(--accent);margin:0}label{display:block;font-weight:600}label small{font-weight:400;color:var(--muted)}canvas{display:block;max-width:100%;height:auto}.frame{background:#e4e8df;display:flex;justify-content:center;padding:8px}.sliders{display:grid;grid-template-columns:1fr 1fr;gap:8px}.presets{display:grid;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tile{min-width:0;border:1px solid var(--border);padding:7px}.tile canvas{background:#efefef;width:100%;height:auto}.tile button{width:100%;padding:5px;font-size:13px}.tile p{font:12px/1.3 monospace;overflow-wrap:anywhere;margin:7px 0}.tile strong{display:block}.warn{color:var(--hot);font-weight:bold}.status{font-size:14px;color:var(--accent);margin:12px 0}footer{font-size:13px;color:var(--muted);margin:22px 0}.switch{display:flex;gap:8px;align-items:center;margin:8px 0}.switch input{width:22px;height:22px}.active{border:2px solid var(--accent)!important}@media(max-width:880px){.layout{grid-template-columns:1fr}}@media(max-width:480px){.presets{grid-template-columns:1fr}.panel{padding:10px}}
+</style>
+<main><header><span class="tag">DOT RANDOM / 11 / IMAGE DESK</span><h1>裁幅校样</h1><p>同一张图的横幅、方图、竖版：保护关键人物或物件，再导出实际 PNG。</p></header><section class="layout"><div class="panel"><h2>01 原图与裁切范围</h2><label>本地图片 <input id="image" type="file" accept="image/png,image/jpeg,image/webp"></label><div class="actions"><button id="sample">原创校样图</button><button id="save" class="primary">保存可重开项目</button></div><label>重开项目 JSON <input id="load" type="file" accept=".json"></label><p id="source"></p><div class="frame"><canvas id="sourceCanvas" width="960" height="540" aria-label="原图与选中裁切框"></canvas></div><p>橙框为保护区域；绿框为选中的画幅。点击原图设焦点，也可使用滑杆。</p><div id="status" class="status" role="status"></div></div><div class="panel"><h2>02 焦点和保护框</h2><div class="sliders"><label>焦点 X <small id="fxL"></small><input id="fx" type="range" min="0" max="100" value="58"></label><label>焦点 Y <small id="fyL"></small><input id="fy" type="range" min="0" max="100" value="46"></label></div><label class="switch"><input id="safeOn" type="checkbox" checked>尽可能保留指定保护框</label><div class="sliders"><label>左边 X <small id="sxL"></small><input id="sx" type="range" min="0" max="100" value="45"></label><label>上边 Y <small id="syL"></small><input id="sy" type="range" min="0" max="100" value="25"></label><label>宽度 % <small id="swL"></small><input id="sw" type="range" min="1" max="100" value="32"></label><label>高度 % <small id="shL"></small><input id="sh" type="range" min="1" max="100" value="60"></label></div><h2 style="margin-top:20px">03 多画幅校样</h2><div id="previews" class="presets"></div></div></section><footer>只在浏览器内处理本地文件，不上传、不改原图。输出标准像素尺寸，低分辨率输入可能放大；画幅无法完整包含保护框时明确提示裁掉比例。选择文件最大 15MiB、解码后最大 24MP。</footer></main><script>'use strict';
+const clamp=(x,a,b)=>Math.min(Math.max(x,a),b);
+function crop(W,H,ratio,fx=.5,fy=.5,safe=null){
+ if(![W,H,ratio,fx,fy].every(Number.isFinite)||W<=0||H<=0||ratio<=0||fx<0||fx>1||fy<0||fy>1) throw Error('无效尺寸、比例或焦点');
+ let w=Math.min(W,H*ratio),h=w/ratio;
+ function place(length,extent,focus,q0,qLen){
+   const max=length-extent,ideal=clamp(length*focus-extent/2,0,max);
+   if(qLen===undefined)return ideal;
+   let lo=Math.min(q0,q0+qLen-extent),hi=Math.max(q0,q0+qLen-extent);
+   lo=clamp(lo,0,max);hi=clamp(hi,0,max);return clamp(ideal,lo,hi);
+ }
+ if(safe&&(![safe.x,safe.y,safe.w,safe.h].every(Number.isFinite)||safe.x<0||safe.y<0||safe.w<=0||safe.h<=0||safe.x+safe.w>W+1e-7||safe.y+safe.h>H+1e-7))throw Error('保护框超出原图');
+ return{x:place(W,w,fx,safe?.x,safe?.w),y:place(H,h,fy,safe?.y,safe?.h),w,h}
+}
+function coverage(r,s){if(!s)return null;let x=Math.max(0,Math.min(r.x+r.w,s.x+s.w)-Math.max(r.x,s.x)),y=Math.max(0,Math.min(r.y+r.h,s.y+s.h)-Math.max(r.y,s.y));return clamp(x*y/(s.w*s.h),0,1)}
+if(typeof module!=='undefined')module.exports={crop,coverage};
+</script><script>'use strict';
+const $=id=>document.getElementById(id),el=(t,txt,cls)=>{let e=document.createElement(t);e.textContent=txt??'';if(cls)e.className=cls;return e};
+const formats=[{name:'横幅',tag:'16×9',width:1920,height:1080},{name:'方图',tag:'1×1',width:1080,height:1080},{name:'竖版',tag:'9×16',width:1080,height:1920}];
+const ctrl=['fx','fy','sx','sy','sw','sh'];let image=null,imageUrl='',imageName='校样图',selected=0,loadId=0,current=[];
+const get=id=>Number($(id).value);
+function sampleURL(){
+ let c=document.createElement('canvas');c.width=1440;c.height=900;let g=c.getContext('2d');
+ let grad=g.createLinearGradient(0,0,1440,900);grad.addColorStop(0,'#092f38');grad.addColorStop(1,'#bd7544');g.fillStyle=grad;g.fillRect(0,0,1440,900);
+ g.fillStyle='#efce8b';g.beginPath();g.arc(950,290,215,0,Math.PI*2);g.fill();
+ for(let i=0;i<7;i++){g.fillStyle=['#4c7257','#33634b','#284a3e'][i%3];g.beginPath();g.moveTo(i*230-200,900);g.lineTo(i*230+70,380+(i%3)*120);g.lineTo(i*230+340,900);g.fill()}
+ g.fillStyle='#f4e0af';g.fillRect(870,285,160,380);g.fillStyle='#2a342c';g.fillRect(899,330,102,270);
+ g.fillStyle='#ee9646';g.fillRect(915,356,70,112);
+ g.fillStyle='#e9bc77';g.font='bold 65px sans-serif';g.fillText('CROP PROOF',80,120);g.font='30px sans-serif';g.fillText('ORIGINAL TEST IMAGE / 1440 × 900',84,167);
+ return c.toDataURL('image/png')
+}
+function loadImage(url,name){
+ const id=++loadId;return new Promise((resolve,reject)=>{let im=new Image();im.onload=()=>{
+ if(id!==loadId){reject(Error('图像已被新请求替换'));return}
+ if(!im.naturalWidth||im.naturalWidth*im.naturalHeight>24000000){reject(Error('图像超过24MP或尺寸无效'));return}
+ image=im;imageUrl=url;imageName=name;resolve()
+ };im.onerror=()=>reject(Error('无法解码图片'));im.src=url})
+}
+function safeRect(W,H){if(!$('safeOn').checked)return null;let x=Math.min(get('sx'),99),y=Math.min(get('sy'),99),w=Math.min(get('sw'),100-x),h=Math.min(get('sh'),100-y);for(const [id,val] of [['sx',x],['sy',y],['sw',w],['sh',h]])$(id).value=val;return{x:x*W/100,y:y*H/100,w:w*W/100,h:h*H/100}}
+function status(t){$('status').textContent=t}
+function render(){
+ if(!image)return;
+ const W=image.naturalWidth,H=image.naturalHeight,safe=safeRect(W,H);
+ for(const id of ctrl)$(id+'L').textContent=get(id)+'%';
+ let C=$('sourceCanvas'),s=Math.min(960/W,610/H,1);C.width=Math.round(W*s);C.height=Math.round(H*s);let xscale=C.width/W,yscale=C.height/H,ctx=C.getContext('2d');ctx.drawImage(image,0,0,C.width,C.height);
+ current=formats.map(f=>{let r=crop(W,H,f.width/f.height,get('fx')/100,get('fy')/100,safe);return{...f,crop:r,preserved:coverage(r,safe)}});
+ function outline(r,color){ctx.strokeStyle=color;ctx.lineWidth=3;ctx.strokeRect(r.x*xscale,r.y*yscale,r.w*xscale,r.h*yscale)}
+ if(safe)outline(safe,'#ff8c43');outline(current[selected].crop,'#92ec7f');
+ const fx=W*get('fx')/100*xscale,fy=H*get('fy')/100*yscale;ctx.strokeStyle='white';ctx.beginPath();ctx.moveTo(fx-8,fy);ctx.lineTo(fx+8,fy);ctx.moveTo(fx,fy-8);ctx.lineTo(fx,fy+8);ctx.stroke();
+ $('source').textContent=imageName+' · '+W+'×'+H+' px';
+ $('previews').replaceChildren(...current.map((item,i)=>{
+   let d=el('div','','tile'+(selected===i?' active':'')),title=el('strong',item.name+' '+item.tag),c=document.createElement('canvas');c.width=Math.round(240*Math.min(1,item.width/item.height));c.height=Math.round(240*Math.min(1,item.height/item.width));let r=item.crop;c.getContext('2d').drawImage(image,r.x,r.y,r.w,r.h,0,0,c.width,c.height);
+   let percent=item.preserved===null?'未设置保护框':Math.round(item.preserved*100)+'% 保护区保留';
+   let selBtn=el('button','在原图查看');selBtn.onclick=()=>{selected=i;render()};let btn=el('button','导出 PNG');btn.onclick=()=>exportPNG(item);
+   d.append(title,c,el('p',percent,item.preserved!==null&&item.preserved<.99999?'warn':''),selBtn,btn);return d}));
+ let warn=current.filter(x=>x.preserved!==null&&x.preserved<.99999).length;status(warn?warn+' 个画幅无法完整保留保护框；已选择最大交叠的位置。':'所有选中画幅满足当前保护要求。');
+}
+function offerBlob(blob,name){let u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),750)}
+function exportPNG(item){let c=document.createElement('canvas');c.width=item.width;c.height=item.height;let r=item.crop;c.getContext('2d').drawImage(image,r.x,r.y,r.w,r.h,0,0,c.width,c.height);c.toBlob(b=>{if(!b){status('导出失败');return}offerBlob(b,'crop-'+item.width+'x'+item.height+'.png');status('已生成 '+item.width+'×'+item.height+' PNG')},'image/png')}
+function readURL(file){return new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(Error('读取失败'));r.readAsDataURL(file)})}
+$('image').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>15*1024*1024||!/^image\/(png|jpeg|webp)$/.test(f.type))throw Error('请选择 ≤15MiB 的 PNG/JPEG/WebP 图片');await loadImage(await readURL(f),f.name);render()}catch(err){status(err.message)}e.target.value=''};
+$('sample').onclick=()=>loadImage(sampleURL(),'原创矢量校样.png').then(render).catch(e=>status(e.message));
+$('save').onclick=()=>{if(!image)return;let j={version:1,name:imageName,imageUrl,controls:Object.fromEntries(ctrl.map(id=>[id,get(id)])),safeOn:$('safeOn').checked,selected,results:current};offerBlob(new Blob([JSON.stringify(j,null,2)],{type:'application/json'}),'crop-proof.json');status('已生成可重开项目，内含原图数据。')};
+$('load').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>23*1024*1024)throw Error('项目文件过大');let j=JSON.parse(await f.text());if(j.version!==1||typeof j.name!=='string'||typeof j.imageUrl!=='string'||!/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(j.imageUrl)||!j.controls||ctrl.some(id=>!Number.isInteger(j.controls[id])||j.controls[id]<(id==='sw'||id==='sh'?1:0)||j.controls[id]>100)||typeof j.safeOn!=='boolean'||!Number.isInteger(j.selected)||j.selected<0||j.selected>2)throw Error('无法识别项目数据');await loadImage(j.imageUrl,j.name);for(const id of ctrl)$(id).value=j.controls[id];$('safeOn').checked=j.safeOn;selected=j.selected;render()}catch(err){status(err.message)}e.target.value=''};
+for(const id of [...ctrl,'safeOn'])$(id).oninput=render;
+$('sourceCanvas').onclick=e=>{let r=e.target.getBoundingClientRect();$('fx').value=Math.max(0,Math.min(100,Math.round(100*(e.clientX-r.left)/r.width)));$('fy').value=Math.max(0,Math.min(100,Math.round(100*(e.clientY-r.top)/r.height)));render()};
+$('sample').click();
+</script></html>

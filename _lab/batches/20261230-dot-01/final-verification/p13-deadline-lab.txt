@@ -1,0 +1,63 @@
+$ node --test test.cjs
+{
+  "test": "single, witness, invalid input, deterministic seed, feasible EDF sample, invariants",
+  "knownWitness": {
+    "edf": 0,
+    "rm": 1
+  },
+  "benchmark": [
+    {
+      "name": "U≤0.77976",
+      "edf": 0,
+      "rm": 0,
+      "n": 40
+    },
+    {
+      "name": "0.77976<U≤1",
+      "edf": 0,
+      "rm": 4,
+      "n": 19
+    },
+    {
+      "name": "U>1",
+      "edf": 21,
+      "rm": 21,
+      "n": 21
+    }
+  ],
+  "witness": {
+    "i": 4,
+    "tasks": [
+      {
+        "name": "T1",
+        "period": 7,
+        "cost": 1
+      },
+      {
+        "name": "T2",
+        "period": 7,
+        "cost": 2
+      },
+      {
+        "name": "T3",
+        "period": 10,
+        "cost": 5
+      }
+    ],
+    "u": 0.9285714285714286,
+    "edf": 0,
+    "rm": 6
+  }
+}
+✔ test.cjs (601.556345ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 636.609458
+
+$ python browser_test.py
+{"chromium": "158.0.8127.0", "result": "PASS", "page_errors": [], "mobile_no_horizontal_overflow": true}

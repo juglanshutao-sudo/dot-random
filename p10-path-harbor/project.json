@@ -1,0 +1,39 @@
+{
+  "id": "P10",
+  "title": "路径过海",
+  "category": "实用工具/探索研发",
+  "description": "同目录跨平台名称预检与改名计划",
+  "mechanism": "链消解及循环单暂存，与两阶段基线/BFS对照",
+  "keywords": [
+    "filename",
+    "rename",
+    "NFC",
+    "graph",
+    "safe schedule"
+  ],
+  "directory": "p10-path-harbor",
+  "entry": "index.html",
+  "version": "0.1.0",
+  "author": "Dot internal utility agent",
+  "exploration": true,
+  "need_evidence": true,
+  "stage": "V3 author self-test; V2 independent review pending",
+  "status": "independently_reviewed_delivery_snapshot",
+  "evidence": [
+    "evidence/final-node-tests.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "review": "pending independent reviewer",
+  "remote": "pending root",
+  "batch_id": "20261230-dot-01",
+  "slot": "P10",
+  "independent_review_reports": [
+    "_lab/reviews/games/P10.md",
+    "_lab/reviews/mechanics/P10.md",
+    "_lab/reviews/systems/p10.md"
+  ],
+  "entry_sha256": "b48000f64c286db4aa17cfa63d036cf0abf00e23fb016edeb478e5009f80126a",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

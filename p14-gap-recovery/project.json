@@ -1,0 +1,35 @@
+{
+  "slot": "P14",
+  "title": "采样缺口",
+  "slug": "gap-recovery",
+  "kind": "exploration",
+  "description": "不规则采样缺失恢复和720次实验矩阵",
+  "entry": "index.html",
+  "source": [
+    "model.js",
+    "app.js",
+    "index.in.html",
+    "build.cjs"
+  ],
+  "version": "0.1.1",
+  "review": "fix_implemented_independent_recheck_pending",
+  "evidence": [
+    "evidence/model-test.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "author": "Dot / systems",
+  "batch_id": "20261230-dot-01",
+  "status": "independently_reviewed_delivery_snapshot",
+  "independent_review_reports": [
+    "_lab/reviews/games/P14.md",
+    "_lab/reviews/mechanics/P14.md",
+    "_lab/reviews/utility/P14.md",
+    "_lab/reviews/games/P14-retest.md",
+    "_lab/reviews/mechanics/P14-v011.md",
+    "_lab/reviews/utility/P14-retest.md"
+  ],
+  "entry_sha256": "53ed34c43c593724d2ba23ebe6565336d9de9382ccaaca45b396246ae98953e9",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

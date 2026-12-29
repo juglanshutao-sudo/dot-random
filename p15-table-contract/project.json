@@ -1,0 +1,31 @@
+{
+  "slot": "P15",
+  "title": "表格契约",
+  "slug": "table-contract",
+  "kind": "utility",
+  "description": "CSV 本地规则校验、重复定位与证据报告",
+  "entry": "index.html",
+  "source": [
+    "model.js",
+    "app.js",
+    "index.in.html",
+    "build.cjs"
+  ],
+  "version": "0.1.1",
+  "review": "fix_implemented_independent_recheck_pending",
+  "evidence": [
+    "evidence/model-test.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "author": "Dot / systems",
+  "batch_id": "20261230-dot-01",
+  "status": "independently_reviewed_delivery_snapshot",
+  "independent_review_reports": [
+    "_lab/reviews/mechanics/P15.md",
+    "_lab/reviews/mechanics/P15-v011.md"
+  ],
+  "entry_sha256": "e0e13613271a14aa96f43a27d6b6347a590b1446969cfb29cb812a6af35768d4",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

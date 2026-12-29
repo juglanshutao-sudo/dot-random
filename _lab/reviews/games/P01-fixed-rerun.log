@@ -1,0 +1,17 @@
+e0edf5b451dceef3f657d89808b33cf5900d0ee83e0ca16058a782a72595b22f  index.html
+951113438c6561a08857bb13b4af4430ed653dcdd140692bbb9ee28d169c3b88  model.js
+✔ analytic central load and boundary (2.468713ms)
+✔ consistent load recovers reaction resultants off-grid (55.90699ms)
+✔ node loads exact Hermite piecewise cubic (63.914474ms)
+✔ convergence on unaligned load positions and same physical metric (140.36541ms)
+✔ snap to support may give zero deflection (4.744296ms)
+✔ invalid mesh and locations rejected (2.551436ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 335.286448
+{"browser": "158.0.8127.0", "desktop": 1280, "mobile": 390, "pageErrors": [], "entryMetrics": "解析峰值\n\n0.18271\n\nmm\n一致载荷误差\n\n0.4261\n\n%\n最近节点误差\n\n24.1\n\n%", "result": "PASS: true entry, parameter changes, export, errors, responsive"}

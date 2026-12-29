@@ -1,0 +1,80 @@
+{
+  "cases": 40,
+  "offGrid": 33,
+  "consistentBetter": 33,
+  "matchesOnGrid": 7,
+  "example": [
+    {
+      "a": 0.37,
+      "n": 2,
+      "consistentMaxPercent": 1.9501065959585666,
+      "snapMaxPercent": 12.273554450590833,
+      "reactionConsistentLeft": 0.63,
+      "reactionSnapLeft": 0.4999999999999996,
+      "snapLocation": 0.5
+    },
+    {
+      "a": 0.37,
+      "n": 3,
+      "consistentMaxPercent": 0.1431883823718405,
+      "snapMaxPercent": 6.1602707943214385,
+      "reactionConsistentLeft": 0.6300000000000006,
+      "reactionSnapLeft": 0.6666666666666663,
+      "snapLocation": 0.3333333333333333
+    },
+    {
+      "a": 0.37,
+      "n": 4,
+      "consistentMaxPercent": 0.42606252982502374,
+      "snapMaxPercent": 24.100757079784948,
+      "reactionConsistentLeft": 0.6300000000000034,
+      "reactionSnapLeft": 0.7499999999999982,
+      "snapLocation": 0.25
+    },
+    {
+      "a": 0.37,
+      "n": 8,
+      "consistentMaxPercent": 0.001135797708983809,
+      "snapMaxPercent": 0.7516017954292514,
+      "reactionConsistentLeft": 0.6299999999999955,
+      "reactionSnapLeft": 0.6249999999999574,
+      "snapLocation": 0.375
+    },
+    {
+      "a": 0.37,
+      "n": 12,
+      "consistentMaxPercent": 0.015334224651337451,
+      "snapMaxPercent": 6.160270794315714,
+      "reactionConsistentLeft": 0.6299999999999244,
+      "reactionSnapLeft": 0.6666666666666003,
+      "snapLocation": 0.3333333333333333
+    },
+    {
+      "a": 0.37,
+      "n": 16,
+      "consistentMaxPercent": 0.0005281734554743449,
+      "snapMaxPercent": 0.7516017954701766,
+      "reactionConsistentLeft": 0.6300000000003081,
+      "reactionSnapLeft": 0.6249999999999716,
+      "snapLocation": 0.375
+    },
+    {
+      "a": 0.37,
+      "n": 24,
+      "consistentMaxPercent": 0.0003264095189990872,
+      "snapMaxPercent": 0.7516017953214245,
+      "reactionConsistentLeft": 0.6299999999988586,
+      "reactionSnapLeft": 0.6249999999974136,
+      "snapLocation": 0.375
+    },
+    {
+      "a": 0.37,
+      "n": 32,
+      "consistentMaxPercent": 0.00022461992395095073,
+      "snapMaxPercent": 0.7516017956593797,
+      "reactionConsistentLeft": 0.6300000000006776,
+      "reactionSnapLeft": 0.6249999999972715,
+      "snapLocation": 0.375
+    }
+  ]
+}

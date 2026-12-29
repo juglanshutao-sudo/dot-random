@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[batch-root]/p16-text-trail/browser_test.py", line 16, in <module>
+    page.locator("#query").fill("notfoundzz");assert page.locator("#export").is_disabled() and "已选 0" in page.locator("#chosen").inner_text() and "重新检索" in page.locator("#status").inner_text()
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

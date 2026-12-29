@@ -1,0 +1,36 @@
+{
+  "id": "P11",
+  "title": "裁幅校样",
+  "category": "创作工具",
+  "description": "本地图片多画幅保护框校样并导出",
+  "mechanism": "约束区间交叠最大化，次级焦点优化",
+  "keywords": [
+    "canvas",
+    "image crop",
+    "aspect ratio",
+    "focal point"
+  ],
+  "directory": "p11-crop-proof",
+  "entry": "index.html",
+  "version": "0.1.0",
+  "author": "Dot internal utility agent",
+  "exploration": false,
+  "need_evidence": true,
+  "stage": "V3 author self-test; V2 independent review pending",
+  "status": "independently_reviewed_delivery_snapshot",
+  "evidence": [
+    "evidence/final-node-tests.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "review": "pending independent reviewer",
+  "remote": "pending root",
+  "batch_id": "20261230-dot-01",
+  "slot": "P11",
+  "independent_review_reports": [
+    "_lab/reviews/games/P11.md"
+  ],
+  "entry_sha256": "ee830c5a7180a4fb5cac7ae8061d04c4fcf5ab813f063174c10415e7d145ac70",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

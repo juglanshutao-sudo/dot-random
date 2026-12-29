@@ -1,0 +1,14 @@
+✔ quadratic derivatives exact including edges and irregular timestamps (4.302267ms)
+✔ central difference and 5-point formula agree with known weights (2.151804ms)
+✔ same seed deterministic, different seed differs (4.743249ms)
+✔ slower noisy signal improves but fast noiseless can worsen (37.042118ms)
+✔ invalid duplicate t and nonfinite CSV rejected (0.700186ms)
+✔ extreme finite times and positions reject unstable derived results (0.316609ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 255.161317

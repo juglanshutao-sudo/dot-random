@@ -1,0 +1,54 @@
+{
+  "independentRows": 126,
+  "missingPoints": 1596,
+  "winners": {
+    "nearest": 0,
+    "linear": 10,
+    "local": 8
+  },
+  "smoothNoiseless": {
+    "kind": "smooth",
+    "noise": 0,
+    "gap": 2,
+    "count": 40,
+    "nearest": 0.19987455706918192,
+    "linear": 0.016490157840988565,
+    "local": 0.03241767220531299,
+    "wins": {
+      "nearest": 0,
+      "linear": 40,
+      "local": 0
+    }
+  },
+  "highNoise": [
+    {
+      "kind": "smooth",
+      "noise": 0.8,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.458795104762558,
+      "linear": 0.2816713332034697,
+      "local": 0.18807542321285348,
+      "wins": {
+        "nearest": 2,
+        "linear": 7,
+        "local": 31
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0.8,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.4382138758682322,
+      "linear": 0.2809696251778769,
+      "local": 0.18343341876104877,
+      "wins": {
+        "nearest": 0,
+        "linear": 9,
+        "local": 31
+      }
+    }
+  ],
+  "sourceHash": "19978bdf360e7d6f6f7c5455e40280a71e997573756a4978d716ed76cfd9ea5d"
+}

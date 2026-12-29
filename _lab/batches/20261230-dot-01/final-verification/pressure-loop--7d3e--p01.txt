@@ -1,0 +1,20 @@
+$ node --test model.test.mjs
+✔ separates worst indication and direction difference, normalizes by span (3.367904ms)
+✔ uses max minus min with negative references and does not hide signs (1.193757ms)
+✔ accepts copied TSV with BOM, CRLF and blank lines (1.357568ms)
+✔ rejects partial, repeated, shuffled, and non-finite rows (1.904118ms)
+✔ rejects bad limits and impossible derived numbers (0.359362ms)
+✔ warns against interpreting end points or closure as systematic separation (0.384609ms)
+✔ classifies decimal ties, just below, and just above the threshold exactly (0.434914ms)
+✔ threshold uses all entered digits, not the rounded number input (0.394744ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.291459
+
+$ python browser_test.py
+Chromium 158.0.8127.0: offline file, demo, export, stale state, invalid input, keyboard, TSV, units, 390/320px, no external requests — PASS

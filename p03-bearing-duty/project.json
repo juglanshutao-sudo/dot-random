@@ -1,0 +1,37 @@
+{
+  "id": "P03",
+  "batch_id": "20261230-dot-01",
+  "title": "轴承工况账本",
+  "name": "轴承工况账本",
+  "category": "C",
+  "mechanism": "按运转转数累积基础寿命，揭示高载段损伤占比",
+  "summary": "按运转转数累积基础寿命，揭示高载段损伤占比",
+  "keywords": [
+    "按运转转数累积基础寿命，揭示高载段损伤占比"
+  ],
+  "path": "p03-bearing-duty",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "exploration": false,
+  "demand_evidence": true,
+  "tests_passed": 7,
+  "review_status": "initial_issues_fixed_pending_independent_retest",
+  "remote_status": "main delivery snapshot; verify against manifest",
+  "author_batch_label": "dot-random-20261230",
+  "slot": "P03",
+  "independent_review_reports": [
+    "_lab/reviews/systems/p03.md",
+    "_lab/reviews/systems/p03-recheck.md"
+  ],
+  "entry_sha256": "2df7d98d4e4aa56922d09ed487198d32c4365d7a4850c60d9532b67e1f22b62c"
+}

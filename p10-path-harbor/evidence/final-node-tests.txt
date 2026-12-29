@@ -1,0 +1,17 @@
+✔ portable sanitation and NFC collisions (3.832737ms)
+✔ chain optimal 2 moves (1.482133ms)
+✔ swap 3 moves (0.409055ms)
+✔ blocked unchanged target reject (0.569012ms)
+✔ no-op and case-only plan (0.368986ms)
+✔ invalid rename targets and unsafe source separators (0.265733ms)
+✔ deterministic experiment validates each step (35.222715ms)
+✔ two-phase baseline materializes and replays all moves (3.186871ms)
+✔ small n minimality vs independent exhaustive state-space BFS (7.910165ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 293.364496

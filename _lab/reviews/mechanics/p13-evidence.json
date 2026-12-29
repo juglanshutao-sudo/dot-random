@@ -1,0 +1,29 @@
+{
+  "independentScheduleCases": 1458,
+  "benchmarkBins": [
+    {
+      "name": "U≤0.77976",
+      "edf": 0,
+      "rm": 0,
+      "n": 40
+    },
+    {
+      "name": "0.77976<U≤1",
+      "edf": 0,
+      "rm": 4,
+      "n": 19
+    },
+    {
+      "name": "U>1",
+      "edf": 21,
+      "rm": 21,
+      "n": 21
+    }
+  ],
+  "boundary": {
+    "evaluated": 1,
+    "evaluatedDone": 1,
+    "pending": 1
+  },
+  "sourceHash": "31c169cc73bbeda2f8c0e0a97631149fb9595ed0388fc40a0185565fef281fa9"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "P04",
+  "batch_id": "20261230-dot-01",
+  "title": "速度重建实验台",
+  "name": "速度重建实验台",
+  "category": "F",
+  "mechanism": "合成位移数据对照三点差分和局部多项式导数",
+  "summary": "合成位移数据对照三点差分和局部多项式导数",
+  "keywords": [
+    "合成位移数据对照三点差分和局部多项式导数"
+  ],
+  "path": "p04-velocity-window",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/grid.csv",
+    "evidence/experiment.json"
+  ],
+  "exploration": true,
+  "demand_evidence": true,
+  "tests_passed": 6,
+  "review_status": "initial_issues_fixed_pending_independent_retest",
+  "remote_status": "main delivery snapshot; verify against manifest",
+  "author_batch_label": "dot-random-20261230",
+  "slot": "P04",
+  "independent_review_reports": [
+    "_lab/reviews/games/P04.md",
+    "_lab/reviews/systems/p04.md",
+    "_lab/reviews/utility/P04.md",
+    "_lab/reviews/games/P04-retest.md",
+    "_lab/reviews/systems/p04-recheck.md",
+    "_lab/reviews/utility/P04-retest.md"
+  ],
+  "entry_sha256": "14286ce071daf0fb1e3d5f4a88482a325995e519f8047726ad97f3349d0c184a"
+}

@@ -1,0 +1,22 @@
+"use strict";const $=id=>document.getElementById(id),NS="http://www.w3.org/2000/svg";let current=null,synthetic=false;
+function el(tag,t,cls){let e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(cls)e.className=cls;return e;}
+function run(rows,syn){let filled=recover(rows);current=filled;synthetic=syn;$("msg").textContent="";$("download").disabled=false;draw();}
+function error(e){current=null;$("msg").textContent=e.message;$("plot").textContent="";$("metrics").textContent="";$("download").disabled=true;}
+$("gen").onclick=()=>{try{run(generate(Number($("seed").value),Number($("noise").value),Number($("gap").value),$("kind").value),true);}catch(e){error(e);}};
+$("real").onclick=()=>{try{run(parseSeries($("raw").value),false);}catch(e){error(e);}};
+function draw(){if(!current)return;
+ let rows=current,all=rows.flatMap(r=>[r.v,r.nearest,r.linear,r.local,synthetic?r.truth:null]).filter(Number.isFinite),min=Math.min(...all),max=Math.max(...all),a=rows[0].t,b=rows.at(-1).t;
+ // A fixed plot area; line decimation is visual only, exports and metrics use every record.
+ let X=t=>45+730*(t-a)/(b-a),Y=v=>22+239*(max-v)/(max-min||1),s=document.createElementNS(NS,"svg");s.setAttribute("viewBox","0 0 800 300");s.setAttribute("role","img");s.setAttribute("aria-label","时间序列恢复曲线");
+ function se(tag,attrs,text){let e=document.createElementNS(NS,tag);for(let[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e;}
+ for(let i=0;i<5;i++){let k=min+(max-min)*i/4,y=Y(k);s.append(se("line",{x1:45,x2:775,y1:y,y2:y,stroke:"#d2d7c7"}),se("text",{x:3,y:y+4,fill:"#526459","font-size":12},k.toPrecision(3)));}
+ for(let i=0;i<6;i++){let t=a+(b-a)*i/5;s.append(se("text",{x:X(t),y:285,fill:"#526459","font-size":12,"text-anchor":"middle"},t.toPrecision(3)));}
+ // Gap shading includes observed bounding samples; trailing/leading omissions remain shaded but not extrapolated.
+ for(let i=0;i<rows.length;i++){if(rows[i].v!==null)continue;let st=i;while(i+1<rows.length&&rows[i+1].v===null)i++;let left=st===0?a:(rows[st-1].t+rows[st].t)/2,right=i===rows.length-1?b:(rows[i].t+rows[i+1].t)/2;s.append(se("rect",{x:X(left),y:22,width:X(right)-X(left),height:239,fill:"#f2dca8",opacity:.55}));}
+ const stride=Math.max(1,Math.ceil(rows.length/2500));
+ for(let [key,color] of [["truth","#999"],["nearest","#5875a7"],["linear","#b64e35"],["local","#55885c"]]){if(key==="truth"&&!synthetic)continue;let d="",connected=false;rows.forEach((r,i)=>{if(!Number.isFinite(r[key])){connected=false;return;}if(i%stride&&i!==rows.length-1&&connected&&i!==0)return;d+=(connected?"L":"M")+X(r.t).toFixed(2)+" "+Y(r[key]).toFixed(2)+" ";connected=true;});s.append(se("path",{d,fill:"none",stroke:color,"stroke-width":key==="truth"?2:1.6,"stroke-dasharray":key==="truth"?"5 4":undefined||""}));}
+ for(let i=0;i<rows.length;i+=stride){let r=rows[i];if(r.v!==null)s.append(se("circle",{cx:X(r.t),cy:Y(r.v),r:2.8,fill:"#222f28"}));}
+ $("plot").replaceChildren(s);$("metrics").replaceChildren();if(synthetic){let score=stats(rows);for(let k of ["nearest","linear","local"]){let d=el("div");d.append(el("small",({nearest:"最近",linear:"线性",local:"局部拟合"})[k]+" RMSE"),el("strong",score[k].rmse.toFixed(4)),el("span","缺失真值数 "+score[k].n));$("metrics").append(d);}}else $("metrics").append(el("p","有效 "+rows.filter(r=>r.v!==null).length+" · 内部可补 "+rows.filter(r=>r.v===null&&r.linear!==null).length+" · 保留未知 "+rows.filter(r=>r.v===null&&r.linear===null).length+"。无真值，不计算误差。"));
+}
+$("download").onclick=()=>{if(!current)return;let keys=["t","v","nearest","linear","local",...(synthetic?["truth"]:[])],csv=[keys.map(k=>k==="v"?"observed":k).join(","),...current.map(r=>keys.map(k=>r[k]??"").join(","))].join("\n");const a=document.createElement("a"),u=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.href=u;a.download="gap-recovery.csv";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+$("experiment").onclick=()=>{try{let results=experiment(Number($("seed").value),40),t=el("table"),h=el("tr");for(let v of ["波形","噪声","缺口","最近","线性","局部"])h.append(el("th",v));t.append(h);for(let r of results){let row=el("tr"),vals=[r.nearest,r.linear,r.local],best=Math.min(...vals);for(let a of [r.kind==="smooth"?"连续":"阶跃",r.noise,r.gap])row.append(el("td",String(a)));for(let v of vals)row.append(el("td",v.toFixed(3),v===best?"best":""));t.append(row);}$("matrix").replaceChildren(t);}catch(e){$("matrix").textContent=e.message;}};$("gen").click();$("experiment").click();

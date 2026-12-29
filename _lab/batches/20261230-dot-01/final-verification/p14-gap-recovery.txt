@@ -1,0 +1,271 @@
+$ node --test test.cjs
+{
+  "tests": "line exact/local/nearest tie, no extrapolation, duplicate/NaN rejection, seed and matrix validation",
+  "experiments": [
+    {
+      "kind": "smooth",
+      "noise": 0,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.19987455706918192,
+      "linear": 0.016490157840988565,
+      "local": 0.03241767220531299,
+      "wins": {
+        "nearest": 0,
+        "linear": 40,
+        "local": 0
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0,
+      "gap": 12,
+      "count": 40,
+      "nearest": 0.567141797636131,
+      "linear": 0.35720684224030125,
+      "local": 0.3693464693201099,
+      "wins": {
+        "nearest": 0,
+        "linear": 37,
+        "local": 3
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0,
+      "gap": 24,
+      "count": 40,
+      "nearest": 0.9483712613590362,
+      "linear": 0.864835611728678,
+      "local": 0.6338544910020862,
+      "wins": {
+        "nearest": 0,
+        "linear": 0,
+        "local": 40
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0.2,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.21146489022597487,
+      "linear": 0.0719007672952621,
+      "local": 0.05605004623718314,
+      "wins": {
+        "nearest": 2,
+        "linear": 11,
+        "local": 27
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0.2,
+      "gap": 12,
+      "count": 40,
+      "nearest": 0.5761758778664912,
+      "linear": 0.3619163312865641,
+      "local": 0.3979443788767182,
+      "wins": {
+        "nearest": 0,
+        "linear": 26,
+        "local": 14
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0.2,
+      "gap": 24,
+      "count": 40,
+      "nearest": 0.9555237988044116,
+      "linear": 0.8707071512253803,
+      "local": 0.6938800422327203,
+      "wins": {
+        "nearest": 0,
+        "linear": 1,
+        "local": 39
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0.8,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.458795104762558,
+      "linear": 0.2816713332034697,
+      "local": 0.18807542321285348,
+      "wins": {
+        "nearest": 2,
+        "linear": 7,
+        "local": 31
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0.8,
+      "gap": 12,
+      "count": 40,
+      "nearest": 0.694051956933107,
+      "linear": 0.4615671875419946,
+      "local": 0.6999521744262608,
+      "wins": {
+        "nearest": 3,
+        "linear": 31,
+        "local": 6
+      }
+    },
+    {
+      "kind": "smooth",
+      "noise": 0.8,
+      "gap": 24,
+      "count": 40,
+      "nearest": 1.0298446893523086,
+      "linear": 0.9160979920069456,
+      "local": 1.250951745141761,
+      "wins": {
+        "nearest": 2,
+        "linear": 28,
+        "local": 10
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.08319024054714273,
+      "linear": 0.005507592027700267,
+      "local": 0.01096130484030598,
+      "wins": {
+        "nearest": 0,
+        "linear": 40,
+        "local": 0
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0,
+      "gap": 12,
+      "count": 40,
+      "nearest": 0.35453424460017263,
+      "linear": 0.018999748512133242,
+      "local": 0.5983418672145199,
+      "wins": {
+        "nearest": 0,
+        "linear": 40,
+        "local": 0
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0,
+      "gap": 24,
+      "count": 40,
+      "nearest": 0.6257054948944131,
+      "linear": 0.6138002228727878,
+      "local": 0.5194104969577384,
+      "wins": {
+        "nearest": 0,
+        "linear": 0,
+        "local": 40
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0.2,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.12599338200806567,
+      "linear": 0.07047121572482658,
+      "local": 0.04752329630094781,
+      "wins": {
+        "nearest": 3,
+        "linear": 7,
+        "local": 30
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0.2,
+      "gap": 12,
+      "count": 40,
+      "nearest": 0.36708907961040455,
+      "linear": 0.08402736531219103,
+      "local": 0.6137774941412788,
+      "wins": {
+        "nearest": 0,
+        "linear": 40,
+        "local": 0
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0.2,
+      "gap": 24,
+      "count": 40,
+      "nearest": 0.6375291642772899,
+      "linear": 0.6214277420026415,
+      "local": 0.5918862622984985,
+      "wins": {
+        "nearest": 0,
+        "linear": 13,
+        "local": 27
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0.8,
+      "gap": 2,
+      "count": 40,
+      "nearest": 0.4382138758682322,
+      "linear": 0.2809696251778769,
+      "local": 0.18343341876104877,
+      "wins": {
+        "nearest": 0,
+        "linear": 9,
+        "local": 31
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0.8,
+      "gap": 12,
+      "count": 40,
+      "nearest": 0.5417015266100533,
+      "linear": 0.3303850169349495,
+      "local": 0.8185867691840458,
+      "wins": {
+        "nearest": 3,
+        "linear": 35,
+        "local": 2
+      }
+    },
+    {
+      "kind": "step",
+      "noise": 0.8,
+      "gap": 24,
+      "count": 40,
+      "nearest": 0.7620030289928209,
+      "linear": 0.6973861775833227,
+      "local": 1.1988506661517335,
+      "wins": {
+        "nearest": 0,
+        "linear": 35,
+        "local": 5
+      }
+    }
+  ]
+}
+review regression PASS: unsafe magnitude rejected
+✔ test.cjs (457.329793ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 491.043542
+
+$ python browser_test.py
+{"chromium": "158.0.8127.0", "result": "PASS", "page_errors": [], "mobile_no_horizontal_overflow": true}

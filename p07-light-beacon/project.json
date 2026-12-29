@@ -1,0 +1,27 @@
+{
+  "project_id": "20261230-dot-random-P07",
+  "batch_id": "20261230-dot-01",
+  "slot": "P07",
+  "title": "折光信标",
+  "category": "B",
+  "core_mechanism": "四向有限状态镜面反射、分束多目标和谜题求解",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
+  "exploration": false,
+  "demand_driven": false,
+  "review": "作者测试；独立评审待安排",
+  "demo": "index.html",
+  "run": "离线打开 index.html",
+  "evidence": [
+    "evidence/test.log",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "author_batch_label": "20261230-dot-random",
+  "independent_review_reports": [
+    "_lab/reviews/utility/P07.md",
+    "_lab/reviews/utility/P07-retest.md"
+  ],
+  "entry_sha256": "2b1c0c244a3d065e484ed125e479194dff7fecefeb6c513b5821a7a4d7f07a21",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

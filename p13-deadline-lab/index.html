@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:"><title>期限实验台</title><style>
+:root{--paper:#151f2a;--line:#354b60;--muted:#a0b4c5;--text:#f2f8fd;--a:#6fdce6}*{box-sizing:border-box}body{margin:0;background:#0d141e;color:var(--text);font:15px/1.6 system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:24px clamp(12px,4vw,42px) 40px}header{border-bottom:2px solid var(--a);display:flex;gap:15px;align-items:baseline;flex-wrap:wrap;margin-bottom:18px}h1{font-size:clamp(34px,5vw,56px);margin:0;letter-spacing:-.05em}h2,h3{margin:0 0 10px;line-height:1.2}small,.muted{color:var(--muted)}.tag{color:var(--a);font:700 12px monospace;letter-spacing:.12em}.layout{display:grid;grid-template-columns:minmax(240px,310px) minmax(0,1fr);gap:16px}section{background:var(--paper);border:1px solid var(--line);padding:16px;border-radius:6px;margin-bottom:16px}button,input,textarea{color:inherit;font:inherit;background:#182b3b;border:1px solid #567692;border-radius:4px;padding:7px;max-width:100%}button{cursor:pointer}button.primary{background:#a5e6ee;color:#12313a;font-weight:750}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #fdbd62}textarea{width:100%;min-height:118px;resize:vertical;font:14px/1.6 monospace}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}label{display:block;margin:7px 0}input[type=number]{width:100px}p{margin:6px 0 12px}#err{color:#ffb5a6}#timeline{display:grid;gap:12px;overflow-x:auto}.track{overflow-x:auto;padding-bottom:8px}.track svg{width:100%;min-width:450px;display:block;background:#0f1821;border:1px solid var(--line)}.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px}.chip{display:inline-flex;gap:6px;align-items:center}.dot{width:13px;height:13px;border-radius:2px}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}.card{background:#0f1821;border:1px solid var(--line);padding:8px 12px}.card strong{font-size:25px;display:block;color:#a5e6ee}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;border-bottom:1px solid var(--line);padding:7px 9px;white-space:nowrap}.bar{height:8px;background:#e19f69;margin:4px 0;display:block}details{margin:8px 0}footer{color:var(--muted);font-size:13px}@media(max-width:800px){.layout{grid-template-columns:1fr}.track svg{min-width:520px}}@media(max-width:400px){section{padding:11px}.metrics{grid-template-columns:1fr}}
+</style></head><body><main><header><div><div class="tag">DOT RANDOM / SYSTEMS • 013</div><h1>期限实验台</h1></div><p class="muted">单核周期任务 · 调度轨迹与种子试验</p></header><div class="layout"><div><section><h2>任务集</h2><p class="muted">每行 名称,C,T。C 是执行 tick，T 是周期=绝对期限间隔。</p><textarea id="tasks" aria-label="任务集">采样,2,5
+记录,4,7</textarea><label>实验时长 (tick) <input id="horizon" type="number" min="1" max="10000" value="35"></label><div class="controls"><button class="primary" id="run">运行对照</button><button id="sample">加载反例</button></div><p id="err" role="alert"></p></section><section><h2>随机对照</h2><label>Seed <input id="seed" type="number" min="0" max="4294967295" value="27"></label><label>样本数 <input id="num" type="number" min="1" max="500" value="80"></label><button id="bench">执行试验</button> <button id="export" disabled>下载 JSON</button><p class="muted">同一任务集分别执行 EDF 与 RM，3 个同步周期任务，每次 400 tick。记录存在超期的任务集数。</p></section></div><div><section><h2>同一任务集的两条轨迹</h2><div id="metrics" class="metrics"></div><div id="legend" class="legend"></div><label>观察起点 <input id="from" type="number" min="0" value="0"> <span class="muted">最多显示 120 tick</span></label><div id="timeline"></div><details><summary>逾期记录</summary><div class="scroll" id="missed"></div></details></section><section><h2>实验分层</h2><div id="results" aria-live="polite">点击执行试验。</div><button id="witness" hidden>加载首个 RM 失效样本</button></section></div></div><footer>模型假设：同步周期、硬截止、C≤T、无阻塞、无切换代价、整数时间抢占；超期任务立即丢弃。末尾尚未到截止期的任务不计成功率。有限样本不是数学证明，也不是实时 OS 认证。</footer></main><script>"use strict";
+function validate(tasks,horizon) {
+ if(!Number.isInteger(horizon)||horizon<1||horizon>10000) throw Error("实验时长必须是 1–10000 的整数");
+ if(!Array.isArray(tasks)||tasks.length<1||tasks.length>12) throw Error("需要 1–12 个任务");
+ if(new Set(tasks.map(x=>x.name)).size!==tasks.length) throw Error("任务名称重复");
+ for(const x of tasks) {
+  if(typeof x.name!=="string"||!x.name.trim()||x.name.length>24||!Number.isInteger(x.period)||!Number.isInteger(x.cost)||x.cost<1||x.period<1||x.period>10000||x.cost>x.period) throw Error("每项需要名称，且 1≤C≤T≤10000，均为整数");
+ }
+}
+function simulate(tasks,horizon,mode) {
+ validate(tasks,horizon);
+ if(!["EDF","RM"].includes(mode)) throw Error("未知调度策略");
+ const jobs=[],active=[],trace=[],missed=[];
+ let done=0,idle=0,releases=0;
+ for(let t=0;t<=horizon;t++){
+  for(let j=active.length-1;j>=0;j--)if(active[j].deadline<=t){missed.push({...active[j]});active.splice(j,1);}
+  if(t===horizon)break;
+  for(let i=0;i<tasks.length;i++)if(t%tasks[i].period===0){let task=tasks[i],job={id:i,release:t,deadline:t+task.period,remain:task.cost};jobs.push(job);active.push(job);releases++;}
+  active.sort((a,b)=> (mode==="EDF"?a.deadline-b.deadline:tasks[a.id].period-tasks[b.id].period) || a.deadline-b.deadline || a.id-b.id || a.release-b.release);
+  const job=active[0];
+  if(job){trace.push(job.id);job.remain--;if(job.remain===0){done++;active.shift();}}
+  else {trace.push(-1);idle++;}
+ }
+ const evaluated=jobs.filter(j=>j.deadline<=horizon).length;
+ const evaluatedDone=jobs.filter(j=>j.deadline<=horizon&&j.remain===0).length;
+ return {trace,missed,evaluated,evaluatedDone,done,releases,idle,pending:active.length,util:tasks.reduce((s,t)=>s+t.cost/t.period,0)};
+}
+function rng(seed){let s=(seed>>>0)||1;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296;};}
+function benchmark(seed,n=80) {
+ if(!Number.isInteger(seed)||seed<0||seed>4294967295||!Number.isInteger(n)||n<1||n>500)throw Error("seed 范围 0–2³²−1，试验数 1–500");
+ const random=rng(seed),rows=[],bins=[{name:"U≤0.77976",edf:0,rm:0,n:0},{name:"0.77976<U≤1",edf:0,rm:0,n:0},{name:"U>1",edf:0,rm:0,n:0}];
+ for(let i=0;i<n;i++){
+  const tasks=Array.from({length:3},(_,j)=>{let period=5+Math.floor(random()*16);return{name:"T"+(j+1),period,cost:1+Math.floor(random()*Math.min(period,5))};});
+  const edf=simulate(tasks,400,"EDF"),rm=simulate(tasks,400,"RM"),u=edf.util;
+  const row={i,tasks,u,edf:edf.missed.length,rm:rm.missed.length};rows.push(row);
+  const b=bins[u<=3*(Math.pow(2,1/3)-1)+1e-12?0:u<=1+1e-12?1:2];
+  b.n++;b.edf+=Number(row.edf>0);b.rm+=Number(row.rm>0);
+ }
+ return {seed,n,bins,rows,witness:rows.find(r=>r.edf===0&&r.rm>0)||null};
+}
+if(typeof module!=="undefined")module.exports={simulate,benchmark,validate};
+</script><script>"use strict";
+const $=id=>document.getElementById(id),colors=["#58c5d3","#e9ac70","#c59ae4","#8ad797","#ea7ca4","#93b7ff","#e5d970","#7dcfc0","#e18d72","#b4d2a1","#9bb0ef","#d5b1a1"];
+let current=null,lastBench=null;
+function node(tag,text,cls){let e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
+function table(headers,rows){let t=node("table"),hd=node("tr");for(let h of headers)hd.append(node("th",h));t.append(hd);for(let row of rows){let tr=node("tr");for(let val of row)tr.append(node("td",String(val)));t.append(tr);}return t;}
+function run(){
+ try{
+ let tasks=$("tasks").value.trim().split(/\n/).map((s,i)=>{let line=s.split(",");if(line.length!==3)throw Error("任务行 "+(i+1)+" 字段数错误");return {name:line[0].trim(),cost:Number(line[1]),period:Number(line[2])};}),h=Number($("horizon").value);
+ current={tasks,h,EDF:simulate(tasks,h,"EDF"),RM:simulate(tasks,h,"RM")};$("from").max=Math.max(0,h-1);$("from").value=0;$("err").textContent="";draw();
+ }catch(e){$("err").textContent=e.message;current=null;$("metrics").textContent="";$("timeline").textContent="无结果";$("legend").textContent="";$("missed").textContent="";}
+}
+function draw(){
+ if(!current)return;
+ let {tasks,h,EDF,RM}=current,from=Math.max(0,Math.min(h-1,Math.trunc(Number($("from").value)||0)));$("from").value=from;
+ $("metrics").replaceChildren();for(let [label,res] of Object.entries({EDF,RM})){let e=node("div",undefined,"card");e.append(node("small",label+" · U="+res.util.toFixed(3)),node("strong",res.evaluatedDone+" / "+res.evaluated),node("span","到期任务完成 / 总数 · 超期 "+res.missed.length+" · 空闲 "+res.idle));$("metrics").append(e);}
+ $("legend").replaceChildren();tasks.forEach((t,i)=>{let chip=node("span",undefined,"chip"),dot=node("span",undefined,"dot");dot.style.background=colors[i];chip.append(dot,node("span",t.name));$("legend").append(chip);});$("timeline").replaceChildren();
+ const n=Math.min(120,h-from),W=900,dx=(W-32)/n,ns="http://www.w3.org/2000/svg";
+ function elem(tag,attrs,text){let x=document.createElementNS(ns,tag);for(let [k,v] of Object.entries(attrs))x.setAttribute(k,v);if(text!==undefined)x.textContent=text;return x;}
+ for(let [mode,res] of Object.entries({EDF,RM})){let panel=node("div",undefined,"track"),s=elem("svg",{viewBox:"0 0 900 112",role:"img","aria-label":mode+" 轨迹 "+from+"−"+(from+n)});panel.append(node("h3",mode));
+ for(let i=0;i<n;i++){let v=res.trace[from+i],r=elem("rect",{x:16+i*dx,y:22,width:Math.max(.5,dx-.6),height:38,fill:v===-1?"#354b60":colors[v]});r.append(elem("title",{},(from+i)+": "+(v===-1?"空闲":tasks[v].name)));s.append(r);if(i%Math.max(1,Math.ceil(n/15))===0)s.append(elem("text",{x:16+i*dx,y:91,fill:"#c5d4de","font-size":"14"},from+i));}
+ for(let m of res.missed){let x=16+(m.deadline-from)*dx;if(x>=16&&x<=884)s.append(elem("line",{x1:x,x2:x,y1:9,y2:70,stroke:"#ff7068","stroke-width":"2"}));}
+ panel.append(s);$("timeline").append(panel);}
+ let misses=[];for(let mode of ["EDF","RM"])for(let m of current[mode].missed)misses.push([mode,tasks[m.id].name,m.release,m.deadline,m.remain]);$("missed").replaceChildren(misses.length?table(["策略","任务","释放","截止","未完成 tick"],misses):node("p","无超期任务（本实验范围）"));
+}
+function loadTasks(tasks,h){$("tasks").value=tasks.map(t=>[t.name,t.cost,t.period].join(",")).join("\n");$("horizon").value=h;run();}
+$("run").onclick=run;$("sample").onclick=()=>loadTasks([{name:"A",cost:2,period:5},{name:"B",cost:4,period:7}],35);$("from").onchange=draw;
+$("bench").onclick=()=>{try{lastBench=benchmark(Number($("seed").value),Number($("num").value));let t=table(["负载区间","样本","EDF 超期","RM 超期"],lastBench.bins.map(b=>[b.name,b.n,b.edf,b.rm]));$("results").replaceChildren(t,node("p","这组有限任务集的对照，不是普遍保证。","muted"));$("witness").hidden=!lastBench.witness;$("export").disabled=false;}catch(e){lastBench=null;$("results").textContent=e.message;$("witness").hidden=true;$("export").disabled=true;}};
+$("witness").onclick=()=>lastBench?.witness&&loadTasks(lastBench.witness.tasks,400);
+$("export").onclick=()=>{if(!lastBench)return;let a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(lastBench,null,2)],{type:"application/json"}));a.href=u;a.download="deadline-benchmark.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};run();$("bench").click();
+</script></body></html>

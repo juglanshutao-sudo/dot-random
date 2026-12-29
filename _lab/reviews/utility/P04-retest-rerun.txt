@@ -1,0 +1,38 @@
+14286ce071daf0fb1e3d5f4a88482a325995e519f8047726ad97f3349d0c184a  index.html
+61498cf0933a2f485f465f38299be0a94cef54151d7742e3b885e0cee73ee8aa  model.js
+✔ quadratic derivatives exact including edges and irregular timestamps (10.689995ms)
+✔ central difference and 5-point formula agree with known weights (7.131691ms)
+✔ same seed deterministic, different seed differs (16.585147ms)
+✔ slower noisy signal improves but fast noiseless can worsen (91.202829ms)
+✔ invalid duplicate t and nonfinite CSV rejected (1.361774ms)
+✔ extreme finite times and positions reject unstable derived results (1.717571ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1020.803813
+{
+  "cases": 270,
+  "fitBetter": 91,
+  "fitWorse": 179,
+  "slowNoisy": {
+    "freq": 1,
+    "noise": 0.15,
+    "w": 11,
+    "central": 11.315937838712742,
+    "fit": 1.729006432012681,
+    "wins": 10
+  },
+  "fastNoiseless": {
+    "freq": 8,
+    "noise": 0,
+    "w": 31,
+    "central": 4.327462628251569,
+    "fit": 76.15498669745388,
+    "wins": 0
+  }
+}
+{"browser": "158.0.8127.0", "desktop": 1280, "mobile": 390, "pageErrors": [], "entryMetrics": "三点 RMSE\n\n11.21\n\nmm/s\n拟合 RMSE\n\n1.618\n\nmm/s\n拟合/三点\n\n14.43\n\n%", "result": "PASS: true entry, parameter changes, export, errors, responsive"}

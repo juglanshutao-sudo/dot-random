@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "jobs": "A|3|1-2|single\nB|4|3,2|flow",
+  "result": {
+    "sheets": [
+      {
+        "sheet": 1,
+        "front": {
+          "blank": false,
+          "doc": "A",
+          "page": 1,
+          "line": 1,
+          "mode": "single"
+        },
+        "back": {
+          "blank": true,
+          "why": "单面打印留背"
+        }
+      },
+      {
+        "sheet": 2,
+        "front": {
+          "blank": false,
+          "doc": "A",
+          "page": 2,
+          "line": 1,
+          "mode": "single"
+        },
+        "back": {
+          "blank": true,
+          "why": "单面打印留背"
+        }
+      },
+      {
+        "sheet": 3,
+        "front": {
+          "blank": false,
+          "doc": "B",
+          "page": 3,
+          "line": 2,
+          "mode": "flow"
+        },
+        "back": {
+          "blank": false,
+          "doc": "B",
+          "page": 2,
+          "line": 2,
+          "mode": "flow"
+        }
+      }
+    ],
+    "groups": [
+      {
+        "doc": "A",
+        "start": 1,
+        "end": 4,
+        "pages": 2,
+        "mode": "single"
+      },
+      {
+        "doc": "B",
+        "start": 5,
+        "end": 6,
+        "pages": 2,
+        "mode": "flow"
+      }
+    ],
+    "sources": 4,
+    "blanks": 2,
+    "repeated": []
+  }
+}

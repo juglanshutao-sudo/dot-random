@@ -1,0 +1,12 @@
+{"case": "P01_REJECT_OVERFLOW", "passed": true, "status": "物理参数必须在输入框声明的最小、最大值之间", "error": true, "export_disabled": true, "metrics": "", "csv_nonfinite": false}
+{"case": "P01_REJECT_UNDERFLOW", "passed": true, "status": "物理参数必须在输入框声明的最小、最大值之间", "error": true, "export_disabled": true, "metrics": "", "csv_nonfinite": false}
+{"case": "P02_CONCENTRIC_UNEQUAL", "passed": true, "status": "该角度不能闭合四杆。", "error": true, "export_disabled": false, "metrics": "位形\n\n不可达\n\n传动角\n\n—\n\n锐角\n摇杆绝对角\n\n—\n\n相对 +x", "csv_endpoints": [{"input_deg": "0", "status": "unreachable", "Bx_mm": "", "By_mm": "", "transmission_deg": "", "rocker_deg": ""}, {"input_deg": "360", "status": "unreachable", "Bx_mm": "", "By_mm": "", "transmission_deg": "", "rocker_deg": ""}]}
+{"case": "P02_CONCENTRIC_EQUAL", "passed": true, "status": "两圆同心，无唯一装配解。", "error": false, "export_disabled": false, "metrics": "位形\n\n同心\n\n传动角\n\n—\n\n锐角\n摇杆绝对角\n\n—\n\n相对 +x", "csv_endpoints": [{"input_deg": "0", "status": "coincident", "Bx_mm": "", "By_mm": "", "transmission_deg": "", "rocker_deg": ""}, {"input_deg": "360", "status": "coincident", "Bx_mm": "", "By_mm": "", "transmission_deg": "", "rocker_deg": ""}]}
+{"case": "P02_DIRTY_STOPS_PLAY_EXPORT", "passed": true, "status": "杆长已修改，请应用杆长。", "error": false, "export_disabled": true, "metrics": "", "play": "播放", "angle_before": "47", "angle_after": "47", "old_diagram_visible": false}
+{"case": "P03_DIRTY_C", "passed": true, "status": "工况或参数已修改，请重新计算寿命。", "error": false, "export_disabled": true, "metrics": ""}
+{"case": "P03_DIRTY_target", "passed": true, "status": "工况或参数已修改，请重新计算寿命。", "error": false, "export_disabled": true, "metrics": ""}
+{"case": "P03_DIRTY_csv", "passed": true, "status": "工况或参数已修改，请重新计算寿命。", "error": false, "export_disabled": true, "metrics": ""}
+{"case": "P03_REJECT_RATE_OVERFLOW", "passed": true, "status": "额定载荷或目标小时不合法", "error": true, "export_disabled": true, "metrics": "", "csv_nonfinite": false}
+{"case": "P04_REJECT_TINY_TIMESTAMPS", "passed": true, "status": "时间间隔过小，导数权重无法表示", "error": true, "export_disabled": true, "metrics": "", "csv_nonfinite": false}
+{"case": "P04_REJECT_HUGE_POSITIONS", "passed": true, "status": "位移或时间尺度导致速度或增益超出有限范围", "error": true, "export_disabled": true, "metrics": "", "csv_nonfinite": false}
+11/11 cases passed; 0 failed

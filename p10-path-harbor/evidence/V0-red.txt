@@ -1,0 +1,132 @@
+✖ portable sanitation and NFC collisions (1.635891ms)
+✖ chain optimal 2 moves (0.273194ms)
+✖ swap 3 moves (0.140428ms)
+✖ blocked unchanged target reject (2.217431ms)
+✖ no-op and case-only plan (0.183302ms)
+✖ invalid rename targets and unsafe source separators (0.772924ms)
+✖ deterministic experiment validates each step (0.113428ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 0
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 202.370991
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ portable sanitation and NFC collisions (1.635891ms)
+  TypeError [Error]: paths is not a function
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:2:58)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:3:1
+✖ chain optimal 2 moves (0.273194ms)
+  TypeError [Error]: plan is not a function
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:3:41)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:4:1
+✖ swap 3 moves (0.140428ms)
+  TypeError [Error]: plan is not a function
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:4:32)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:5:1
+✖ blocked unchanged target reject (2.217431ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /目标/. Input:
+  
+  'TypeError: plan is not a function'
+  
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:5:46)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: plan is not a function
+        at [batch-root]/p10-path-harbor/model.test.cjs:5:57
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:5:46)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /目标/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at model.test.cjs:6:1
+✖ no-op and case-only plan (0.183302ms)
+  TypeError [Error]: plan is not a function
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:6:44)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:7:1
+✖ invalid rename targets and unsafe source separators (0.772924ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /不安全/. Input:
+  
+  'TypeError: plan is not a function'
+  
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:7:67)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: plan is not a function
+        at [batch-root]/p10-path-harbor/model.test.cjs:7:78
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:7:67)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /不安全/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at model.test.cjs:8:1
+✖ deterministic experiment validates each step (0.113428ms)
+  TypeError [Error]: experiment is not a function
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:8:64)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

@@ -1,0 +1,36 @@
+{
+  "id": "P09",
+  "title": "端口对线簿",
+  "category": "工程实用工具",
+  "description": "预期网络与手工实测连通审计",
+  "mechanism": "并查集及开路/跨网/NC证据",
+  "keywords": [
+    "wire harness",
+    "netlist",
+    "continuity",
+    "union-find"
+  ],
+  "directory": "p09-wire-ledger",
+  "entry": "index.html",
+  "version": "0.1.0",
+  "author": "Dot internal utility agent",
+  "exploration": false,
+  "need_evidence": true,
+  "stage": "V3 author self-test; V2 independent review pending",
+  "status": "independently_reviewed_delivery_snapshot",
+  "evidence": [
+    "evidence/final-node-tests.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "review": "pending independent reviewer",
+  "remote": "pending root",
+  "batch_id": "20261230-dot-01",
+  "slot": "P09",
+  "independent_review_reports": [
+    "_lab/reviews/games/P09.md"
+  ],
+  "entry_sha256": "835f33d9cc3f111969987209cb5843da8f59da5f248040692605511a350fb123",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

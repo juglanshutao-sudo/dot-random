@@ -1,0 +1,21 @@
+$ node --test model.test.cjs
+✔ portable sanitation and NFC collisions (2.839471ms)
+✔ chain optimal 2 moves (4.68366ms)
+✔ swap 3 moves (0.740927ms)
+✔ blocked unchanged target reject (0.660017ms)
+✔ no-op and case-only plan (1.774105ms)
+✔ invalid rename targets and unsafe source separators (0.21008ms)
+✔ deterministic experiment validates each step (88.058779ms)
+✔ two-phase baseline materializes and replays all moves (11.445946ms)
+✔ small n minimality vs independent exhaustive state-space BFS (27.259871ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 532.562098
+
+$ python browser_test.py
+Chromium end-to-end: sanitize, swap+chain 5 moves, collision denial, JSON export/reopen, 120-trial comparison actual download, 390px no overflow; pageerror=0 1003 1818

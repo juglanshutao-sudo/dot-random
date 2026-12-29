@@ -1,0 +1,97 @@
+e0edf5b451dceef3f657d89808b33cf5900d0ee83e0ca16058a782a72595b22f  index.html
+951113438c6561a08857bb13b4af4430ed653dcdd140692bbb9ee28d169c3b88  model.js
+✔ analytic central load and boundary (5.591294ms)
+✔ consistent load recovers reaction resultants off-grid (78.711482ms)
+✔ node loads exact Hermite piecewise cubic (15.37284ms)
+✔ convergence on unaligned load positions and same physical metric (169.896162ms)
+✔ snap to support may give zero deflection (11.989193ms)
+✔ invalid mesh and locations rejected (4.950635ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1991.5549
+{
+  "cases": 40,
+  "offGrid": 33,
+  "consistentBetter": 33,
+  "matchesOnGrid": 7,
+  "example": [
+    {
+      "a": 0.37,
+      "n": 2,
+      "consistentMaxPercent": 1.9501065959585666,
+      "snapMaxPercent": 12.273554450590833,
+      "reactionConsistentLeft": 0.63,
+      "reactionSnapLeft": 0.4999999999999996,
+      "snapLocation": 0.5
+    },
+    {
+      "a": 0.37,
+      "n": 3,
+      "consistentMaxPercent": 0.1431883823718405,
+      "snapMaxPercent": 6.1602707943214385,
+      "reactionConsistentLeft": 0.6300000000000006,
+      "reactionSnapLeft": 0.6666666666666663,
+      "snapLocation": 0.3333333333333333
+    },
+    {
+      "a": 0.37,
+      "n": 4,
+      "consistentMaxPercent": 0.42606252982502374,
+      "snapMaxPercent": 24.100757079784948,
+      "reactionConsistentLeft": 0.6300000000000034,
+      "reactionSnapLeft": 0.7499999999999982,
+      "snapLocation": 0.25
+    },
+    {
+      "a": 0.37,
+      "n": 8,
+      "consistentMaxPercent": 0.001135797708983809,
+      "snapMaxPercent": 0.7516017954292514,
+      "reactionConsistentLeft": 0.6299999999999955,
+      "reactionSnapLeft": 0.6249999999999574,
+      "snapLocation": 0.375
+    },
+    {
+      "a": 0.37,
+      "n": 12,
+      "consistentMaxPercent": 0.015334224651337451,
+      "snapMaxPercent": 6.160270794315714,
+      "reactionConsistentLeft": 0.6299999999999244,
+      "reactionSnapLeft": 0.6666666666666003,
+      "snapLocation": 0.3333333333333333
+    },
+    {
+      "a": 0.37,
+      "n": 16,
+      "consistentMaxPercent": 0.0005281734554743449,
+      "snapMaxPercent": 0.7516017954701766,
+      "reactionConsistentLeft": 0.6300000000003081,
+      "reactionSnapLeft": 0.6249999999999716,
+      "snapLocation": 0.375
+    },
+    {
+      "a": 0.37,
+      "n": 24,
+      "consistentMaxPercent": 0.0003264095189990872,
+      "snapMaxPercent": 0.7516017953214245,
+      "reactionConsistentLeft": 0.6299999999988586,
+      "reactionSnapLeft": 0.6249999999974136,
+      "snapLocation": 0.375
+    },
+    {
+      "a": 0.37,
+      "n": 32,
+      "consistentMaxPercent": 0.00022461992395095073,
+      "snapMaxPercent": 0.7516017956593797,
+      "reactionConsistentLeft": 0.6300000000006776,
+      "reactionSnapLeft": 0.6249999999972715,
+      "snapLocation": 0.375
+    }
+  ]
+}
+{"browser": "158.0.8127.0", "desktop": 1280, "mobile": 390, "pageErrors": [], "entryMetrics": "解析峰值\n\n0.18271\n\nmm\n一致载荷误差\n\n0.4261\n\n%\n最近节点误差\n\n24.1\n\n%", "result": "PASS: true entry, parameter changes, export, errors, responsive"}

@@ -1,0 +1,313 @@
+{
+  "batch_id": "20261230-dot-01",
+  "mode": "create_batch",
+  "target": "16 new projects",
+  "status": "independent_review_complete_delivery_snapshot",
+  "runner": "Dot only",
+  "projects": [
+    {
+      "id": "P01",
+      "title": "梁网格诊断台",
+      "summary": "Euler–Bernoulli 离散点载荷对比，精确解、反力与受控网格实验",
+      "path": "p01-beam-mesh",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": true,
+      "entry_blob_sha": "fb59f4ed5efa3d266bd63dbaf835fb5052c3bdd7",
+      "review_reports": [
+        "_lab/reviews/games/P01.md",
+        "_lab/reviews/systems/p01.md",
+        "_lab/reviews/utility/P01.md"
+      ],
+      "review_minimum": 3,
+      "entry_sha256": "e0edf5b451dceef3f657d89808b33cf5900d0ee83e0ca16058a782a72595b22f",
+      "retest_reports": [
+        "_lab/reviews/games/P01-retest.md",
+        "_lab/reviews/systems/p01-recheck.md",
+        "_lab/reviews/utility/P01-retest.md"
+      ]
+    },
+    {
+      "id": "P02",
+      "title": "四杆分支追踪",
+      "summary": "圆交点闭链分支、传动角、不可达性和扫角导出",
+      "path": "p02-fourbar-branch",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "3cd832e0edca901ba7a35fa5b6ff8567dab66c39",
+      "review_reports": [
+        "_lab/reviews/systems/p02.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "cf2828ac6cbcd83c1d6234760647b38436252068127041c9208cdf89190d83d8",
+      "retest_reports": [
+        "_lab/reviews/systems/p02-recheck.md"
+      ]
+    },
+    {
+      "id": "P03",
+      "title": "轴承工况账本",
+      "summary": "按运转转数累积基础寿命，揭示高载段损伤占比",
+      "path": "p03-bearing-duty",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "7b6ea975710983dbc7fc8b17f08ccf83dc6e7b1f",
+      "review_reports": [
+        "_lab/reviews/systems/p03.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "2df7d98d4e4aa56922d09ed487198d32c4365d7a4850c60d9532b67e1f22b62c",
+      "retest_reports": [
+        "_lab/reviews/systems/p03-recheck.md"
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "速度重建实验台",
+      "summary": "合成位移数据对照三点差分和局部多项式导数",
+      "path": "p04-velocity-window",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": true,
+      "entry_blob_sha": "082477fc1e967a908d3b708e3b1afd3635b0f492",
+      "review_reports": [
+        "_lab/reviews/games/P04.md",
+        "_lab/reviews/systems/p04.md",
+        "_lab/reviews/utility/P04.md"
+      ],
+      "review_minimum": 3,
+      "entry_sha256": "14286ce071daf0fb1e3d5f4a88482a325995e519f8047726ad97f3349d0c184a",
+      "retest_reports": [
+        "_lab/reviews/games/P04-retest.md",
+        "_lab/reviews/systems/p04-recheck.md",
+        "_lab/reviews/utility/P04-retest.md"
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "时序车站",
+      "summary": "固定路径时隙划分、资源冲突与截止窗口，回溯求解五场调度谜题",
+      "path": "p05-timetable-station",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "cd0844d73f78cfb4850565e560da343ddeb3e116",
+      "review_reports": [
+        "_lab/reviews/utility/P05.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "b20bf45e39d8727f2a3d30fb86a8fce5745128a63b8525024f41c16b0f4b3a81",
+      "retest_reports": []
+    },
+    {
+      "id": "P06",
+      "title": "点群排版研究室",
+      "summary": "固定种子下随机、分层、最大最小距离候选采样的可重复空间指标比较",
+      "path": "p06-point-atlas",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": true,
+      "entry_blob_sha": "695e5928ce402dadb72dfe876602cf6c9c744ff0",
+      "review_reports": [
+        "_lab/reviews/mechanics/P06.md",
+        "_lab/reviews/systems/p06.md",
+        "_lab/reviews/utility/P06.md"
+      ],
+      "review_minimum": 3,
+      "entry_sha256": "b1bced63ef1295b99d1711867ba355f46956731473c9c8171f3dcedba34c4acf",
+      "retest_reports": []
+    },
+    {
+      "id": "P07",
+      "title": "折光信标",
+      "summary": "四向有限状态镜面反射、分束多目标和谜题求解",
+      "path": "p07-light-beacon",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "b22008e990174ceff096c97ef14ce10cca817b3d",
+      "review_reports": [
+        "_lab/reviews/utility/P07.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "2b1c0c244a3d065e484ed125e479194dff7fecefeb6c513b5821a7a4d7f07a21",
+      "retest_reports": [
+        "_lab/reviews/utility/P07-retest.md"
+      ]
+    },
+    {
+      "id": "P08",
+      "title": "潮汐织纹",
+      "summary": "双向流场积分、棋盘层叠、种子和相位可重现的矢量生成艺术",
+      "path": "p08-tidal-weave",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "f57d203a7a4ea3af6c217699e8d5c498e985fdf4",
+      "review_reports": [
+        "_lab/reviews/utility/P08.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "af5d7f39334634cb37572b120ee1cf9c24f78c472aad183ff445e205d53da01d",
+      "retest_reports": []
+    },
+    {
+      "id": "P09",
+      "title": "端口对线簿",
+      "summary": "预期网络与手工实测连通审计",
+      "path": "p09-wire-ledger",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "f633ed098d3b70cdfb2308e00fe0c09584352b7a",
+      "review_reports": [
+        "_lab/reviews/games/P09.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "835f33d9cc3f111969987209cb5843da8f59da5f248040692605511a350fb123",
+      "retest_reports": []
+    },
+    {
+      "id": "P10",
+      "title": "路径过海",
+      "summary": "同目录跨平台名称预检与改名计划",
+      "path": "p10-path-harbor",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": true,
+      "entry_blob_sha": "003700f89b2196f44e7b1eb1c0399662eaa0070c",
+      "review_reports": [
+        "_lab/reviews/games/P10.md",
+        "_lab/reviews/mechanics/P10.md",
+        "_lab/reviews/systems/p10.md"
+      ],
+      "review_minimum": 3,
+      "entry_sha256": "b48000f64c286db4aa17cfa63d036cf0abf00e23fb016edeb478e5009f80126a",
+      "retest_reports": []
+    },
+    {
+      "id": "P11",
+      "title": "裁幅校样",
+      "summary": "本地图片多画幅保护框校样并导出",
+      "path": "p11-crop-proof",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "a14a3315cc95ea4ea3d567a8d29bef9230ecac50",
+      "review_reports": [
+        "_lab/reviews/games/P11.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "ee830c5a7180a4fb5cac7ae8061d04c4fcf5ab813f063174c10415e7d145ac70",
+      "retest_reports": []
+    },
+    {
+      "id": "P12",
+      "title": "印页清单",
+      "summary": "多PDF源页印张工单与正背映射",
+      "path": "p12-print-packet",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "c89ffe6d832d1fad5410b4cfc219b90f3d3cbbd3",
+      "review_reports": [
+        "_lab/reviews/games/P12.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "389da426c7e2fb3393e8fba7e814f95f3d377717d605c49d7d52b160366a2825",
+      "retest_reports": []
+    },
+    {
+      "id": "P13",
+      "title": "期限实验台",
+      "summary": "EDF / RM 周期任务调度轨迹和受控种子试验",
+      "path": "p13-deadline-lab",
+      "version": "0.1.0",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": true,
+      "entry_blob_sha": "781b516cec018d051904a642f1b8193e3b7fa88e",
+      "review_reports": [
+        "_lab/reviews/games/P13.md",
+        "_lab/reviews/mechanics/P13.md",
+        "_lab/reviews/utility/P13.md"
+      ],
+      "review_minimum": 3,
+      "entry_sha256": "0d2f7f79359b46f1ce33a7ac496a4911bf110e9645e22899fa00d8afeabfa6cc",
+      "retest_reports": []
+    },
+    {
+      "id": "P14",
+      "title": "采样缺口",
+      "summary": "不规则采样缺失恢复和720次实验矩阵",
+      "path": "p14-gap-recovery",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": true,
+      "entry_blob_sha": "5bf7a8cf647e442207100dcbcb1db611e1386611",
+      "review_reports": [
+        "_lab/reviews/games/P14.md",
+        "_lab/reviews/mechanics/P14.md",
+        "_lab/reviews/utility/P14.md"
+      ],
+      "review_minimum": 3,
+      "entry_sha256": "53ed34c43c593724d2ba23ebe6565336d9de9382ccaaca45b396246ae98953e9",
+      "retest_reports": [
+        "_lab/reviews/games/P14-retest.md",
+        "_lab/reviews/mechanics/P14-v011.md",
+        "_lab/reviews/utility/P14-retest.md"
+      ]
+    },
+    {
+      "id": "P15",
+      "title": "表格契约",
+      "summary": "CSV 本地规则校验、重复定位与证据报告",
+      "path": "p15-table-contract",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "a54fad772df7f3f7bc2bb14b75831e339c1dc041",
+      "review_reports": [
+        "_lab/reviews/mechanics/P15.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "e0e13613271a14aa96f43a27d6b6347a590b1446969cfb29cb812a6af35768d4",
+      "retest_reports": [
+        "_lab/reviews/mechanics/P15-v011.md"
+      ]
+    },
+    {
+      "id": "P16",
+      "title": "文本寻径",
+      "summary": "可解释 BM25 本地索引与原段落证据导出",
+      "path": "p16-text-trail",
+      "version": "0.1.1",
+      "status": "独立评审通过｜主分支交付快照",
+      "exploration": false,
+      "entry_blob_sha": "22072527dcd056cec8ac459fc7d10946671c9a0e",
+      "review_reports": [
+        "_lab/reviews/mechanics/P16.md"
+      ],
+      "review_minimum": 1,
+      "entry_sha256": "f444b807bc7db644d82ae73d566f2e70843384bd5c4aa86b5fb4a795fa0066d1",
+      "retest_reports": [
+        "_lab/reviews/mechanics/P16-v011.md"
+      ]
+    }
+  ],
+  "historical_migration": {
+    "project": "pressure-loop--7d3e--p01",
+    "version": "0.1.1",
+    "source": "https://github.com/juglanshutao-sudo/codex-random/tree/batch/20261220-dot-7d3e/pressure-loop--7d3e--p01",
+    "files": 11,
+    "checked": "all Git blob hashes matched",
+    "counts_as_new": false,
+    "review": "原版常规实测通过；独立审查发现极端值精度问题，未获无条件通过。"
+  },
+  "remote_status": "main delivery snapshot; verify against _lab/manifest-sha256.json",
+  "independent_initial_reviews": 28,
+  "targeted_independent_retests": 14,
+  "additional_boundary_retest": "_lab/reviews/legacy-extra/v0.1.1-retest.md",
+  "legacy_note": "11 original files copied byte-for-byte, old branch preserved; independent review warns of extreme numerical precision; not counted as new or all-range accepted."
+}

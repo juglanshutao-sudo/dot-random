@@ -1,0 +1,22 @@
+=== p10-path-harbor
+b48000f64c286db4aa17cfa63d036cf0abf00e23fb016edeb478e5009f80126a  index.html
+b5ff1126a69d06016270a00c8198e71c12bedcbddf1e8069fc2639f6437f0138  model.cjs
+c371c6249dffd13e694e5de7a3b1b3dc2d048dce5b89382b54313a8d7a978152  model.test.cjs
+✔ portable sanitation and NFC collisions (21.146315ms)
+✔ chain optimal 2 moves (13.185124ms)
+✔ swap 3 moves (21.917958ms)
+✔ blocked unchanged target reject (6.102692ms)
+✔ no-op and case-only plan (10.553569ms)
+✔ invalid rename targets and unsafe source separators (2.023805ms)
+✔ deterministic experiment validates each step (187.685352ms)
+✔ two-phase baseline materializes and replays all moves (0.308737ms)
+✔ small n minimality vs independent exhaustive state-space BFS (54.796227ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1168.543772
+Chromium end-to-end: sanitize, swap+chain 5 moves, collision denial, JSON export/reopen, 120-trial comparison actual download, 390px no overflow; pageerror=0 1003 1818

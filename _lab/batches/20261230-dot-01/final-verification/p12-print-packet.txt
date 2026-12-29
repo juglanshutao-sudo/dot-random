@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ ordered range parsing (2.525597ms)
+✔ all and limits (0.918068ms)
+✔ recto start adds one blank; ending blank included (3.717912ms)
+✔ single sheets and flow preserve reading order (0.448183ms)
+✔ cross-line repeat noted (not silently dropped) (0.253204ms)
+✔ malformed row and excessive pages reject (0.224672ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 321.719842
+
+$ python browser_test.py
+Chromium end-to-end: demo 8 sheets, single+flow 3 sheets, source map CSV verified, bounds reject, JSON reopen, 390px no overflow, print PDF; pageerror=0

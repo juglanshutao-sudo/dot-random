@@ -1,0 +1,100 @@
+✖ correct edges (2.108631ms)
+✖ swapped wires (0.496434ms)
+✖ same network chained; no false open (0.20931ms)
+✖ NC and unknown endpoints (0.292683ms)
+✖ duplicate pins hard error (2.339913ms)
+✖ unobserved pins imply open across expected group (0.154358ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 386.174364
+
+✖ failing tests:
+
+test at model.test.cjs:3:1
+✖ correct edges (2.108631ms)
+  TypeError [Error]: audit is not a function
+      at TestContext.<anonymous> ([batch-root]/p09-wire-ledger/model.test.cjs:3:35)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:4:1
+✖ swapped wires (0.496434ms)
+  TypeError [Error]: audit is not a function
+      at TestContext.<anonymous> ([batch-root]/p09-wire-ledger/model.test.cjs:4:35)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:5:1
+✖ same network chained; no false open (0.20931ms)
+  TypeError [Error]: audit is not a function
+      at TestContext.<anonymous> ([batch-root]/p09-wire-ledger/model.test.cjs:5:56)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:6:1
+✖ NC and unknown endpoints (0.292683ms)
+  TypeError [Error]: audit is not a function
+      at TestContext.<anonymous> ([batch-root]/p09-wire-ledger/model.test.cjs:6:44)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:7:1
+✖ duplicate pins hard error (2.339913ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /重复/. Input:
+  
+  'TypeError: audit is not a function'
+  
+      at TestContext.<anonymous> ([batch-root]/p09-wire-ledger/model.test.cjs:7:40)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: audit is not a function
+        at [batch-root]/p09-wire-ledger/model.test.cjs:7:51
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch-root]/p09-wire-ledger/model.test.cjs:7:40)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /重复/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at model.test.cjs:8:1
+✖ unobserved pins imply open across expected group (0.154358ms)
+  TypeError [Error]: audit is not a function
+      at TestContext.<anonymous> ([batch-root]/p09-wire-ledger/model.test.cjs:8:69)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

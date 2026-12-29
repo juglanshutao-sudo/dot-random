@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:"><title>文本寻径</title><style>
+:root{--ink:#2a2524;--night:#28282d;--paper:#f9f5ed;--line:#d4c7b8;--accent:#8d4b32;--dim:#6b6259}*{box-sizing:border-box}body{margin:0;background:#eae2d4;color:var(--ink);font:15px/1.7 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:20px clamp(12px,4vw,40px) 45px}header{padding:12px 0;border-bottom:2px solid var(--ink);margin-bottom:16px}h1{font:700 clamp(40px,6vw,70px)/1.15 Georgia,"Songti SC",serif;letter-spacing:-.04em;margin:3px 0}h2,h3{line-height:1.3;margin:4px 0 10px}p{margin:5px 0 12px}.tag{font:700 12px ui-monospace,monospace;letter-spacing:.16em;color:var(--accent)}.grid{display:grid;grid-template-columns:minmax(260px,360px) minmax(0,1fr);gap:16px}section{background:var(--paper);border:1px solid var(--line);padding:16px;margin-bottom:14px}.muted{color:var(--dim);font-size:13px}textarea,input,button{font:inherit;color:inherit;background:#fffcf6;border:1px solid #9e8e80;padding:7px;border-radius:3px;max-width:100%}textarea{width:100%;min-height:330px;resize:vertical;font:13px/1.6 ui-monospace,monospace}button{cursor:pointer}button.primary{background:var(--night);color:#fff;font-weight:bold}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #bb7643}label{display:block;margin:7px 0}input[type=search]{width:100%;font-size:18px;padding:9px}input[type=number]{width:80px}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.result{border-top:1px solid var(--line);padding:13px 0}.score{font:bold 20px ui-monospace,monospace;color:var(--accent)}.result h3{margin:4px 0;overflow-wrap:anywhere}.result p{white-space:pre-wrap;overflow-wrap:anywhere}.citation{font:12px monospace;color:var(--dim)}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font:12px monospace;border:1px solid var(--line);border-radius:3px;padding:3px 5px}.bar{display:block;height:5px;background:#bf7754;margin:0 0 6px}.scroll{max-width:100%;overflow:auto}td,th{text-align:left;padding:5px 7px;border-bottom:1px solid var(--line);font:12px ui-monospace,monospace;white-space:nowrap}table{border-collapse:collapse;min-width:100%}#status{color:#8d3529}.check{display:flex;align-items:center;gap:7px}.check input{width:17px;height:17px}footer{font-size:13px;color:var(--dim)}@media(max-width:780px){.grid{grid-template-columns:1fr}textarea{min-height:220px}section{padding:12px}}
+</style></head><body><main><header><div class="tag">DOT RANDOM / RETRIEVAL • 016</div><h1>文本寻径</h1><p>给笔记、实验记录、API 文档建一份本地词汇索引。命中段落可追溯，分数可以拆解。</p></header><div class="grid"><div><section><h2>语料工作台</h2><p class="muted">每个文档以 # 标题 起头，正文用空行分段。支持中文/字母/数字。</p><label>导入 TXT / Markdown（替换文本） <input id="file" type="file" accept=".txt,.md,text/plain,text/markdown"></label><textarea id="corpus" aria-label="语料"></textarea><div class="actions"><button class="primary" id="build">重建索引</button><button id="sample">加载示例</button></div><p id="indexed" class="muted"></p></section><section><h2>评分参数</h2><label>词频饱和 k1 <input type="number" id="k1" min=".1" max="3" step=".1" value="1.2"></label><label>长度归一化 b <input type="number" id="b" min="0" max="1" step=".05" value=".75"></label><p class="muted">索引按段落构建；标题加入每段词频；中文每字和相邻双字均参与。BM25 只检索词汇，不理解语义或同义词。</p></section></div><div><section><h2>检索与取证</h2><form id="queryForm"><label for="query">检索词</label><input id="query" type="search" maxlength="300" value="电机 转速"><div class="actions" style="margin-top:8px"><button class="primary" type="submit">检索</button><button id="export" type="button" disabled>下载所选证据 JSON</button><span id="chosen" class="muted">已选 0 段</span></div></form><p id="status" role="alert"></p><div class="actions"><label>页码 <input id="page" type="number" min="1" value="1"></label><span class="muted" id="paging"></span></div><div id="results" aria-live="polite"></div></section></div></div><footer>本地处理，不上传文本。分数不是事实可信度；输出保留精确原段落、行号、检索词、匹配分数和来源标题，可用于后续人工检查。输入更改需重新索引；不会声称有 LLM 或语义检索能力。</footer></main><script>"use strict";
+function tokenize(text){
+ const normalized=String(text).normalize("NFKC").toLowerCase(),chunks=normalized.match(/[\p{Script=Han}]+|[\p{L}\p{N}_]+/gu)||[],out=[];
+ // Mixed Latin/Han runs are split to retain Chinese bigrams.
+ for(const chunk of chunks){
+  for(const part of chunk.match(/[\p{Script=Han}]+|[^\p{Script=Han}]+/gu)||[]){
+    if(/\p{Script=Han}/u.test(part)){let a=[...part];out.push(...a);for(let i=1;i<a.length;i++)out.push(a[i-1]+a[i]);}
+    else out.push(part);
+  }
+ }
+ return out;
+}
+function splitDocs(text) {
+ if(typeof text!=="string"||text.length>1000000)throw Error("语料最多 100 万字符");
+ const lines=text.replace(/^\uFEFF/,"").split(/\r?\n/),docs=[];let title="Untitled",body=[],start=1,bodyStart=1;
+ function flush(){
+  if(body.some(x=>x.trim())){
+   let raw=body.join("\n");docs.push({title,body:raw,start:bodyStart,headerLine:start});
+  }
+  body=[];
+ }
+ lines.forEach((l,i)=>{if(/^#\s+/.test(l)){flush();title=l.replace(/^#\s+/,"").trim();start=i+1;bodyStart=i+2;}else{if(!body.length)bodyStart=i+1;body.push(l);}});flush();
+ if(!docs.length)throw Error("请提供至少一段正文");
+ return docs;
+}
+function passages(text) {
+ let out=[];
+ for(const [d,doc] of splitDocs(text).entries()){
+  const lines=doc.body.split("\n");let current=[],lineStart=doc.start;
+  function emit(){if(!current.length)return;let body=current.join("\n");if(body.trim()){out.push({id:"D"+(d+1)+"-L"+lineStart,title:doc.title,text:body,start:lineStart,end:lineStart+current.length-1});}current=[];}
+  lines.forEach((line,i)=>{
+   if(!line.trim()){emit();return;}
+   if(line.length>10000) throw Error("单行超过 10000 字符，请按自然段分行（第 "+(doc.start+i)+" 行）");
+   if(current.length&&current.join("\n").length+line.length>1000)emit();
+   if(!current.length)lineStart=doc.start+i;
+   current.push(line);
+  });emit();
+ }
+ if(out.length>4000)throw Error("最多 4000 个索引段落");
+ return out;
+}
+function build(text){
+ const items=passages(text).map(p=>{
+  let tokens=tokenize(p.title+"\n"+p.text),tf=new Map();for(let t of tokens)tf.set(t,(tf.get(t)||0)+1);
+  return{...p,length:tokens.length,tf};
+ });
+ const df=new Map();for(let p of items)for(let k of p.tf.keys())df.set(k,(df.get(k)||0)+1);
+ return {items,df,avg:Math.max(1,items.reduce((a,x)=>a+x.length,0)/items.length)};
+}
+function search(index,query,k1=1.2,b=.75){
+ if(typeof query!=="string"||query.length>300)throw Error("查询最多 300 字符");
+ if(!Number.isFinite(k1)||k1<.1||k1>3||!Number.isFinite(b)||b<0||b>1)throw Error("参数超界");
+ let q=[...new Set(tokenize(query))],N=index.items.length;
+ if(!q.length)return[];
+ return index.items.map(p=>{
+  const contributions=[];
+  for(let term of q){let tf=p.tf.get(term)||0;if(!tf)continue;let df=index.df.get(term),idf=Math.log(1+(N-df+.5)/(df+.5));let score=idf*tf*(k1+1)/(tf+k1*(1-b+b*p.length/index.avg));contributions.push({term,tf,df,idf,score});}
+  return{id:p.id,title:p.title,text:p.text,start:p.start,end:p.end,length:p.length,score:contributions.reduce((s,x)=>s+x.score,0),contributions};
+ }).filter(r=>r.score>0).sort((a,b)=>b.score-a.score||a.start-b.start);
+}
+function exportEvidence(rows,query){return JSON.stringify({method:"BM25 lexical passage search",query,selected:rows.map(r=>({id:r.id,title:r.title,lines:[r.start,r.end],score:r.score,matched:r.contributions.map(x=>x.term),original:r.text}))},null,2);}
+if(typeof module!=="undefined")module.exports={tokenize,splitDocs,passages,build,search,exportEvidence};
+</script><script>"use strict";const $=id=>document.getElementById(id);let index=null,results=[],selected=new Map,lastQuery="";
+const sample='# 电机实验台\n电机在恒定负载下的转速由光电编码器测量。测试时先记录空载转速，再逐步改变扭矩。\n\n记录转速波动和电流会帮助定位机械振动来源。\n# 反馈控制\n闭环电机转速控制以编码器反馈为输入，PI 控制器调整占空比。\n\n积分项可减小稳态误差；过大的积分增益会导致振荡。\n# 数据归档\n采样数据需保存原始时间戳，压力、温度和电流使用明确单位。缺失值不可填零。\n\n定期校验 CSV 文件的列名、重复记录和时间顺序。\n# Safety\nMechanical experiments need physical safeguards, insulation and a supervised emergency stop. This example is fictional, not an operating instruction.';
+function el(t,s,cl){let x=document.createElement(t);if(s!==undefined)x.textContent=s;if(cl)x.className=cl;return x;}
+function clearSelection(){selected.clear();$("chosen").textContent="已选 0 段";$("export").disabled=true;}
+function clearIndex(){index=null;results=[];clearSelection();$("indexed").textContent="文本已修改，需重新建索引";$("results").textContent="";$("paging").textContent="";}
+$("corpus").oninput=clearIndex;
+$("file").onchange=async e=>{let f=e.target.files?.[0];if(!f)return;if(f.size>1000000){$("status").textContent="文件超过 1 MB";return;}try{$("corpus").value=await f.text();clearIndex();$("status").textContent="已加载文件，请重建索引";}catch(e){$("status").textContent=e.message;}};
+function rebuild(){try{index=build($("corpus").value);$("indexed").textContent="已索引 "+index.items.length+" 段 · "+index.df.size+" 个不同词";perform();}catch(e){clearIndex();$("status").textContent=e.message;}}
+$("build").onclick=rebuild;$("sample").onclick=()=>{$("corpus").value=sample;rebuild();};
+function perform(){try{if(!index)throw Error("请先建立索引");lastQuery=$("query").value;results=search(index,lastQuery,Number($("k1").value),Number($("b").value));clearSelection();$("page").value=1;$("status").textContent=results.length?"找到 "+results.length+" 个匹配段落":"没有匹配段落；尝试更具体的词语";render();}catch(e){results=[];clearSelection();$("results").textContent="";$("status").textContent=e.message;}}
+$("query").oninput=()=>{results=[];clearSelection();$("results").textContent="";$("paging").textContent="";$("status").textContent="检索词已修改，请重新检索。";};
+$("queryForm").onsubmit=e=>{e.preventDefault();perform();};$("page").onchange=render;$("k1").onchange=$("b").onchange=perform;
+function render(){const last=Math.max(1,Math.ceil(results.length/12)),page=Math.min(last,Math.max(1,Math.trunc(Number($("page").value)||1)));$("page").value=page;$("page").max=last;$("paging").textContent=page+" / "+last;$("results").replaceChildren();for(let r of results.slice((page-1)*12,page*12)){
+ let card=el("article",undefined,"result"),check=el("label",undefined,"check"),box=el("input"),score=el("span",r.score.toFixed(3),"score");box.type="checkbox";box.checked=selected.has(r.id);box.onchange=()=>{if(box.checked)selected.set(r.id,r);else selected.delete(r.id);$("chosen").textContent="已选 "+selected.size+" 段";$("export").disabled=!selected.size;};check.append(box,el("span","选入证据 · "+r.id),score);card.append(check,el("h3",r.title),el("div","源文本第 "+r.start+"–"+r.end+" 行 · 词元数 "+r.length,"citation"),el("p",r.text));let bar=el("span",undefined,"bar");bar.style.width=Math.min(100,100*r.score/results[0].score)+"%";card.append(bar);let chips=el("div",undefined,"chips");for(let c of r.contributions)chips.append(el("span",c.term+" · "+c.score.toFixed(2),"chip"));card.append(chips);let details=el("details"),summary=el("summary","评分分解"),scroll=el("div",undefined,"scroll"),table=el("table"),h=el("tr");for(let k of ["词元","tf","df","idf","贡献"])h.append(el("th",k));table.append(h);for(let c of r.contributions){let tr=el("tr");for(let k of [c.term,c.tf,c.df,c.idf.toFixed(3),c.score.toFixed(3)])tr.append(el("td",String(k)));table.append(tr);}scroll.append(table);details.append(summary,scroll);card.append(details);$("results").append(card);}}
+$("export").onclick=()=>{if(!selected.size)return;let a=el("a"),u=URL.createObjectURL(new Blob([exportEvidence([...selected.values()],lastQuery)],{type:"application/json"}));a.href=u;a.download="text-trail-evidence.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};$("sample").click();
+</script></body></html>

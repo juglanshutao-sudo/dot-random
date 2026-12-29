@@ -1,0 +1,30 @@
+✔ portable sanitation and NFC collisions (1.660757ms)
+✔ chain optimal 2 moves (1.325151ms)
+✔ swap 3 moves (0.225994ms)
+✔ blocked unchanged target reject (0.465028ms)
+✔ no-op and case-only plan (0.268447ms)
+✔ invalid rename targets and unsafe source separators (0.407272ms)
+✔ deterministic experiment validates each step (29.036357ms)
+✖ two-phase baseline materializes and replays all moves (7.305255ms)
+✔ small n minimality vs independent exhaustive state-space BFS (11.09651ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 298.450712
+
+✖ failing tests:
+
+test at model.test.cjs:9:1
+✖ two-phase baseline materializes and replays all moves (7.305255ms)
+  TypeError [Error]: Cannot read properties of undefined (reading 'length')
+      at TestContext.<anonymous> ([batch-root]/p10-path-harbor/model.test.cjs:9:138)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

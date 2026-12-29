@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ cover crop exact 16:9 (1.705354ms)
+✔ safe box shifts crop to protect subject (0.382556ms)
+✔ too wide reports unavoidable loss (0.169711ms)
+✔ all crops remain bounded with ratio (0.669101ms)
+✔ invalid dimensions reject (0.528732ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.602859
+
+$ python browser_test.py
+Chromium end-to-end: 3 preset crops, actual 1080×1920 PNG verified via Pillow, local file open and JSON recipe reload, 390px no overflow; pageerror=0

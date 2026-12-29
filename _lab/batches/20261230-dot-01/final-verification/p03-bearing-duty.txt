@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ one million rev at C gives prescribed rating life (1.886081ms)
+✔ variable speed uses revolutions not time weighting (0.420112ms)
+✔ split same load block gives unchanged result (0.491407ms)
+✔ stop segment contributes no rolling damage, includes downtime (0.585155ms)
+✔ target C satisfies target hours (0.568211ms)
+✔ invalid CSV and all stop rejected; zero load ideal infinity not number (4.782677ms)
+✔ numeric extremes and UI rating bounds rejected (14.550652ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 782.375666
+
+$ python browser_test.py
+{"browser": "158.0.8127.0", "desktop": 1280, "mobile": 390, "pageErrors": [], "entryMetrics": "等效动载荷\n\n11.664\n\nkN\n基本额定寿命 L₁₀h\n\n514.06\n\n小时（含停机）\n目标寿命反算 C\n\n91.455\n\nkN", "result": "PASS: true entry, parameter changes, export, errors, responsive"}

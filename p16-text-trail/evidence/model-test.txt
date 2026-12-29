@@ -1,0 +1,35 @@
+{
+  "tests": "NFKC/CJK, exact ranking, line citations, score decomposition, stable order, no matches, original evidence roundtrip, invalid input",
+  "top": {
+    "id": "D2-L5",
+    "title": "电机",
+    "text": "电机转速和扭矩",
+    "start": 5,
+    "end": 5,
+    "length": 16,
+    "score": 2.9672608084564303,
+    "contributions": [
+      {
+        "term": "扭",
+        "tf": 1,
+        "df": 1,
+        "idf": 0.9808292530117264,
+        "score": 0.9890869361521435
+      },
+      {
+        "term": "矩",
+        "tf": 1,
+        "df": 1,
+        "idf": 0.9808292530117264,
+        "score": 0.9890869361521435
+      },
+      {
+        "term": "扭矩",
+        "tf": 1,
+        "df": 1,
+        "idf": 0.9808292530117264,
+        "score": 0.9890869361521435
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "project_id": "20261230-dot-random-P08",
+  "batch_id": "20261230-dot-01",
+  "slot": "P08",
+  "title": "潮汐织纹",
+  "category": "A",
+  "core_mechanism": "双向流场积分、棋盘层叠、种子和相位可重现的矢量生成艺术",
+  "version": "0.1.0",
+  "status": "independently_reviewed_delivery_snapshot",
+  "exploration": false,
+  "demand_driven": false,
+  "review": "作者测试；独立评审待安排",
+  "demo": "index.html",
+  "run": "离线打开 index.html",
+  "evidence": [
+    "evidence/test.log",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "author_batch_label": "20261230-dot-random",
+  "independent_review_reports": [
+    "_lab/reviews/utility/P08.md"
+  ],
+  "entry_sha256": "af5d7f39334634cb37572b120ee1cf9c24f78c472aad183ff445e205d53da01d",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

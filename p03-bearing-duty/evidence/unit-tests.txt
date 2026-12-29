@@ -1,0 +1,15 @@
+✔ one million rev at C gives prescribed rating life (1.454042ms)
+✔ variable speed uses revolutions not time weighting (0.22298ms)
+✔ split same load block gives unchanged result (0.497997ms)
+✔ stop segment contributes no rolling damage, includes downtime (0.287495ms)
+✔ target C satisfies target hours (0.212895ms)
+✔ invalid CSV and all stop rejected; zero load ideal infinity not number (1.516204ms)
+✔ numeric extremes and UI rating bounds rejected (0.311431ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 243.428159

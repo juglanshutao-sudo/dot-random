@@ -1,0 +1,100 @@
+✖ ordered range parsing (1.571135ms)
+✖ all and limits (0.333424ms)
+✖ recto start adds one blank; ending blank included (0.292964ms)
+✖ single sheets and flow preserve reading order (0.279684ms)
+✖ cross-line repeat noted (not silently dropped) (0.156201ms)
+✖ malformed row and excessive pages reject (5.533719ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 284.268928
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ ordered range parsing (1.571135ms)
+  TypeError [Error]: ranges is not a function
+      at TestContext.<anonymous> ([batch-root]/p12-print-packet/model.test.cjs:2:46)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:3:1
+✖ all and limits (0.333424ms)
+  TypeError [Error]: ranges is not a function
+      at TestContext.<anonymous> ([batch-root]/p12-print-packet/model.test.cjs:3:40)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:4:1
+✖ recto start adds one blank; ending blank included (0.292964ms)
+  TypeError [Error]: impose is not a function
+      at TestContext.<anonymous> ([batch-root]/p12-print-packet/model.test.cjs:4:71)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:5:1
+✖ single sheets and flow preserve reading order (0.279684ms)
+  TypeError [Error]: impose is not a function
+      at TestContext.<anonymous> ([batch-root]/p12-print-packet/model.test.cjs:5:65)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:6:1
+✖ cross-line repeat noted (not silently dropped) (0.156201ms)
+  TypeError [Error]: impose is not a function
+      at TestContext.<anonymous> ([batch-root]/p12-print-packet/model.test.cjs:6:66)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:7:1
+✖ malformed row and excessive pages reject (5.533719ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /模式/. Input:
+  
+  'TypeError: impose is not a function'
+  
+      at TestContext.<anonymous> ([batch-root]/p12-print-packet/model.test.cjs:7:56)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: impose is not a function
+        at [batch-root]/p12-print-packet/model.test.cjs:7:67
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch-root]/p12-print-packet/model.test.cjs:7:56)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /模式/,
+    operator: 'throws',
+    diff: 'simple'
+  }

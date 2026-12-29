@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>印页清单 · Print Packet</title><style>
+:root{--ink:#3b322b;--muted:#74665a;--accent:#7c391b;--paper:#f8f3ea;--border:#c9b9a6}*{box-sizing:border-box}body{margin:0;background:#e9e1d4;color:var(--ink);font:15px/1.55 system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:20px clamp(10px,3vw,36px) 32px}header{display:flex;justify-content:space-between;align-items:end;gap:10px;border-bottom:4px double var(--ink);padding:8px 0 16px;margin-bottom:18px}h1{font:700 clamp(30px,6vw,64px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:0 0 10px}h2{font-size:19px;margin:0 0 12px}p{margin:0;color:var(--muted)}.meta{font:bold 12px monospace;letter-spacing:.1em;color:var(--accent)}.sheet{background:var(--paper);border:1px solid var(--border);padding:16px}.layout{display:grid;grid-template-columns:1fr 290px;gap:16px;align-items:start}button,textarea,input{font:inherit}textarea{width:100%;height:185px;padding:10px;resize:vertical;border:1px solid var(--border);background:white;font:14px/1.6 ui-monospace,monospace}button{min-height:42px;border:1px solid var(--border);background:white;color:var(--ink);padding:8px 12px;cursor:pointer}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:focus-visible,textarea:focus-visible{outline:3px solid #bd8d39;outline-offset:2px}button:disabled{opacity:.4;cursor:not-allowed}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stats>div{border-top:2px solid var(--accent);padding:10px}.stats b{font:bold 24px monospace;display:block;color:var(--accent)}.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px}.physical{border:1px solid var(--border);padding:10px;background:#ded2c2}.faces{display:grid;grid-template-columns:1fr 1fr;gap:7px}.face{background:#fffdfa;min-height:108px;border:1px solid var(--border);padding:8px;overflow-wrap:anywhere}.face.blank{background:repeating-linear-gradient(135deg,#f3eee7,#f3eee7 9px,#e8e0d3 9px,#e8e0d3 10px)}.stamp{font:bold 11px monospace;color:var(--accent);letter-spacing:.04em}.face b{display:block;margin:8px 0}.warning{color:var(--accent);font-weight:600;margin:8px 0}.hidden{display:none!important}footer{font-size:13px;margin:18px 0;color:var(--muted)}@media(max-width:700px){header{display:block}.layout{grid-template-columns:1fr}.sheet{padding:12px}.stats>div{padding:4px}}@media print{body{background:white}main{padding:0}.no-print,.actions,footer{display:none!important}.physical{break-inside:avoid;background:white}.stack{grid-template-columns:repeat(2,1fr)}.sheet{padding:0;border:0}.face{min-height:76px}}
+</style><main><header><div><span class="meta">DOT RANDOM / 12 / PRINT DESK</span><h1>印页清单</h1><p>把复习材料的准确源页，排进一份不会漏页或多打的双面打印工单。</p></div><span class="meta">物理张 ≠ 逻辑页</span></header>
+<section class="layout no-print"><div class="sheet"><h2>01 · 编辑工单</h2><label for="jobs">文档 | 总页数 | 选页（* 全部） | 装订模式</label><textarea id="jobs" spellcheck="false"></textarea><div class="actions"><button class="primary" id="run">排印张</button><button id="example">四科合订示例</button><button id="csv" disabled>导出源页映射 CSV</button><button id="save" disabled>保存 JSON</button><button id="print" disabled>打印工单</button></div><label>重开工单 JSON <input id="load" type="file" accept=".json"></label></div>
+<aside class="sheet"><h2>规则</h2><p><b>flow</b> · 紧接上一面<br><b>recto</b> · 每个新文档从正面开始<br><b>single</b> · 逐张单面留背</p><p style="margin-top:12px">2-6,9,12-10 按书写顺序展开。同一行重复页禁止；跨行重复提示但保留。</p></aside></section>
+<p id="status" role="status" class="warning"></p><section class="sheet hidden" id="result"><h2>02 · 工单总览</h2><div class="stats" id="stats"></div><div id="repeat"></div><h2>03 · 每张纸的正背面</h2><div id="sheets" class="stack"></div></section><footer>此工具仅输出打印计划、源页清单及工单本身，不读取 PDF、不会发出打印指令或重排真实 PDF。请人工根据工单选择原件，确保打印机长边翻转、缩放及页数设置正确。</footer></main><script>'use strict';
+function ranges(input,total){
+ if(!Number.isInteger(total)||total<1||total>10000)throw Error('总页数须1–10000');
+ if(input.trim()==='*')return Array.from({length:total},(_,i)=>i+1);
+ const out=[],seen=new Set();
+ for(const term of input.split(',')){
+   const m=term.trim().match(/^(\d+)(?:\s*-\s*(\d+))?$/);if(!m)throw Error('页段格式无效：'+term);
+   const a=Number(m[1]),b=m[2]===undefined?a:Number(m[2]);if(!Number.isSafeInteger(a)||!Number.isSafeInteger(b)||a<1||b<1||a>total||b>total)throw Error('页段越界：'+term);
+   let step=a<=b?1:-1;for(let n=a;;n+=step){if(seen.has(n))throw Error('重复页 '+n+'（若有意复印请另起一行）');seen.add(n);out.push(n);if(n===b)break}
+ }return out
+}
+function impose(text){
+ if(text.length>200000)throw Error('工单过长');
+ let sides=[],seen=new Set(),repeated=[],docs=new Map(),sources=0,groups=[];
+ const blank=why=>sides.push({blank:true,why});
+ const recto=why=>{if(sides.length%2)blank(why)};
+ for(const [i,line] of text.split(/\r?\n/).entries()){
+   if(!line.trim()||line.trim().startsWith('#'))continue;
+   let fields=line.split('|').map(s=>s.trim());if(fields.length!==4||!fields[0])throw Error('第'+(i+1)+'行须4列');
+   const [doc,ts,rs,mode]=fields;let total=Number(ts);
+   if(!['recto','flow','single'].includes(mode))throw Error('第'+(i+1)+'行模式未知');
+   if(docs.has(doc)&&docs.get(doc)!==total)throw Error('同一文档总页数不一致：'+doc);docs.set(doc,total);
+   const pages=ranges(rs,total);if(sources+pages.length>10000)throw Error('输出源页上限10000');
+   if(mode!=='flow')recto('新分册从正面开始');
+   const start=sides.length+1;
+   for(const p of pages){let k=JSON.stringify([doc,p]);if(seen.has(k))repeated.push({doc,page:p,line:i+1});seen.add(k);sides.push({blank:false,doc,page:p,line:i+1,mode});sources++;if(mode==='single')blank('单面打印留背')}
+   groups.push({doc,start,end:sides.length,pages:pages.length,mode});
+ }
+ if(!sources)throw Error('至少一条有效工单');
+ recto('末页背面留白');let sheets=[];
+ for(let i=0;i<sides.length;i+=2)sheets.push({sheet:i/2+1,front:sides[i],back:sides[i+1]});
+ return{sheets,groups,sources,blanks:sides.length-sources,repeated};
+}
+if(typeof module!=='undefined')module.exports={ranges,impose};
+</script><script>'use strict';
+const $=x=>document.getElementById(x),el=(tag,txt,cls)=>{let d=document.createElement(tag);d.textContent=txt;if(cls)d.className=cls;return d};
+const demo='理论力学讲义.pdf|18|1-3,7|recto\n电路真题.pdf|12|2-5|recto\n复变例题.pdf|30|6,9-10|recto\n物理公式卡.pdf|6|2-3|single';
+let last=null;
+function stale(){last=null;$('result').classList.add('hidden');for(const k of ['save','print','csv'])$(k).disabled=true;$('status').textContent='请重新生成工单。'}
+function face(o,side){let d=el('div','','face'+(o.blank?' blank':''));d.append(el('span',side,'stamp'),el('b',o.blank?'留白':o.doc),el('div',o.blank?o.why:'源 PDF 第 '+o.page+' 页'));return d}
+function render(){try{last=impose($('jobs').value);$('stats').replaceChildren(...[['物理纸张',last.sheets.length],['源页数',last.sources],['留白面',last.blanks]].map(([k,v])=>{let d=el('div','');d.append(el('b',v),el('span',k));return d}));$('repeat').replaceChildren(...last.repeated.map(r=>el('p','注意：重复打印 '+r.doc+' 第 '+r.page+' 页 · 工单第 '+r.line+' 行','warning')));
+ $('sheets').replaceChildren(...last.sheets.map(s=>{let d=el('div','','physical'),f=el('div','','faces');d.append(el('p','印张 #'+s.sheet,'stamp'));f.append(face(s.front,'正面'),face(s.back,'背面'));d.append(f);return d}));$('result').classList.remove('hidden');$('status').textContent='已排出 '+last.sheets.length+' 张纸，请复核留白及重复项。';for(const k of ['save','print','csv'])$(k).disabled=false}catch(e){stale();$('status').textContent=e.message}}
+function download(s,n,m){let url=URL.createObjectURL(new Blob([s],{type:m})),a=document.createElement('a');a.href=url;a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(url),500)}
+function csvField(v){v=String(v??'');if(/^[=+@\-]/.test(v))v="'"+v;return'"'+v.replaceAll('"','""')+'"'}
+$('run').onclick=render;$('example').onclick=()=>{$('jobs').value=demo;render()};$('jobs').oninput=stale;$('print').onclick=()=>last&&window.print();
+$('save').onclick=()=>last&&download(JSON.stringify({version:1,jobs:$('jobs').value,result:last},null,2),'print-packet.json','application/json');
+$('csv').onclick=()=>{if(!last)return;let out=[['sheet','side','document','source_pdf_page','blank_reason','job_line']];last.sheets.forEach(s=>[['front',s.front],['back',s.back]].forEach(([side,p])=>out.push([s.sheet,side,p.doc,p.page,p.why,p.line])));download('\uFEFF'+out.map(r=>r.map(csvField).join(',')).join('\r\n'),'print-packet.csv','text/csv;charset=utf-8')};
+$('load').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>1000000)throw Error('文件过大');let j=JSON.parse(await f.text());if(j.version!==1||typeof j.jobs!=='string')throw Error('文件格式不符');impose(j.jobs);$('jobs').value=j.jobs;render()}catch(err){$('status').textContent=err.message}e.target.value=''};
+$('example').click();
+</script></html>

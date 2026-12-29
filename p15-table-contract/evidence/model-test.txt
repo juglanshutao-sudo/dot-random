@@ -1,0 +1,55 @@
+{
+  "tests": "quoted CSV, missing/invalid quote, row width, typed date+number, duplicate both records, column check, leap rule, export safety, schema bounds",
+  "errors": [
+    {
+      "record": 2,
+      "column": "id",
+      "code": "UNIQUE",
+      "detail": "与记录 3 重复（首条）",
+      "value": "01"
+    },
+    {
+      "record": 3,
+      "column": "day",
+      "code": "TYPE",
+      "detail": "不符合 date",
+      "value": "2023-02-29"
+    },
+    {
+      "record": 3,
+      "column": "id",
+      "code": "UNIQUE",
+      "detail": "重复，首次出现在记录 2",
+      "value": "1"
+    },
+    {
+      "record": 3,
+      "column": "x",
+      "code": "MAX",
+      "detail": "大于上限 10",
+      "value": "11"
+    },
+    {
+      "record": 5,
+      "column": "",
+      "code": "WIDTH",
+      "detail": "列数 2 ≠ 3",
+      "value": ""
+    },
+    {
+      "record": 6,
+      "column": "x",
+      "code": "TYPE",
+      "detail": "不符合 number",
+      "value": "NaN"
+    }
+  ],
+  "goodRows": [
+    [
+      "2",
+      "2024-12-30",
+      "5"
+    ]
+  ]
+}
+review regression PASS: unknown root keys rejected

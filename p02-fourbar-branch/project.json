@@ -1,0 +1,39 @@
+{
+  "id": "P02",
+  "batch_id": "20261230-dot-01",
+  "title": "四杆分支追踪",
+  "name": "四杆分支追踪",
+  "category": "F",
+  "mechanism": "圆交点闭链分支、传动角、不可达性和扫角导出",
+  "summary": "圆交点闭链分支、传动角、不可达性和扫角导出",
+  "keywords": [
+    "圆交点闭链分支",
+    "传动角",
+    "不可达性和扫角导出"
+  ],
+  "path": "p02-fourbar-branch",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "exploration": false,
+  "demand_evidence": true,
+  "tests_passed": 6,
+  "review_status": "initial_issues_fixed_pending_independent_retest",
+  "remote_status": "main delivery snapshot; verify against manifest",
+  "author_batch_label": "dot-random-20261230",
+  "slot": "P02",
+  "independent_review_reports": [
+    "_lab/reviews/systems/p02.md",
+    "_lab/reviews/systems/p02-recheck.md"
+  ],
+  "entry_sha256": "cf2828ac6cbcd83c1d6234760647b38436252068127041c9208cdf89190d83d8"
+}

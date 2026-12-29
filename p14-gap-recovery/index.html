@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:"><title>采样缺口</title><style>
+:root{--ink:#1f302c;--paper:#fefcf2;--line:#c6c9b9;--accent:#ad3f2f;--dim:#53655c}*{box-sizing:border-box}body{background:#e5e9dc;color:var(--ink);margin:0;font:15px/1.6 system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:24px clamp(10px,4vw,48px) 40px}header{border-top:8px solid var(--ink);padding:10px 0 20px;border-bottom:1px solid var(--line)}h1{font-size:clamp(36px,6vw,72px);letter-spacing:-.065em;line-height:1.1;margin:4px 0}h2,h3{line-height:1.2;margin:0 0 12px}p{margin:6px 0 12px}.tag{font:700 12px monospace;color:var(--accent);letter-spacing:.12em}.muted{color:var(--dim);font-size:13px}.grid{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:16px}section{background:var(--paper);padding:18px;border:1px solid var(--line);margin-top:16px}label{display:block;margin:8px 0}input,button,select,textarea{font:inherit;color:inherit;border:1px solid #7c8f80;border-radius:3px;background:#fafaf5;padding:6px;max-width:100%}button{cursor:pointer}button.primary{background:#27473c;color:#fff;font-weight:bold}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #cb7e35}textarea{width:100%;min-height:135px;resize:vertical;font:13px monospace}input[type=number]{width:110px}#plot svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fbfaf4}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}.legend i{display:inline-block;width:15px;height:3px;vertical-align:middle;margin-right:5px}#msg{color:var(--accent)}.scroll{overflow:auto}.metrics{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.metrics div{border-left:4px solid var(--line);padding-left:9px;flex:1;min-width:90px}.metrics strong{font-size:23px;display:block;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}.best{background:#dce5c9;color:#234c2e;font-weight:bold}footer{color:var(--dim);font-size:13px;margin-top:20px}@media(max-width:790px){.grid{grid-template-columns:1fr}section{padding:12px}}
+</style></head><body><main><header><div class="tag">DOT RANDOM / SIGNAL LAB • 014</div><h1>采样缺口</h1><p>把缺失观测显式标记，而不是默默替换。三种恢复方法，一次对照。</p></header><div class="grid"><div><section><h2>合成验证</h2><label>波形 <select id="kind"><option value="smooth">连续混合正弦</option><option value="step">含阶跃</option></select></label><label>噪声幅度 <input id="noise" type="number" step="0.1" min="0" max="2" value=".2"></label><label>连续缺失点数 <input id="gap" type="number" min="1" max="32" value="12"></label><label>Seed <input id="seed" type="number" min="0" max="4294967295" value="27"></label><button class="primary" id="gen">生成并恢复</button></section><section><h2>实际数据</h2><p class="muted">粘贴 t,value；空 value 是缺失（非 0）。t 递增，时间和数值绝对值 ≤10¹²，边界不外推。</p><textarea id="raw" aria-label="采样数据">t,value
+0,4
+0.5,4.3
+1,
+1.75,5.1
+2.5,5.5
+3,</textarea><button id="real">恢复实际数据</button> <button id="download" disabled>导出 CSV</button><p id="msg" role="alert"></p></section></div><div><section><h2>观测 / 真值 / 恢复</h2><div class="legend"><span><i style="background:#1f302c"></i>观测</span><span><i style="background:#5875a7"></i>最近</span><span><i style="background:#b64e35"></i>线性</span><span><i style="background:#55885c"></i>局部拟合</span><span><i style="background:#999"></i>真值（仅合成）</span></div><div id="plot"></div><div id="metrics" class="metrics"></div></section><section><h2>实验矩阵</h2><p>固定 40 个连续种子 × 2 波形 × 3 噪声 × 3 缺口长度，共 720 次。每行是各次 RMSE 均值；绿色为该行最低。</p><button id="experiment">运行 720 次</button><div id="matrix" class="scroll" aria-live="polite"></div></section></div></div><footer>恢复值不是测量值。局部拟合为最近 5 个有效点的加权线性回归，可能在阶跃或长缺口处产生误差。真实数据没有真值，不报告 RMSE；任何方法不得用于无验证的安全关键控制。</footer></main><script>"use strict";
+function parseSeries(text){
+ let lines=text.trim().replace(/^\uFEFF/,"").split(/\r?\n/),header=lines.shift();
+ if(!/^\s*t\s*,\s*value\s*$/i.test(header))throw Error("第一行必须为 t,value");
+ if(lines.length>10000||lines.length<3)throw Error("需要 3–10000 条记录");
+ let rows=lines.map((l,i)=>{let s=l.split(",");if(s.length!==2||!s[0].trim())throw Error("第"+(i+2)+"行应含两个字段");let t=Number(s[0]),v=s[1].trim()===""?null:Number(s[1]);if(!Number.isFinite(t)||(v!==null&&!Number.isFinite(v)))throw Error("非数值，第"+(i+2)+"行");return{t,v};});
+ check(rows);return rows;
+}
+function check(rows){
+ if(!Array.isArray(rows)||rows.length<3||rows.length>10000||!rows.every((r,i)=>Number.isFinite(r.t)&&(r.v===null||Number.isFinite(r.v))&&(i===0||r.t>rows[i-1].t)))throw Error("时间需严格递增，数值需有限");
+ if(rows.some(r=>Math.abs(r.t)>1e12||(r.v!==null&&Math.abs(r.v)>1e12)))throw Error("时间和数值绝对值须在 10¹² 的范围内，避免极端量级溢出");
+ if(rows.filter(r=>r.v!==null).length<2)throw Error("至少两个有效观测值");
+}
+function predict(obs,t,mode){
+ let lo=0,hi=obs.length;
+ while(lo<hi){let m=(lo+hi)>>1;if(obs[m].t<t)lo=m+1;else hi=m;}
+ if(lo<obs.length&&obs[lo].t===t)return obs[lo].v;
+ if(lo===0||lo===obs.length)return null;
+ const a=obs[lo-1],b=obs[lo],x=(t-a.t)/(b.t-a.t);
+ if(mode==="nearest")return x<=.5?a.v:b.v;
+ if(mode==="linear")return a.v+(b.v-a.v)*x;
+ if(mode!=="local")throw Error("未知恢复方法");
+ const near=obs.slice(Math.max(0,lo-5),Math.min(obs.length,lo+5)).sort((q,r)=>Math.abs(q.t-t)-Math.abs(r.t-t)).slice(0,5);
+ let scale=Math.max(...near.map(p=>Math.abs(p.t-t)));let sw=0,sx=0,sy=0,sxx=0,sxy=0;
+ for(let p of near){let d=(p.t-t)/scale,w=1/(0.2+d*d);sw+=w;sx+=w*d;sy+=w*p.v;sxx+=w*d*d;sxy+=w*d*p.v;}
+ let det=sw*sxx-sx*sx;return Math.abs(det)<1e-12?a.v+(b.v-a.v)*x:(sy*sxx-sx*sxy)/det;
+}
+function recover(rows){check(rows);let obs=rows.filter(r=>r.v!==null);let filled=rows.map(r=>({...r,...Object.fromEntries(["nearest","linear","local"].map(m=>[m,r.v===null?predict(obs,r.t,m):r.v]))}));if(filled.some(r=>["nearest","linear","local"].some(k=>r[k]!==null&&!Number.isFinite(r[k]))))throw Error("出现非有限恢复值，已拒绝计算与导出");return filled;}
+function rng(seed){let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296;};}
+function generate(seed,noise,width,kind){
+ if(!Number.isInteger(seed)||seed<0||seed>4294967295||!Number.isFinite(noise)||noise<0||noise>2||!Number.isInteger(width)||width<1||width>32||!["smooth","step"].includes(kind))throw Error("参数超出范围");
+ const random=rng(seed),f=kind==="smooth"?t=>Math.sin(t*.24)+.35*Math.cos(t*.57):t=>Math.sin(t*.2)+(t>=20?1.4:0);
+ const start=20+Math.floor(random()*22),n=80;
+ return Array.from({length:n},(_,i)=>{let t=i*.5+(i===0||i===n-1?0:(random()-.5)*.24),truth=f(t),e=noise*(random()*2-1);return{t,truth,v:(i>=start&&i<start+width)?null:truth+e};});
+}
+function stats(rows){
+ const filled=recover(rows),hold=filled.filter(x=>x.v===null&&Number.isFinite(x.truth)&&x.linear!==null);
+ return Object.fromEntries(["nearest","linear","local"].map(m=>[m,{n:hold.length,rmse:Math.sqrt(hold.reduce((s,r)=>s+(r[m]-r.truth)**2,0)/hold.length),mae:hold.reduce((s,r)=>s+Math.abs(r[m]-r.truth),0)/hold.length}]));
+}
+function experiment(seed=27,count=40){
+ const results=[];for(const kind of ["smooth","step"])for(const noise of [0,.2,.8])for(const gap of [2,12,24]){
+ let sums={nearest:0,linear:0,local:0},wins={nearest:0,linear:0,local:0};
+ for(let i=0;i<count;i++){let x=stats(generate(seed+i,noise,gap,kind));for(let k in sums)sums[k]+=x[k].rmse;let k=Object.keys(x).sort((a,b)=>x[a].rmse-x[b].rmse)[0];wins[k]++;}
+ results.push({kind,noise,gap,count,...Object.fromEntries(Object.keys(sums).map(k=>[k,sums[k]/count])),wins});}
+ return results;
+}
+if(typeof module!=="undefined")module.exports={parseSeries,predict,recover,generate,stats,experiment};
+</script><script>"use strict";const $=id=>document.getElementById(id),NS="http://www.w3.org/2000/svg";let current=null,synthetic=false;
+function el(tag,t,cls){let e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(cls)e.className=cls;return e;}
+function run(rows,syn){let filled=recover(rows);current=filled;synthetic=syn;$("msg").textContent="";$("download").disabled=false;draw();}
+function error(e){current=null;$("msg").textContent=e.message;$("plot").textContent="";$("metrics").textContent="";$("download").disabled=true;}
+$("gen").onclick=()=>{try{run(generate(Number($("seed").value),Number($("noise").value),Number($("gap").value),$("kind").value),true);}catch(e){error(e);}};
+$("real").onclick=()=>{try{run(parseSeries($("raw").value),false);}catch(e){error(e);}};
+function draw(){if(!current)return;
+ let rows=current,all=rows.flatMap(r=>[r.v,r.nearest,r.linear,r.local,synthetic?r.truth:null]).filter(Number.isFinite),min=Math.min(...all),max=Math.max(...all),a=rows[0].t,b=rows.at(-1).t;
+ // A fixed plot area; line decimation is visual only, exports and metrics use every record.
+ let X=t=>45+730*(t-a)/(b-a),Y=v=>22+239*(max-v)/(max-min||1),s=document.createElementNS(NS,"svg");s.setAttribute("viewBox","0 0 800 300");s.setAttribute("role","img");s.setAttribute("aria-label","时间序列恢复曲线");
+ function se(tag,attrs,text){let e=document.createElementNS(NS,tag);for(let[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e;}
+ for(let i=0;i<5;i++){let k=min+(max-min)*i/4,y=Y(k);s.append(se("line",{x1:45,x2:775,y1:y,y2:y,stroke:"#d2d7c7"}),se("text",{x:3,y:y+4,fill:"#526459","font-size":12},k.toPrecision(3)));}
+ for(let i=0;i<6;i++){let t=a+(b-a)*i/5;s.append(se("text",{x:X(t),y:285,fill:"#526459","font-size":12,"text-anchor":"middle"},t.toPrecision(3)));}
+ // Gap shading includes observed bounding samples; trailing/leading omissions remain shaded but not extrapolated.
+ for(let i=0;i<rows.length;i++){if(rows[i].v!==null)continue;let st=i;while(i+1<rows.length&&rows[i+1].v===null)i++;let left=st===0?a:(rows[st-1].t+rows[st].t)/2,right=i===rows.length-1?b:(rows[i].t+rows[i+1].t)/2;s.append(se("rect",{x:X(left),y:22,width:X(right)-X(left),height:239,fill:"#f2dca8",opacity:.55}));}
+ const stride=Math.max(1,Math.ceil(rows.length/2500));
+ for(let [key,color] of [["truth","#999"],["nearest","#5875a7"],["linear","#b64e35"],["local","#55885c"]]){if(key==="truth"&&!synthetic)continue;let d="",connected=false;rows.forEach((r,i)=>{if(!Number.isFinite(r[key])){connected=false;return;}if(i%stride&&i!==rows.length-1&&connected&&i!==0)return;d+=(connected?"L":"M")+X(r.t).toFixed(2)+" "+Y(r[key]).toFixed(2)+" ";connected=true;});s.append(se("path",{d,fill:"none",stroke:color,"stroke-width":key==="truth"?2:1.6,"stroke-dasharray":key==="truth"?"5 4":undefined||""}));}
+ for(let i=0;i<rows.length;i+=stride){let r=rows[i];if(r.v!==null)s.append(se("circle",{cx:X(r.t),cy:Y(r.v),r:2.8,fill:"#222f28"}));}
+ $("plot").replaceChildren(s);$("metrics").replaceChildren();if(synthetic){let score=stats(rows);for(let k of ["nearest","linear","local"]){let d=el("div");d.append(el("small",({nearest:"最近",linear:"线性",local:"局部拟合"})[k]+" RMSE"),el("strong",score[k].rmse.toFixed(4)),el("span","缺失真值数 "+score[k].n));$("metrics").append(d);}}else $("metrics").append(el("p","有效 "+rows.filter(r=>r.v!==null).length+" · 内部可补 "+rows.filter(r=>r.v===null&&r.linear!==null).length+" · 保留未知 "+rows.filter(r=>r.v===null&&r.linear===null).length+"。无真值，不计算误差。"));
+}
+$("download").onclick=()=>{if(!current)return;let keys=["t","v","nearest","linear","local",...(synthetic?["truth"]:[])],csv=[keys.map(k=>k==="v"?"observed":k).join(","),...current.map(r=>keys.map(k=>r[k]??"").join(","))].join("\n");const a=document.createElement("a"),u=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.href=u;a.download="gap-recovery.csv";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+$("experiment").onclick=()=>{try{let results=experiment(Number($("seed").value),40),t=el("table"),h=el("tr");for(let v of ["波形","噪声","缺口","最近","线性","局部"])h.append(el("th",v));t.append(h);for(let r of results){let row=el("tr"),vals=[r.nearest,r.linear,r.local],best=Math.min(...vals);for(let a of [r.kind==="smooth"?"连续":"阶跃",r.noise,r.gap])row.append(el("td",String(a)));for(let v of vals)row.append(el("td",v.toFixed(3),v===best?"best":""));t.append(row);}$("matrix").replaceChildren(t);}catch(e){$("matrix").textContent=e.message;}};$("gen").click();$("experiment").click();
+</script></body></html>

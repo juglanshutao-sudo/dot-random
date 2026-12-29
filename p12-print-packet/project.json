@@ -1,0 +1,36 @@
+{
+  "id": "P12",
+  "title": "印页清单",
+  "category": "实用工具",
+  "description": "多PDF源页印张工单与正背映射",
+  "mechanism": "有序页段展开及 recto/flow/single 装订约束",
+  "keywords": [
+    "print",
+    "page ranges",
+    "duplex",
+    "source map"
+  ],
+  "directory": "p12-print-packet",
+  "entry": "index.html",
+  "version": "0.1.0",
+  "author": "Dot internal utility agent",
+  "exploration": false,
+  "need_evidence": true,
+  "stage": "V3 author self-test; V2 independent review pending",
+  "status": "independently_reviewed_delivery_snapshot",
+  "evidence": [
+    "evidence/final-node-tests.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "review": "pending independent reviewer",
+  "remote": "pending root",
+  "batch_id": "20261230-dot-01",
+  "slot": "P12",
+  "independent_review_reports": [
+    "_lab/reviews/games/P12.md"
+  ],
+  "entry_sha256": "389da426c7e2fb3393e8fba7e814f95f3d377717d605c49d7d52b160366a2825",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

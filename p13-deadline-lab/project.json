@@ -1,0 +1,32 @@
+{
+  "slot": "P13",
+  "title": "期限实验台",
+  "slug": "deadline-lab",
+  "kind": "exploration",
+  "description": "EDF / RM 周期任务调度轨迹和受控种子试验",
+  "entry": "index.html",
+  "source": [
+    "model.js",
+    "app.js",
+    "index.in.html",
+    "build.cjs"
+  ],
+  "version": "0.1.0",
+  "review": "independent_pending",
+  "evidence": [
+    "evidence/model-test.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "author": "Dot / systems",
+  "batch_id": "20261230-dot-01",
+  "status": "independently_reviewed_delivery_snapshot",
+  "independent_review_reports": [
+    "_lab/reviews/games/P13.md",
+    "_lab/reviews/mechanics/P13.md",
+    "_lab/reviews/utility/P13.md"
+  ],
+  "entry_sha256": "0d2f7f79359b46f1ce33a7ac496a4911bf110e9645e22899fa00d8afeabfa6cc",
+  "remote_status": "main delivery snapshot; verify against manifest"
+}

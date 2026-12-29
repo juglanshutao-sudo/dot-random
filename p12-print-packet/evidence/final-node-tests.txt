@@ -1,0 +1,14 @@
+✔ ordered range parsing (4.125133ms)
+✔ all and limits (1.203871ms)
+✔ recto start adds one blank; ending blank included (1.674578ms)
+✔ single sheets and flow preserve reading order (0.607018ms)
+✔ cross-line repeat noted (not silently dropped) (0.481433ms)
+✔ malformed row and excessive pages reject (2.689259ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 276.424565
