@@ -1,0 +1,7 @@
+const test=require('node:test'),A=require('node:assert/strict'),M=require('./model.js');const def={target:2,module:2,minTeeth:17,maxTeeth:100,minCenter:0,maxCenter:1000,maxError:1,inputRPM:1000};
+test('exact ratio and deterministic smallest center tie',()=>{let r=M.solve(def),x=r.all[0];A.equal(x.z1,17);A.equal(x.z2,34);A.equal(x.ratio,2);A.equal(x.center,51);A.equal(x.outRPM,500)});
+test('center constraint exact and only one combination',()=>{let r=M.solve({...def,minTeeth:20,maxTeeth:40,minCenter:60,maxCenter:60,maxError:0});A.equal(r.all.length,1);A.deepEqual([r.all[0].z1,r.all[0].z2],[20,40])});
+test('no qualifying ratio but closest presented',()=>{let r=M.solve({...def,target:1.9999,maxError:0});A.equal(r.all.length,0);A(r.closest);A(r.closest.error>0)});
+test('no valid center rejects candidates without false nearest',()=>{let r=M.solve({...def,minCenter:900,maxCenter:1000});A.equal(r.centerCount,0);A.equal(r.closest,null);A.equal(r.all.length,0)});
+test('ratio below one speeds driven shaft, all candidate constraints',()=>{let r=M.solve({...def,target:.5});A.equal(r.all[0].outRPM,2000);for(let v of r.all){A(v.error<=1+1e-12);A(v.z1>=17&&v.z2>=17);A(Math.abs(v.center-(v.d1+v.d2)/2)<1e-9)}});
+test('bad limits and nonfinite rejected',()=>{for(let bad of [{minTeeth:16},{maxTeeth:301},{target:Infinity},{module:1e-300},{maxCenter:-1},{maxError:-1}])A.throws(()=>M.solve({...def,...bad}))});

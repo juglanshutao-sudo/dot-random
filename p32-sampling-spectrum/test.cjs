@@ -1,0 +1,7 @@
+const a=require("node:assert/strict"),m=require("./model.js");const tone=(f,a=1,phase=0)=>({f,a,phase});
+let q=m.analyze(100,100,[tone(10,2)]);a.ok(Math.abs(q.rect.bins[10].amplitude-2)<1e-12);a.ok(Math.abs(q.hann.bins[10].amplitude-2)<1e-12);a.ok(Math.abs(q.rect.windowedMeanSquare-2)<1e-12);a.ok(Math.abs(q.rect.spectralMeanSquare-q.rect.windowedMeanSquare)<1e-12);
+let ali=m.analyze(100,100,[tone(90)]);a.equal(ali.aliases[0].signed,-10);a.ok(Math.abs(ali.rect.bins[10].amplitude-1)<1e-12);let low=m.analyze(100,100,[tone(10)]);a.ok(ali.rows.every((r,i)=>Math.abs(r.v-low.rows[i].v)<1e-11));
+let ny=m.analyze(100,100,[tone(50,3)]),dc=m.analyze(100,101,[tone(0,2)]);a.ok(Math.abs(ny.rect.bins[50].amplitude-3)<1e-12);a.ok(Math.abs(dc.rect.bins[0].amplitude-2)<1e-12);
+let z=m.analyze(90,75,[tone(8.1,2,20),tone(24,.6,15)]);for(let r of [z.rect,z.hann])a.ok(Math.abs(r.windowedMeanSquare-r.spectralMeanSquare)<1e-12);a.throws(()=>m.analyze(0,100,[tone(1)]));a.throws(()=>m.analyze(100,15,[tone(1)]));
+let leakage=m.analyze(100,100,[tone(10.4)]),offBand=x=>x.bins.filter(r=>r.k<7||r.k>14).reduce((s,r)=>s+r.power,0);a.ok(offBand(leakage.hann)<offBand(leakage.rect));
+console.log(JSON.stringify({test:"exact on-bin amplitude, two windows, Parseval, 90Hz alias equivalence, even/odd DC and Nyquist scaling, input errors, off-bin leakage reduction",rectPeak:q.rect.bins[10],hannPeak:q.hann.bins[10],alias:ali.aliases,nyquist:ny.rect.bins[50],parseval:z.rect.spectralMeanSquare-z.rect.windowedMeanSquare,offBand:{rect:offBand(leakage.rect),hann:offBand(leakage.hann)}},null,2));
