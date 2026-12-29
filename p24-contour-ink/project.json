@@ -1,0 +1,20 @@
+{
+  "project_id": "20261230-dot-02-P24",
+  "batch_id": "20261230-dot-02",
+  "slot": "P24",
+  "title": "等高线墨图",
+  "category": "A",
+  "core_mechanism": "种子参数化虚构地形和行进方格阈值轮廓、真实SVG/PNG导出",
+  "version": "0.1.0",
+  "status": "作者实测，待独立评审",
+  "exploration": false,
+  "demand_driven": false,
+  "review": "作者测试；独立评审待安排",
+  "demo": "index.html",
+  "run": "离线打开 index.html",
+  "evidence": [
+    "evidence/test.log",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:"><title>队列实验室</title><style>
+:root{--paper:#fff8e9;--ink:#30392e;--muted:#56674e;--line:#c2c8ad;--accent:#85462e}*{box-sizing:border-box}body{margin:0;background:#e8e8d8;color:var(--ink);font:15px/1.6 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:20px clamp(10px,3vw,42px) 32px}header{border-top:7px solid var(--ink);padding:9px 0;border-bottom:1px solid var(--line);margin-bottom:15px}h1{font-size:clamp(36px,6vw,67px);letter-spacing:-.06em;line-height:1.1;margin:3px 0}h2,h3{margin:0 0 9px;line-height:1.3}p{margin:5px 0 10px}.tag{color:var(--accent);font:700 12px monospace;letter-spacing:.12em}.muted,small{font-size:13px;color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:15px} .layout>div{min-width:0}section{background:var(--paper);border:1px solid var(--line);padding:15px;margin-bottom:14px}button,input,textarea,select{font:inherit;color:inherit;border:1px solid #82906f;border-radius:3px;background:#fffdf7;padding:6px;max-width:100%}button{cursor:pointer}button.primary{background:#324839;color:white;font-weight:bold}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b3692e}textarea{width:100%;min-height:170px;resize:vertical;font:14px monospace}label{display:block;margin:8px 0}input[type=number]{width:110px}.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#status{color:var(--accent)}.scroll{overflow:auto;max-height:400px}table{width:100%;border-collapse:collapse;font:13px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{background:#edf0db}svg{display:block;width:100%;min-width:480px;background:#fcfaf1;border:1px solid var(--line)}.track{overflow:auto;margin:8px 0}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px}.legend i{display:inline-block;width:12px;height:10px;margin-right:4px}footer{color:var(--muted);font-size:13px}@media(max-width:790px){.layout{grid-template-columns:minmax(0,1fr)}section{padding:11px}}
+</style></head><body><main><header><div class="tag">DOT RANDOM / EVENT SYSTEMS • 030</div><h1>队列实验室</h1><p>同一份到达记录下，平均等待、尾延迟与观察窗吞吐往往不是同一目标。</p></header><div class="layout"><div><section><h2>任务到达</h2><p class="muted">CSV 头 id,arrival,service，非负整数到达与正整数执行时间（tick）。</p><textarea id="jobs" aria-label="任务列表">id,arrival,service
+A,0,5
+B,1,4
+C,2,1
+D,2,2</textarea><label>观察窗 <input id="horizon" type="number" min="1" max="1000000" value="6"></label><div class="actions"><button class="primary" id="run">运行三法</button><button id="example">已知小例</button><button id="export" disabled>结果 JSON</button></div><p id="status" role="alert"></p></section><section><h2>合成生成</h2><label>模式 <select id="mode"><option value="sparse">稀疏</option><option value="mixed">混合</option><option value="burst">拥挤</option></select></label><label>种子 <input id="seed" type="number" min="0" max="4294967295" value="27"></label><button id="generate">生成60项并运行</button></section><section><h2>受控实验</h2><p class="muted">固定 seed27–66 ×3到达模式×3策略，共360次；每次60作业、观察窗100 tick。</p><button id="experiment">运行实验</button> <button id="benchExport" disabled>实验JSON</button></section></div><div><section><h2>三条服务轨迹</h2><div class="legend"><span><i style="background:#5b8975"></i>短于中位服务时间</span><span><i style="background:#ba795a"></i>至少中位服务时间</span><span><i style="background:#c12a2a"></i>观察边界</span></div><div id="chart"></div><div class="scroll" id="metrics"></div><details><summary>逐作业到达/开始/完成记录</summary><div id="trace" class="scroll"></div></details></section><section><h2>实验均值矩阵</h2><div id="matrix" class="scroll" aria-live="polite"></div></section></div></div><footer>理想单服务台、非抢占、服务时长已知、零切换成本、工作保持；FCFS按到达，SJF优先最短服务，HRRN优先 1+等待/服务时间。观测窗末已到达未完成包含服务中的作业。全程吞吐 n/makespan，在同一工作保持样本下相同；不宣称真实排队性能或无限流无饥饿。</footer></main><script>"use strict";
+const policies=["FCFS","SJF","HRRN"];
+function validate(jobs,horizon){
+ if(!Array.isArray(jobs)||jobs.length<1||jobs.length>300||!Number.isInteger(horizon)||horizon<1||horizon>1000000)throw Error("需1–300个作业及合法观察窗");
+ if(new Set(jobs.map(j=>j.id)).size!==jobs.length)throw Error("作业名重复");
+ if(!jobs.every(j=>typeof j.id==="string"&&j.id.trim()&&j.id.length<=30&&Number.isInteger(j.arrival)&&j.arrival>=0&&j.arrival<=100000&&Number.isInteger(j.service)&&j.service>=1&&j.service<=10000))throw Error("时间为整数，arrival 0–10⁵、service 1–10⁴；作业名非空");
+}
+function parse(text,horizon){
+ let lines=text.trim().split(/\r?\n/);if(lines.shift().trim().toLowerCase()!=="id,arrival,service")throw Error("表头必须为 id,arrival,service");
+ let jobs=lines.map((s,i)=>{let p=s.split(",");if(p.length!==3||p.some(x=>!x.trim()))throw Error("第"+(i+2)+"行字段错误");return{id:p[0].trim(),arrival:Number(p[1]),service:Number(p[2])};});validate(jobs,horizon);return jobs;
+}
+function simulate(jobs,horizon,policy){
+ validate(jobs,horizon);if(!policies.includes(policy))throw Error("策略无效");
+ let pending=jobs.map((j,i)=>({...j,i})).sort((a,b)=>a.arrival-b.arrival||a.i-b.i),ready=[],trace=[],clock=0,index=0;
+ while(index<pending.length||ready.length){
+  if(!ready.length&&pending[index].arrival>clock)clock=pending[index].arrival;
+  while(index<pending.length&&pending[index].arrival<=clock)ready.push(pending[index++]);
+  ready.sort((a,b)=>{let primary=policy==="FCFS"?0:policy==="SJF"?a.service-b.service:
+    (clock-b.arrival+b.service)/b.service-(clock-a.arrival+a.service)/a.service;
+    return primary||a.arrival-b.arrival||a.i-b.i;});
+  let job=ready.shift(),start=clock,end=start+job.service;trace.push({...job,start,end,wait:start-job.arrival,turn:end-job.arrival});clock=end;
+ }
+ let mean=(list,key)=>list.length?list.reduce((a,r)=>a+r[key],0)/list.length:null;
+ let waits=trace.map(j=>j.wait).sort((a,b)=>a-b),mid=jobs.map(x=>x.service).sort((a,b)=>a-b)[Math.floor(jobs.length/2)],long=trace.filter(x=>x.service>=mid),short=trace.filter(x=>x.service<mid),total=jobs.reduce((s,j)=>s+j.service,0);
+ let completed=trace.filter(j=>j.end<=horizon).length,arrived=jobs.filter(j=>j.arrival<=horizon).length;
+ return{policy,horizon,trace,meanWait:mean(trace,"wait"),meanTurn:mean(trace,"turn"),p95Wait:waits[Math.ceil(.95*waits.length)-1],maxWait:waits.at(-1),shortMeanWait:mean(short,"wait"),longMeanWait:mean(long,"wait"),medianService:mid,completed,arrived,queueEnd:arrived-completed,makespan:clock,busy:total,idle:clock-total,wholeThroughput:jobs.length/clock,windowThroughput:completed/horizon};
+}
+function rng(seed){let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296;};}
+function generate(seed,mode,n=60){
+ if(!Number.isInteger(seed)||seed<0||seed>4294967295||!["sparse","mixed","burst"].includes(mode)||!Number.isInteger(n)||n<2||n>300)throw Error("生成参数无效");
+ const r=rng(seed);let at=0;return Array.from({length:n},(_,i)=>{if(i>0)at+=mode==="burst"?Math.floor(r()*2):mode==="sparse"?4+Math.floor(r()*10):Math.floor(r()*7);
+ let service=r()<.18?10+Math.floor(r()*12):1+Math.floor(r()*5);return{id:"J"+(i+1),arrival:at,service};});
+}
+function experiment(seed=27,count=40,horizon=100){
+ if(!Number.isInteger(seed)||seed<0||seed>4294967295||!Number.isInteger(count)||count<1||count>100||!Number.isInteger(horizon)||horizon<1||horizon>1000000)throw Error("种子、试验数量或观察窗无效");
+ let rows=[];
+ for(let mode of ["sparse","mixed","burst"])for(let i=0;i<count;i++){
+  let jobs=generate((seed+i)>>>0,mode,60);
+  for(let policy of policies){let z=simulate(jobs,horizon,policy);rows.push({mode,seed:(seed+i)>>>0,policy,meanWait:z.meanWait,p95Wait:z.p95Wait,longMeanWait:z.longMeanWait,maxWait:z.maxWait,completed:z.completed,makespan:z.makespan,wholeThroughput:z.wholeThroughput});}
+ }
+ let summary=["sparse","mixed","burst"].flatMap(mode=>policies.map(policy=>{let a=rows.filter(r=>r.mode===mode&&r.policy===policy),avg=k=>a.reduce((sum,r)=>sum+r[k],0)/a.length;return{mode,policy,n:a.length,meanWait:avg("meanWait"),p95Wait:avg("p95Wait"),longMeanWait:avg("longMeanWait"),completed:avg("completed"),makespan:avg("makespan")};}));
+ return{seed,count,horizon,rows,summary};
+}
+if(typeof module!=="undefined")module.exports={simulate,generate,experiment,parse,policies};
+</script><script>"use strict";const $=id=>document.getElementById(id);let current=null,bench=null;
+const example="id,arrival,service\nA,0,5\nB,1,4\nC,2,1\nD,2,2";
+function node(t,s){let x=document.createElement(t);if(s!==undefined)x.textContent=s;return x;}
+function table(h,rows){let t=node("table"),r=node("tr");for(let x of h)r.append(node("th",x));t.append(r);for(let row of rows){let tr=node("tr");for(let x of row)tr.append(node("td",String(x??"—")));t.append(tr);}return t;}
+function fmt(x){return Number.isFinite(x)?Number(x.toFixed(3)):"—";}
+function dirty(){current=null;for(let k of ["chart","metrics","trace"])$(k).replaceChildren();$("status").textContent="输入已修改，请重新运行。";$("export").disabled=true;}
+$("jobs").oninput=$("horizon").oninput=dirty;
+function run(){try{let h=Number($("horizon").value),jobs=parse($("jobs").value,h),results=policies.map(m=>simulate(jobs,h,m));current={jobs,horizon:h,results};$("status").textContent=jobs.length+"项任务；全程完成时间分别 "+results.map(r=>r.makespan).join(" / ")+" tick。";
+ $("metrics").replaceChildren(table(["策略","平均等待","P95等待","最大等待","长组均等待","窗口完成","未完成(系统内)","全程吞吐"],results.map(r=>[r.policy,fmt(r.meanWait),r.p95Wait,r.maxWait,fmt(r.longMeanWait),r.completed,r.queueEnd,fmt(r.wholeThroughput)])));
+ $("trace").replaceChildren(table(["策略","作业","到达","服务","开始","完成","等待"],results.flatMap(r=>r.trace.map(x=>[r.policy,x.id,x.arrival,x.service,x.start,x.end,x.wait]))));charts(results);$("export").disabled=false;
+ }catch(e){dirty();$("status").textContent=e.message;}}
+function charts(results){
+ let ns="http://www.w3.org/2000/svg",end=Math.max(...results.map(r=>r.makespan),current.horizon),X=x=>35+710*x/end;
+ function e(t,a,s){let x=document.createElementNS(ns,t);for(let[k,v]of Object.entries(a))x.setAttribute(k,v);if(s!==undefined)x.textContent=s;return x;}
+ $("chart").replaceChildren();for(let r of results){let h=node("h3",r.policy),panel=node("div");panel.className="track";let s=e("svg",{viewBox:"0 0 780 90",role:"img","aria-label":r.policy+" 服务轨迹"});
+ for(let job of r.trace){let rect=e("rect",{x:X(job.start),y:12,width:Math.max(.5,X(job.end)-X(job.start)),height:32,fill:job.service<r.medianService?"#5b8975":"#ba795a",stroke:"#fffdf7","stroke-width":.5});rect.append(e("title",{},job.id+"：到达 "+job.arrival+"、开始 "+job.start+"、完成 "+job.end));s.append(rect);}
+ s.append(e("line",{x1:X(current.horizon),x2:X(current.horizon),y1:4,y2:56,stroke:"#c12a2a","stroke-width":2}));
+ for(let i=0;i<=5;i++)s.append(e("text",{x:X(end*i/5),y:73,fill:"#44563b","font-size":12,"text-anchor":"middle"},fmt(end*i/5)));
+ panel.append(h,s);$("chart").append(panel);}}
+function dl(name,obj){let a=node("a"),u=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:"application/json"}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
+$("run").onclick=run;$("example").onclick=()=>{$("jobs").value=example;$("horizon").value=6;run();};$("generate").onclick=()=>{try{if(!$("seed").value.trim())throw Error("种子不能为空");let jobs=generate(Number($("seed").value),$("mode").value);$("jobs").value=["id,arrival,service",...jobs.map(j=>[j.id,j.arrival,j.service].join(","))].join("\n");$("horizon").value=100;run();}catch(e){$("status").textContent=e.message;}};$("export").onclick=()=>current&&dl("queue-lab.json",current);$("experiment").onclick=()=>{bench=experiment();$("matrix").replaceChildren(table(["到达模式","策略","平均等待","平均P95","长组均等待","窗内完成","全程耗时"],bench.summary.map(r=>[r.mode,r.policy,fmt(r.meanWait),fmt(r.p95Wait),fmt(r.longMeanWait),fmt(r.completed),fmt(r.makespan)])));$("benchExport").disabled=false;};$("benchExport").onclick=()=>bench&&dl("queue-lab-experiment.json",bench);run();$("experiment").click();
+</script></body></html>

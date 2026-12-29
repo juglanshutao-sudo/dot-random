@@ -1,0 +1,31 @@
+{
+  "id": "P17",
+  "batch_id": "20261230-dot-02",
+  "title": "RC 瞬态轨迹",
+  "name": "RC 瞬态轨迹",
+  "category": "F",
+  "mechanism": "任意初值、多阶跃指数状态传播与源功/热量守恒",
+  "summary": "任意初值、多阶跃指数状态传播与源功/热量守恒",
+  "keywords": [
+    "任意初值",
+    "多阶跃指数状态传播与源功/热量守恒"
+  ],
+  "path": "p17-rc-transient",
+  "version": "0.1.0",
+  "status": "author_verified_pending_independent_review",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "exploration": false,
+  "demand_evidence": true,
+  "tests_passed": 7,
+  "review_status": "pending",
+  "remote_status": "not_uploaded"
+}

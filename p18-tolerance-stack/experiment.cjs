@@ -1,0 +1,6 @@
+const M=require('./model.js'),fs=require('node:fs');
+const scenarios={aligned:[1,1,1,1],opposed:[1,1,-1,-1],mixed:[1,1,1,-1]},rows=[];
+for(const [scenario,directions] of Object.entries(scenarios))for(let rho of [0,.25,.5,.75,1])for(let seed=21;seed<=25;seed++){let parts=directions.map((orientation,i)=>({name:'P'+i,sign:1,nominal:10,tol:.12,orientation})),r=M.simulate(parts,rho,seed,10000,39.8,40.2);rows.push({scenario,rho,seed,n:r.n,independentSD:r.independentSD,covarianceSD:r.covarianceSD,mcSD:r.sd,passRate:r.passRate,insideWorst:r.min>=r.center-r.worst-1e-10&&r.max<=r.center+r.worst+1e-10,relativeError:r.covarianceSD?Math.abs(r.sd-r.covarianceSD)/r.covarianceSD:Math.abs(r.sd)})}
+const csv=[Object.keys(rows[0]),...rows.map(r=>Object.values(r))].map(r=>r.join(',')).join('\n')+'\n';fs.writeFileSync('evidence/grid.csv',csv);
+let means=Object.keys(scenarios).flatMap(scenario=>[0,1].map(rho=>{let a=rows.filter(r=>r.scenario===scenario&&r.rho===rho),avg=k=>a.reduce((x,r)=>x+r[k],0)/a.length;return{scenario,rho,independentSD:avg('independentSD'),covarianceSD:avg('covarianceSD'),mcSD:avg('mcSD'),passRate:avg('passRate')}}));
+console.log(JSON.stringify({cases:rows.length,trials:rows.reduce((s,r)=>s+r.n,0),insideWorst:rows.filter(r=>r.insideWorst).length,relativeErrorWithin5Percent:rows.filter(r=>r.relativeError<.05).length,means},null,2))

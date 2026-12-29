@@ -1,0 +1,25 @@
+{
+  "id": "P29",
+  "slot": "P29",
+  "title": "零点观测台",
+  "slug": "root-finder",
+  "category": "algorithm-exploration",
+  "description": "二分、割线和保护割线240次可证伪研究",
+  "entry": "index.html",
+  "exploration": true,
+  "author": "Dot / systems",
+  "version": "0.1.0",
+  "review": "independent_pending",
+  "sources": [
+    "model.js",
+    "app.js",
+    "index.in.html",
+    "build.cjs"
+  ],
+  "evidence": [
+    "evidence/model-test.json",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

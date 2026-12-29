@@ -5,3 +5,5 @@ test('no qualifying ratio but closest presented',()=>{let r=M.solve({...def,targ
 test('no valid center rejects candidates without false nearest',()=>{let r=M.solve({...def,minCenter:900,maxCenter:1000});A.equal(r.centerCount,0);A.equal(r.closest,null);A.equal(r.all.length,0)});
 test('ratio below one speeds driven shaft, all candidate constraints',()=>{let r=M.solve({...def,target:.5});A.equal(r.all[0].outRPM,2000);for(let v of r.all){A(v.error<=1+1e-12);A(v.z1>=17&&v.z2>=17);A(Math.abs(v.center-(v.d1+v.d2)/2)<1e-9)}});
 test('bad limits and nonfinite rejected',()=>{for(let bad of [{minTeeth:16},{maxTeeth:301},{target:Infinity},{module:1e-300},{maxCenter:-1},{maxError:-1}])A.throws(()=>M.solve({...def,...bad}))});
+
+test('decimal center boundary exact and one micro outside rejects',()=>{let a=M.solve({...def,module:.1,minTeeth:20,maxTeeth:40,minCenter:3,maxCenter:3,maxError:0});A.equal(a.all.length,1);A.equal(a.all[0].center,3);A.equal(M.solve({...def,module:.1,minTeeth:20,maxTeeth:40,minCenter:3.000001,maxCenter:3.000001,maxError:0}).all.length,0);A.throws(()=>M.solve({...def,target:1.0000001}))});

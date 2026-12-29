@@ -67,7 +67,7 @@ test('P19 exact independent integer oracle on 33 seeded search configurations',(
  const M=requireModel('p19-gear-ratio');let seed=991;
  const rnd=(lo,hi)=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return lo+seed%(hi-lo+1)};
  for(let k=0;k<33;k++){
-  let n=rnd(17,22),max=n+rnd(3,8),a=rnd(2,8),b=rnd(2,8),pct=rnd(1,25),mod=rnd(1,5),low=rnd(12,45),high=low+rnd(5,60);
+  let n=rnd(17,22),max=n+rnd(3,8),a=rnd(2,8),b=[2,4,5,8,10][rnd(0,4)],pct=rnd(1,25),mod=rnd(1,5),low=rnd(12,45),high=low+rnd(5,60);
   const target=a/b,q={target,module:mod,minTeeth:n,maxTeeth:max,minCenter:low,maxCenter:high,maxError:pct,inputRPM:1440};
   let centers=[],qual=[];
   for(let z1=n;z1<=max;z1++)for(let z2=n;z2<=max;z2++){

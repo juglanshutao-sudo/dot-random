@@ -1,0 +1,12 @@
+'use strict';
+const $=id=>document.getElementById(id),el=(t,x,c)=>{let d=document.createElement(t);d.textContent=x??'';if(c)d.className=c;return d};
+let last=null;
+const sampleVars='mass = kg\nacc = m/s^2\ndist = m\nspeed = m/s\nvoltage = V\ncurrent = A';
+const sampleEqs='N = mass * acc\nJ = mass * acc * dist\nJ = 0.5 * mass * speed^2\nW = voltage * current\nN = mass * dist\nm = dist + speed\nJ = unknown * m';
+function vector(v){let x=el('div','','vec');for(let i=0;i<7;i++)x.append(el('span',base[i]+'\n'+v[i]));return x}
+function draw(){try{let varsMap=variables($('vars').value);let rows=$('eqs').value.split(/\r?\n/).filter(s=>s.trim()&&!s.trim().startsWith('#'));if(rows.length>200)throw Error('等式数量上限200');if(!rows.length)throw Error('至少输入一条等式');let records=rows.map(s=>{try{return{source:s,result:check(s,varsMap)}}catch(e){return{source:s,error:e.message}}});last={version:1,vars:$('vars').value,eqs:$('eqs').value,records};$('rows').replaceChildren(...records.map(o=>{let q=el('div','','result'+(!o.result?.equal?' bad':''));q.append(el('div',o.source,'eq'));if(o.error)q.append(el('p','无法判定 · '+o.error));else{q.append(el('div',o.result.equal?'✓ 量纲一致':'× 量纲不一致','label'),el('p','左式：'+format(o.result.left)),vector(o.result.left),el('p','右式：'+format(o.result.right)),vector(o.result.right),el('p','左 − 右指数：'+format(o.result.diff)))}return q}));$('status').textContent=records.filter(o=>o.result?.equal).length+' / '+records.length+' 条量纲一致；不代表公式物理正确。';$('results').classList.remove('hidden');$('save').disabled=false}catch(e){dirty();$('status').textContent=e.message}}
+function dirty(){last=null;$('save').disabled=true;$('results').classList.add('hidden');$('status').textContent='输入已修改，请重新核对。'}
+$('run').onclick=draw;$('demo').onclick=()=>{$('vars').value=sampleVars;$('eqs').value=sampleEqs;draw()};for(const id of ['vars','eqs'])$(id).oninput=dirty;
+$('save').onclick=()=>{if(!last)return;let u=URL.createObjectURL(new Blob([JSON.stringify(last,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='dimension-check.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),500)};
+$('load').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>1000000)throw Error('项目过大');let d=JSON.parse(await f.text());if(d.version!==1||typeof d.vars!=='string'||typeof d.eqs!=='string')throw Error('版本或输入格式无效');variables(d.vars);$('vars').value=d.vars;$('eqs').value=d.eqs;draw()}catch(err){$('status').textContent=err.message}e.target.value=''};
+$('demo').click();

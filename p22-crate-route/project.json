@@ -1,0 +1,20 @@
+{
+  "project_id": "20261230-dot-02-P22",
+  "batch_id": "20261230-dot-02",
+  "slot": "P22",
+  "title": "箱间路径",
+  "category": "B",
+  "core_mechanism": "玩家与箱坐标构成有限状态；单箱合法步进与有界BFS",
+  "version": "0.1.0",
+  "status": "作者实测，待独立评审",
+  "exploration": false,
+  "demand_driven": false,
+  "review": "作者测试；独立评审待安排",
+  "demo": "index.html",
+  "run": "离线打开 index.html",
+  "evidence": [
+    "evidence/test.log",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

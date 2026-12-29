@@ -1,0 +1,26 @@
+{
+  "id": "P25",
+  "title": "回想排班",
+  "category": "学习实用工具",
+  "description": "编辑及复习卡组，排明确定义的到期日",
+  "mechanism": "六级间隔和UTC整数日序",
+  "keywords": [
+    "spaced repetition",
+    "calendar",
+    "study cards"
+  ],
+  "directory": "p25-review-deck",
+  "entry": "index.html",
+  "version": "0.1.0",
+  "author": "Dot native utility",
+  "exploration": false,
+  "need_evidence": true,
+  "stage": "V3 author-tested; independent review pending",
+  "status": "implemented; review and remote pending",
+  "evidence": [
+    "evidence/final-node-tests.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

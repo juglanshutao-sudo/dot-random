@@ -1,0 +1,8 @@
+# Batch 02 checkpoint
+
+- Status: in progress; no project counted as complete until explicit independent reviews and remote integration.
+- Started from main `2cf9ce8bfe81d320c116e9c1a97f62df9b9e7f2d`; `batch/20261230-dot-02` draft commit `42142a090fcd80fa7c06bd2501ff45183b564556` contains 47 source/fixture files and the 16-slot assignment state. Main untouched.
+- P17–20 author mechanics; P21–24 games; P25–28 utility; P29–32 systems. Five exploration: P18 P23 P27 P29 P30. Each exploration needs three independently evidenced reviewers, others at least one. Final reviewer roles pending completion of authors' candidate versions. Do not confuse early smoke tests, draft checkpoint or claimed author test with final review.
+- Shared stage has independent review fixtures under `_lab/reviews/batch-02/root/`: exploration-check.cjs (P18/P27/P29/P30), packing-check.py (P23), ordinary-check.cjs (P25/P26/P28/P31/P32). First preliminary runs: all passed on then-current model; final version SHA/retest still required. Independent author-external reviewers to bind final hashes. Preliminary findings relayed: precision boundary P18, hybrid bound P29, seed validation/window label P30, import history/large exponent mismatch P25/P26. Do not assume fixed until final reruns.
+- Generic multi-batch gallery builder and verification runner staged under `_lab/tools/`; check final project docs and screenshots and build a merged staged tree only after acceptance. Preserve old catalog and original files. All changes must be non-force, compare latest main before integration.
+- Restart: inspect current branch, local shared stage, existing review reports and original author evidence; continue unfinished work, no duplicate batch.

@@ -16,5 +16,5 @@ function expression(src,vars=new Map()){
 }
 function format(v){return base.map((b,i)=>v[i]?b+(v[i]===1?'':'^'+v[i]):'').filter(Boolean).join(' · ')||'无量纲'}
 function variables(src){let m=new Map();for(const [i,line] of src.split(/\r?\n/).entries()){if(!line.trim()||line.trim().startsWith('#'))continue;if(m.size>=100)throw Error('变量上限100');let p=line.split('=');if(p.length!==2||!/^\s*[A-Za-z_][A-Za-z_0-9]*\s*$/.test(p[0]))throw Error('第'+(i+1)+'行变量定义格式无效');let k=p[0].trim();if(m.has(k)||units.has(k))throw Error('重复变量或保留单位名 '+k);m.set(k,expression(p[1],m))}return m}
-function check(s,vars=new Map()){let p=s.split('=');if(p.length!==2)throw Error('只能输入一条等式');let left=expression(p[0],vars),right=expression(p[1],vars);return{left,right,equal:same(left,right),diff:safe(left.map((x,i)=>x-right[i]))}}
+function check(s,vars=new Map()){let p=s.split('=');if(p.length!==2)throw Error('只能输入一条等式');let left=expression(p[0],vars),right=expression(p[1],vars);return{left,right,equal:same(left,right),diff:left.map((x,i)=>x-right[i])}}
 if(typeof module!=='undefined')module.exports={expression,variables,check,format,base};

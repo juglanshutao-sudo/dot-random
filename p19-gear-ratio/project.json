@@ -1,0 +1,31 @@
+{
+  "id": "P19",
+  "batch_id": "20261230-dot-02",
+  "title": "齿数选型台",
+  "name": "齿数选型台",
+  "category": "C",
+  "mechanism": "整数齿数速比与中心距全枚举、精确有理约束判定",
+  "summary": "整数齿数速比与中心距全枚举、精确有理约束判定",
+  "keywords": [
+    "整数齿数速比与中心距全枚举",
+    "精确有理约束判定"
+  ],
+  "path": "p19-gear-ratio",
+  "version": "0.1.0",
+  "status": "author_verified_pending_independent_review",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "exploration": false,
+  "demand_evidence": true,
+  "tests_passed": 7,
+  "review_status": "pending",
+  "remote_status": "not_uploaded"
+}

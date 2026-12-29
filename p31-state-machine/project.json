@@ -1,0 +1,25 @@
+{
+  "id": "P31",
+  "slot": "P31",
+  "title": "状态织机",
+  "slug": "state-machine",
+  "category": "systems-utility",
+  "description": "可编辑确定有限状态机，输入追迹和可达性",
+  "entry": "index.html",
+  "exploration": false,
+  "author": "Dot / systems",
+  "version": "0.1.0",
+  "review": "independent_pending",
+  "sources": [
+    "model.js",
+    "app.js",
+    "index.in.html",
+    "build.cjs"
+  ],
+  "evidence": [
+    "evidence/model-test.json",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

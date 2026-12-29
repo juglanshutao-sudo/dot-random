@@ -5,3 +5,5 @@ test('capacitor voltage continuous at step but source/current discontinuous',()=
 test('energy conserved across positive negative steps',()=>{for(let v of [-100,0,100]){let m=M.create(47,220,v,[{ms:.1,v:40},{ms:200,v:-16},{ms:5000,v:9}]);c(m.residual,0);A(m.heat>=0)}});
 test('zero change and tiny dt stable',()=>{let m=M.create(1e9,1e6,4,[{ms:.001,v:4}]);c(m.delta,0);c(m.heat,0);A(M.create(1e9,1e6,4,[{ms:.001,v:8}]).segments[0].heat>0)});
 test('reject out of range and blank fields',()=>{A.throws(()=>M.create(1e-300,1,0,[{ms:1,v:0}]));A.throws(()=>M.parse('duration_ms,voltage_v\n1,'));A.throws(()=>M.parse('duration_ms,voltage_v\n1e309,2'));A.throws(()=>M.parse('duration_ms,voltage_v\n1,101'))});
+
+test('adaptive sampling captures time constant for long segments',()=>{let m=M.create(1,1,0,[{ms:100000,v:5}]),a=M.sample(m);A(a.some(p=>p.t===m.tau));A(a.some(p=>p.t<m.tau));c(a.at(-1).vc,5)});

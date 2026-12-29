@@ -1,0 +1,26 @@
+{
+  "id": "P28",
+  "title": "改稿对页",
+  "category": "创作工具",
+  "description": "本地文本精确行差及词级对照",
+  "mechanism": "LCS精确序列差及有限词分割",
+  "keywords": [
+    "LCS",
+    "diff",
+    "text"
+  ],
+  "directory": "p28-document-diff",
+  "entry": "index.html",
+  "version": "0.1.0",
+  "author": "Dot native utility",
+  "exploration": false,
+  "need_evidence": true,
+  "stage": "V3 author-tested; independent review pending",
+  "status": "implemented; review and remote pending",
+  "evidence": [
+    "evidence/final-node-tests.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

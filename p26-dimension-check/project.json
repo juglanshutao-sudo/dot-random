@@ -1,0 +1,26 @@
+{
+  "id": "P26",
+  "title": "量纲推演尺",
+  "category": "工程学习工具",
+  "description": "逐行检查物理表达式量纲",
+  "mechanism": "递归下降、七维整数指数向量",
+  "keywords": [
+    "SI",
+    "dimensionality",
+    "parser"
+  ],
+  "directory": "p26-dimension-check",
+  "entry": "index.html",
+  "version": "0.1.0",
+  "author": "Dot native utility",
+  "exploration": false,
+  "need_evidence": true,
+  "stage": "V3 author-tested; independent review pending",
+  "status": "implemented; review and remote pending",
+  "evidence": [
+    "evidence/final-node-tests.txt",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

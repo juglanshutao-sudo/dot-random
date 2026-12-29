@@ -1,0 +1,25 @@
+{
+  "id": "P32",
+  "slot": "P32",
+  "title": "频谱折叠台",
+  "slug": "sampling-spectrum",
+  "category": "signal-utility",
+  "description": "基础合成信号采样混叠与DFT对照",
+  "entry": "index.html",
+  "exploration": false,
+  "author": "Dot / systems",
+  "version": "0.1.0",
+  "review": "independent_pending",
+  "sources": [
+    "model.js",
+    "app.js",
+    "index.in.html",
+    "build.cjs"
+  ],
+  "evidence": [
+    "evidence/model-test.json",
+    "evidence/browser-test.txt",
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "P18",
+  "batch_id": "20261230-dot-02",
+  "title": "公差链试验簿",
+  "name": "公差链试验簿",
+  "category": "F",
+  "mechanism": "精确工程十进制加减、最坏界/独立方差/相关MC试验矩阵",
+  "summary": "精确工程十进制加减、最坏界/独立方差/相关MC试验矩阵",
+  "keywords": [
+    "精确工程十进制加减",
+    "最坏界/独立方差/相关MC试验矩阵"
+  ],
+  "path": "p18-tolerance-stack",
+  "version": "0.1.0",
+  "status": "author_verified_pending_independent_review",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/grid.csv",
+    "evidence/experiment.json"
+  ],
+  "exploration": true,
+  "demand_evidence": true,
+  "tests_passed": 7,
+  "review_status": "pending",
+  "remote_status": "not_uploaded"
+}
