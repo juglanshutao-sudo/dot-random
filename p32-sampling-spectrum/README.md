@@ -19,3 +19,8 @@
 V0 DFT数值、混叠同列、Parseval、奇偶端点幅值和错误输入实际断言。V1 参数、时间/频率曲线、两窗、折叠真值/CSV。V2 作者自检高频绘图区省略危险视觉伪像，未计算新配置时阻止旧导出，非独立审核待办。V3 泄漏例、实际导出读回与手机浏览器回归。
 设计对照：实验示波器暗底、白背景网格、频谱仪黑屏、纸质信号处理手册（选白底清晰双色线及采样点）。不借用音频或在线依赖。
 `node build.cjs`、`node test.cjs`、`CHROME_BIN=/path/to/chromium python browser_test.py`。证据 [模型](evidence/model-test.json) [浏览器](evidence/browser-test.txt) [桌面](evidence/desktop.png) [小屏](evidence/mobile.png)。正式独立验收、保存由根负责。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.0`，入口 SHA-256 `78125ec5c9c8b93ee6914c19b842defd357de00d25ccf132b249e1b2948c5ab2`，由 1 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/root/P32.md)

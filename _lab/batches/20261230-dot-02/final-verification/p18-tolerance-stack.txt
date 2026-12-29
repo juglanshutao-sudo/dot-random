@@ -1,0 +1,26 @@
+$ node --test test.cjs
+✔ independent theory with uniform marginals (1.477827ms)
+✔ positive shared factor amplifies and opposite sign cancels (0.889897ms)
+✔ difference sign transforms center and covariance (0.234367ms)
+✔ seed deterministic and support bound (29.342702ms)
+✔ constant tolerance zero finite and all pass (0.573129ms)
+✔ invalid schema, duplicate names, seed and interval rejected (1.256379ms)
+✔ exact decimal nominal stack and closed acceptance interval (3.483075ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 463.069198
+
+$ python browser_test.py
+{"browser": "158.0.8127.0", "actualEntry": "独立模型 SD\n\n0.16833\n\nmm\n相关模型 SD\n\n0.24766\n\nmm\nMC 合格率\n\n72.47\n\n%", "desktop": 1280, "mobile": 390, "pageErrors": [], "result": "PASS (core actions/download/invalid and changed inputs/mobile viewport)"}
+
+$ python empty_input_test.py
+empty rejected seed
+empty rejected lower
+empty rejected upper
+empty rejected n
+{"kind": "p18", "empty_rejected": ["seed", "lower", "upper", "n"], "explicit_zero_accepted": ["seed", "lower", "upper"], "rows": 10000, "pageErrors": [], "result": "PASS"}

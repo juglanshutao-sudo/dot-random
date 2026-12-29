@@ -1,0 +1,54 @@
+{
+  slot: 'P25',
+  checked: 24,
+  leap_dated: 'PASS',
+  same_day_blocked: 'PASS',
+  invalid_history: 'PASS'
+}
+{
+  slot: 'P26',
+  knownEquivalent: 9,
+  signedDifference: 256,
+  strictGrammar: 'PASS'
+}
+{
+  slot: 'P28',
+  pairs: 144,
+  exactReplay: 'PASS',
+  minimumInsertDelete: 'PASS'
+}
+{
+  slot: 'P18',
+  cases: 75,
+  maxRelative: 0.014082789653969807,
+  maxBound: 0,
+  decimalBoundary: 'PASS',
+  groups: [
+    {
+      ori: [Array],
+      rho: 0,
+      sd: 0.13871327740039202,
+      pass: 0.8453199999999998
+    },
+    {
+      ori: [Array],
+      rho: 1,
+      sd: 0.27698720522804376,
+      pass: 0.41866000000000003
+    },
+    {
+      ori: [Array],
+      rho: 0,
+      sd: 0.13871327740039202,
+      pass: 0.8453199999999998
+    },
+    { ori: [Array], rho: 1, sd: 0, pass: 1 },
+    {
+      ori: [Array],
+      rho: 0,
+      sd: 0.13871327740039202,
+      pass: 0.8453199999999998
+    },
+    { ori: [Array], rho: 1, sd: 0.13849360261402188, pass: 0.83438 }
+  ]
+}

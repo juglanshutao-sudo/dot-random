@@ -1,0 +1,57 @@
+✖ date leap and DST independent (5.72689ms)
+✖ due only, update intervals and immutable history (1.276609ms)
+✖ again next day, easy two levels (1.88516ms)
+✖ queue sorted oldest due (0.318311ms)
+✔ duplicate or malformed imported cards rejected (0.99358ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 1
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 365.15765
+
+✖ failing tests:
+
+test at model.test.cjs:3:1
+✖ date leap and DST independent (5.72689ms)
+  TypeError [Error]: advance is not a function
+      at TestContext.<anonymous> ([batch]/p25-review-deck/model.test.cjs:3:51)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:4:1
+✖ due only, update intervals and immutable history (1.276609ms)
+  TypeError [Error]: review is not a function
+      at TestContext.<anonymous> ([batch]/p25-review-deck/model.test.cjs:4:77)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:5:1
+✖ again next day, easy two levels (1.88516ms)
+  TypeError [Error]: review is not a function
+      at TestContext.<anonymous> ([batch]/p25-review-deck/model.test.cjs:5:51)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:6:1
+✖ queue sorted oldest due (0.318311ms)
+  TypeError [Error]: queue is not a function
+      at TestContext.<anonymous> ([batch]/p25-review-deck/model.test.cjs:6:158)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ WCAG anchors black white 21, same 1 (1.806704ms)
+✔ already passing preserves exact original (6.721619ms)
+✔ both repairs valid without rounding threshold (1.889397ms)
+✔ unattainable target correctly reports null (2.599658ms)
+✔ fixed seed paired experiment validity (455.218994ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 654.133184
+
+$ python browser_test.py
+PASS: contrast check and unreachable example, fixed-seed 160-pair actual JSON downloads verified, malformed hex and blank seed/sample rejection, valid seed0, stale experiment clearing, 390px no overflow; page errors 0
+{'seed': 42, 'n': 160, 'hslSuccess': 144, 'blendSuccess': 144, 'invalid': 0, 'hwin': 27, 'bwin': 69, 'tie': 32, 'already': 16, 'impossible': 16, 'bothNeedRepair': 128, 'meanH': 132.68906261717137, 'meanB': 133.19642259633312}

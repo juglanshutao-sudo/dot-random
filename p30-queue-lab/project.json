@@ -21,5 +21,17 @@
     "evidence/browser-test.txt",
     "evidence/desktop.png",
     "evidence/mobile.png"
-  ]
+  ],
+  "batch_id": "20261230-dot-02",
+  "path": "p30-queue-lab",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/legacy-review/P30.md",
+    "_lab/reviews/batch-02/root/P30.md",
+    "_lab/reviews/batch-02/utility/P30.md"
+  ],
+  "historical_review_reports": [],
+  "entry_sha256": "85a81a7a15ef4386049a41cad11c5e52f54a827545c432f103bd191d443a8f29"
 }

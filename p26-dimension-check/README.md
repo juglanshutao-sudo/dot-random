@@ -17,3 +17,9 @@
 方向选四：公式计算器、根据信号逐步化简、工程表格、双栏校验台；选择最后者以并排变量声明与等式，再逐条指数向量展示。主要难点是未知语法不能猜测意义、加法异常需定位；最大不确定性为用户输入数学符号的习惯，严格限语法。
 V0：6项模型测试红→绿。V1：离线输入、逐条检查、错误区分与JSON下载重开。V2：作者 Chromium 端到端与异常输入。根代理指出合法±128各端差可达256，回归先红→修正相对差计算。V3：向量每格标单位与指数，保留真实浏览器及7项Node证据。evidence/ 中有 red/green、V3-red、final-node-tests、browser-test、desktop/mobile截图、result.json。独立评审待执行，不声明完整交付。
 重建 `node build.cjs && node --test`；`CHROME_BIN=/path/to/chromium python browser_test.py`。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.0`，入口 SHA-256 `5624422fe8b6bb0fff9389b1a2b3667c23314d9f35654e8280aaca4ebec57958`，由 2 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/root/P26.md)
+- [独立评审记录](../_lab/reviews/batch-02/systems/P26.md)

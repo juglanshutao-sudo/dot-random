@@ -1,0 +1,15 @@
+✔ date leap and DST independent (4.312369ms)
+✔ due only, update intervals and immutable history (1.76731ms)
+✔ again next day, easy two levels (2.393258ms)
+✔ queue sorted oldest due (21.802136ms)
+✔ duplicate or malformed imported cards rejected (3.239363ms)
+✔ continuous imported history must obey rating transition and due boundary (0.29679ms)
+✔ same-day regrade and calendar overflow rejected (0.259846ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 640.521537

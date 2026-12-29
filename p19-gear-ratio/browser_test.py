@@ -3,7 +3,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 p=Path.cwd();kind=p.name[:3];errs=[]
 with sync_playwright() as pl:
- b=pl.chromium.launch(executable_path=os.environ.get("CHROME_BIN","/workspace/shared/dot-random-browser/chromium"),args=["--no-sandbox"])
+ b=pl.chromium.launch(executable_path=os.environ.get("CHROME_BIN"),args=["--no-sandbox"])
  t=b.new_page(viewport={"width":1280,"height":1000},accept_downloads=True)
  t.on('pageerror',lambda e:errs.append(str(e)));t.goto((p/'index.html').as_uri())
  t.wait_for_function("document.querySelector('#metrics').innerText.length>5")

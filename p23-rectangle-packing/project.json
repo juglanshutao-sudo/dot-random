@@ -5,8 +5,8 @@
   "title": "余隙工坊",
   "category": "F",
   "core_mechanism": "首适配层架与短边启发式切分的同顺序固定种子矩形装箱对照",
-  "version": "0.1.0",
-  "status": "作者实测，待独立评审",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
   "exploration": true,
   "demand_driven": true,
   "review": "作者测试；独立评审待安排",
@@ -16,5 +16,20 @@
     "evidence/test.log",
     "evidence/desktop.png",
     "evidence/mobile.png"
-  ]
+  ],
+  "id": "P23",
+  "path": "p23-rectangle-packing",
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/legacy-review/P23-v0.1.0.md",
+    "_lab/reviews/batch-02/legacy-review/P23.md",
+    "_lab/reviews/batch-02/mechanics/P23-retest.md",
+    "_lab/reviews/batch-02/root/P23-retest.md"
+  ],
+  "historical_review_reports": [
+    "_lab/reviews/batch-02/mechanics/P23.md",
+    "_lab/reviews/batch-02/root/P23.md"
+  ],
+  "entry_sha256": "0051f0b8e0c9c0df41d151ebb793553a74e82ddb70a3208690d7fd19a3d49241"
 }

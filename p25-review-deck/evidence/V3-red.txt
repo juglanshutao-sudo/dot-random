@@ -1,0 +1,35 @@
+✔ date leap and DST independent (2.692489ms)
+✔ due only, update intervals and immutable history (3.01692ms)
+✔ again next day, easy two levels (0.70914ms)
+✔ queue sorted oldest due (21.138756ms)
+✔ duplicate or malformed imported cards rejected (1.047351ms)
+✖ continuous imported history must obey rating transition and due boundary (1.250773ms)
+✔ same-day regrade and calendar overflow rejected (0.761358ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 776.438484
+
+✖ failing tests:
+
+test at model.test.cjs:8:1
+✖ continuous imported history must obey rating transition and due boundary (1.250773ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> ([batch]/p25-review-deck/model.test.cjs:8:282)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /历史/,
+    operator: 'throws',
+    diff: 'simple'
+  }

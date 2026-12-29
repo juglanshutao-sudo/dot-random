@@ -1,0 +1,45 @@
+✔ LF normalization and terminal blank preserved (3.380527ms)
+✔ repeated rows exact replay (0.716691ms)
+✔ token changes preserve whitespace and Han (1.014452ms)
+✔ empty vs newline different (0.240226ms)
+✔ LCS minimal edit count with repeat (0.422486ms)
+✔ limits and invalid input reject (0.578737ms)
+✖ blank deletion is not visually paired with different nonblank line (1.338893ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 506.214248
+
+✖ failing tests:
+
+test at model.test.cjs:8:1
+✖ blank deletion is not visually paired with different nonblank line (1.338893ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + {
+  +   a: null,
+  +   b: 2,
+  +   kind: 'insert',
+  +   value: 'new value'
+  + }
+  - null
+  
+      at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:8:217)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { kind: 'insert', value: 'new value', a: null, b: 2 },
+    expected: null,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

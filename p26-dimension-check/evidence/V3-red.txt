@@ -1,0 +1,30 @@
+✔ force and energy vectors (7.711004ms)
+✔ declared symbols and sum (0.556204ms)
+✔ mismatched add fails instead of inventing dimensions (0.504017ms)
+✔ unknown symbol and implicit product (0.22908ms)
+✔ signed integer powers and groups (0.236891ms)
+✔ scalars and dimensions, no physics correctness (2.519773ms)
+✖ valid endpoint exponent difference reported even if diff exceeds individual cap (0.330509ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 396.977702
+
+✖ failing tests:
+
+test at model.test.cjs:8:1
+✖ valid endpoint exponent difference reported even if diff exceeds individual cap (0.330509ms)
+  Error: 量纲指数超出±128
+      at safe ([batch]/p26-dimension-check/model.cjs:5:123)
+      at check ([batch]/p26-dimension-check/model.cjs:19:198)
+      at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:8:99)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

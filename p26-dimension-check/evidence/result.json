@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "vars": "mass = kg\nacc = m/s^2\ndist = m\nspeed = m/s\nvoltage = V\ncurrent = A",
+  "eqs": "((m^8)^8)^2=((m^-8)^8)^2\nJ=kg*m^2/s^2",
+  "records": [
+    {
+      "source": "((m^8)^8)^2=((m^-8)^8)^2",
+      "result": {
+        "left": [
+          0,
+          128,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          -128,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal": false,
+        "diff": [
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "source": "J=kg*m^2/s^2",
+      "result": {
+        "left": [
+          1,
+          2,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          1,
+          2,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "equal": true,
+        "diff": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

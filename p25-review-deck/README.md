@@ -18,3 +18,9 @@
 - V3：日期历史见证、真实桌面和小屏可操作，完成7项Node测试；已保留 evidence/V0-red.txt、V3-red.txt、final-node-tests.txt、browser-test.txt、desktop.png、mobile.png、deck.json。作者自测，不签独立通过；无实际学习效果或远端保存宣称。
 
 重建：`node build.cjs && node --test`；`CHROME_BIN=/path/to/chromium python browser_test.py` 要有 Playwright、Chromium。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.0`，入口 SHA-256 `8e891608370ebb34b0ea2bdaf123f804ac74c7b70755b67fce221da8bd3ec462`，由 2 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/root/P25.md)
+- [独立评审记录](../_lab/reviews/batch-02/systems/P25.md)

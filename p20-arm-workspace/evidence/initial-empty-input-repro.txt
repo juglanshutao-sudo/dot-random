@@ -1,0 +1,9 @@
+empty rejected l1
+empty rejected l2
+Traceback (most recent call last):
+  File "[batch]/p20-arm-workspace/empty_input_test.py", line 24, in <module>
+    reject('fk' if id in ('q1','q2') else 'run')
+  File "[batch]/p20-arm-workspace/empty_input_test.py", line 15, in reject
+    assert page.locator('#export').is_disabled(),(kind,action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('p20', 'run')

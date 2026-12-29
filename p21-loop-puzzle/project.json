@@ -6,7 +6,7 @@
   "category": "B",
   "core_mechanism": "数字四边约束、顶点二度与单连通闭环逻辑谜题",
   "version": "0.1.0",
-  "status": "作者实测，待独立评审",
+  "status": "independently_reviewed_delivery_snapshot",
   "exploration": false,
   "demand_driven": false,
   "review": "作者测试；独立评审待安排",
@@ -16,5 +16,14 @@
     "evidence/test.log",
     "evidence/desktop.png",
     "evidence/mobile.png"
-  ]
+  ],
+  "id": "P21",
+  "path": "p21-loop-puzzle",
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/legacy-review/P21.md"
+  ],
+  "historical_review_reports": [],
+  "entry_sha256": "632036f67d90c7e49bd6c2dd2cba61306eff65c0a7e407e59951b68b5f3ed9d1"
 }

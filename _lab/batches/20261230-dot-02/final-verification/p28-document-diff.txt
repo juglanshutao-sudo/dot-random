@@ -1,0 +1,19 @@
+$ node --test model.test.cjs
+✔ LF normalization and terminal blank preserved (3.131345ms)
+✔ repeated rows exact replay (0.954713ms)
+✔ token changes preserve whitespace and Han (0.81007ms)
+✔ empty vs newline different (0.681108ms)
+✔ LCS minimal edit count with repeat (0.246685ms)
+✔ limits and invalid input reject (0.872702ms)
+✔ blank deletion is not visually paired with different nonblank line (0.306623ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 208.263826
+
+$ python browser_test.py
+PASS: actual UTF-8 local inputs, whitespace/repeat/terminal line replay, JSON and report download, reject malformed UTF8, 390px no overflow; page errors 0

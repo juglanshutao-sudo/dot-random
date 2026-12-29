@@ -16,11 +16,21 @@
   "exploration": false,
   "need_evidence": true,
   "stage": "V3 author-tested; independent review pending",
-  "status": "implemented; review and remote pending",
+  "status": "independently_reviewed_delivery_snapshot",
   "evidence": [
     "evidence/final-node-tests.txt",
     "evidence/browser-test.txt",
     "evidence/desktop.png",
     "evidence/mobile.png"
-  ]
+  ],
+  "batch_id": "20261230-dot-02",
+  "path": "p25-review-deck",
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/root/P25.md",
+    "_lab/reviews/batch-02/systems/P25.md"
+  ],
+  "historical_review_reports": [],
+  "entry_sha256": "8e891608370ebb34b0ea2bdaf123f804ac74c7b70755b67fce221da8bd3ec462"
 }

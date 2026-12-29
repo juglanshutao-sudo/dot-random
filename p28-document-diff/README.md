@@ -23,3 +23,9 @@
 - V3：看校样发现空白删行与非空新增行错配，加入红→绿回归并纠正配对（精确LCS本身未改）；可视空白、仅改动过滤、文本导出每行JSON字符串避免不可见空白记录丢失，真实桌面及390px操作证据。evidence 含 red/green、final-node-tests、browser-test、截图以及真实下载 diff.json/report.txt。当前仅作者自测与冻结，远端及独立评审待执行。
 
 重建 `node build.cjs && node --test`；`CHROME_BIN=/path/to/chromium python browser_test.py`。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.0`，入口 SHA-256 `ea9b4cf044d712a56edbd435301d18bbad88359adb69e76823e27465cc625d36`，由 2 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/root/P28.md)
+- [独立评审记录](../_lab/reviews/batch-02/systems/P28.md)

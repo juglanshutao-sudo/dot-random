@@ -16,3 +16,8 @@
 V0 解析、确定性校验、最短可达见证和逆向接受路径；测试正常、空输入、未知符号和缺边。V1 定义矩阵、编辑、执行、逐步表及证据输出。V2 作者自检添加输入更改禁用旧结果、错误恢复（尚未独立评审）。V3 最短见证与路径认证、完整 JSON 复读、390px 浏览器验证。
 设计对照：图节点拖拽、路径动画、转移列表及纸质状态表（选）。长状态路径和未知符号诊断优先清晰度，避免布线遮挡。显示完整矩阵及最短见证。
 `node build.cjs`、`node test.cjs`、`CHROME_BIN=/path/to/chromium python browser_test.py`。实际 [模型测试](evidence/model-test.json) [浏览器](evidence/browser-test.txt) [桌面](evidence/desktop.png) [小屏](evidence/mobile.png)。正式独立验收和 GitHub 保存由根负责。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.0`，入口 SHA-256 `4355404c5aaad832aa62fb5e2062f33852b949586f6eb67895599400520c92f5`，由 1 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/root/P31.md)

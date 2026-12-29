@@ -1,0 +1,9 @@
+empty rejected R
+empty rejected C
+Traceback (most recent call last):
+  File "[batch]/p17-rc-transient/empty_input_test.py", line 24, in <module>
+    reject('fk' if id in ('q1','q2') else 'run')
+  File "[batch]/p17-rc-transient/empty_input_test.py", line 15, in reject
+    assert page.locator('#export').is_disabled(),(kind,action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('p17', 'run')

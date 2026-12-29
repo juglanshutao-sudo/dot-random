@@ -1,0 +1,32 @@
+✔ P17 independent multi-segment analytic charge-energy oracle and sample KVL (19.063524ms)
+✔ P17 independent parse and extreme range rejection, zero and slow charge (1.752707ms)
+✔ P18 covariance via independent double sum and mixture analytic acceptance scenarios (656.456618ms)
+✔ P18 deterministic decimal equality, zero tolerance and inclusive limits (1.640741ms)
+✔ P18 deterministic seed, percentiles and worst-case support (3.596459ms)
+✖ P19 exact independent integer oracle on 33 seeded search configurations (4.377236ms)
+✔ P19 exact geometric boundary, empty feasible centers, invalid teeth (0.917359ms)
+✔ P20 independent planar IK/FK cross-check across 60 diverse configurations (5.294536ms)
+✔ P20 exact reachable and infeasible annulus, folded infinity and singular (0.710823ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1676.107563
+
+✖ failing tests:
+
+test at _lab/reviews/batch-02/legacy-review/mechanics_independent.cjs:66:1
+✖ P19 exact independent integer oracle on 33 seeded search configurations (4.377236ms)
+  Error: 模数、速比、中心距和误差限最多 6 位小数
+      at micro ([batch]/p19-gear-ratio/model.js:2:108)
+      at Object.solve ([batch]/p19-gear-ratio/model.js:3:552)
+      at TestContext.<anonymous> ([batch]/_lab/reviews/batch-02/legacy-review/mechanics_independent.cjs:77:13)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

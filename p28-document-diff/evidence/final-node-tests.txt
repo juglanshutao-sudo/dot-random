@@ -1,0 +1,15 @@
+✔ LF normalization and terminal blank preserved (13.941118ms)
+✔ repeated rows exact replay (4.151255ms)
+✔ token changes preserve whitespace and Han (3.271184ms)
+✔ empty vs newline different (0.407684ms)
+✔ LCS minimal edit count with repeat (0.245543ms)
+✔ limits and invalid input reject (1.466211ms)
+✔ blank deletion is not visually paired with different nonblank line (0.272003ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 700.581441

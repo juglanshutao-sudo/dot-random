@@ -1,5 +1,5 @@
 
-const $=id=>document.getElementById(id), num=id=>Number($(id).value), fmt=(v,d=3)=>Number.isFinite(v)?(Math.abs(v)>999999?v.toExponential(2):v.toLocaleString('en-US',{maximumSignificantDigits:d,useGrouping:false})):'—';
+const $=id=>document.getElementById(id), num=id=>{let el=$(id),raw=el.value.trim(),v=Number(raw);if(!raw||el.validity?.badInput||!Number.isFinite(v))throw Error("请填写有效数字："+id);return v}, fmt=(v,d=3)=>Number.isFinite(v)?(Math.abs(v)>999999?v.toExponential(2):v.toLocaleString('en-US',{maximumSignificantDigits:d,useGrouping:false})):'—';
 const colors=['var(--ink)','var(--accent)','var(--second)'];
 function metric(items){$('metrics').innerHTML=items.map(([label,val,unit])=>'<div class="metric"><small>'+label+'</small><p>'+val+'</p><small>'+unit+'</small></div>').join('')}
 function say(s,bad=false){$('status').textContent=s;$('status').toggleAttribute('data-error',bad)}

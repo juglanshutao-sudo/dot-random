@@ -17,3 +17,11 @@ L₁、L₂>0；q₁相对+x，q₂相对第一杆；末端 p=(L₁cosq₁+L₂c
 V0 已知双逆解、内外边界、不可达、等长原点无限解、正向回代、病态/非法输入，模型测试；V1 工作空间交互图、选择目标、正解逆算、CSV；V2 作者 Chromium 检查无解和输入修改后清空旧结果，独立审查待执行；V3 近折叠稳定性、精确屏幕矩阵坐标映射（避免 SVG letterbox 引发指向偏差）、数值残差科学计数、小屏布局。视觉比较：平面可达域图（选，直接表现内外边界）、3D模型、方程板、角度仪表；后二者不利观察两支路。真实截图已查看。
   
 `node build.cjs`；`node --test test.cjs`；`CHROME_BIN=/path/to/chromium python browser_test.py`。[模型日志](evidence/unit-tests.txt)、[浏览器日志](evidence/browser-tests.txt)、[桌面](evidence/desktop.png)、[390px](evidence/mobile.png)。原创JS/HTML/CSS、无运行依赖；未独立审查或远端保存。
+
+### v0.1.1：空输入边界修复
+独立复核发现 P18 的空合格下限会被 JavaScript 隐式变为零；同类入口已统一修复：显式区分空字符串、无效数字和真正输入的 0，计算入口拒绝无效字段、清空旧结果及禁用导出。原版测试证据保留后缀 v0.1.0，新版回归脚本 `python empty_input_test.py` 全数控件留空以及显式零路径进行真实 Chromium 验证。P20 的 FK、外边界快捷入口同样纳入。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.1`，入口 SHA-256 `12c2b42c3fb6947c8cbbd61aae94759bac52256b4b47598ee507a2eacf61d604`，由 1 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/legacy-review/P20.md)

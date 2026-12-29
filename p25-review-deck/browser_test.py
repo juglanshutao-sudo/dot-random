@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 import json,os
 R=Path(__file__).resolve().parent
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path=os.environ.get('CHROME_BIN','/workspace/shared/dot-random-browser/chromium'),args=['--no-sandbox'])
+ b=p.chromium.launch(executable_path=os.environ.get('CHROME_BIN'),args=['--no-sandbox'])
  q=b.new_page(viewport={'width':1200,'height':900},accept_downloads=True);errors=[];q.on('pageerror',lambda e:errors.append(str(e)));q.goto((R/'index.html').as_uri())
  assert q.locator('#front').inner_text()!='没有待复习卡'
  q.locator('#reveal').click();assert q.locator('#answer').is_visible();q.screenshot(path=R/'evidence/desktop.png',full_page=True)

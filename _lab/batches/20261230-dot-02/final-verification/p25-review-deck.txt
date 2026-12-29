@@ -1,0 +1,19 @@
+$ node --test model.test.cjs
+✔ date leap and DST independent (5.984136ms)
+✔ due only, update intervals and immutable history (2.886883ms)
+✔ again next day, easy two levels (0.761421ms)
+✔ queue sorted oldest due (21.406767ms)
+✔ duplicate or malformed imported cards rejected (1.535923ms)
+✔ continuous imported history must obey rating transition and due boundary (0.672535ms)
+✔ same-day regrade and calendar overflow rejected (1.241357ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 269.844077
+
+$ python browser_test.py
+PASS: answer/review, leap date scheduling, same-day lock, edit preserving history, real JSON download/reopen, 390px no overflow; page errors 0

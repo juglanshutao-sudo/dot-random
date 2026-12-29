@@ -2,6 +2,32 @@
 
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
+
+## 第二批 · 20261230-dot-02
+
+**16 个全新项目独立评审通过；两批累计 32 个新项目，另有 1 个历史迁移作品。**
+
+[第二批逐项账本](_lab/batches/20261230-dot-02/state.json) · [独立评审](_lab/reviews/batch-02/) · [最终回归](_lab/batches/20261230-dot-02/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前版本独立评审数 |
+|---|---|---|---|---|
+| P17 | [RC 瞬态轨迹](p17-rc-transient/index.html) | 普通 | 0.1.1 | 1 |
+| P18 | [公差链试验簿](p18-tolerance-stack/index.html) | 探索研发 | 0.1.1 | 3 |
+| P19 | [齿数选型台](p19-gear-ratio/index.html) | 普通 | 0.1.1 | 1 |
+| P20 | [两杆可达域](p20-arm-workspace/index.html) | 普通 | 0.1.1 | 1 |
+| P21 | [归环](p21-loop-puzzle/index.html) | 普通 | 0.1.0 | 1 |
+| P22 | [箱间路径](p22-crate-route/index.html) | 普通 | 0.1.0 | 1 |
+| P23 | [余隙工坊](p23-rectangle-packing/index.html) | 探索研发 | 0.1.1 | 3 |
+| P24 | [等高线墨图](p24-contour-ink/index.html) | 普通 | 0.1.1 | 1 |
+| P25 | [回想排班](p25-review-deck/index.html) | 普通 | 0.1.0 | 2 |
+| P26 | [量纲推演尺](p26-dimension-check/index.html) | 普通 | 0.1.0 | 2 |
+| P27 | [对比校色台](p27-contrast-lab/index.html) | 探索研发 | 0.1.1 | 3 |
+| P28 | [改稿对页](p28-document-diff/index.html) | 普通 | 0.1.0 | 2 |
+| P29 | [零点观测台](p29-root-finder/index.html) | 探索研发 | 0.1.0 | 3 |
+| P30 | [队列实验室](p30-queue-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P31 | [状态织机](p31-state-machine/index.html) | 普通 | 0.1.0 | 1 |
+| P32 | [频谱折叠台](p32-sampling-spectrum/index.html) | 普通 | 0.1.0 | 1 |
+
 ## 第一批 · 20261230-dot-01
 
 **16 个全新项目独立评审通过，另原样迁入 1 个历史项目的文件；本提交是主分支交付快照。**  

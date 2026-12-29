@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "normalization": "CRLF/CR to LF",
+  "result": {
+    "ops": [
+      {
+        "kind": "equal",
+        "value": "A",
+        "a": 1,
+        "b": 1
+      },
+      {
+        "kind": "delete",
+        "value": "B  X",
+        "a": 2,
+        "b": null
+      },
+      {
+        "kind": "insert",
+        "value": "B X",
+        "a": null,
+        "b": 2
+      },
+      {
+        "kind": "equal",
+        "value": "A",
+        "a": 3,
+        "b": 3
+      },
+      {
+        "kind": "delete",
+        "value": "",
+        "a": 4,
+        "b": null
+      }
+    ],
+    "blocks": [
+      {
+        "from": {
+          "kind": "equal",
+          "value": "A",
+          "a": 1,
+          "b": 1
+        },
+        "to": {
+          "kind": "equal",
+          "value": "A",
+          "a": 1,
+          "b": 1
+        },
+        "word": null,
+        "equal": true
+      },
+      {
+        "from": {
+          "kind": "delete",
+          "value": "B  X",
+          "a": 2,
+          "b": null
+        },
+        "to": {
+          "kind": "insert",
+          "value": "B X",
+          "a": null,
+          "b": 2
+        },
+        "word": [
+          {
+            "kind": "equal",
+            "value": "B",
+            "a": 1,
+            "b": 1
+          },
+          {
+            "kind": "delete",
+            "value": "  ",
+            "a": 2,
+            "b": null
+          },
+          {
+            "kind": "insert",
+            "value": " ",
+            "a": null,
+            "b": 2
+          },
+          {
+            "kind": "equal",
+            "value": "X",
+            "a": 3,
+            "b": 3
+          }
+        ]
+      },
+      {
+        "from": {
+          "kind": "equal",
+          "value": "A",
+          "a": 3,
+          "b": 3
+        },
+        "to": {
+          "kind": "equal",
+          "value": "A",
+          "a": 3,
+          "b": 3
+        },
+        "word": null,
+        "equal": true
+      },
+      {
+        "from": {
+          "kind": "delete",
+          "value": "",
+          "a": 4,
+          "b": null
+        },
+        "to": null,
+        "word": null
+      }
+    ],
+    "counts": {
+      "equal": 2,
+      "delete": 2,
+      "insert": 1
+    }
+  }
+}

@@ -11,16 +11,31 @@
   ],
   "directory": "p27-contrast-lab",
   "entry": "index.html",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Dot native utility",
   "exploration": true,
   "need_evidence": true,
-  "stage": "V3 author-tested; independent review pending",
-  "status": "implemented; review and remote pending",
+  "stage": "V3 author-tested; initial independent feedback addressed; reviewer retest pending",
+  "status": "independently_reviewed_delivery_snapshot",
   "evidence": [
     "evidence/final-node-tests.txt",
     "evidence/browser-test.txt",
     "evidence/desktop.png",
     "evidence/mobile.png"
-  ]
+  ],
+  "batch_id": "20261230-dot-02",
+  "path": "p27-contrast-lab",
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/games/P27-retest.md",
+    "_lab/reviews/batch-02/mechanics/P27-retest.md",
+    "_lab/reviews/batch-02/root/P27-retest.md"
+  ],
+  "historical_review_reports": [
+    "_lab/reviews/batch-02/games/P27.md",
+    "_lab/reviews/batch-02/mechanics/P27.md",
+    "_lab/reviews/batch-02/root/P27.md"
+  ],
+  "entry_sha256": "3c97accc414ed2d3bf5f4c593202ba7af129bad433041bf92df9ca8b1b7beae5"
 }

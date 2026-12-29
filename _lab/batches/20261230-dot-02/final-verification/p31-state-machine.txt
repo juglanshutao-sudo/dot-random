@@ -1,0 +1,83 @@
+$ node --test test.cjs
+{
+  "test": "reachability, reverse acceptance suffix, incomplete and empty input, unknown symbol, nondeterminism, exported witness",
+  "analysis": {
+    "states": [
+      {
+        "state": "A",
+        "reachable": true,
+        "canAcceptSuffix": true,
+        "witness": []
+      },
+      {
+        "state": "B",
+        "reachable": true,
+        "canAcceptSuffix": true,
+        "witness": [
+          "1"
+        ]
+      },
+      {
+        "state": "C",
+        "reachable": false,
+        "canAcceptSuffix": false,
+        "witness": null
+      },
+      {
+        "state": "D",
+        "reachable": false,
+        "canAcceptSuffix": false,
+        "witness": null
+      }
+    ],
+    "missing": [
+      {
+        "from": "D",
+        "symbol": "0"
+      }
+    ],
+    "complete": false,
+    "acceptWitness": [
+      "1"
+    ]
+  },
+  "execution": {
+    "accepted": true,
+    "reason": "accepted",
+    "index": 2,
+    "state": "B",
+    "trace": [
+      {
+        "i": 0,
+        "state": "A",
+        "token": null
+      },
+      {
+        "i": 1,
+        "state": "A",
+        "token": "0"
+      },
+      {
+        "i": 2,
+        "state": "B",
+        "token": "1"
+      }
+    ],
+    "tokens": [
+      "0",
+      "1"
+    ]
+  }
+}
+✔ test.cjs (111.844511ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 128.333717
+
+$ python browser_test.py
+{"chromium": "158.0.8127.0", "result": "PASS", "page_errors": [], "mobile_no_horizontal_overflow": true}

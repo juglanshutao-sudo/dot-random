@@ -5,8 +5,8 @@
   "title": "等高线墨图",
   "category": "A",
   "core_mechanism": "种子参数化虚构地形和行进方格阈值轮廓、真实SVG/PNG导出",
-  "version": "0.1.0",
-  "status": "作者实测，待独立评审",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
   "exploration": false,
   "demand_driven": false,
   "review": "作者测试；独立评审待安排",
@@ -16,5 +16,15 @@
     "evidence/test.log",
     "evidence/desktop.png",
     "evidence/mobile.png"
-  ]
+  ],
+  "id": "P24",
+  "path": "p24-contour-ink",
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/legacy-review/P24-v0.1.0.md",
+    "_lab/reviews/batch-02/legacy-review/P24.md"
+  ],
+  "historical_review_reports": [],
+  "entry_sha256": "b368dcd3d90595750c9d28d96b9a3d44f47e374ed1b7292c24aa18e2a6ad4e08"
 }

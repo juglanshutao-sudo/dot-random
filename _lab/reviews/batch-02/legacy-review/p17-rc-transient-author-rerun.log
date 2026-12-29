@@ -1,0 +1,15 @@
+✔ known 1 tau arbitrary initial (2.054112ms)
+✔ discharge signed current and source energy (0.334556ms)
+✔ capacitor voltage continuous at step but source/current discontinuous (1.042945ms)
+✔ energy conserved across positive negative steps (2.33556ms)
+✔ zero change and tiny dt stable (3.001496ms)
+✔ reject out of range and blank fields (3.9294ms)
+✔ adaptive sampling captures time constant for long segments (5.453547ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 405.52569

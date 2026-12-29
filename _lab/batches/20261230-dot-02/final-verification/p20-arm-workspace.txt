@@ -1,0 +1,29 @@
+$ node --test test.cjs
+✔ two inverse branches both match target (2.089823ms)
+✔ outer and inner boundary singular; outside unreachable (0.24976ms)
+✔ equal lengths origin infinitely many folded positions; unequal origin unreachable (0.346203ms)
+✔ forward then inverse for angles ordinary cases (2.004928ms)
+✔ equal arm near folded origin not falsely infinite (1.063374ms)
+✔ bad lengths/target/angles rejected (1.492459ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 183.147417
+
+$ python browser_test.py
+clicked coordinates 49.4914 40.6617
+{"browser": "158.0.8127.0", "actualEntry": "位置状态\n\n双逆解\n\n最小可达半径\n\n40\n\nmm\n最大可达半径\n\n200\n\nmm", "desktop": 1280, "mobile": 390, "pageErrors": [], "result": "PASS (core actions/download/invalid and changed inputs/mobile viewport)"}
+
+$ python empty_input_test.py
+empty rejected l1
+empty rejected l2
+empty rejected x
+empty rejected y
+empty rejected q1
+empty rejected q2
+empty rejected on outer preset
+{"kind": "p20", "empty_rejected": ["l1", "l2", "x", "y", "q1", "q2"], "explicit_zero_accepted": ["x", "y", "q1", "q2"], "rows": 1, "pageErrors": [], "result": "PASS"}

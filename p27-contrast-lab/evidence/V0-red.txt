@@ -1,0 +1,68 @@
+✖ WCAG anchors black white 21, same 1 (2.368806ms)
+✖ already passing preserves exact original (0.724091ms)
+✖ both repairs valid without rounding threshold (0.658144ms)
+✖ unattainable target correctly reports null (0.255678ms)
+✖ fixed seed paired experiment validity (0.687428ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 267.260535
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ WCAG anchors black white 21, same 1 (2.368806ms)
+  TypeError [Error]: rgb is not a function
+      at TestContext.<anonymous> ([batch]/p27-contrast-lab/model.test.cjs:2:63)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:3:1
+✖ already passing preserves exact original (0.724091ms)
+  TypeError [Error]: repair is not a function
+      at TestContext.<anonymous> ([batch]/p27-contrast-lab/model.test.cjs:3:62)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:4:1
+✖ both repairs valid without rounding threshold (0.658144ms)
+  TypeError [Error]: repair is not a function
+      at TestContext.<anonymous> ([batch]/p27-contrast-lab/model.test.cjs:4:67)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:5:1
+✖ unattainable target correctly reports null (0.255678ms)
+  TypeError [Error]: repair is not a function
+      at TestContext.<anonymous> ([batch]/p27-contrast-lab/model.test.cjs:5:62)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:6:1
+✖ fixed seed paired experiment validity (0.687428ms)
+  TypeError [Error]: experiment is not a function
+      at TestContext.<anonymous> ([batch]/p27-contrast-lab/model.test.cjs:6:57)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

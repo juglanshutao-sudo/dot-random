@@ -1,9 +1,10 @@
+import os
 from pathlib import Path
 import json,statistics,hashlib
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parents[4];p=root/'p23-rectangle-packing'
 with sync_playwright() as pl:
- b=pl.chromium.launch(executable_path='/workspace/shared/dot-random-browser/chromium',args=['--no-sandbox'])
+ b=pl.chromium.launch(executable_path=os.environ.get('CHROME_BIN'),args=['--no-sandbox'])
  page=b.new_page();page.goto((p/'index.html').as_uri())
  data=page.evaluate("()=>Array.from({length:60},(_,i)=>({seed:i+21,value:compare(i+21,24,'area')}))")
  extra=page.evaluate("()=>[shelf([{id:1,w:241,h:20},{id:2,w:240,h:160}]),guillotine([{id:1,w:241,h:20},{id:2,w:240,h:160}])]")

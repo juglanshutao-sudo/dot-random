@@ -1,0 +1,120 @@
+✖ force and energy vectors (1.092587ms)
+✖ declared symbols and sum (0.803494ms)
+✖ mismatched add fails instead of inventing dimensions (2.214668ms)
+✖ unknown symbol and implicit product (1.000781ms)
+✖ signed integer powers and groups (0.525858ms)
+✖ scalars and dimensions, no physics correctness (2.427231ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 319.746932
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ force and energy vectors (1.092587ms)
+  TypeError [Error]: expression is not a function
+      at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:2:50)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:3:1
+✖ declared symbols and sum (0.803494ms)
+  TypeError [Error]: variables is not a function
+      at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:3:44)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:4:1
+✖ mismatched add fails instead of inventing dimensions (2.214668ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /加减/. Input:
+  
+  'TypeError: check is not a function'
+  
+      at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:4:67)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: check is not a function
+        at [batch]/p26-dimension-check/model.test.cjs:4:78
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:4:67)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /加减/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at model.test.cjs:5:1
+✖ unknown symbol and implicit product (1.000781ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /未知/. Input:
+  
+  'TypeError: check is not a function'
+  
+      at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:5:51)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: check is not a function
+        at [batch]/p26-dimension-check/model.test.cjs:5:62
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:5:51)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /未知/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at model.test.cjs:6:1
+✖ signed integer powers and groups (0.525858ms)
+  TypeError [Error]: check is not a function
+      at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:6:51)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:7:1
+✖ scalars and dimensions, no physics correctness (2.427231ms)
+  TypeError [Error]: check is not a function
+      at TestContext.<anonymous> ([batch]/p26-dimension-check/model.test.cjs:7:65)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[batch]/p29-root-finder/browser_test.py", line 27, in <module>
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

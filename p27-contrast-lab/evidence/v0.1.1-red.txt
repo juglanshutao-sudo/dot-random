@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[batch]/p27-contrast-lab/browser_test.py", line 17, in <module>
+    q.locator('#experiment').click();assert q.locator('#exportExperiment').is_disabled() and '不能为空' in q.locator('#experimentResult').inner_text()
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

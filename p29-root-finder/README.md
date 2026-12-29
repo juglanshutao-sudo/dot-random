@@ -35,3 +35,10 @@
 `node build.cjs` 构建，`node test.cjs` 跑模型、解析根及实验矩阵，`CHROME_BIN=/path/to/chromium python browser_test.py` 跑真实文件入口、反例、结果下载读回与390px响应式。证据 [浏览器](evidence/browser-test.txt) [桌面](evidence/desktop.png) [小屏](evidence/mobile.png)。无外部依赖、交付文件原创。作者自测非独立审查；远端保存由主控进行。
 
 首次真实390px浏览器检查出现横向页面溢出（证据 evidence/narrow-red.txt），修正移动布局为 minmax(0,1fr) 并约束子栏最小宽度后真实重跑通过；表格/轨迹仍允许各自的局部滚动。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.0`，入口 SHA-256 `af77b06bd6535355e691d22c6c210ac80e56e6c930551df1d4a0431cccc462e5`，由 3 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/legacy-review/P29.md)
+- [独立评审记录](../_lab/reviews/batch-02/root/P29.md)
+- [独立评审记录](../_lab/reviews/batch-02/utility/P29.md)

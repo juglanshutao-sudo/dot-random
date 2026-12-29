@@ -1,0 +1,56 @@
+{
+  "cases": 75,
+  "trials": 750000,
+  "insideWorst": 75,
+  "relativeErrorWithin5Percent": 75,
+  "means": [
+    {
+      "scenario": "aligned",
+      "rho": 0,
+      "independentSD": 0.13856406460551018,
+      "covarianceSD": 0.13856406460551018,
+      "mcSD": 0.13871327740039202,
+      "passRate": 0.8453199999999998
+    },
+    {
+      "scenario": "aligned",
+      "rho": 1,
+      "independentSD": 0.13856406460551018,
+      "covarianceSD": 0.27712812921102037,
+      "mcSD": 0.27698720522804376,
+      "passRate": 0.41866000000000003
+    },
+    {
+      "scenario": "opposed",
+      "rho": 0,
+      "independentSD": 0.13856406460551018,
+      "covarianceSD": 0.13856406460551018,
+      "mcSD": 0.13871327740039202,
+      "passRate": 0.8453199999999998
+    },
+    {
+      "scenario": "opposed",
+      "rho": 1,
+      "independentSD": 0.13856406460551018,
+      "covarianceSD": 0,
+      "mcSD": 0,
+      "passRate": 1
+    },
+    {
+      "scenario": "mixed",
+      "rho": 0,
+      "independentSD": 0.13856406460551018,
+      "covarianceSD": 0.13856406460551018,
+      "mcSD": 0.13871327740039202,
+      "passRate": 0.8453199999999998
+    },
+    {
+      "scenario": "mixed",
+      "rho": 1,
+      "independentSD": 0.13856406460551018,
+      "covarianceSD": 0.13856406460551018,
+      "mcSD": 0.13849360261402188,
+      "passRate": 0.83438
+    }
+  ]
+}

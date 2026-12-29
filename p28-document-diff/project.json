@@ -16,11 +16,21 @@
   "exploration": false,
   "need_evidence": true,
   "stage": "V3 author-tested; independent review pending",
-  "status": "implemented; review and remote pending",
+  "status": "independently_reviewed_delivery_snapshot",
   "evidence": [
     "evidence/final-node-tests.txt",
     "evidence/browser-test.txt",
     "evidence/desktop.png",
     "evidence/mobile.png"
-  ]
+  ],
+  "batch_id": "20261230-dot-02",
+  "path": "p28-document-diff",
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/root/P28.md",
+    "_lab/reviews/batch-02/systems/P28.md"
+  ],
+  "historical_review_reports": [],
+  "entry_sha256": "ea9b4cf044d712a56edbd435301d18bbad88359adb69e76823e27465cc625d36"
 }

@@ -1,0 +1,70 @@
+{
+  "test": "reachability, reverse acceptance suffix, incomplete and empty input, unknown symbol, nondeterminism, exported witness",
+  "analysis": {
+    "states": [
+      {
+        "state": "A",
+        "reachable": true,
+        "canAcceptSuffix": true,
+        "witness": []
+      },
+      {
+        "state": "B",
+        "reachable": true,
+        "canAcceptSuffix": true,
+        "witness": [
+          "1"
+        ]
+      },
+      {
+        "state": "C",
+        "reachable": false,
+        "canAcceptSuffix": false,
+        "witness": null
+      },
+      {
+        "state": "D",
+        "reachable": false,
+        "canAcceptSuffix": false,
+        "witness": null
+      }
+    ],
+    "missing": [
+      {
+        "from": "D",
+        "symbol": "0"
+      }
+    ],
+    "complete": false,
+    "acceptWitness": [
+      "1"
+    ]
+  },
+  "execution": {
+    "accepted": true,
+    "reason": "accepted",
+    "index": 2,
+    "state": "B",
+    "trace": [
+      {
+        "i": 0,
+        "state": "A",
+        "token": null
+      },
+      {
+        "i": 1,
+        "state": "A",
+        "token": "0"
+      },
+      {
+        "i": 2,
+        "state": "B",
+        "token": "1"
+      }
+    ],
+    "tokens": [
+      "0",
+      "1"
+    ]
+  }
+}

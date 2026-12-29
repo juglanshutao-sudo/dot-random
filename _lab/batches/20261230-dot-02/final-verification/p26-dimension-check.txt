@@ -1,0 +1,19 @@
+$ node --test model.test.cjs
+✔ force and energy vectors (3.810961ms)
+✔ declared symbols and sum (0.89209ms)
+✔ mismatched add fails instead of inventing dimensions (1.017066ms)
+✔ unknown symbol and implicit product (0.291622ms)
+✔ signed integer powers and groups (0.36454ms)
+✔ scalars and dimensions, no physics correctness (0.27709ms)
+✔ valid endpoint exponent difference reported even if diff exceeds individual cap (0.15554ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 261.858854
+
+$ python browser_test.py
+PASS: 7-line checks, mismatch+256 relative exponent, JSON download/reopen, reserved name error/stale guard, 390px no overflow; page errors 0

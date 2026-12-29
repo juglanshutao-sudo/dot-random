@@ -1,0 +1,25 @@
+$ node --test test.cjs
+✔ known 1 tau arbitrary initial (2.869638ms)
+✔ discharge signed current and source energy (0.460782ms)
+✔ capacitor voltage continuous at step but source/current discontinuous (3.344541ms)
+✔ energy conserved across positive negative steps (0.617764ms)
+✔ zero change and tiny dt stable (0.366433ms)
+✔ reject out of range and blank fields (2.714498ms)
+✔ adaptive sampling captures time constant for long segments (1.233666ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 389.413972
+
+$ python browser_test.py
+{"browser": "158.0.8127.0", "actualEntry": "时间常数 τ\n\n1\n\ns\n最终电容电压\n\n-0.98805\n\nV\n电阻热量\n\n85.666\n\nmJ", "desktop": 1280, "mobile": 390, "pageErrors": [], "result": "PASS (core actions/download/invalid and changed inputs/mobile viewport)"}
+
+$ python empty_input_test.py
+empty rejected R
+empty rejected C
+empty rejected v0
+{"kind": "p17", "empty_rejected": ["R", "C", "v0"], "explicit_zero_accepted": ["v0"], "rows": 312, "pageErrors": [], "result": "PASS"}

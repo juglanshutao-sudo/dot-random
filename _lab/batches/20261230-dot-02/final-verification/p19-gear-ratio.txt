@@ -1,0 +1,30 @@
+$ node --test test.cjs
+✔ exact ratio and deterministic smallest center tie (31.101435ms)
+✔ center constraint exact and only one combination (3.56039ms)
+✔ no qualifying ratio but closest presented (8.551618ms)
+✔ no valid center rejects candidates without false nearest (0.313544ms)
+✔ ratio below one speeds driven shaft, all candidate constraints (13.564077ms)
+✔ bad limits and nonfinite rejected (1.441033ms)
+✔ decimal center boundary exact and one micro outside rejects (6.566189ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 482.545692
+
+$ python browser_test.py
+{"browser": "158.0.8127.0", "actualEntry": "实际速比 i\n\n2.65\n\n无量纲\n中心距 a\n\n73\n\nmm\n从动转速\n\n377.358\n\nrpm，反向", "desktop": 1280, "mobile": 390, "pageErrors": [], "result": "PASS (core actions/download/invalid and changed inputs/mobile viewport)"}
+
+$ python empty_input_test.py
+empty rejected target
+empty rejected mod
+empty rejected minTeeth
+empty rejected maxTeeth
+empty rejected minCenter
+empty rejected maxCenter
+empty rejected maxError
+empty rejected inputRPM
+{"kind": "p19", "empty_rejected": ["target", "mod", "minTeeth", "maxTeeth", "minCenter", "maxCenter", "maxError", "inputRPM"], "explicit_zero_accepted": ["minCenter", "maxError", "inputRPM"], "rows": 17, "pageErrors": [], "result": "PASS"}

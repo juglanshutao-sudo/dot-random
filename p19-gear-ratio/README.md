@@ -17,3 +17,11 @@
 V0 已知精确2:1、中心距、无解、外啮合速度关系和非法值模型测试；V1 勾选/图、约束、全部候选CSV及无解状态，使用真实浏览器；V2 作者边界状态复验，输入修改后立即清旧结果，独立审查待执行；V3 将原浮点约束升级为精确十进制交叉乘，新增准确中心距3mm距外1e-6反例及选中候选图解。视觉四方向：工程草图+约束账本（选）、3D齿轮（容易误导为真实齿廓）、仅数表、黑幕动态图。真实页面与手机查看，非静态示意图。
   
 `node build.cjs`；`node --test test.cjs`；`CHROME_BIN=/path/to/chromium python browser_test.py`。[模型日志](evidence/unit-tests.txt)、[浏览器日志](evidence/browser-tests.txt)、[桌面](evidence/desktop.png)、[390px](evidence/mobile.png)。代码原创，无依赖；独立审核和远端保存待完成。
+
+### v0.1.1：空输入边界修复
+独立复核发现 P18 的空合格下限会被 JavaScript 隐式变为零；同类入口已统一修复：显式区分空字符串、无效数字和真正输入的 0，计算入口拒绝无效字段、清空旧结果及禁用导出。原版测试证据保留后缀 v0.1.0，新版回归脚本 `python empty_input_test.py` 全数控件留空以及显式零路径进行真实 Chromium 验证。P20 的 FK、外边界快捷入口同样纳入。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.1`，入口 SHA-256 `c24bf598c323ec3f42e54d9596bdda279a30324ba3d4c1d98e345ed7044b7b24`，由 1 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/legacy-review/P19.md)

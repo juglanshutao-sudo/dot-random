@@ -1,1 +1,401 @@
-{"batch_id":"20261230-dot-02","mode":"create_batch","target":16,"status":"in_progress","baseline":"2cf9ce8bfe81d320c116e9c1a97f62df9b9e7f2d","projects":[{"id":"P17","path":"p17-rc-transient","author":"mechanics"},{"id":"P18","path":"p18-tolerance-stack","author":"mechanics","exploration":true},{"id":"P19","path":"p19-gear-ratio","author":"mechanics"},{"id":"P20","path":"p20-arm-workspace","author":"mechanics"},{"id":"P21","path":"p21-loop-puzzle","author":"games"},{"id":"P22","path":"p22-crate-route","author":"games"},{"id":"P23","path":"p23-rectangle-packing","author":"games","exploration":true},{"id":"P24","path":"p24-contour-ink","author":"games"},{"id":"P25","path":"p25-review-deck","author":"utility"},{"id":"P26","path":"p26-dimension-check","author":"utility"},{"id":"P27","path":"p27-contrast-lab","author":"utility","exploration":true},{"id":"P28","path":"p28-document-diff","author":"utility"},{"id":"P29","path":"p29-root-finder","author":"systems","exploration":true},{"id":"P30","path":"p30-queue-lab","author":"systems","exploration":true},{"id":"P31","path":"p31-state-machine","author":"systems"},{"id":"P32","path":"p32-sampling-spectrum","author":"systems"}]}
+{
+  "batch_id": "20261230-dot-02",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "2cf9ce8bfe81d320c116e9c1a97f62df9b9e7f2d",
+  "projects": [
+    {
+      "id": "P17",
+      "path": "p17-rc-transient",
+      "author": "mechanics",
+      "title": "RC 瞬态轨迹",
+      "summary": "任意初值、多阶跃指数状态传播与源功/热量守恒",
+      "version": "0.1.1",
+      "entry_sha256": "cb465fb9d3f5d36ea73e09e4cab157dd987c65004bc6ca00e17a5a753eada1fb",
+      "entry_blob_sha": "f30825137f09449716254751f45f0b72714e5ece",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "工程与研究",
+      "demand_evidence": true,
+      "review_minimum": 1,
+      "reviewers": [
+        "legacy-review"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P17.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P17-v0.1.0.md"
+      ]
+    },
+    {
+      "id": "P18",
+      "path": "p18-tolerance-stack",
+      "author": "mechanics",
+      "exploration": true,
+      "title": "公差链试验簿",
+      "summary": "精确工程十进制加减、最坏界/独立方差/相关MC试验矩阵",
+      "version": "0.1.1",
+      "entry_sha256": "d2497d0cb146fe86fd6a9d74dfbc688d47d8b001ca67859b3846eae92515b846",
+      "entry_blob_sha": "0859638b6627d968921f91df06a81c7b30f35f80",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "工程与研究",
+      "demand_evidence": true,
+      "review_minimum": 3,
+      "reviewers": [
+        "games",
+        "legacy-review",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/games/P18-retest.md",
+        "_lab/reviews/batch-02/legacy-review/P18.md",
+        "_lab/reviews/batch-02/root/P18-retest.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-02/games/P18.md",
+        "_lab/reviews/batch-02/legacy-review/P18-v0.1.0.md",
+        "_lab/reviews/batch-02/root/P18.md",
+        "_lab/reviews/batch-02/systems/P18.md"
+      ]
+    },
+    {
+      "id": "P19",
+      "path": "p19-gear-ratio",
+      "author": "mechanics",
+      "title": "齿数选型台",
+      "summary": "整数齿数速比与中心距全枚举、精确有理约束判定",
+      "version": "0.1.1",
+      "entry_sha256": "c24bf598c323ec3f42e54d9596bdda279a30324ba3d4c1d98e345ed7044b7b24",
+      "entry_blob_sha": "b6a45e6d56d554dd2bbaeeff549e1a9883ad8284",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "工程与研究",
+      "demand_evidence": true,
+      "review_minimum": 1,
+      "reviewers": [
+        "legacy-review"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P19.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P19-v0.1.0.md"
+      ]
+    },
+    {
+      "id": "P20",
+      "path": "p20-arm-workspace",
+      "author": "mechanics",
+      "title": "两杆可达域",
+      "summary": "二维2R环域、双逆解及共线和原点退化诊断",
+      "version": "0.1.1",
+      "entry_sha256": "12c2b42c3fb6947c8cbbd61aae94759bac52256b4b47598ee507a2eacf61d604",
+      "entry_blob_sha": "dc99527cfc74edbd318a03e89f09f4a1ab4beeed",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "工程与研究",
+      "demand_evidence": true,
+      "review_minimum": 1,
+      "reviewers": [
+        "legacy-review"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P20.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P20-v0.1.0.md"
+      ]
+    },
+    {
+      "id": "P21",
+      "path": "p21-loop-puzzle",
+      "author": "games",
+      "title": "归环",
+      "summary": "数字四边约束、顶点二度与单连通闭环逻辑谜题",
+      "version": "0.1.0",
+      "entry_sha256": "632036f67d90c7e49bd6c2dd2cba61306eff65c0a7e407e59951b68b5f3ed9d1",
+      "entry_blob_sha": "baaeeeccfe37d9e105b6b9833a9f104ff787ebb5",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "游戏与视觉",
+      "demand_evidence": false,
+      "review_minimum": 1,
+      "reviewers": [
+        "legacy-review"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P21.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P22",
+      "path": "p22-crate-route",
+      "author": "games",
+      "title": "箱间路径",
+      "summary": "玩家与箱坐标构成有限状态；单箱合法步进与有界BFS",
+      "version": "0.1.0",
+      "entry_sha256": "8daecc7dae3f1d6d03d0fd372833305cefa0f4ef1685a95e9debd918142dc991",
+      "entry_blob_sha": "c500f38796e3b62660a3da9fc2b065cc8c64ec6d",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "游戏与视觉",
+      "demand_evidence": false,
+      "review_minimum": 1,
+      "reviewers": [
+        "legacy-review"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P22.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P23",
+      "path": "p23-rectangle-packing",
+      "author": "games",
+      "exploration": true,
+      "title": "余隙工坊",
+      "summary": "首适配层架与短边启发式切分的同顺序固定种子矩形装箱对照",
+      "version": "0.1.1",
+      "entry_sha256": "0051f0b8e0c9c0df41d151ebb793553a74e82ddb70a3208690d7fd19a3d49241",
+      "entry_blob_sha": "1e80ec28766fdc089ac5387fa4d4059fb0ccb25a",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "游戏与视觉",
+      "demand_evidence": true,
+      "review_minimum": 3,
+      "reviewers": [
+        "legacy-review",
+        "mechanics",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P23-v0.1.0.md",
+        "_lab/reviews/batch-02/legacy-review/P23.md",
+        "_lab/reviews/batch-02/mechanics/P23-retest.md",
+        "_lab/reviews/batch-02/root/P23-retest.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-02/mechanics/P23.md",
+        "_lab/reviews/batch-02/root/P23.md"
+      ]
+    },
+    {
+      "id": "P24",
+      "path": "p24-contour-ink",
+      "author": "games",
+      "title": "等高线墨图",
+      "summary": "种子参数化虚构地形和行进方格阈值轮廓、真实SVG/PNG导出",
+      "version": "0.1.1",
+      "entry_sha256": "b368dcd3d90595750c9d28d96b9a3d44f47e374ed1b7292c24aa18e2a6ad4e08",
+      "entry_blob_sha": "3cfd367bba6dcd62927a8580b228c7b277f618a3",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "游戏与视觉",
+      "demand_evidence": false,
+      "review_minimum": 1,
+      "reviewers": [
+        "legacy-review"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P24-v0.1.0.md",
+        "_lab/reviews/batch-02/legacy-review/P24.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P25",
+      "path": "p25-review-deck",
+      "author": "utility",
+      "title": "回想排班",
+      "summary": "编辑及复习卡组，排明确定义的到期日",
+      "version": "0.1.0",
+      "entry_sha256": "8e891608370ebb34b0ea2bdaf123f804ac74c7b70755b67fce221da8bd3ec462",
+      "entry_blob_sha": "bfccdaf9aa42dd4099f042b72797f8464723fb6d",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "实用与创作",
+      "demand_evidence": true,
+      "review_minimum": 1,
+      "reviewers": [
+        "root",
+        "systems"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/root/P25.md",
+        "_lab/reviews/batch-02/systems/P25.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P26",
+      "path": "p26-dimension-check",
+      "author": "utility",
+      "title": "量纲推演尺",
+      "summary": "逐行检查物理表达式量纲",
+      "version": "0.1.0",
+      "entry_sha256": "5624422fe8b6bb0fff9389b1a2b3667c23314d9f35654e8280aaca4ebec57958",
+      "entry_blob_sha": "456137e2893b5410fe6199bdca5115c1c1abe289",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "实用与创作",
+      "demand_evidence": true,
+      "review_minimum": 1,
+      "reviewers": [
+        "root",
+        "systems"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/root/P26.md",
+        "_lab/reviews/batch-02/systems/P26.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P27",
+      "path": "p27-contrast-lab",
+      "author": "utility",
+      "exploration": true,
+      "title": "对比校色台",
+      "summary": "固定背景两法对比色修复及实验",
+      "version": "0.1.1",
+      "entry_sha256": "3c97accc414ed2d3bf5f4c593202ba7af129bad433041bf92df9ca8b1b7beae5",
+      "entry_blob_sha": "d9d48595b6dcdf4676d7c34d2f5f2f9274cb412d",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "实用与创作",
+      "demand_evidence": true,
+      "review_minimum": 3,
+      "reviewers": [
+        "games",
+        "mechanics",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/games/P27-retest.md",
+        "_lab/reviews/batch-02/mechanics/P27-retest.md",
+        "_lab/reviews/batch-02/root/P27-retest.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-02/games/P27.md",
+        "_lab/reviews/batch-02/mechanics/P27.md",
+        "_lab/reviews/batch-02/root/P27.md"
+      ]
+    },
+    {
+      "id": "P28",
+      "path": "p28-document-diff",
+      "author": "utility",
+      "title": "改稿对页",
+      "summary": "本地文本精确行差及词级对照",
+      "version": "0.1.0",
+      "entry_sha256": "ea9b4cf044d712a56edbd435301d18bbad88359adb69e76823e27465cc625d36",
+      "entry_blob_sha": "70bb2d26a192b66a2329252fcd77334d2216099f",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "实用与创作",
+      "demand_evidence": true,
+      "review_minimum": 1,
+      "reviewers": [
+        "root",
+        "systems"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/root/P28.md",
+        "_lab/reviews/batch-02/systems/P28.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P29",
+      "path": "p29-root-finder",
+      "author": "systems",
+      "exploration": true,
+      "title": "零点观测台",
+      "summary": "二分、割线和保护割线240次可证伪研究",
+      "version": "0.1.0",
+      "entry_sha256": "af77b06bd6535355e691d22c6c210ac80e56e6c930551df1d4a0431cccc462e5",
+      "entry_blob_sha": "3a86fe05c7b23a82abf96ba823fcf9a7559a36f8",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "算法与系统",
+      "demand_evidence": false,
+      "review_minimum": 3,
+      "reviewers": [
+        "legacy-review",
+        "root",
+        "utility"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P29.md",
+        "_lab/reviews/batch-02/root/P29.md",
+        "_lab/reviews/batch-02/utility/P29.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P30",
+      "path": "p30-queue-lab",
+      "author": "systems",
+      "exploration": true,
+      "title": "队列实验室",
+      "summary": "FCFS/SJF/HRRN公平性和吞吐的360次实验",
+      "version": "0.1.0",
+      "entry_sha256": "85a81a7a15ef4386049a41cad11c5e52f54a827545c432f103bd191d443a8f29",
+      "entry_blob_sha": "f06369f597a14365f42eed9c5a2052446933c9d1",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "算法与系统",
+      "demand_evidence": false,
+      "review_minimum": 3,
+      "reviewers": [
+        "legacy-review",
+        "root",
+        "utility"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/legacy-review/P30.md",
+        "_lab/reviews/batch-02/root/P30.md",
+        "_lab/reviews/batch-02/utility/P30.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P31",
+      "path": "p31-state-machine",
+      "author": "systems",
+      "title": "状态织机",
+      "summary": "可编辑确定有限状态机，输入追迹和可达性",
+      "version": "0.1.0",
+      "entry_sha256": "4355404c5aaad832aa62fb5e2062f33852b949586f6eb67895599400520c92f5",
+      "entry_blob_sha": "95aec3fc66bf0f12fcb67b27d6d02a2f995081bc",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "算法与系统",
+      "demand_evidence": false,
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/root/P31.md"
+      ],
+      "historical_review_reports": []
+    },
+    {
+      "id": "P32",
+      "path": "p32-sampling-spectrum",
+      "author": "systems",
+      "title": "频谱折叠台",
+      "summary": "基础合成信号采样混叠与DFT对照",
+      "version": "0.1.0",
+      "entry_sha256": "78125ec5c9c8b93ee6914c19b842defd357de00d25ccf132b249e1b2948c5ab2",
+      "entry_blob_sha": "95a8f5911788e9b42a54d24cdc1f602cf902c346",
+      "status": "独立评审通过｜主分支交付快照",
+      "gallery_category": "算法与系统",
+      "demand_evidence": false,
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-02/root/P32.md"
+      ],
+      "historical_review_reports": []
+    }
+  ],
+  "runner": "Dot only",
+  "review_count": 29,
+  "exploration_count": 5,
+  "demand_count": 9,
+  "verification": "16/16 final release project scripts passed, exact current entry SHA"
+}

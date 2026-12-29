@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[batch]/p30-queue-lab/browser_test.py", line 26, in <module>
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

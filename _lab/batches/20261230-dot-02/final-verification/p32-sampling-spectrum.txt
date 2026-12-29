@@ -1,0 +1,54 @@
+$ node --test test.cjs
+{
+  "test": "exact on-bin amplitude, two windows, Parseval, 90Hz alias equivalence, even/odd DC and Nyquist scaling, input errors, off-bin leakage reduction",
+  "rectPeak": {
+    "k": 10,
+    "f": 10,
+    "re": 100.00000000000009,
+    "im": 4.1300296516055823e-14,
+    "amplitude": 2.0000000000000018,
+    "power": 2.000000000000003
+  },
+  "hannPeak": {
+    "k": 10,
+    "f": 10,
+    "re": 49.99999999999997,
+    "im": 2.2188956401436588e-14,
+    "amplitude": 1.999999999999999,
+    "power": 0.49999999999999944
+  },
+  "alias": [
+    {
+      "f": 90,
+      "a": 1,
+      "phase": 0,
+      "signed": -10,
+      "absolute": 10
+    }
+  ],
+  "nyquist": {
+    "k": 50,
+    "f": 50,
+    "re": 300,
+    "im": -1.1585210137305328e-13,
+    "amplitude": 3,
+    "power": 9
+  },
+  "parseval": 4.440892098500626e-16,
+  "offBand": {
+    "rect": 0.022064929004565574,
+    "hann": 0.000004429036020338958
+  }
+}
+✔ test.cjs (256.064826ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 279.154532
+
+$ python browser_test.py
+{"chromium": "158.0.8127.0", "result": "PASS", "page_errors": [], "mobile_no_horizontal_overflow": true}

@@ -11,8 +11,8 @@
     "最坏界/独立方差/相关MC试验矩阵"
   ],
   "path": "p18-tolerance-stack",
-  "version": "0.1.0",
-  "status": "author_verified_pending_independent_review",
+  "version": "0.1.1",
+  "status": "independently_reviewed_delivery_snapshot",
   "entry": "index.html",
   "readme": "README.md",
   "screenshots": [
@@ -23,11 +23,25 @@
     "evidence/unit-tests.txt",
     "evidence/browser-tests.txt",
     "evidence/grid.csv",
-    "evidence/experiment.json"
+    "evidence/experiment.json",
+    "evidence/empty-input-tests.txt",
+    "evidence/initial-empty-input-repro.txt"
   ],
   "exploration": true,
   "demand_evidence": true,
   "tests_passed": 7,
-  "review_status": "pending",
-  "remote_status": "not_uploaded"
+  "review_status": "independently_reviewed_pass",
+  "remote_status": "main delivery snapshot; verify remote commit",
+  "independent_review_reports": [
+    "_lab/reviews/batch-02/games/P18-retest.md",
+    "_lab/reviews/batch-02/legacy-review/P18.md",
+    "_lab/reviews/batch-02/root/P18-retest.md"
+  ],
+  "historical_review_reports": [
+    "_lab/reviews/batch-02/games/P18.md",
+    "_lab/reviews/batch-02/legacy-review/P18-v0.1.0.md",
+    "_lab/reviews/batch-02/root/P18.md",
+    "_lab/reviews/batch-02/systems/P18.md"
+  ],
+  "entry_sha256": "d2497d0cb146fe86fd6a9d74dfbc688d47d8b001ca67859b3846eae92515b846"
 }

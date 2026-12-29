@@ -3,7 +3,7 @@ import os
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parent
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path=os.environ.get('CHROME_BIN','/workspace/shared/dot-random-browser/chromium'),args=['--no-sandbox'])
+ b=p.chromium.launch(executable_path=os.environ.get('CHROME_BIN'),args=['--no-sandbox'])
  page=b.new_page(viewport={'width':1200,'height':880});errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.goto((ROOT/'index.html').as_uri())
  page.screenshot(path=str(ROOT/'evidence/desktop.png'),full_page=True)
  plans=page.evaluate('LEVELS.map(l=>search(l,l.initial))');assert all(x['status']=='solved' for x in plans)

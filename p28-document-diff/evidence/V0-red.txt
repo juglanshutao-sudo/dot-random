@@ -1,0 +1,100 @@
+✖ LF normalization and terminal blank preserved (1.012429ms)
+✖ repeated rows exact replay (0.174418ms)
+✖ token changes preserve whitespace and Han (0.31759ms)
+✖ empty vs newline different (0.135891ms)
+✖ LCS minimal edit count with repeat (0.122151ms)
+✖ limits and invalid input reject (2.031757ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 396.383713
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ LF normalization and terminal blank preserved (1.012429ms)
+  TypeError [Error]: lines is not a function
+      at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:2:71)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at model.test.cjs:3:1
+✖ repeated rows exact replay (0.174418ms)
+  TypeError [Error]: diff is not a function
+      at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:3:48)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at model.test.cjs:4:1
+✖ token changes preserve whitespace and Han (0.31759ms)
+  TypeError [Error]: tokens is not a function
+      at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:4:82)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:5:1
+✖ empty vs newline different (0.135891ms)
+  TypeError [Error]: diff is not a function
+      at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:5:46)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:6:1
+✖ LCS minimal edit count with repeat (0.122151ms)
+  TypeError [Error]: lcs is not a function
+      at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:6:54)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at model.test.cjs:7:1
+✖ limits and invalid input reject (2.031757ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /上限/. Input:
+  
+  'TypeError: diff is not a function'
+  
+      at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:7:46)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError: diff is not a function
+        at [batch]/p28-document-diff/model.test.cjs:7:57
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> ([batch]/p28-document-diff/model.test.cjs:7:46)
+        at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+        at Test.run (node:internal/test_runner/test:1432:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+        at Test.postRun (node:internal/test_runner/test:1572:19)
+        at Test.run (node:internal/test_runner/test:1497:12)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7),
+    expected: /上限/,
+    operator: 'throws',
+    diff: 'simple'
+  }

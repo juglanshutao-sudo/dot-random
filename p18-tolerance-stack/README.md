@@ -24,3 +24,13 @@
 V0 已知独立方差、同向正相关、抵消、确定种子、保守边界；V1 离线CSV输入、分布直方图、实际样本下载；V2 初评十进制反例修复并重跑，作者 Chromium 端到端；V3 预定75组实际试验、极限反例与分位数、舍入边界。视觉比较：装配纸账本（选）、黑底实验图、多尺寸CAD模型（过度暗示3D）、全屏分布图（隐藏输入）。截图实看、390像素。独立三位评审待执行。
   
 `node build.cjs`；`node --test test.cjs`；`node experiment.cjs`；`CHROME_BIN=/path/to/chromium python browser_test.py`。证据见 [模型日志](evidence/unit-tests.txt)、[浏览器日志](evidence/browser-tests.txt)、[桌面](evidence/desktop.png)、[窄屏](evidence/mobile.png)。原创代码，无第三方依赖；未远端提交。
+
+### v0.1.1：空输入边界修复
+独立复核发现 P18 的空合格下限会被 JavaScript 隐式变为零；同类入口已统一修复：显式区分空字符串、无效数字和真正输入的 0，计算入口拒绝无效字段、清空旧结果及禁用导出。原版测试证据保留后缀 v0.1.0，新版回归脚本 `python empty_input_test.py` 全数控件留空以及显式零路径进行真实 Chromium 验证。P20 的 FK、外边界快捷入口同样纳入。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.1`，入口 SHA-256 `d2497d0cb146fe86fd6a9d74dfbc688d47d8b001ca67859b3846eae92515b846`，由 3 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/games/P18-retest.md)
+- [独立评审记录](../_lab/reviews/batch-02/legacy-review/P18.md)
+- [独立评审记录](../_lab/reviews/batch-02/root/P18-retest.md)

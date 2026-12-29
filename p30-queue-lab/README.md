@@ -30,3 +30,10 @@ V0 实现可比策略与手算小例，守恒、同刻及闲置间隔/无效输�
 `node build.cjs`、`node test.cjs`、`CHROME_BIN=/path/to/chromium python browser_test.py`。无外部运行依赖，完整离线。证据 [模型](evidence/model-test.json) [浏览器](evidence/browser-test.txt) [桌面](evidence/desktop.png) [小屏](evidence/mobile.png)；作者 Dot systems，独立审查和远端保存由根推进。
 
 首次真实390px浏览器检查出现横向页面溢出（证据 evidence/narrow-red.txt），修正移动布局为 minmax(0,1fr) 并约束子栏最小宽度后真实重跑通过；表格/轨迹仍允许各自的局部滚动。
+
+
+## 最终独立验收
+本交付快照对应版本 `0.1.0`，入口 SHA-256 `85a81a7a15ef4386049a41cad11c5e52f54a827545c432f103bd191d443a8f29`，由 3 位独立评审验证当前版本。前文待审描述为研发阶段记录。
+- [独立评审记录](../_lab/reviews/batch-02/legacy-review/P30.md)
+- [独立评审记录](../_lab/reviews/batch-02/root/P30.md)
+- [独立评审记录](../_lab/reviews/batch-02/utility/P30.md)
