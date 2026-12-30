@@ -1,0 +1,140 @@
+{
+  "batch_id": "20261230-dot-05",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "in_progress_not_reviewed",
+  "baseline": "f7c952d984bcc5f7837d80271520f842708a992b",
+  "runner": "Dot only",
+  "projects": [
+    {
+      "id": "P65",
+      "title": "传感器平滑滤波探索",
+      "author": "mechanics03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P66",
+      "title": "复合截面形心惯性矩",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P67",
+      "title": "直流电机耦合教学",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P68",
+      "title": "分段圆轴扭转",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P69",
+      "title": "灯阵翻转谜题",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P70",
+      "title": "原创逻辑扫雷",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P71",
+      "title": "色彩量化误差扩散",
+      "author": "visual03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P72",
+      "title": "等距积木构图",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P73",
+      "title": "本地书目重复审计",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P74",
+      "title": "物理尺寸标签排版",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P75",
+      "title": "中文断行标点禁则",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P76",
+      "title": "决策表覆盖冲突审计",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P77",
+      "title": "最小生成树实验",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P78",
+      "title": "Count-Min Sketch频数实验",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P79",
+      "title": "教学CPU流水线冒险",
+      "author": "systems03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P80",
+      "title": "IEEE754 双精度教学",
+      "author": "systems03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    }
+  ],
+  "accepted": 0,
+  "checkpoint_note": "本批仅研发阶段，未验收不计成品。"
+}
