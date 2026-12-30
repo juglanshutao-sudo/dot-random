@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 root=pathlib.Path(__file__).parent
 def stable(page):
  last=None;stable_count=0;start=time.monotonic()
- while time.monotonic()-start<3:
+ while time.monotonic()-start<15:
   z=page.evaluate('reading()');v=z['scroll'];stable_count=stable_count+1 if last==v else 0;last=v
   if stable_count>=5 and time.monotonic()-start>.4:return z
   page.wait_for_timeout(70)

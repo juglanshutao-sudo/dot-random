@@ -1,0 +1,5 @@
+022e35df2c811911a5236e311c6bd5ee02d9b3b6614debe902d881c882bd61da  index.html
+PASS 18 fields/grids x2, independent vectorized tensor-product Catmull-Rom basis and bilinear interpolation across all 331,776 evaluation pixels, exact MAE/local+unit overshoot/max excess and CSV parity {'linear': 7, 'cubic': 9, 'tie': 2}
+1440 18 configs, canvas source dimensions, ramp exact, csv, no overflow/errors
+320 18 configs, canvas source dimensions, ramp exact, csv, no overflow/errors
+{"sha256": "022e35df2c811911a5236e311c6bd5ee02d9b3b6614debe902d881c882bd61da", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "P487 · IMAGE RECONSTRUCTION / 31\n灰阶重建试验\n\n同一个解析灰度场，从低分辨率点值重建。双线性和 Catmull–Rom 双三次在同样的 96×96 真值网格上逐点核验。\n\n解析场\n线性坡面\n低频波纹\n连续陡"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "P487 · IMAGE RECONSTRUCTION / 31\n灰阶重建试验\n\n同一个解析灰度场，从低分辨率点值重建。双线性和 Catmull–Rom 双三次在同样的 96×96 真值网格上逐点核验。\n\n解析场\n线性坡面\n低频波纹\n连续陡"}, "errors": [], "external_requests": []}]}

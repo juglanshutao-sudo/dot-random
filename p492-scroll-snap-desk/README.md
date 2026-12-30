@@ -15,3 +15,5 @@ V0 先写几何夹紧、nearest距离及非法域Node单测，缺模型失败；
     135 archived scroll requests and 6 physical wheel stable outcomes independently checked PASS
 
 复现：node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。
+
+发布复验记录：首次批量复验与独立浏览器运行同时进行时，真实滚轮停稳轮询3秒超时。仅扩展轮询等待总上限到15秒，仍要求连续5次稳定与全部原有断言；保留原始失败日志，单独复跑。作品入口和实际交互不变。

@@ -1,0 +1,5 @@
+e953cff0a32f0a657792edf3423299511709d1ecb441c1bca132b123cd9a03cd  index.html
+PASS 127 independent all-rectangle row-slice sums and all local/cumulative compressed interval choices, lex tie and nonempty, 20x20 positive/negative/zero/random, 5 invalid cases
+desktop PASS
+mobile PASS
+{"sha256": "e953cff0a32f0a657792edf3423299511709d1ecb441c1bca132b123cd9a03cd", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 2, "text": "DOT RANDOM 495 / 2D MAXIMUM SUBARRAY\n矩阵富集窗\n\n固定较短维度的边界，压缩成长轴数组，用非空 Kadane 找出连续矩形最大和。\n\n01 / 矩阵输入\n找最佳矩形全负示例\n\n最大和 17 · 坐标 (1"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 2, "text": "DOT RANDOM 495 / 2D MAXIMUM SUBARRAY\n矩阵富集窗\n\n固定较短维度的边界，压缩成长轴数组，用非空 Kadane 找出连续矩形最大和。\n\n01 / 矩阵输入\n找最佳矩形全负示例\n\n最大和 17 · 坐标 (1"}, "errors": [], "external_requests": []}]}

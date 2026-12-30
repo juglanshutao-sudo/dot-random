@@ -1,0 +1,15 @@
+wrap mean variance 4525.881483265502 last ratio 0.5510107703711219 lines 2.359375 overflow 8
+wrap variance lower/equal/higher 0 192 0
+balance mean variance 848.2079431794614 last ratio 0.6997523756151075 lines 2.359375 overflow 8
+balance variance lower/equal/higher 94 96 2
+pretty mean variance 3737.811769672972 last ratio 0.5702003208176915 lines 2.359375 overflow 8
+pretty variance lower/equal/higher 25 167 0
+PASS fc1c83aa0593f9976d0be0b17a85dd5c9c69477892de14ceed1221da6c7cb13d 192 archive SHA conditions,576 computed CSS layouts independently grouped by top edge, statistical variance/width/overflow
+Traceback (most recent call last):
+  File "[reviews]/A/P491-browser.py", line 24, in <module>
+    independently=dom(pg,a['v'],r['mode']);geometry(r,independently)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/A/P491-browser.py", line 15, in geometry
+    assert x['index']==y['index'] and all(abs(x[k]-y[k])<.02 for k in ('x','y','w','h')),(x,y,a['mode'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'index': 0, 'x': 0, 'y': 3, 'w': 12.015625, 'h': 20}, {'index': 0, 'x': 0, 'y': 3, 'w': 11.015625, 'h': 20}, 'wrap')

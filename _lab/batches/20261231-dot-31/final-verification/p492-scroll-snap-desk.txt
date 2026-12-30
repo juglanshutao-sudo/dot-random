@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ bounded geometry and nearest (8.081352ms)
+✔ validate bounded viewport and mode (2.959062ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 455.036344
+
+$ python browser_test.py
+270 actual direct scroll requests, six physical wheel events with settled polling, native geometry/mandatory candidates/no-snap offsets, mobile/invalid/stale PASS

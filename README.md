@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三十一批 · 20261231-dot-31
+
+**16 个新项目独立评审通过；三十一批累计 496 个新项目，另有 1 个历史迁移作品。**
+
+[第三十一批账本](_lab/batches/20261231-dot-31/state.json) · [独立评审](_lab/reviews/batch-31/) · [最终回归](_lab/batches/20261231-dot-31/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P481 | [圆盘电场双极限谱](p481-disk-field-limits/index.html) | 探索研发 | 0.1.0 | 3 |
+| P482 | [光纤接收锥图解](p482-fiber-acceptance/index.html) | 普通 | 0.1.0 | 1 |
+| P483 | [共轭功率曲面](p483-ac-conjugate-power/index.html) | 普通 | 0.1.0 | 1 |
+| P484 | [椭圆轨道等面积图](p484-kepler-areas/index.html) | 普通 | 0.1.0 | 1 |
+| P485 | [一线闭合](p485-single-loop/index.html) | 普通 | 0.1.0 | 1 |
+| P486 | [墙间对岸](p486-wall-crossing/index.html) | 普通 | 0.1.0 | 1 |
+| P487 | [灰阶重建试验](p487-gray-reconstruction/index.html) | 探索研发 | 0.1.0 | 3 |
+| P488 | [球面三角面积镜](p488-sphere-triangle/index.html) | 普通 | 0.1.0 | 1 |
+| P489 | [图像适配裁切台](p489-object-fit-lab/index.html) | 普通 | 0.1.0 | 1 |
+| P490 | [可打印字节折行台](p490-quoted-printable/index.html) | 普通 | 0.1.0 | 1 |
+| P491 | [标题行宽显微镜](p491-line-balance-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P492 | [原生滚动停靠台](p492-scroll-snap-desk/index.html) | 普通 | 0.1.0 | 1 |
+| P493 | [有符号字节排序](p493-radix-merge/index.html) | 探索研发 | 0.1.0 | 3 |
+| P494 | [倍增后继轨](p494-successor-jumps/index.html) | 普通 | 0.1.0 | 1 |
+| P495 | [矩阵富集窗](p495-max-rectangle/index.html) | 普通 | 0.1.0 | 1 |
+| P496 | [分拆序号簿](p496-partition-rank/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三十批 · 20261231-dot-30
 
 **16 个新项目独立评审通过；三十批累计 480 个新项目，另有 1 个历史迁移作品。**

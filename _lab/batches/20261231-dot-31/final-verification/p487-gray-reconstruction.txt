@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ input nodes exact, constant and linear reproduction (513.895061ms)
+✔ bilinear bounded; cubic counterexample ramp at clamped boundary (1263.736478ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2523.822456
+
+$ python browser_test.py
+1440 18 configs, canvas source dimensions, ramp exact, csv, no overflow/errors
+320 18 configs, canvas source dimensions, ramp exact, csv, no overflow/errors

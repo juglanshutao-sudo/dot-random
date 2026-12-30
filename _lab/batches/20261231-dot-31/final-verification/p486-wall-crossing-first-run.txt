@@ -1,0 +1,25 @@
+$ node --test test.cjs
+path-cut rejected 1311
+✔ wall overlaps crossings and complete span (3.428483ms)
+✔ jump and forced sidestep (0.557364ms)
+✔ independent wall path and move oracle on random play; reject path cut (770.550147ms)
+✔ independent legal destination set over deterministic games (145.335492ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1155.516894
+
+$ python browser_test.py
+1440 wall placement/invalid crossing/undo; 7-ply full jump and win; 24px anchors/no overflow/errors
+320 wall placement/invalid crossing/undo; 7-ply full jump and win; 24px anchors/no overflow/errors
+
+$ python browser_test_v2_failure.py
+Traceback (most recent call last):
+  File "[project]/browser_test_v2_failure.py", line 10, in <module>
+    assert q.locator(f'[data-i="{i}"]').evaluate('(e)=>e.classList.contains("legal")'),i;q.click(f'[data-i="{i}"]')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2

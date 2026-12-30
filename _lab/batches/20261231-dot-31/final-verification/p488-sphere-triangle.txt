@@ -1,0 +1,17 @@
+$ node --test test.cjs
+sphere smaller/larger: 89 411
+✔ octant known area and chord triangle (8.457823ms)
+✔ lHuilier independent sphere excess, orientation invariance (756.122684ms)
+✔ degenerate coincident, antipodal, great-circle; invalid radius (0.599592ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1344.130743
+
+$ python browser_test.py
+1440 4 presets, degenerate reject, radius scale, stale, svg bbox and no overflow/errors
+320 4 presets, degenerate reject, radius scale, stale, svg bbox and no overflow/errors

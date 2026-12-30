@@ -1,0 +1,16 @@
+$ node --test model.test.cjs
+✔ fit modes and position offset (2.024162ms)
+✔ invalid inputs (0.339566ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 338.273287
+
+$ python browser_test.py
+[project]/browser_test.py:22: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  raw=list(im.getdata());px=[]
+160 actual IMG screenshots / 640 color-region extents against independent CSS fit and clipping math, native element rects, stale/no overflow PASS

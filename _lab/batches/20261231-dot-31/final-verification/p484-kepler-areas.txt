@@ -1,0 +1,14 @@
+$ node --test test.cjs
+PASS 2196 assertions; 288 ideal geometry/time cases plus 32 polygon area numerical checks; endpoints, bounds
+✔ test.cjs (426.9662ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 463.014116
+
+$ python browser_test.py
+PASS actual offline 1440/320, alternate input, invalid data, stale clear, reset, SVG bounds

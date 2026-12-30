@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[reviews]/A/P491-independent.py", line 32, in <module>
+    for z in r['results']:agg[z['mode']].append(check(r['v'],z))
+                                                ^^^^^^^^^^^^^^^
+  File "[reviews]/A/P491-independent.py", line 22, in check
+    assert r['computed']==r['mode'] and r['computedFont']==('Arial, sans-serif' if v['font']=='sans' else 'Times New Roman, serif')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

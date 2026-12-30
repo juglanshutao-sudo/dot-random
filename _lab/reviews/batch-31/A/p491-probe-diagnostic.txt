@@ -1,0 +1,9 @@
+configuration {'text': 'A microstructurecharacterization label needs room', 'lang': 'en', 'width': 160, 'font': 'sans', 'size': 18, 'leading': 27} wrap
+Traceback (most recent call last):
+  File "[reviews]/A/P491-browser.py", line 25, in <module>
+    try:geometry(r,independently)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/A/P491-browser.py", line 15, in geometry
+    assert x['index']==y['index'] and all(abs(x[k]-y[k])<.02 for k in ('x','y','w','h')),(x,y,a['mode'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'index': 0, 'x': 0, 'y': 3, 'w': 12.015625, 'h': 20}, {'index': 0, 'x': 0, 'y': 3, 'w': 11.015625, 'h': 20}, 'wrap')

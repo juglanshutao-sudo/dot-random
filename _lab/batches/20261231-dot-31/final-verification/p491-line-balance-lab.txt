@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ line measurement buckets and variance (9.505076ms)
+✔ declared domain (2.11411ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 651.079465
+
+$ python browser_test.py
+384 native input conditions / 1152 text layouts across widths, character Range geometry and metrics independently recomputed; stale edit, invalid, max text, long word and viewport PASS

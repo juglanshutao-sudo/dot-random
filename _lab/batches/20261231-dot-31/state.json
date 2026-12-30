@@ -2,137 +2,381 @@
   "batch_id": "20261231-dot-31",
   "mode": "create_batch",
   "target": 16,
-  "status": "source_checkpoint_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "794c75736887852c5baafd5776ba15cf5446b87b",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P481",
-      "title": "有限圆盘轴向电场",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p481-disk-field-limits",
-      "entry_sha256": "de03b13024600694d48c77ad5b2cfc162e0efddd275b1d73483857d397abbcf6"
+      "author": "engineering28",
+      "title": "圆盘电场双极限谱",
+      "summary": "均匀带电薄圆盘轴向精确场与无限平面和点电荷近似的半径距离误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "de03b13024600694d48c77ad5b2cfc162e0efddd275b1d73483857d397abbcf6",
+      "entry_blob_sha": "da911a00625e630862d5b5d7832f4b5723224806",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/A/P481.md",
+        "_lab/reviews/batch-31/B/P481.md",
+        "_lab/reviews/batch-31/root/P481.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P482",
-      "title": "理想光纤接受锥",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p482-fiber-acceptance",
-      "entry_sha256": "a59334ceb77e1fe9701eb7c887dbf9db415c7ebdc2aa3b629b7f3d30331bf93d"
+      "author": "engineering28",
+      "title": "光纤接收锥图解",
+      "summary": "理想阶跃折射率光纤子午光线接收角、数值孔径与全反射判据",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a59334ceb77e1fe9701eb7c887dbf9db415c7ebdc2aa3b629b7f3d30331bf93d",
+      "entry_blob_sha": "5f3f1de3796a5b89ea8d6c2691566e9ddca5b05c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/visual28/P482.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P483",
-      "title": "交流共轭最大功率",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p483-ac-conjugate-power",
-      "entry_sha256": "9a2b9fc4b442a8039a66a9756b8c2193d3dbe563868458620fcf54dbbd91b825"
+      "author": "engineering28",
+      "title": "共轭功率曲面",
+      "summary": "理想 AC Thevenin 一端口复负载最大平均功率和归一化二维响应",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "9a2b9fc4b442a8039a66a9756b8c2193d3dbe563868458620fcf54dbbd91b825",
+      "entry_blob_sha": "75b4daae5891da58380d36d9d81e3bc7336736d4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/visual28/P483.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P484",
-      "title": "理想椭圆轨道面积定律",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p484-kepler-areas",
-      "entry_sha256": "f08ba518febde843cbf8182a60efd283746632bf340a9775a609ee2b267d592f"
+      "author": "engineering28",
+      "title": "椭圆轨道等面积图",
+      "summary": "理想二维天体椭圆的三种近点角、等时间扫面积与周期关系",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f08ba518febde843cbf8182a60efd283746632bf340a9775a609ee2b267d592f",
+      "entry_blob_sha": "cb8b770ce188ec15a61b008843edfc20961d6732",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/root/P484.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P485",
-      "title": "Slitherlink 闭合环",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p485-single-loop",
-      "entry_sha256": "c3cffbc1bc69b4acfdd9c76861c001ea1aa3786149d8abfdb1a3e0cadab8e98f"
+      "author": "visual28",
+      "title": "一线闭合",
+      "summary": "四关原创唯一 Slitherlink 线段计数与单闭环逻辑",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c3cffbc1bc69b4acfdd9c76861c001ea1aa3786149d8abfdb1a3e0cadab8e98f",
+      "entry_blob_sha": "6fdcc41d967ef835ae233fb3caa1de17d3b2dcd1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/A/P485.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P486",
-      "title": "Quoridor 双人棋",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p486-wall-crossing",
-      "entry_sha256": "2f91c0e652cb2607f5da2fae6ec96db3d5eebaf8afe19094caab62978a94f8b6"
+      "author": "visual28",
+      "title": "墙间对岸",
+      "summary": "5×5 Quoridor 双人走墙棋，跳跃绕步、两格墙与路径检验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "2f91c0e652cb2607f5da2fae6ec96db3d5eebaf8afe19094caab62978a94f8b6",
+      "entry_blob_sha": "b07e15cf0560ba921562ae8a4fb307a1a35917b8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/A/P486.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P487",
-      "title": "双线性与双三次重建",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p487-gray-reconstruction",
-      "entry_sha256": "022e35df2c811911a5236e311c6bd5ee02d9b3b6614debe902d881c882bd61da"
+      "author": "visual28",
+      "title": "灰阶重建试验",
+      "summary": "18个解析灰度场和尺度的双线性/双三次重建精度与过冲实证",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "022e35df2c811911a5236e311c6bd5ee02d9b3b6614debe902d881c882bd61da",
+      "entry_blob_sha": "7d24a00c7173df8d8cd4eccef628db5ca46aeefd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/A/P487.md",
+        "_lab/reviews/batch-31/B/P487.md",
+        "_lab/reviews/batch-31/root/P487.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P488",
-      "title": "球面三角形面积",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p488-sphere-triangle",
-      "entry_sha256": "f3716e20585a4230fba1f1c3360758fa0b84a0d23bab0b55ec8754bd1a70a816"
+      "author": "visual28",
+      "title": "球面三角面积镜",
+      "summary": "球面短弧三角形过量与弦面积比较，稳定立体角及退化边界",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f3716e20585a4230fba1f1c3360758fa0b84a0d23bab0b55ec8754bd1a70a816",
+      "entry_blob_sha": "806f83881bf264a5d22b8b43e23f745409697026",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/A/P488.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P489",
-      "title": "CSS object-fit/position",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p489-object-fit-lab",
-      "entry_sha256": "8a242c86876a8923bb87f1160f6a641e557555ebcbcd2f9cf226d6693d72cce6"
+      "author": "utility28",
+      "title": "图像适配裁切台",
+      "summary": "CSS object-fit/object-position 原生IMG彩色区域像素验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "8a242c86876a8923bb87f1160f6a641e557555ebcbcd2f9cf226d6693d72cce6",
+      "entry_blob_sha": "e403cfed95263d2618832bdd6768d6b0a648b404",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/B/P489.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P490",
-      "title": "quoted-printable 编码",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p490-quoted-printable",
-      "entry_sha256": "a82ae7cac4bfd1d603d73d0810783dd2254dcba41d6884121e9d0252ed928442"
+      "author": "utility28",
+      "title": "可打印字节折行台",
+      "summary": "RFC2045 QP文本/二进制76列软折行与严格往返",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a82ae7cac4bfd1d603d73d0810783dd2254dcba41d6884121e9d0252ed928442",
+      "entry_blob_sha": "0bd70f6501aa891e82cf577a0edc1ce0f6d2abbd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/B/P490.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P491",
-      "title": "CSS text-wrap 平衡实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p491-line-balance-lab",
-      "entry_sha256": "fc1c83aa0593f9976d0be0b17a85dd5c9c69477892de14ceed1221da6c7cb13d"
+      "author": "utility28",
+      "title": "标题行宽显微镜",
+      "summary": "CSS原生wrap/balance/pretty真实Range行宽及断行实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "fc1c83aa0593f9976d0be0b17a85dd5c9c69477892de14ceed1221da6c7cb13d",
+      "entry_blob_sha": "41ecc1e668d5edc97a8ced080b25c8f0e5cd076a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/A/P491.md",
+        "_lab/reviews/batch-31/B/P491.md",
+        "_lab/reviews/batch-31/root/P491.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P492",
-      "title": "CSS scroll snap",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p492-scroll-snap-desk",
-      "entry_sha256": "49670c10626e8e79715479f8cb574b66b3bbd8b7fb5eaad25f459ed8a6e0dabc"
+      "author": "utility28",
+      "title": "原生滚动停靠台",
+      "summary": "CSS inline scroll-snap原生滚动和真实停靠位置实测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "49670c10626e8e79715479f8cb574b66b3bbd8b7fb5eaad25f459ed8a6e0dabc",
+      "entry_blob_sha": "3d40848b4e58f852896b05d967ea703f657aa369",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/B/P492.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P493",
-      "title": "LSD radix 与稳定归并",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p493-radix-merge",
-      "entry_sha256": "2136d2a33eda75eebb8e4b26aaf640da7bff83745773635ae6c8fd2a3655d7a3"
+      "author": "systems28",
+      "title": "有符号字节排序",
+      "summary": "稳定32位有符号LSD与归并排序实际计数探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2136d2a33eda75eebb8e4b26aaf640da7bff83745773635ae6c8fd2a3655d7a3",
+      "entry_blob_sha": "c00955ac38f995501d5f4fb11150a1c3f497e7eb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/A/P493.md",
+        "_lab/reviews/batch-31/B/P493.md",
+        "_lab/reviews/batch-31/root/P493.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P494",
-      "title": "功能图后继跳转",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p494-successor-jumps",
-      "entry_sha256": "a3e230e9df134eedab8767e04e65625c07c8884d0bb4ff27890e427b285589df"
+      "author": "systems28",
+      "title": "倍增后继轨",
+      "summary": "功能图BigInt后继倍增与周期分解独立核对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a3e230e9df134eedab8767e04e65625c07c8884d0bb4ff27890e427b285589df",
+      "entry_blob_sha": "fa22dca7face8aaedd41903687bea8bc75ab51f0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/B/P494.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P495",
-      "title": "二维最大矩形和",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p495-max-rectangle",
-      "entry_sha256": "e953cff0a32f0a657792edf3423299511709d1ecb441c1bca132b123cd9a03cd"
+      "author": "systems28",
+      "title": "矩阵富集窗",
+      "summary": "二维非空最大连续矩形和、压缩与穷举见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e953cff0a32f0a657792edf3423299511709d1ecb441c1bca132b123cd9a03cd",
+      "entry_blob_sha": "2a621f466a6104f0e8915288449aafbea87b0859",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/B/P495.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P496",
-      "title": "整数分拆 rank/unrank",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p496-partition-rank",
-      "entry_sha256": "90859d983f89c1e29853118dd67534254fbcd4722b036fbcd5d66e36f26541f4"
+      "author": "systems28",
+      "title": "分拆序号簿",
+      "summary": "整数分拆BigInt精确计数与字典序双向定位",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "90859d983f89c1e29853118dd67534254fbcd4722b036fbcd5d66e36f26541f4",
+      "entry_blob_sha": "84aa5b0e5d31e22220f9944ad6d2736104e312be",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-31/B/P496.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

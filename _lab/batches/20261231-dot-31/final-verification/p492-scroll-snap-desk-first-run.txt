@@ -1,0 +1,20 @@
+$ node --test model.test.cjs
+✔ bounded geometry and nearest (13.503131ms)
+✔ validate bounded viewport and mode (3.8091ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 825.267204
+
+$ python browser_test.py
+Traceback (most recent call last):
+  File "[project]/browser_test.py", line 27, in <module>
+    page.evaluate('m=>preset(m,260,12)',mode);before=stable(page);box=page.locator('#scroller').bounding_box();page.mouse.move(box['x']+box['width']/2,box['y']+40);page.mouse.wheel(190,0);z=stable(page);assert z['scroll']>before['scroll'];verify(z,mode);wheel.append({'viewport':w,'mode':mode,'before':before['scroll'],'after':z})
+                                                                                                                                                                                              ^^^^^^^^^^^^
+  File "[project]/browser_test.py", line 10, in stable
+    raise AssertionError('native scroll did not settle')
+AssertionError: native scroll did not settle

@@ -1,0 +1,6 @@
+8a242c86876a8923bb87f1160f6a641e557555ebcbcd2f9cf226d6693d72cce6  index.html
+Traceback (most recent call last):
+  File "[reviews]/B/P489-oracle.py", line 33, in <module>
+    assert np.all(px[safe]==pal[ids[safe]]),(a,np.count_nonzero(np.any(px[safe]!=pal[ids[safe]],axis=1)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ([125, 217, 'contain', 55, 64], np.int64(112))

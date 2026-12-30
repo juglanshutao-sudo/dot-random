@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 1440 independent path/period oracle comparisons across 1–24 nodes, 60-digit steps, bit sums, invalid input
+✔ test.cjs (413.401634ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 432.780552
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

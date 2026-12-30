@@ -1,0 +1,68 @@
+[
+  {
+    "path": "p486-wall-crossing",
+    "entry_sha256": "2f91c0e652cb2607f5da2fae6ec96db3d5eebaf8afe19094caab62978a94f8b6",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p489-object-fit-lab",
+    "entry_sha256": "8a242c86876a8923bb87f1160f6a641e557555ebcbcd2f9cf226d6693d72cce6",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p492-scroll-snap-desk",
+    "entry_sha256": "49670c10626e8e79715479f8cb574b66b3bbd8b7fb5eaad25f459ed8a6e0dabc",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

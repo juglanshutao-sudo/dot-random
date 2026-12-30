@@ -1,0 +1,15 @@
+$ node --test model.test.cjs
+✔ canonical text and binary line breaks (4.282414ms)
+✔ line lengths and soft breaks (15.600737ms)
+✔ illegal QP and UTF8 rejected (3.051265ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 260.226054
+
+$ python browser_test.py
+50 actual native QP encode/decode cases across widths verified by independent Python quopri/UTF8, 76 columns, malformed text/binary UI and stale/no overflow PASS

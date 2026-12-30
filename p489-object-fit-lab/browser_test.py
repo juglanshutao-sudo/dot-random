@@ -18,7 +18,7 @@ with sync_playwright() as p:
   page=b.new_page(viewport={'width':w,'height':900},offline=True,device_scale_factor=1);errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.goto((root/'index.html').as_uri());page.locator('#out').wait_for(state='visible')
   for (bw,bh),mode,(x,y) in itertools.product([(80,60),(120,180),(240,80),(240,220)],['contain','cover','fill','none','scale-down'],[(0,0),(50,50),(100,100),(0,100)]):
    a=[bw,bh,mode,x,y];r=page.evaluate('a=>preset(a)',a);e=expected(a);assert r['rect']=={'w':bw,'h':bh} and r['fit']==mode
-   im=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');assert abs(im.width-bw)<=1 and abs(im.height-bh)<=1,(w,a,im.size,page.locator('#probe').bounding_box())
+   im=Image.open(io.BytesIO(page.locator('#probe').screenshot(timeout=90000))).convert('RGB');assert abs(im.width-bw)<=1 and abs(im.height-bh)<=1,(w,a,im.size,page.locator('#probe').bounding_box())
    raw=list(im.getdata());px=[]
    for i,c in enumerate(colors):
     coords=[(j%im.width,j//im.width) for j,v in enumerate(raw) if v==c]

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ reject two loops and disconnected/open edges (1.812557ms)
+✔ four unique original clue sets via cycle DFS (35.586581ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 368.649053
+
+$ python browser_test.py
+1440 four unique levels solved, one-edge hint undo reset, 24px+ hit areas, no overflow/errors
+320 four unique levels solved, one-edge hint undo reset, 24px+ hit areas, no overflow/errors

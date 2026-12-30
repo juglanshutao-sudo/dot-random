@@ -6,5 +6,5 @@
 - [Gettysburg course board game project](https://modelai.gettysburg.edu/2014/mpgames/website.html) 计算机教学、规则与策略实验需求。
 - [Board Game Arena Quoridor](https://ei.boardgamearena.com/gamepanel?game=quoridor) 实际在线玩家需求。
 ## V0–V3
-V0 先写墙、跳步、路径切断及随机规则测试，无模型失败；V1 核心墙阻隔、跳步、BFS；V2 独立全候选壁与路径检查80种子对局，实际有1311次非重叠但阻断路径的非法墙被拒绝；附独立移动目的集合25局40回合以内。V3 双宽真实操作测试第一次脚本的深色走到自身终点22导致其提前获胜而非预期浅绿胜，保留原脚本 browser_test_v2_failure.py；纠正测试序列至16，明确UI普通方向选择后重跑7步跳跃终局、墙交叉拒绝、撤销及≥24px锚点、无溢出通过。
+V0 先写墙、跳步、路径切断及随机规则测试，无模型失败；V1 核心墙阻隔、跳步、BFS；V2 独立全候选壁与路径检查80种子对局，实际有1311次非重叠但阻断路径的非法墙被拒绝；附独立移动目的集合25局40回合以内。V3 双宽真实操作测试第一次脚本的深色走到自身终点22导致其提前获胜而非预期浅绿胜，保留原脚本 evidence/browser_test_v2_failure.py.txt（原样历史负测，不作为当前回归执行）；纠正测试序列至16，明确UI普通方向选择后重跑7步跳跃终局、墙交叉拒绝、撤销及≥24px锚点、无溢出通过。
 复验 node --test test.cjs; python build.py; CHROME_BIN=... python browser_test.py。

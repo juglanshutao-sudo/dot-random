@@ -1,0 +1,18 @@
+$ node --test test.cjs
+path-cut rejected 1311
+✔ wall overlaps crossings and complete span (1.769915ms)
+✔ jump and forced sidestep (0.384677ms)
+✔ independent wall path and move oracle on random play; reject path cut (796.267918ms)
+✔ independent legal destination set over deterministic games (111.833482ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1142.370953
+
+$ python browser_test.py
+1440 wall placement/invalid crossing/undo; 7-ply full jump and win; 24px anchors/no overflow/errors
+320 wall placement/invalid crossing/undo; 7-ply full jump and win; 24px anchors/no overflow/errors
