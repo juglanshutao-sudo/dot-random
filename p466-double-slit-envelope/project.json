@@ -1,0 +1,24 @@
+{
+  "id": "P466",
+  "batch_id": "20261231-dot-30",
+  "path": "p466-double-slit-envelope",
+  "title": "双缝包络缺级台",
+  "summary": "双缝远场干涉的有限缝宽包络、名义干涉级与缺级",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 3852,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

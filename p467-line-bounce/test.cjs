@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict'),M=require('./model');let count=0;function c(a,b,e=1e-10){assert.ok(Math.abs(a-b)<e*Math.max(1,Math.abs(a),Math.abs(b)));count++}function ok(v){assert.ok(v);count++}
+let z=M.solve(3,50,25,50,'finite','finite',10,5);c(z.gl,0);c(z.rows[1].L,2);c(z.rows.at(-1).L,2);c(z.limit,2);
+z=M.solve(3,50,0,100,'finite','open',10,5);c(z.q,-1);ok(z.limit===null);c(z.rows[1].L,6);c(z.rows[3].L,0);c(z.rows[5].L,6);
+for(let rs of [0,25,50,100,1e6])for(let rl of [0,25,50,100,1e6])for(let src of ['finite','open'])for(let load of ['finite','open']){z=M.solve(3,50,rs,rl,src,load,10,10);ok(z.rows.length===21);ok(z.waves.length===20);for(let k=0;k<10;k++){let A=z.A0*z.q**k,B=z.gl*A;c(z.waves[2*k].amplitude,A);c(z.waves[2*k+1].amplitude,B);c(z.rows[2*k+1].inc,A*(1+z.gl));c(z.rows[2*k+2].inc,B*(1+z.gs));c(z.rows[2*k+1].L-z.rows[2*k].L,A*(1+z.gl));c(z.rows[2*k+2].S-z.rows[2*k+1].S,B*(1+z.gs));if(load==='finite'&&rl===0)c(z.rows[2*k+1].L,0);if(src==='open')c(z.rows[2*k+2].S,0)}}
+for(let v of [[6,50,25,50,'finite','finite',10,5],[1,0,25,50,'finite','finite',10,5],[1,50,-1,50,'finite','finite',10,5],[1,50,25,50,'finite','finite',10,1.5]]){assert.throws(()=>M.solve(...v));count++}
+console.log('PASS',count,'assertions: 100 passive source/load combinations, geometric reflection, events, matched/open/short, source open and input guard')

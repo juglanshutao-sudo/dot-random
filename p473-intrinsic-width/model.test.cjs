@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),M=require('./model.js'),test=require('node:test');
+test('fit clamp and nowrap bounds',()=>{let a=M.config('220','60,120,90',true);assert.deepEqual(M.expected(a),{min:120,max:270,fit:220});assert.deepEqual(M.expected(M.config('80','60,120,90',true)),{min:120,max:270,fit:120});assert.deepEqual(M.expected(M.config('320','60,120,90',true)),{min:120,max:270,fit:270});assert.deepEqual(M.expected(M.config('220','60,120,90',false)),{min:270,max:270,fit:270})});
+test('literal domains',()=>{for(let a of [['79','60',true],['641','60',true],['220','20',true],['220','60,',true],['220','60,1e1',true],['220','60','yes'],['220','60;display:none',true],['220','60,60,60,60,60,60,60',true]])assert.throws(()=>M.config(...a))});

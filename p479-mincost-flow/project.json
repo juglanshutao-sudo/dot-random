@@ -1,0 +1,24 @@
+{
+  "id": "P479",
+  "batch_id": "20261231-dot-30",
+  "title": "流路费用账",
+  "summary": "小型DAG最小费用流、残量负边与真实增广轨迹",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p479-mincost-flow",
+  "references": [
+    "https://courses.csail.mit.edu/6.854/21/Notes/n10-mincostflow.html",
+    "https://www.cs.ucdavis.edu/~martel/222b/min-cost-flow.pdf",
+    "https://marcuetz.personalweb.utwente.nl/do/DO_Lecture5.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

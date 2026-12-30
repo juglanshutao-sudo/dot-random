@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('all integer pairs, phase variants, minimal common period',()=>{for(let fx=1;fx<=12;fx++)for(let fy=1;fy<=12;fy++)for(let ph of [-180,0,73,180]){let z=m.make(fx,fy,ph,1.2),d=Array.from({length:12},(_,i)=>i+1).filter(i=>fx%i===0&&fy%i===0).at(-1);a.equal(z.g,d);a.equal(z.T,1/d);for(let i=0;i<17;i++){let f=z.at(i*.031),q=z.at(i*.031+z.T);a.ok(Math.hypot(f.x-q.x,f.y-q.y)<1e-12)}a.ok(Number.isInteger(fx*z.T+1e-12)||Math.abs(fx*z.T-Math.round(fx*z.T))<1e-12)}})
+t('same frequency line, circle, reversed phase',()=>{for(let i=0;i<=100;i++){let p=m.make(4,4,0,1).at(i/400);a.equal(p.x,p.y);let q=m.make(4,4,90,1).at(i/400);a.ok(Math.abs(q.x*q.x+q.y*q.y-1)<1e-12);let s=m.make(4,4,180,1).at(i/400);a.ok(Math.abs(s.x+s.y)<1e-12)}})
+t('invalid values',()=>{for(let x of [[0,1,0,1],[13,1,0,1],[1,1,181,1],[1,1,0,0],[1.5,2,0,1]])a.throws(()=>m.make(...x))})

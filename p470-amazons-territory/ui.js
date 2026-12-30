@@ -1,0 +1,9 @@
+const $=s=>document.querySelector(s),name=t=>t===1?'浅绿':'深蓝',cell=i=>String.fromCharCode(65+i%5)+(5-(i/5|0));let b,t,selected,pending,history,log;
+function reset(){b=M.initial();t=1;selected=-1;pending=null;history=[];log=[];draw()}
+function click(i){if(M.winner(b,t)&&!pending)return;if(pending){let next=M.apply(b,t,pending.from,pending.to,i);if(!next)return;history.push([b,t,log.slice()]);log.push(name(t)+' '+cell(pending.from)+'→'+cell(pending.to)+' · 封 '+cell(i));b=next;t=-t;pending=null;selected=-1;draw();return}
+ if(b[i]===t){selected=selected===i?-1:i;draw();return}let next=M.move(b,t,selected,i);if(!next)return;pending={from:selected,to:i,board:next};draw()
+}
+function draw(){let board=pending?pending.board:b,targets=pending?M.rays(board,pending.to):selected>=0?M.rays(b,selected):[],end=pending?0:M.winner(b,t),box=$('#board');box.replaceChildren();for(let i=0;i<25;i++){let x=document.createElement('button');x.className='cell'+((i%5+(i/5|0))%2?' alt':'');x.classList.toggle('stone',board[i]===2);x.classList.toggle('source',!end&&!pending&&M.sources(b,t).includes(i));x.classList.toggle('selected',i===(pending?pending.to:selected));x.classList.toggle('legal',!end&&targets.includes(i));x.dataset.i=i;x.setAttribute('aria-label',cell(i)+' '+(board[i]===2?'封锁':board[i]?name(board[i]):'空格'));x.innerHTML=board[i]===1||board[i]===-1?`<span class="piece ${board[i]===-1?'dark':''}">♛</span>`:'';x.onclick=()=>click(i);box.append(x)}
+ $('#status').textContent=end?name(end)+'获胜！':pending?name(t)+' · 选择封锁格':name(t)+' · 选择棋子与移动目标';
+ $('#log').replaceChildren(...log.map(x=>{let q=document.createElement('li');q.textContent=x;return q}));$('#cancel').disabled=!pending;$('#undo').disabled=!history.length&&!pending}
+$('#cancel').onclick=()=>{pending=null;selected=-1;draw()};$('#undo').onclick=()=>{if(pending){pending=null;selected=-1;draw();return}if(history.length){[b,t,log]=history.pop();selected=-1;draw()}};$('#reset').onclick=reset;reset()

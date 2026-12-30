@@ -1,0 +1,9 @@
+function vn(n){if(!Number.isInteger(n)||n<1||n>16)throw Error('节点数必须为1–16')}
+function clean(n,e){vn(n);if(!Array.isArray(e)||e.length>256||e.some(p=>!Array.isArray(p)||p.length!==2||p.some(v=>!Number.isInteger(v)||v<1||v>n)))throw Error('边端点须为1至n（最多256条记录）');return [...new Map(e.map(p=>[p.join('>'),p])).values()]}
+function parse(s,n){s=s.trim();if(!s){vn(n);return []}if(!/^\d+\s*>\s*\d+(?:(?:\s*[,;]\s*|\s+)\d+\s*>\s*\d+)*$/.test(s))throw Error('边用 u>v ，逗号、分号或换行分隔');return clean(n,[...s.matchAll(/(\d+)\s*>\s*(\d+)/g)].map(x=>[Number(x[1]),Number(x[2])]))}
+function solve(n,e,root){e=clean(n,e);if(!Number.isInteger(root)||root<1||root>n)throw Error('入口节点须为1至n');const adj=Array.from({length:n},()=>[]),pred=Array.from({length:n},()=>[]);for(const [u,v] of e){adj[u-1].push(v-1);pred[v-1].push(u-1)}let reachable=1<<(root-1),q=[root-1];for(let i=0;i<q.length;i++)for(const v of adj[q[i]])if(!(reachable&(1<<v))){reachable|=1<<v;q.push(v)}
+ let D=Array.from({length:n},(_,i)=>i===root-1?1<<i:(reachable&(1<<i)?reachable:0));const setList=m=>Array.from({length:n},(_,i)=>i+1).filter(v=>m&(1<<(v-1))),snapshot=a=>a.map((m,i)=>reachable&(1<<i)?setList(m):null);const trace=[snapshot(D)];while(true){const next=D.slice();for(const i of q)if(i!==root-1){let d=reachable;for(const p of pred[i])if(reachable&(1<<p))d&=D[p];next[i]=d|(1<<i)}
+ if(next.every((d,i)=>d===D[i]))break;D=next;trace.push(snapshot(D));if(trace.length>n*n+1)throw Error('未收敛')}
+ const sets=snapshot(D),idom=Array(n).fill(null);for(const i of q)if(i!==root-1){const strict=sets[i].filter(d=>d!==i+1);const best=strict.filter(d=>strict.every(a=>a===d||sets[d-1].includes(a)));if(best.length!==1)throw Error('直接支配者不唯一');idom[i]=best[0]}
+ return {n,edges:e,root,sets,idom,trace,reachable:setList(reachable)}}
+if(typeof module!=='undefined')module.exports={solve,parse};

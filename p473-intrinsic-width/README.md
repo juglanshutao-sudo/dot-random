@@ -1,0 +1,5 @@
+# 固有尺寸三镜台 P473 v0.1.0
+打开 index.html，无网络。实际前端按钮、标签、卡片等需要按内容自适应宽；固有尺寸与可用空间不同，使用固定父宽不能保证没有溢出。此应用以可测的固定 inline-block 原子和明确软换行机会展示 min/max/fit-content CSS width 关键字，不是完整布局引擎。
+已核实参照：[CSS Box Sizing Module Level 3 工作草案](https://www.w3.org/TR/css-sizing-3/#intrinsic-sizes)；[MDN min-content](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/min-content)；[MDN max-content](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/max-content)；[MDN fit-content](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/fit-content)。限定父内容宽80–640整数px，1–6原子块30–260整数px，高32px，无文字间隙、无父/探针 padding/border/margin；开启换行添加 wbr，关闭则 nowrap 并移除 wbr。开启时 min-content=最大原子宽、max-content=总宽，fit-content=min(max,max(min,available))；关闭时固有宽均为总宽。直接观察DOM的实际宽、高、原子位置、行数，实验区内部横滚容纳超出父宽内容。非一般文本/复杂换行/flex/grid/replaced 元素通用推导。
+V0 先写阈值/状态/非法范围Node测试缺模型失败；V1实现参考公式并通过；V2初版尝试 nowrap 保留wbr，实际浏览器仍产生软断行导致预期不符（保留v2-browser-initial），改为关闭换行时同时移除wbr，实测两宽各50输入、300真实探针及全部原子位置按独立Python贪心行公式通过，非法输入清旧/窄屏无溢出；V3从50保存记录独立重新计算150实际探针宽/行高/原子位置。作者测试不是独立评审。
+复现：node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。
