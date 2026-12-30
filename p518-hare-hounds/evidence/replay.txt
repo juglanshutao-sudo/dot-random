@@ -1,0 +1,25 @@
+{
+  hare: {
+    seed: 41,
+    moves: [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array]
+    ],
+    end: 'hare'
+  },
+  hounds: {
+    seed: 34,
+    moves: [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array]
+    ],
+    end: 'hounds'
+  }
+}

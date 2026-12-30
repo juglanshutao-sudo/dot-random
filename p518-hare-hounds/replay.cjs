@@ -1,0 +1,2 @@
+const m=require('./core.js'),fs=require('fs');let best={};for(let seed=0;seed<150;seed++){let z=seed,r=()=>((z=(Math.imul(z,1664525)+1013904223)>>>0)/2**32),s=m.initial(),moves=[];while(!s.end){let a=m.moves(s),q=a[Math.floor(r()*a.length)];s=m.apply(s,q);moves.push(q);if(moves.length>300)throw Error('too many')};if(!best[s.end]||moves.length<best[s.end].moves.length)best[s.end]={seed,moves,end:s.end}}
+fs.writeFileSync('evidence/replay.json',JSON.stringify(best));console.log(best)
