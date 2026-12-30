@@ -1,0 +1,24 @@
+{
+  "id": "P509",
+  "batch_id": "20261231-dot-32",
+  "title": "斐波那契三径",
+  "summary": "模Fibonacci快速倍增、矩阵幂与线性递推真实计数探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p509-fib-mod",
+  "references": [
+    "https://www.cs.utexas.edu/~ecprice/courses/331/sp24/notes/fibonacci.pdf",
+    "https://fibonacci-numbers.surrey.ac.uk/Fibonacci/fibformulae.html",
+    "https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/dynamic-programming.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

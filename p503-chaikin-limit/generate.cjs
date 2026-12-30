@@ -1,0 +1,2 @@
+const fs=require('fs'),m=require('./core.js');let raw=[],csv=['case,iteration,vertices,polygon_area,spline_area,abs_area_error,reference_to_poly_max,poly_to_reference_max,proxy'];
+for(let [i,c]of m.cases.entries()){let rows=[];for(let n=0;n<=6;n++){let {poly,ref,...s}=m.measure(c.p,n);rows.push({n,vertices:poly.length,...s});csv.push([i,n,poly.length,s.area,s.target,s.err,s.gap1,s.gap2,s.gap].join(','))}raw.push({...c,rows})}fs.writeFileSync('evidence/raw.json',JSON.stringify(raw));fs.writeFileSync('evidence/metrics.csv',csv.join('\n')+'\n')

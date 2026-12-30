@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('square first cut, known limit area',()=>{let p=[[0,0],[1,0],[1,1],[0,1]],q=m.cut(p);a.deepEqual(q.slice(0,2),[[.25,0],[.75,0]]);a.equal(q.length,8);a.ok(Math.abs(m.refArea(p)-5/6)<1e-12);a.ok(m.area(q)<m.area(p))})
+t('closed reference continuity and convergence',()=>{for(let c of m.cases){let p=c.p,q=m.reference(p);for(let i=0;i<p.length;i++){let a1=m.span(p,i,1),b=m.span(p,(i+1)%p.length,0);a.deepEqual(a1,b)}let r0=m.measure(p,0),r6=m.measure(p,6);a.ok(r6.err<r0.err);a.ok(r6.gap<r0.gap);a.equal(r6.poly.length,p.length*64);a.ok(q.length===p.length*32)}})
