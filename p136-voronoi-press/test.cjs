@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),c=require('./core');
+t('two sites split and singleton',()=>{let p=c.cells([[160,210],[480,210]]);a.equal(c.area(p[0]),c.W*c.H/2);a.equal(c.area(p[1]),c.W*c.H/2);a.equal(c.area(c.cells([[0,0]])[0]),c.W*c.H)})
+t('partition area and all vertex distance inequalities',()=>{let s=c.initial,p=c.cells(s);a.ok(Math.abs(p.reduce((v,q)=>v+c.area(q),0)-c.W*c.H)<1e-7);p.forEach((poly,i)=>poly.forEach(q=>{a.ok(q[0]>=-1e-8&&q[0]<=c.W+1e-8&&q[1]>=-1e-8&&q[1]<=c.H+1e-8);a.ok(s.every(v=>c.dist(q,s[i])<=c.dist(q,v)+1e-7))}))})
+t('duplicates and boundary sites',()=>{a.throws(()=>c.cells([[0,0],[1,1]]));let p=c.cells([[0,0],[c.W,c.H],[c.W,0]]);a.ok(Math.abs(p.reduce((a,b)=>a+c.area(b),0)-c.W*c.H)<1e-8);a.ok(c.svg([[10,10]],{show:true}).includes('data-site'))})

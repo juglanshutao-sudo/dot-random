@@ -1,0 +1,6 @@
+const t=require('node:test'),a=require('node:assert/strict'),M=require('./model.js'),crypto=require('node:crypto'),z='0'.repeat(64),o='1'.repeat(64);
+t('WebCrypto exact known vector',async()=>{a.equal(await M.digest(new TextEncoder().encode('abc'),crypto.webcrypto.subtle),'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad');a.equal(await M.digest(new Uint8Array(),crypto.webcrypto.subtle),crypto.createHash('sha256').digest('hex'))});
+t('binary and Unicode byte oracle',async()=>{let bytes=Uint8Array.from([0,255,10,13,0,128]);a.equal(await M.digest(bytes,crypto.webcrypto.subtle),crypto.createHash('sha256').update(bytes).digest('hex'))});
+t('parse exact and reject unsafe basename',()=>{let r=M.parse(z.toUpperCase()+' *a b.txt\r\n'+o+'  文档.pdf');a.equal(r.get('a b.txt'),z);for(let f of ['../x','a/b','a\\b',' x','x '])a.throws(()=>M.parse(z+' *'+f));});
+t('duplicates and compare statuses',()=>{a.throws(()=>M.parse(z+' *x\n'+o+' *x'));let r=M.compare(M.parse(z+' *x\n'+o+' *y\n'+o+' *z'),new Map([['x',z],['y',z],['w',o]]));a.deepEqual(r.map(x=>x.status),['匹配','不匹配','缺文件','额外文件'])});
+t('manifest raw byte flag roundtrip',()=>{let m=new Map([['a b',z],['名',o]]);a.deepEqual(M.parse(M.manifest(m)),m);a.throws(()=>M.validateFiles([{name:'x',size:1},{name:'x',size:2}]));});

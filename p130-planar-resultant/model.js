@@ -1,0 +1,6 @@
+(function(g){const n=(x,l,h)=>typeof x==='number'&&Number.isFinite(x)&&x>=l&&x<=h;
+function solve(forces,ref,couple){if(!Array.isArray(forces)||forces.length<1||forces.length>10||!ref||!n(ref.x,-20,20)||!n(ref.y,-20,20)||!n(couple,-10000,10000))throw Error('输入无效或超范围');for(let p of forces)if(!n(p.x,-20,20)||!n(p.y,-20,20)||!n(p.Fx,-1000,1000)||!n(p.Fy,-1000,1000))throw Error('力坐标或分量无效');
+let rows=forces.map(p=>({...p,M:(p.x-ref.x)*p.Fy-(p.y-ref.y)*p.Fx,MO:p.x*p.Fy-p.y*p.Fx})),Rx=rows.reduce((s,p)=>s+p.Fx,0),Ry=rows.reduce((s,p)=>s+p.Fy,0),mag=Math.hypot(Rx,Ry),M=rows.reduce((s,p)=>s+p.M,couple),MO=rows.reduce((s,p)=>s+p.MO,couple),ftol=8*Number.EPSILON*rows.reduce((s,p)=>s+Math.hypot(p.Fx,p.Fy),0),mtol=8*Number.EPSILON*(Math.abs(couple)+rows.reduce((s,p)=>s+Math.abs((p.x-ref.x)*p.Fy)+Math.abs((p.y-ref.y)*p.Fx),0)),zero=mag<=ftol;
+let kind=zero?(Math.abs(M)<=mtol?'平衡':'纯力偶'):'合力及力矩';let line=null;if(!zero){let dist=M/mag,x=ref.x+dist*Ry/mag,y=ref.y-dist*Rx/mag;if(Number.isFinite(x)&&Number.isFinite(y))line={x,y,dist}}
+return {rows,ref,couple,Rx,Ry,mag,M,MO,kind,line,residual:M-(MO-ref.x*Ry+ref.y*Rx)}}
+const api={solve};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)

@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),c=require('./core')
+t('one pixel dilation square and boundary constant',()=>{let m=Array(c.W*c.H).fill(0);m[0]=1;let x=c.morph(m,3,'dilate',0);a.equal(x.out.reduce((s,v)=>s+v,0),4);a.deepEqual(x.out,c.morph(m,3,'dilate',0,true).out);let full=Array(m.length).fill(1);a.equal(c.morph(full,3,'erode',1).out.every(v=>v===1),true);a.equal(c.morph(full,3,'erode',0).out.reduce((s,v)=>s+v,0),(c.W-2)*(c.H-2))})
+t('all experimental pixels exact, counts k² and 2k',()=>{let r=c.experiment();a.equal(r.length,288);for(let z of r){a.equal(z.dif,0);a.equal(z.directCount,c.W*c.H*z.k*z.k);a.equal(z.separableCount,c.W*c.H*z.k*2);a.equal(z.oneA,z.oneB)}})
+t('complement duality including padding',()=>{let m=c.mask(0,3),a1=c.morph(m,5,'erode',0,true).out.map(v=>1-v),b=c.morph(m.map(v=>1-v),5,'dilate',1,true).out;a.deepEqual(a1,b)})
