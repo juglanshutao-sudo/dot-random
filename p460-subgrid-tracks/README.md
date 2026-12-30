@@ -1,0 +1,5 @@
+# 子网格轨道对齐台 P460 v0.1.0
+打开 index.html，无网络。实际 UI 嵌套布局要求多个子组与统一父级轨道对齐（例如复用卡片标签、数值、单位列）。普通嵌套 grid 自行分列，而 CSS Grid Level2 subgrid 可共享父轨道；默认 gap 继承父网格，覆盖 gap 时则按照间隔差调整内部边界。本台通过同一父容器的三行原生元素直接观测。
+已核实：[CSS Grid Layout Level 2 §Subgrids 候选推荐草案](https://www.w3.org/TR/css-grid-2/#subgrids)；[MDN Subgrid](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Subgrid)；[MDN grid-template-columns](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-columns)；[MDN gap](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap)。范围：LTR、固定父宽320–680px，左右固定轨道80–160/60–100px，中间 minmax(0,1fr)须≥48px，父 gap0–32整数，子 gap UI预设 normal（父实际值）/0/8/24/32，模型允许0–32整数；上下三行固定64px，子网格横跨全部3轨道，独立 grid 均分；各容器无padding、border、margin。gap差 h−g 的一半在内部线两侧调整，边沿保持0及父宽；实测 DOM 相对坐标与宽度。非通用layout模拟，未覆盖自动轨道/纵向对齐/复杂内容/多浏览器。
+V0 先写锚点及非法域Node测试缺模型失败；V1实现输入限域及三行理论参考；V2真实Chromium两宽各132组合（264组、2376个原生矩形）逐项Python独立间隔差公式比较，非法清旧、预设覆盖和无页面横向溢出，截图；V3读取132原始记录，独立以父级间隔中点重建布局并核对1188矩形。作者自测非独评。
+复现：node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

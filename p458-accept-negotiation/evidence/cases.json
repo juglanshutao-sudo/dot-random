@@ -1,0 +1,7997 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "header": "*/*;q=0,text/*;q=0,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        0,
+        700,
+        0
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=0,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        0,
+        500,
+        0,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=0,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        0,
+        700,
+        0
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=0,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        0,
+        500,
+        0,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=0,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        0,
+        700,
+        0
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=0,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        0,
+        500,
+        0,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=0.3,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        300,
+        700,
+        0
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=0.3,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        300,
+        500,
+        0,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=0.3,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        300,
+        700,
+        0
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=0.3,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        300,
+        500,
+        0,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=0.3,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        300,
+        700,
+        0
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=0.3,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        300,
+        500,
+        0,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=1,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        1000,
+        700,
+        0
+      ],
+      "winner": 2,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 2,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=1,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        1000,
+        500,
+        0,
+        700
+      ],
+      "winner": 1,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 1,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=1,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        1000,
+        700,
+        0
+      ],
+      "winner": 2,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 2,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=1,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        1000,
+        500,
+        0,
+        700
+      ],
+      "winner": 1,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 1,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0,text/*;q=1,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        1000,
+        700,
+        0
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 0,
+            "range": "*/*;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0,text/html;level=1;q=1,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        1000,
+        500,
+        0,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 0,
+            "range": "text/plain;charset=UTF-8;q=0",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=0,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        0,
+        700,
+        300
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=0,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        0,
+        500,
+        300,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=0,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        0,
+        700,
+        300
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=0,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        0,
+        500,
+        300,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=0,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        0,
+        700,
+        300
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=0,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        0,
+        500,
+        300,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=0.3,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        300,
+        700,
+        300
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=0.3,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        300,
+        500,
+        300,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=0.3,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        300,
+        700,
+        300
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=0.3,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        300,
+        500,
+        300,
+        700
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=0.3,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        300,
+        700,
+        300
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=0.3,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        300,
+        500,
+        300,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=1,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        1000,
+        700,
+        300
+      ],
+      "winner": 2,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 2,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=1,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        1000,
+        500,
+        300,
+        700
+      ],
+      "winner": 1,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 1,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=1,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        1000,
+        700,
+        300
+      ],
+      "winner": 2,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 2,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=1,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        1000,
+        500,
+        300,
+        700
+      ],
+      "winner": 1,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 1,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=0.3,text/*;q=1,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        1000,
+        700,
+        300
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=0.3",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 300,
+            "range": "*/*;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=0.3,text/html;level=1;q=1,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        1000,
+        500,
+        300,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=0.3",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 300,
+            "range": "text/plain;charset=UTF-8;q=0.3",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=0,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        0,
+        700,
+        1000
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=0,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        0,
+        500,
+        1000,
+        700
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=0,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        0,
+        700,
+        1000
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=0,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        0,
+        500,
+        1000,
+        700
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=0,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        0,
+        700,
+        1000
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 0,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 0,
+            "range": "text/*;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=0,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        0,
+        500,
+        1000,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 0,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 0,
+            "range": "text/html;level=1;q=0",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=0.3,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        300,
+        700,
+        1000
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=0.3,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        300,
+        500,
+        1000,
+        700
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=0.3,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        300,
+        700,
+        1000
+      ],
+      "winner": 4,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 4,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=0.3,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        300,
+        500,
+        1000,
+        700
+      ],
+      "winner": 3,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 3,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=0.3,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        300,
+        700,
+        1000
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.3",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 300,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 300,
+            "range": "text/*;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=0.3,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        300,
+        500,
+        1000,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 300,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 300,
+            "range": "text/html;level=1;q=0.3",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=1,text/html;q=0,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        500,
+        1000,
+        700,
+        1000
+      ],
+      "winner": 2,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 2,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=1,text/html;q=0,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        0,
+        1000,
+        500,
+        1000,
+        700
+      ],
+      "winner": 1,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 0,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 0,
+            "range": "text/html;q=0",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 1,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=1,text/html;q=0.3,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        500,
+        1000,
+        700,
+        1000
+      ],
+      "winner": 2,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 2,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=1,text/html;q=0.3,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        300,
+        1000,
+        500,
+        1000,
+        700
+      ],
+      "winner": 1,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=0.3",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 300,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 300,
+            "range": "text/html;q=0.3",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 1,
+        "absent": false
+      }
+    },
+    {
+      "header": "*/*;q=1,text/*;q=1,text/html;q=1,text/html;level=1;q=0.5,text/plain;charset=UTF-8;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        500,
+        1000,
+        700,
+        1000
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "*/*;q=1",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 0,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=1",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 1000,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/html;level=1;q=0.5",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 500,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/plain;charset=UTF-8;q=0.7",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 700,
+            "specificity": 2,
+            "count": 1
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 500,
+            "range": "text/html;level=1;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 1000,
+            "range": "text/*;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 700,
+            "range": "text/plain;charset=UTF-8;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 1000,
+            "range": "*/*;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              0
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    },
+    {
+      "header": "text/plain;charset=UTF-8;q=1,text/html;level=1;q=1,text/html;q=1,text/*;q=0.5,*/*;q=0.7",
+      "offers": [
+        "text/html",
+        "text/html;level=1",
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "image/png"
+      ],
+      "q": [
+        1000,
+        1000,
+        500,
+        1000,
+        700
+      ],
+      "winner": 0,
+      "actual": {
+        "ranges": [
+          {
+            "source": "text/plain;charset=UTF-8;q=1",
+            "type": "text",
+            "subtype": "plain",
+            "params": {
+              "charset": "utf-8"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;level=1;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {
+              "level": "1"
+            },
+            "q": 1000,
+            "specificity": 2,
+            "count": 1
+          },
+          {
+            "source": "text/html;q=1",
+            "type": "text",
+            "subtype": "html",
+            "params": {},
+            "q": 1000,
+            "specificity": 2,
+            "count": 0
+          },
+          {
+            "source": "text/*;q=0.5",
+            "type": "text",
+            "subtype": "*",
+            "params": {},
+            "q": 500,
+            "specificity": 1,
+            "count": 0
+          },
+          {
+            "source": "*/*;q=0.7",
+            "type": "*",
+            "subtype": "*",
+            "params": {},
+            "q": 700,
+            "specificity": 0,
+            "count": 0
+          }
+        ],
+        "rows": [
+          {
+            "candidate": "text/html",
+            "q": 1000,
+            "range": "text/html;q=1",
+            "rangeIndex": 2,
+            "specificity": [
+              2,
+              0
+            ],
+            "matches": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/html;level=1",
+            "q": 1000,
+            "range": "text/html;level=1;q=1",
+            "rangeIndex": 1,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain",
+            "q": 500,
+            "range": "text/*;q=0.5",
+            "rangeIndex": 3,
+            "specificity": [
+              1,
+              0
+            ],
+            "matches": [
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "text/plain;charset=utf-8",
+            "q": 1000,
+            "range": "text/plain;charset=UTF-8;q=1",
+            "rangeIndex": 0,
+            "specificity": [
+              2,
+              1
+            ],
+            "matches": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "candidate": "image/png",
+            "q": 700,
+            "range": "*/*;q=0.7",
+            "rangeIndex": 4,
+            "specificity": [
+              0,
+              0
+            ],
+            "matches": [
+              4
+            ]
+          }
+        ],
+        "winner": 0,
+        "absent": false
+      }
+    }
+  ]
+}
