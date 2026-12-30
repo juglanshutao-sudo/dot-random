@@ -1,0 +1,40 @@
+✔ causal filter impulse (1.697559ms)
+✔ N=1 identity (0.188675ms)
+✔ step delays measured on zero noise (11.685476ms)
+✔ constant/seed deterministic (17.176876ms)
+✔ fundamental preserved with N=1 (6.741833ms)
+✔ invalid input rejected (1.245794ms)
+✖ notch zero gain has undefined phase (5.846512ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 302.420747
+
+✖ failing tests:
+
+test at test.cjs:8:1
+✖ notch zero gain has undefined phase (5.846512ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + -175.59375527028354
+  - null
+  
+      at TestContext.<anonymous> ([project]/p65-sensor-smoothing/test.cjs:8:133)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: -175.59375527028354,
+    expected: null,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

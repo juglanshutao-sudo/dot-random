@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),{adjacent,make,reveal,hint}=require('./core');
+t('first-click safe and counts 100 seeds',()=>{for(let s=0;s<100;s++){let b=make(9,10,s,s%81);a.equal(b[s%81],0);a.equal(b.filter(x=>x===-1).length,10);b.forEach((v,i)=>{if(v>=0)a.equal(v,adjacent(9,i).filter(j=>b[j]===-1).length)})}});
+t('flood skips flags and mine loss',()=>{let b=make(6,5,1,0),st=Array(36).fill(0);st[1]=2;let r=reveal(b,st,6,0);a.equal(r.state[1],2);a.equal(r.lost,false);a.equal(reveal(b,st,6,b.indexOf(-1)).lost,true)});
+t('hints use exposed clues with flags assumed',()=>{let b=make(6,5,7,0),st=reveal(b,Array(36).fill(0),6,0).state;let p=hint(b,st,6);if(p)a.ok(p.targets.every(i=>p.mode==='open'?b[i]>=0:b[i]===-1));let h=hint([1,-1,1,1],[1,2,0,0],2);a.deepEqual(h.targets,[2,3]);a.equal(h.mode,'open')});

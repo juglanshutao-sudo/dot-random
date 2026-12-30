@@ -1,0 +1,6 @@
+function toggles(n,i){let x=i%n,y=Math.floor(i/n);return [[x,y],[x-1,y],[x+1,y],[x,y-1],[x,y+1]].filter(([a,b])=>a>=0&&b>=0&&a<n&&b<n).map(([a,b])=>b*n+a)}
+function press(b,n,i){let c=b.slice();for(let j of toggles(n,i))c[j]^=1;return c}
+function solve(b,n){let m=n*n,rows=Array.from({length:m},(_,i)=>Array.from({length:m+1},(_,j)=>j===m?b[i]:+toggles(n,j).includes(i))),piv=[],r=0;for(let j=0;j<m;j++){let k=rows.findIndex((row,i)=>i>=r&&row[j]);if(k<0)continue;[rows[k],rows[r]]=[rows[r],rows[k]];for(let i=0;i<m;i++)if(i!==r&&rows[i][j])for(let c=j;c<=m;c++)rows[i][c]^=rows[r][c];piv.push(j);r++}if(rows.slice(r).some(row=>row[m]))return null;let free=Array.from({length:m},(_,i)=>i).filter(i=>!piv.includes(i)),best=null,count=Infinity;for(let mask=0;mask<2**free.length;mask++){let x=Array(m).fill(0);free.forEach((j,i)=>x[j]=(mask>>i)&1);piv.forEach((j,i)=>{x[j]=rows[i][m];free.forEach(k=>x[j]^=rows[i][k]&x[k])});let a=x.flatMap((v,i)=>v?[i]:[]);if(a.length<count){best=a;count=a.length}}return {moves:best,rank:r,solutions:2**free.length}}
+const levels=[{n:3,p:[0,4,8]},{n:4,p:[0,2,5,9,15]},{n:5,p:[1,3,5,7,11,17,20,24]},{n:6,p:[0,2,5,7,8,11,13,17,19,25,27,30,35]}];
+function level(i){let {n,p}=levels[i];return p.reduce((a,k)=>press(a,n,k),Array(n*n).fill(0))}
+if(typeof module!=='undefined')module.exports={toggles,press,solve,levels,level}

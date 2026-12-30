@@ -11,8 +11,10 @@
       "title": "传感器平滑滤波探索",
       "author": "mechanics03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p65-sensor-smoothing",
+      "entry_sha256": "3b7d56a265a680a7dfb14f7ddcc62a7444517573a7c432619817a669e40acf27"
     },
     {
       "id": "P66",
@@ -43,16 +45,20 @@
       "title": "灯阵翻转谜题",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p69-lights-out",
+      "entry_sha256": "4df6cc6460a5509e649cab380fc4fc343ecc18330fc3c8f6e1542ebfeffe5f38"
     },
     {
       "id": "P70",
       "title": "原创逻辑扫雷",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p70-mine-logic",
+      "entry_sha256": "6adf93920767ec414fb6d2c44558cf5f01c7a769cda89ed5cf3ff8e68d3cf638"
     },
     {
       "id": "P71",
@@ -75,16 +81,20 @@
       "title": "本地书目重复审计",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p73-bib-audit",
+      "entry_sha256": "d54acf76841cc8c14a8d5b975f9b3ff636d804f897eba49fc8b80e810a17749f"
     },
     {
       "id": "P74",
       "title": "物理尺寸标签排版",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p74-label-grid",
+      "entry_sha256": "0cdf71faaf5f7b2bef2473a5da61cf3f39e44c491d93cabd57628d143d3d66fe"
     },
     {
       "id": "P75",
@@ -107,8 +117,10 @@
       "title": "最小生成树实验",
       "author": "systems03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p77-mst-lab",
+      "entry_sha256": "26e82f957dba265ef949af0a33c085ada6c6ce7c20ffb53061d64d74dab76924"
     },
     {
       "id": "P78",
@@ -136,5 +148,5 @@
     }
   ],
   "accepted": 0,
-  "checkpoint_note": "本批仅研发阶段，未验收不计成品。"
+  "checkpoint_note": "保存6个作者源码/实测快照，未独立终验不计成品。"
 }

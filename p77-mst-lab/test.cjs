@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('hand graph',()=>{let e=[[0,1,2],[1,2,-1],[0,2,5]];for(let f of [M.kruskal,M.prim])a.equal(f(3,e).weight,1)});
+test('enumerate all edge subsets for small graphs',()=>{for(let seed=0;seed<35;seed++){let n=5,e=M.generate(n,seed,['sparse','dense','ties'][seed%3]),b=Infinity;for(let m=0;m<(1<<e.length);m++){let s=e.filter((_,i)=>m>>i&1);if(s.length!==n-1)continue;let v=new Set([0]);for(let z=0;z<n;z++)for(let [x,y]of s)if(v.has(x)||v.has(y)){v.add(x);v.add(y)}if(v.size===n)b=Math.min(b,s.reduce((t,x)=>t+x[2],0))}for(let f of [M.kruskal,M.prim]){let r=f(n,e);a.equal(r.weight,b);a.equal(r.edges.length,n-1)}}});
+test('disconnect, duplicate and empty validation',()=>{for(let f of [M.kruskal,M.prim]){a.throws(()=>f(3,[[0,1,1]]));a.throws(()=>f(2,[[0,1,1],[1,0,2]]));a.throws(()=>f(0,[]));a.equal(f(1,[]).weight,0)}});
