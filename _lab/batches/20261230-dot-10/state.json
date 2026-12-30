@@ -1,0 +1,122 @@
+{
+  "batch_id": "20261230-dot-10",
+  "target": 16,
+  "mode": "create_batch",
+  "status": "planned_not_accepted",
+  "baseline": "4c72e656bc2c7a19c8d68f8883f0357400c96b49",
+  "runner": "Dot only",
+  "projects": [
+    {
+      "id": "P145",
+      "title": "数值微分误差",
+      "author": "mechanics03",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P146",
+      "title": "简支梁剪力弯矩",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P147",
+      "title": "理想变压器相量",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P148",
+      "title": "理想液压活塞",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P149",
+      "title": "Hitori逻辑谜题",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P150",
+      "title": "Tents & Trees逻辑谜题",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P151",
+      "title": "栅格多边形扫描线",
+      "author": "visual03",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P152",
+      "title": "四叉树图像马赛克",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P153",
+      "title": "SemVer版本优先级",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P154",
+      "title": "CSS选择器特异性",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P155",
+      "title": "换行与空白审计",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P156",
+      "title": "LaTeX配对检查",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P157",
+      "title": "整数差分变长编码",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P158",
+      "title": "流式Top-k",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P159",
+      "title": "后缀数组",
+      "author": "systems03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P160",
+      "title": "Floyd-Warshall",
+      "author": "systems03",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    }
+  ]
+}
