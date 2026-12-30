@@ -2,137 +2,381 @@
   "batch_id": "20261231-dot-30",
   "mode": "create_batch",
   "target": 16,
-  "status": "source_checkpoint_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "709d5a0fdf89f3b5d0fc046ff52616954c66c28c",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P465",
-      "title": "Fourier 与 Fejér 矩形波实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p465-fourier-fejer",
-      "entry_sha256": "4b7922321d4a651a5b905ce12ea5ded86f9a7811c64f374572c89e5f532a1656"
+      "author": "engineering28",
+      "title": "矩形波双重构实验",
+      "summary": "周期矩形波 Fourier 部分和与 Fejér 均值的跳跃误差和超调定量比较",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "4b7922321d4a651a5b905ce12ea5ded86f9a7811c64f374572c89e5f532a1656",
+      "entry_blob_sha": "a4e8da4fd6809832d14a5a438348530df5897295",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/A/P465.md",
+        "_lab/reviews/batch-30/B/P465.md",
+        "_lab/reviews/batch-30/root/P465.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P466",
-      "title": "双缝干涉包络",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p466-double-slit-envelope",
-      "entry_sha256": "5de3efd1c7a4e313f2fdb61718553629af17913d89c19ac51d6e4171c98e8e64"
+      "author": "engineering28",
+      "title": "双缝包络缺级台",
+      "summary": "双缝远场干涉的有限缝宽包络、名义干涉级与缺级",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "5de3efd1c7a4e313f2fdb61718553629af17913d89c19ac51d6e4171c98e8e64",
+      "entry_blob_sha": "9011eb67d45b8853d64e01641a8c532cfb0ff14c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/visual28/P466.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P467",
-      "title": "传输线阶跃反射",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p467-line-bounce",
-      "entry_sha256": "e95a6ecdd7564ab9eecc675bb3b09cc4030a605e8c321c662661c7905d817f0d"
+      "author": "engineering28",
+      "title": "传输线阶跃回波簿",
+      "summary": "理想无损线纯电阻端接的阶跃反射格图、双端电压与理想极限",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e95a6ecdd7564ab9eecc675bb3b09cc4030a605e8c321c662661c7905d817f0d",
+      "entry_blob_sha": "71feee4de4ec6a4b3f218fb2e3db7f521c93644d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/visual28/P467.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P468",
-      "title": "圆锥摆几何",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p468-conical-pendulum",
-      "entry_sha256": "a99577ecaa8853e3815a0ee809891f2291103054688f74ffa9ce59adab52db7e"
+      "author": "engineering28",
+      "title": "圆锥摆双视图",
+      "summary": "理想圆锥摆的几何、角速度、周期、绳张力与力平衡",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a99577ecaa8853e3815a0ee809891f2291103054688f74ffa9ce59adab52db7e",
+      "entry_blob_sha": "7c3f2629615fa11a9858f06d6f09049118d85391",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/root/P468.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P469",
-      "title": "Cave/Corral 逻辑谜题",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p469-cave-sight",
-      "entry_sha256": "cdeeecb10956dd846232a61cc03f357672463cb52a4128ca02d847ce5e9f0f96"
+      "author": "visual28",
+      "title": "洞穴视线",
+      "summary": "四关原创唯一 Cave/Corral 视野与内外连通逻辑谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "cdeeecb10956dd846232a61cc03f357672463cb52a4128ca02d847ce5e9f0f96",
+      "entry_blob_sha": "e6e894ff2ba237483ef80ee627eebf20de604f47",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/A/P469.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P470",
-      "title": "Amazons 棋盘",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p470-amazons-territory",
-      "entry_sha256": "cd6cca838289a3f70955855262e1d16a6fe16d70ae91cde320d25e8bede9e182"
+      "author": "visual28",
+      "title": "方寸围地",
+      "summary": "5×5 Amazons 双人围地棋，移动/封格两阶段及整回合撤销",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "cd6cca838289a3f70955855262e1d16a6fe16d70ae91cde320d25e8bede9e182",
+      "entry_blob_sha": "882239fde85512be460d630aa34c1cfdd9698e21",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/A/P470.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P471",
-      "title": "凸多边形交集采样实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p471-convex-overlap",
-      "entry_sha256": "955b5a2ebde99119dac9ca8e40850852af8da4d5b691cdeab16c5d392cd848cb"
+      "author": "visual28",
+      "title": "重叠面积双镜",
+      "summary": "20对凸多边形裁剪面积与4档中心采样误差对比",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "955b5a2ebde99119dac9ca8e40850852af8da4d5b691cdeab16c5d392cd848cb",
+      "entry_blob_sha": "2517ea4af4bbd4ec5ade60b1da9e1d344fe70fb9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/A/P471.md",
+        "_lab/reviews/batch-30/B/P471.md",
+        "_lab/reviews/batch-30/root/P471.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P472",
-      "title": "Lissajous 周期图谱",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p472-lissajous-phase",
-      "entry_sha256": "98a5f589be5b7273e2991182c455d1a9e8f43d6f717e5bea0c2811c67f47560e"
+      "author": "visual28",
+      "title": "双频织线",
+      "summary": "整数频比与相位控制 Lissajous 轨迹、共同周期和同步游标",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "98a5f589be5b7273e2991182c455d1a9e8f43d6f717e5bea0c2811c67f47560e",
+      "entry_blob_sha": "db595a7fe63fb4d04df1278fef0b5e46abca29ec",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/A/P472.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P473",
-      "title": "CSS intrinsic dimensions",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p473-intrinsic-width",
-      "entry_sha256": "8c6812dbb976d4c33d7bdce248b2047d89b323659bbd3cc458bf6060f99a7d54"
+      "author": "utility28",
+      "title": "固有尺寸三镜台",
+      "summary": "min-content/max-content/fit-content 原生宽高与换行实测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "8c6812dbb976d4c33d7bdce248b2047d89b323659bbd3cc458bf6060f99a7d54",
+      "entry_blob_sha": "c00c6289db824b3114be54a36c65cd57d84141a9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/B/P473.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P474",
-      "title": "SVG marker 变换",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p474-svg-marker-lab",
-      "entry_sha256": "9a89b3eb81799d62f04f0d1bf029eb6db8628a0883323efcbf1b904af7d9e535"
+      "author": "utility28",
+      "title": "箭头标记几何台",
+      "summary": "SVG markerUnits、orient、refX 与缩放原生标记像素边界实验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "9a89b3eb81799d62f04f0d1bf029eb6db8628a0883323efcbf1b904af7d9e535",
+      "entry_blob_sha": "3eac17ebfd5ee677144f46840ebefe626fa6790d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/B/P474.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P475",
-      "title": "TextEncoder encodeInto 缓冲实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p475-utf8-buffer-lab",
-      "entry_sha256": "b544b2dbaac614c04278e790fb11257d78d68e0b4f0da31a220b7dbc9bb69be9"
+      "author": "utility28",
+      "title": "字节缓冲断点实验",
+      "summary": "原生TextEncoder encodeInto小缓冲/回退/UTF16切片精确对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "b544b2dbaac614c04278e790fb11257d78d68e0b4f0da31a220b7dbc9bb69be9",
+      "entry_blob_sha": "e06bb8dbcdd0cd602dd202d03039024203071f44",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/A/P475.md",
+        "_lab/reviews/batch-30/B/P475.md",
+        "_lab/reviews/batch-30/root/P475.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P476",
-      "title": "CSS absolute containing block",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p476-containing-block",
-      "entry_sha256": "a79630a298f49a2a23e24f3610effed468d4b25d9574bd6f5430639e52c47532"
+      "author": "utility28",
+      "title": "绝对定位基准显影台",
+      "summary": "CSS position/transform改变absolute包含块和padding边界实测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a79630a298f49a2a23e24f3610effed468d4b25d9574bd6f5430639e52c47532",
+      "entry_blob_sha": "57c87e7322ddea7f7ea948a8fc1559c72217a03a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/B/P476.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P477",
-      "title": "图着色贪心策略实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p477-color-order",
-      "entry_sha256": "6fabc0b6614cc0407433bfadc68f1e5af0d65e99c7ec3d1c849d8635d9035ec7"
+      "author": "systems28",
+      "title": "颜色先后实验台",
+      "summary": "固定度序与DSATUR启发式着色、精确最优对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "6fabc0b6614cc0407433bfadc68f1e5af0d65e99c7ec3d1c849d8635d9035ec7",
+      "entry_blob_sha": "46777f20c8582ce22df6358a5db154a3d669e5ab",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/A/P477.md",
+        "_lab/reviews/batch-30/B/P477.md",
+        "_lab/reviews/batch-30/root/P477.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P478",
-      "title": "有向支配树",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p478-dominator",
-      "entry_sha256": "d4dfdefd1a636a1b0ed34fb4531febfe92b004c6ee566493789aaf8f03a46bdd"
+      "author": "systems28",
+      "title": "必经之树",
+      "summary": "有向图支配固定点与直接支配树",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d4dfdefd1a636a1b0ed34fb4531febfe92b004c6ee566493789aaf8f03a46bdd",
+      "entry_blob_sha": "819275c978038a57928613702c920c9b467e26e4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/B/P478.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P479",
-      "title": "最小费用流",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p479-mincost-flow",
-      "entry_sha256": "04b07f5e294b10e0549dfe16fbab485568f3acff53397ad0bbcc86ded1aa306b"
+      "author": "systems28",
+      "title": "流路费用账",
+      "summary": "小型DAG最小费用流、残量负边与真实增广轨迹",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "04b07f5e294b10e0549dfe16fbab485568f3acff53397ad0bbcc86ded1aa306b",
+      "entry_blob_sha": "db8e231a8c25db3d4e1b2a873657694bdabac525",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/B/P479.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P480",
-      "title": "NTT 精确卷积",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p480-ntt-convolve",
-      "entry_sha256": "09d66a721de12ccc21884a3ddad42ab506b475ef6d4cd043f92b80c981102afe"
+      "author": "systems28",
+      "title": "模域蝶形",
+      "summary": "固定有限域NTT线性卷积与精确朴素模核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "09d66a721de12ccc21884a3ddad42ab506b475ef6d4cd043f92b80c981102afe",
+      "entry_blob_sha": "8eee53c5b195bf072eca912c1a714fcc2ccc6a2d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-30/B/P480.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

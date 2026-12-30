@@ -1,0 +1,9 @@
+PASS 6fabc0b6614cc0407433bfadc68f1e5af0d65e99c7ec3d1c849d8635d9035ec7 108 seeded archive cases, all 1024 simple 5-vertex graphs, 30 extra edge/seed boundaries, exact independent-set subset DP optimum and both greedy traces {'total': 108, 'dsaturFewer': 1, 'dsaturMore': 0, 'same': 107, 'greedyOptimal': 107, 'dsaturOptimal': 108}
+Traceback (most recent call last):
+  File "[reviews]/A/P477-browser.py", line 25, in <module>
+    pg.locator('#go').click();live(pg,n,e);fit(pg,width)
+                              ^^^^^^^^^^^^
+  File "[reviews]/A/P477-browser.py", line 14, in live
+    colors=[int(v.split('/')[1]) for v in txt]
+                ^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'split'

@@ -1,0 +1,9 @@
+955b5a2ebde99119dac9ca8e40850852af8da4d5b691cdeab16c5d392cd848cb  index.html
+Traceback (most recent call last):
+  File "[reviews]/B/P471-oracle.py", line 24, in <module>
+    A=np.array(z['A']);B=np.array(z['B']);exact=intersection(A,B)
+                                                ^^^^^^^^^^^^^^^^^
+  File "[reviews]/B/P471-oracle.py", line 20, in intersection
+    return area(V)
+           ^^^^^^^
+TypeError: 'numpy.float64' object is not callable

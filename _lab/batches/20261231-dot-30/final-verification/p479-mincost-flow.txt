@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 800 exhaustive capacity-assignment comparisons plus negative residual reroute and invalid limits
+✔ test.cjs (371.509897ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 404.079023
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

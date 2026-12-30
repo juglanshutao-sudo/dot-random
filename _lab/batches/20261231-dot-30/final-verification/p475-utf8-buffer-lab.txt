@@ -1,0 +1,15 @@
+$ node --test model.test.cjs
+✔ astral split versus fixed and fallback (2.373972ms)
+✔ lone surrogate, combining and BOM preservation (0.636847ms)
+✔ finite loop, exact prefixes and zero (12.385448ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 261.205751
+
+$ python browser_test.py
+320 actual native comparison cases across widths verified against independent Python scalar/buffer oracle, including lone/astral/combining; controls, max length, zero, no overflow PASS

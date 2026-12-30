@@ -1,0 +1,5 @@
+4b7922321d4a651a5b905ce12ea5ded86f9a7811c64f374572c89e5f532a1656  index.html
+PASS 30 full 2048-point paired series via independent complex Fourier coefficients and vectorized Fejer weighting; extrema, near/far MAE, probes and summary counts; max delta 2.123301534595612e-15
+{'near': Counter({'partialBetter': 30}), 'far': Counter({'partialBetter': 18, 'fejerBetter': 12}), 'overshoot': Counter({'fejerBetter': 30})}
+PASS actual offline 1440/320, alternate input, invalid data, stale clear, reset, SVG bounds
+{"sha256": "4b7922321d4a651a5b905ce12ea5ded86f9a7811c64f374572c89e5f532a1656", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 4, "text": "FOURIER / SUMMABILITY / P465\n矩形波双重构实验\n\n尖锐断点会令 Fourier 部分和产生 Gibbs 超调。Fejér 均值保留相同最高谐波但以三角权重平滑。比较跳跃附近和远处误差，不把没有超调误判为处处更准确"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 4, "text": "FOURIER / SUMMABILITY / P465\n矩形波双重构实验\n\n尖锐断点会令 Fourier 部分和产生 Gibbs 超调。Fejér 均值保留相同最高谐波但以三角权重平滑。比较跳跃附近和远处误差，不把没有超调误判为处处更准确"}, "errors": [], "external_requests": []}]}

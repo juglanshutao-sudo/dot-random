@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ all integer pairs, phase variants, minimal common period (12.244686ms)
+✔ same frequency line, circle, reversed phase (0.84095ms)
+✔ invalid values (1.212741ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 193.140931
+
+$ python browser_test.py
+1440 3 presets, slider, invalid/empty stale, extreme valid, svg bounds, no overflow/errors
+320 3 presets, slider, invalid/empty stale, extreme valid, svg bounds, no overflow/errors

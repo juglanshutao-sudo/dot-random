@@ -1,0 +1,14 @@
+$ node --test test.cjs
+PASS 6813 assertions: 100 passive source/load combinations, geometric reflection, events, matched/open/short, source open and input guard
+✔ test.cjs (399.268581ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 443.797313
+
+$ python browser_test.py
+PASS actual offline 1440/320, alternate input, invalid data, stale clear, reset, SVG bounds

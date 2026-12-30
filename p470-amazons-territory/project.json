@@ -8,12 +8,19 @@
   "exploration": false,
   "demand_evidence": true,
   "gallery_category": "游戏与视觉",
-  "status": "author_tested",
+  "status": "independently_reviewed_delivery_snapshot",
   "entry": "index.html",
   "readme": "README.md",
   "entry_sha256": "cd6cca838289a3f70955855262e1d16a6fe16d70ae91cde320d25e8bede9e182",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-30/A/P470.md"
   ]
 }

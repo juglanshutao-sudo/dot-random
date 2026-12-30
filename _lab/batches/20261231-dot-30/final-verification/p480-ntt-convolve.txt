@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 300 BigInt oracle random linear convolutions, independent DFT and roundtrips for 1–256 powers of two, edge cases
+✔ test.cjs (669.122608ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 700.675333
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

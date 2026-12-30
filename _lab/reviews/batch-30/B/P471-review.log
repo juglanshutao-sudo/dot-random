@@ -1,0 +1,6 @@
+955b5a2ebde99119dac9ca8e40850852af8da4d5b691cdeab16c5d392cd848cb  index.html
+PASS 20 independent segment intersections / retained vertices and SciPy convex-hull polygon areas, 80 vectorized raster coverage grids including exact edge/point touches, area and CSV parity
+Observed MAE {16: 0.004876442146528385, 32: 0.0014921986270214549, 64: 0.00035567307086491694, 128: 0.0002778323847128986}
+1440 20 selections, contact counterexample, CSV exact, no overflow/errors
+320 20 selections, contact counterexample, CSV exact, no overflow/errors
+{"sha256": "955b5a2ebde99119dac9ca8e40850852af8da4d5b691cdeab16c5d392cd848cb", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "P471 · CONVEX CLIP / AREA LAB\n重叠面积双镜\n\n两个凸多边形的交集，可逐条裁边算面积，也可用像素中心计数近似。比较同一单位方形域的二者误差。\n\n形状对\n轴对齐矩形\n完全分离\n共享边恰过16格中心\n一点接触\n完全包"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "P471 · CONVEX CLIP / AREA LAB\n重叠面积双镜\n\n两个凸多边形的交集，可逐条裁边算面积，也可用像素中心计数近似。比较同一单位方形域的二者误差。\n\n形状对\n轴对齐矩形\n完全分离\n共享边恰过16格中心\n一点接触\n完全包"}, "errors": [], "external_requests": []}]}

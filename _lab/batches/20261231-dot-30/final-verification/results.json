@@ -1,0 +1,354 @@
+[
+  {
+    "path": "p465-fourier-fejer",
+    "entry_sha256": "4b7922321d4a651a5b905ce12ea5ded86f9a7811c64f374572c89e5f532a1656",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p466-double-slit-envelope",
+    "entry_sha256": "5de3efd1c7a4e313f2fdb61718553629af17913d89c19ac51d6e4171c98e8e64",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p467-line-bounce",
+    "entry_sha256": "e95a6ecdd7564ab9eecc675bb3b09cc4030a605e8c321c662661c7905d817f0d",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p468-conical-pendulum",
+    "entry_sha256": "a99577ecaa8853e3815a0ee809891f2291103054688f74ffa9ce59adab52db7e",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p469-cave-sight",
+    "entry_sha256": "cdeeecb10956dd846232a61cc03f357672463cb52a4128ca02d847ce5e9f0f96",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p470-amazons-territory",
+    "entry_sha256": "cd6cca838289a3f70955855262e1d16a6fe16d70ae91cde320d25e8bede9e182",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p471-convex-overlap",
+    "entry_sha256": "955b5a2ebde99119dac9ca8e40850852af8da4d5b691cdeab16c5d392cd848cb",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p472-lissajous-phase",
+    "entry_sha256": "98a5f589be5b7273e2991182c455d1a9e8f43d6f717e5bea0c2811c67f47560e",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p473-intrinsic-width",
+    "entry_sha256": "8c6812dbb976d4c33d7bdce248b2047d89b323659bbd3cc458bf6060f99a7d54",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p474-svg-marker-lab",
+    "entry_sha256": "9a89b3eb81799d62f04f0d1bf029eb6db8628a0883323efcbf1b904af7d9e535",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p475-utf8-buffer-lab",
+    "entry_sha256": "b544b2dbaac614c04278e790fb11257d78d68e0b4f0da31a220b7dbc9bb69be9",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p476-containing-block",
+    "entry_sha256": "a79630a298f49a2a23e24f3610effed468d4b25d9574bd6f5430639e52c47532",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p477-color-order",
+    "entry_sha256": "6fabc0b6614cc0407433bfadc68f1e5af0d65e99c7ec3d1c849d8635d9035ec7",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p478-dominator",
+    "entry_sha256": "d4dfdefd1a636a1b0ed34fb4531febfe92b004c6ee566493789aaf8f03a46bdd",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p479-mincost-flow",
+    "entry_sha256": "04b07f5e294b10e0549dfe16fbab485568f3acff53397ad0bbcc86ded1aa306b",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p480-ntt-convolve",
+    "entry_sha256": "09d66a721de12ccc21884a3ddad42ab506b475ef6d4cd043f92b80c981102afe",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ visibility, disconnected outside, isolated interiors (7.036894ms)
+✔ unique original levels (99.366456ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 509.166593
+
+$ python browser_test.py
+1440 four unique levels solved, hint undo reset, no overflow/errors
+320 four unique levels solved, hint undo reset, no overflow/errors

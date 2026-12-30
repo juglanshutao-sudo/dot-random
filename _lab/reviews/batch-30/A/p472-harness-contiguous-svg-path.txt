@@ -1,0 +1,9 @@
+PASS 98a5f589be5b7273e2991182c455d1a9e8f43d6f717e5bea0c2811c67f47560e all144 frequency pairs, 1152 independent complex-exponential points (incl periodic extension), coprime ratios and exact common periods/closure; six invalid domain checks
+Traceback (most recent call last):
+  File "[reviews]/A/P472-browser.py", line 27, in <module>
+    path=points(xy.locator('path').nth(1).get_attribute('d'))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/A/P472-browser.py", line 7, in points
+    def points(path):return [tuple(map(float,x.split(','))) for x in re.findall(r'[ML]([^ ]+)',path)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: '200.000L201.034'

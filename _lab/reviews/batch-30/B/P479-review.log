@@ -1,0 +1,5 @@
+04b07f5e294b10e0549dfe16fbab485568f3acff53397ad0bbcc86ded1aa306b  index.html
+PASS 143 DAG flow instances, independent bounded brute edge flow or LP optimum; every residual augmentation checked by simple-path enumeration and exact conservation, 1 reverse arcs, 5 invalid cases
+desktop PASS
+mobile PASS
+{"sha256": "04b07f5e294b10e0549dfe16fbab485568f3acff53397ad0bbcc86ded1aa306b", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 479 / MIN-COST FLOW\n流路费用账\n\n在小型有向无环网络中，先尽量满足目标流量，再最小化总费用。观察反向残量边怎样撤回旧分配。\n\n01 / 网络\n节点数（源1，汇n） 目标流量 每行 u>v:容量,单位"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 479 / MIN-COST FLOW\n流路费用账\n\n在小型有向无环网络中，先尽量满足目标流量，再最小化总费用。观察反向残量边怎样撤回旧分配。\n\n01 / 网络\n节点数（源1，汇n） 目标流量 每行 u>v:容量,单位"}, "errors": [], "external_requests": []}]}

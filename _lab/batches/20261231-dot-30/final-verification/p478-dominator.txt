@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 450 directed random graph deletion-reachability oracles incl cycles, self edges, unreachable vertices, idom and 16-node chain
+✔ test.cjs (713.712414ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 749.784676
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

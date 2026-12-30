@@ -1,0 +1,5 @@
+8c6812dbb976d4c33d7bdce248b2047d89b323659bbd3cc458bf6060f99a7d54  index.html
+1440 PASS 104 additional native intrinsic sizing cases, all min/max/fit dimension and greedy line positions, metric text and no whole-page overflow
+320 PASS 104 additional native intrinsic sizing cases, all min/max/fit dimension and greedy line positions, metric text and no whole-page overflow
+100 actual input cases, 300 native probe layouts with independent width/line/atomic rect formula, stale invalid and no overflow PASS
+{"sha256": "8c6812dbb976d4c33d7bdce248b2047d89b323659bbd3cc458bf6060f99a7d54", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 3, "text": "DOT RANDOM / P473 · INTRINSIC SIZING\n固有尺寸三镜台\n同样内容实际测量 min-content、max-content 与 fit-content 的宽度\n父宽与内容\n父内容宽(px)\n原子块宽度（逗号分"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 3, "text": "DOT RANDOM / P473 · INTRINSIC SIZING\n固有尺寸三镜台\n同样内容实际测量 min-content、max-content 与 fit-content 的宽度\n父宽与内容\n父内容宽(px)\n原子块宽度（逗号分"}, "errors": [], "external_requests": []}]}

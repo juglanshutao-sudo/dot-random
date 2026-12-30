@@ -15,10 +15,22 @@
     "https://dblp.org/rec/journals/cacm/Brelaz79.html",
     "https://jgrapht.org/javadoc/org.jgrapht.core/org/jgrapht/alg/color/SaturationDegreeColoring.html"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "6fabc0b6614cc0407433bfadc68f1e5af0d65e99c7ec3d1c849d8635d9035ec7",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-30/A/P477.md",
+    "_lab/reviews/batch-30/B/P477.md",
+    "_lab/reviews/batch-30/root/P477.md"
   ]
 }

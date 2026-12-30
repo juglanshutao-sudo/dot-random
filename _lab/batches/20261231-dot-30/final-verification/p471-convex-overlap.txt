@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ rect analytic, winding, contact (1.448039ms)
+✔ symmetry and area bound for actual cases (78.030551ms)
+✔ degenerate center sample on shared line has nonzero count (1.237199ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 305.453232
+
+$ python browser_test.py
+1440 20 selections, contact counterexample, CSV exact, no overflow/errors
+320 20 selections, contact counterexample, CSV exact, no overflow/errors
