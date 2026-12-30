@@ -1,6 +1,6 @@
 {
   "batch_id": "20261231-dot-36",
-  "status": "planned_not_accepted",
+  "status": "source_checkpoint_not_accepted",
   "base_commit": "6b0cd618699ec4b2a89879095de89e9edcdfd912",
   "projects": [
     {
@@ -25,8 +25,10 @@
     },
     {
       "id": "P565",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p565-cloud-radar",
+      "entry_sha256": "93f3b805a8f566967b73c6dd14de51ee50f8a4c0981931d6a775b94cd57284e1"
     },
     {
       "id": "P566",
@@ -35,8 +37,10 @@
     },
     {
       "id": "P567",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p567-enclosing-circle",
+      "entry_sha256": "d4e468a9b9d336b9617d9d0db1741f5640b0aa82da5616dad6605cb452028d1a"
     },
     {
       "id": "P568",
@@ -65,13 +69,17 @@
     },
     {
       "id": "P573",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p573-tsp-exact",
+      "entry_sha256": "eb196d95d3e56721ea50189f19802b5eb3aaa437b0350a127b6a120dfcbf1e84"
     },
     {
       "id": "P574",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p574-set-partition-rank",
+      "entry_sha256": "4f86bca575196dd1a8d641753e5aa9587d8f789d0413f0b518236ba43acc43e3"
     },
     {
       "id": "P575",

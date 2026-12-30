@@ -1,0 +1,5 @@
+function make(n){if(!Number.isInteger(n)||n<0||n>25)throw Error('元素数0–25');let memo=new Map;function count(r,k){if(r===0)return 1n;let key=r+','+k;if(!memo.has(key))memo.set(key,BigInt(k)*count(r-1,k)+count(r-1,k+1));return memo.get(key)}return {n,total:count(n,0),count}}
+function parse(s,n){if(s.length>300)throw Error('输入太长');let a=s.trim()?s.trim().split(/[,\s]+/):[];if(a.length!==n||a.some(x=>!/^\d+$/.test(x)))throw Error('标签长度须等于元素数，且为非负整数');a=a.map(Number);let k=0;for(let x of a){if(!Number.isSafeInteger(x)||x<0||x>k)throw Error('标签不能跳号，首标签为0');if(x===k)k++}return a}
+function rank(a,m){let k=0,v=0n,steps=[];for(let i=0;i<m.n;i++){let skip=BigInt(a[i])*m.count(m.n-i-1,k);v+=skip;steps.push({i,label:a[i],k,skip,v});if(a[i]===k)k++}return {value:v,steps}}
+function unrank(r,m){if(r<0n||r>=m.total)throw Error('排名必须在0至B(n)-1内');let a=[],k=0,r0=r;for(let i=0;i<m.n;i++){let b=m.count(m.n-i-1,k),span=BigInt(k)*b,x;if(r<span){x=Number(r/b);r%=b}else{x=k;r-=span;k++}a.push(x)}return {a,...rank(a,m),requested:r0}}
+if(typeof module!=='undefined')module.exports={make,parse,rank,unrank};

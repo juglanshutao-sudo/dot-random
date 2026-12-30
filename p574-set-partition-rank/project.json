@@ -1,0 +1,24 @@
+{
+  "id": "P574",
+  "batch_id": "20261231-dot-36",
+  "title": "集合分组索引",
+  "summary": "Bell数限制增长字符串集合分割精确排名和反排名",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p574-set-partition-rank",
+  "references": [
+    "https://www-cs-faculty.stanford.edu/~knuth/papers/poly-Bernoulli.pdf",
+    "https://www.imm.dtu.dk/~paupo/publications/Sivatki2005aa-Synthesis-driven%20Derivation%20of-.pdf",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL26/Beyene/beyene13.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

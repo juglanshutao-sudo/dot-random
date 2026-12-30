@@ -1,0 +1,1 @@
+const C=require('./core'),A=require('node:assert/strict');let sets=[[[0,0]],[[1,2],[1,2]],[[0,0],[2,0],[1,0]],[[0,0],[2,0],[0,2]],[[0,0],[4,0],[1,1]]];for(let p of sets){let r=C.compare(p,1);A.ok(Math.abs(r.inc.c.r-r.ex.c.r)<1e-10);A.ok(r.inc.c.r>=0)}A.equal(C.compare(sets[0],1).inc.c.r,0);console.log('PASS degenerate cases');

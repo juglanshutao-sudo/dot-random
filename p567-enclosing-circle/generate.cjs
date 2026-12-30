@@ -1,0 +1,1 @@
+const C=require('./core');let rows=[];for(let n of [1,2,8,16,24])for(let seed of [1,7,31])for(let type of ['random','duplicate','line','cluster']){let p=C.points(n,seed,type);for(let order of [3,11,27])rows.push({n,seed,type,order,p,...C.compare(p,order)})}console.log(JSON.stringify(rows))
