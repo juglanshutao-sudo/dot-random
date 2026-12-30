@@ -1,0 +1,5 @@
+# 容器响应对照台 P457 v0.1.0
+打开 index.html，无网络。传统视口媒体查询不能区分同屏侧栏与主内容区不同宽度的组件；实际组件开发可用 CSS 容器尺寸查询响应自身所在容器。本工具真实展示两种响应对象。
+已核实参照：[CSS Containment Module Level 3 工作草案](https://www.w3.org/TR/css-contain-3/)；[MDN Container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries)；[MDN container-type](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/container-type)；[MDN container size/style queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_size_and_style_queries)。固定两个 named demo 内容盒，各宽160–680整数px、inline-size query；内层三项、gap8、minmax(0,1fr)均分轨道。容器阈值360/520，视口阈值700/1100，均为演示自定。水平写入，父容器不自适应祖先视口压缩，各实验内滚动。实测 getBoundingClientRect 和 computed gridTemplateColumns，非预测替代；不覆盖其他布局、样式查询、嵌套同名容器、多浏览器。当前运行时不支持时显示明确错误。
+V0 阈值与边界Node测试缺模型失败；V1实现尺寸校验、期望阈值；V2真实Chrome六视口320/699/700/1099/1100/1440各6×6父宽参数（216对），分别实际4个grid计864布局及2592项坐标，对照独立Python具体阈值和均分公式；测试编辑无效、交换、预设及无页面横向溢出，保留1440/320截图；V3从保存原始数据独立重算全部布局。作者自测非独评。
+复现：node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。
