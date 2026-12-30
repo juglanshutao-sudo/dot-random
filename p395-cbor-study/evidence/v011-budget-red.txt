@@ -1,0 +1,34 @@
+✔ integer boundaries (8.293224ms)
+✔ RFC examples (3.005479ms)
+✔ Unicode/limits (5.187523ms)
+✔ reject outside subset (0.630377ms)
+✔ synthetic reversible (3.619411ms)
+✖ same 300000-byte encode decode budget (313.033119ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 817.73963
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ same 300000-byte encode decode budget (313.033119ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> ([project]/p395-cbor-study/model.test.cjs:2:197)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

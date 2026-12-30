@@ -1,0 +1,2 @@
+# 后缀状态馆（P398）
+双击 index.html。SAM在线扩展、必要克隆及后缀链接，不同非空子串Σlen−len(link)，根转移查询。原文/查询0–1000 Unicode码点，不规范化，空查询存在，空原文0子串。全部0–9长二元字符串1023组独立枚举各子串集合及查询，克隆链接长度不变量。需求/参考：suffix automaton研究 https://www.sciencedirect.com/science/article/pii/S0304397509002370；Unicamp课程 https://maratona.ic.unicamp.br/BrazilianICPCSummerSchool2018/documents/2018-01-27-cheatsheet.pdf；CP algorithms技术文档 https://github.com/cp-algorithms/cp-algorithms/blob/main/string/suffix-automaton.md。V0独立集合oracle先红；V1模型；V2状态/查询真实表；V3锁内双宽实际离线浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

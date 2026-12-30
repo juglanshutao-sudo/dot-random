@@ -1,0 +1,1 @@
+const S={calc(scroll,top,overflow){if(!Number.isFinite(scroll)||scroll<0||scroll>340||!Number.isInteger(top)||top<0||top>80||!['visible','hidden','clip'].includes(overflow))throw Error('scroll 0–340，top 0–80整数，overflow visible/hidden/clip');return overflow==='hidden'?60-scroll+top:Math.min(320-scroll,Math.max(60-scroll,top))}};if(typeof module!='undefined')module.exports=S;
