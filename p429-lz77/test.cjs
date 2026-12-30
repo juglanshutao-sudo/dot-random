@@ -1,0 +1,3 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),{encode,decode,make}=require('./model')
+test('full roundtrip',()=>{for(let n=0;n<=8;n++)for(let k=0;k<2**n;k++){let x=Array.from({length:n},(_,i)=>k>>i&1);for(let mode of ['greedy','lazy'])for(let w of [1,3,255]){let r=encode(x,w,mode);a.deepEqual(decode(r.bytes,w),x);a.equal(r.bytes.length,4+r.tokens.reduce((s,t)=>s+(t.type===0?2:3),0))}}})
+test('seeded and invalid',()=>{for(let s=0;s<10;s++)for(let m of ['uniform','runs','motif']){let x=make(512,s,m);for(let mode of ['greedy','lazy'])a.deepEqual(decode(encode(x,64,mode).bytes,64),x)}a.throws(()=>decode([0,0,0,3,1,0,3],16));a.throws(()=>encode([256],16,'greedy'));a.throws(()=>decode([0,0,0,1,0],16));a.throws(()=>encode([1],16,'other'))})

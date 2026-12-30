@@ -1,0 +1,4 @@
+const $=id=>document.getElementById(id);
+function draw(id,order,list){$(id).replaceChildren(...order.map(i=>{let li=document.createElement('li');li.textContent=list[i]+'  (#'+(i+1)+')';return li}))}
+function calculate(){try{let list=$('list').value.split(/\r?\n/).filter(s=>s.length),r=Model.run(list,$('locale').value,$('numeric').checked,$('sensitivity').value);draw('lex',r.lex,list);draw('collator',r.order,list);$('status').textContent='相对UTF-16逆序对 '+r.inversions+' · 相等对 '+r.equal+' · '+r.options.locale;$('results').hidden=false}catch(e){$('status').textContent=e.message;$('results').hidden=true}}
+for(let id of ['list','locale','numeric','sensitivity'])$(id).addEventListener('input',()=>{$('results').hidden=true;$('status').textContent='输入已变更，请重新比较'});$('run').onclick=calculate;calculate();

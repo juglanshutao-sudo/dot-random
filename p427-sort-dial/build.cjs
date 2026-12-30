@@ -1,0 +1,1 @@
+const fs=require('fs');fs.writeFileSync('index.html',fs.readFileSync('template.html','utf8').replace('/*MODEL*/',()=>fs.readFileSync('model.js','utf8')).replace('/*APP*/',()=>fs.readFileSync('app.js','utf8')))

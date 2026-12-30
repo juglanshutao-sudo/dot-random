@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>标签排序实验室</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf0f6;color:#263352;font:15px/1.6 system-ui}header{background:#29395f;color:white;padding:22px max(16px,calc((100% - 1060px)/2))}h1{margin:0;font-size:34px}main{max-width:1100px;margin:auto;padding:12px}section{min-width:0;background:white;padding:16px;border:1px solid #cbd1e0;border-radius:10px;margin-bottom:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}textarea{width:100%;height:150px;resize:vertical;font:14px monospace}label{display:inline-block;margin:5px}select,button{padding:8px;color:inherit}button{background:#29395f;color:white;border:0;border-radius:5px}ol{padding-left:30px}li,p{overflow-wrap:anywhere}li{border-bottom:1px solid #eee;padding:3px}[hidden]{display:none!important}@media(max-width:650px){.grid{grid-template-columns:1fr}}
+</style><header>DOT RANDOM / P427 · EXPERIMENT<h1>标签排序实验室</h1>UTF-16 字典序 vs 本地化顺序</header><main><section><textarea id="list">file10
+file2
+file02
+file1
+ä
+a
+A
+å
+ö
+z
+é
+e
+é</textarea><label>Locale<select id="locale"><option>en</option><option>de</option><option>sv</option><option>fr</option><option>tr</option><option>zh</option></select></label><label>敏感度<select id="sensitivity"><option>variant</option><option>base</option><option>accent</option><option>case</option></select></label><label><input id="numeric" type="checkbox" checked>数字排序</label><button id="run">比较</button><p id="status"></p></section><div class="grid" id="results"><section><h2>UTF-16 基准</h2><ol id="lex"></ol></section><section><h2>Intl.Collator</h2><ol id="collator"></ol></section></div><section>每行一标签，1–120行、每行1–500 UTF-16单元；空行忽略。排序相等仍保留原序。逆序对按原标签索引在两种稳定排序之间计算，包括同值标签位置；相等对数按当前collator计算。不是拼音或自然数绝对排名，实际语言数据由浏览器决定；不测速度。</section></main><script>/*MODEL*/</script><script>/*APP*/</script>

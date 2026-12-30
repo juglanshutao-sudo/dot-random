@@ -1,0 +1,3 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),{solve}=require('./model')
+test('all ternary arrays up to length 6',()=>{for(let n=1;n<=6;n++)for(let k=0;k<3**n;k++){let x=Array.from({length:n},(_,i)=>Math.floor(k/3**i)%3);for(let l=0;l<n;l++)for(let r=l;r<n;r++){let v=solve(x,l,r),best=l;for(let i=l+1;i<=r;i++)if(x[i]<x[best])best=i;a.equal(v.rmq,best);let order=[];function visit(i){if(i<0)return;visit(v.left[i]);order.push(i);visit(v.right[i])}visit(v.root);a.deepEqual(order,x.map((_,i)=>i))}}})
+test('edge',()=>{a.throws(()=>solve([],0,0));a.throws(()=>solve([1,2],1,0));a.equal(solve([4,4,4],0,2).rmq,0)})

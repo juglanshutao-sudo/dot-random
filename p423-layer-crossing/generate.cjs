@@ -1,0 +1,1 @@
+const fs=require('fs'),M=require('./core.js');let rows=M.cases.map(g=>({...g,...M.run(g)}));fs.writeFileSync('evidence/raw.json',JSON.stringify(rows,null,2));fs.writeFileSync('evidence/metrics.csv','kind,seed,edges,initial,bary,median,optimal\n'+rows.map(g=>[g.kind,g.seed,g.edges.length,g.initial.count,g.bary.count,g.median.count,g.optimal.count].join(',')).join('\n'));

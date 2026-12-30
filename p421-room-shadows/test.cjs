@@ -1,0 +1,1 @@
+const a=require('node:assert/strict'),{test}=require('node:test'),M=require('./core.js');test('all four unique',()=>{for(let l of M.levels){a.deepEqual(M.solve(l),[l.sol]);a.ok(M.valid(l,l.sol));a.ok(!M.valid(l,Array(16).fill(0)))}});test('constraints',()=>{let l=M.levels[0];a.ok(!M.valid(l,Array(16).fill(1)));a.ok(!M.valid(l,[0,1]));});
