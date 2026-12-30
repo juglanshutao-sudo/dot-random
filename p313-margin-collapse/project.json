@@ -1,1 +1,27 @@
-{"id":"P313","batch_id":"20261230-dot-20","path":"p313-margin-collapse","title":"边距折叠观察站","summary":"正负边距折叠、隔离BFC与原生CSS距离","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P313",
+  "batch_id": "20261230-dot-20",
+  "path": "p313-margin-collapse",
+  "title": "边距折叠观察站",
+  "summary": "正负边距折叠、隔离BFC与原生CSS距离",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "c535135e54637871fe0408bf9cff5d184a40b39b7a311489882274d82d3b0adb",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/B/P313.md"
+  ]
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p314-merge-ancestry/browser_test.py", line 16, in <module>
+    assert q.locator('#diagram').evaluate('(s)=>{let v=s.viewBox.baseVal;return [...s.querySelectorAll("text")].every(e=>{let b=e.getBBox();return b.x>=0&&b.y>=0&&b.x+b.width<=v.width&&b.y+b.height<=v.height})}'), 'long SVG labels clipped'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: long SVG labels clipped

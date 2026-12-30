@@ -1,0 +1,5 @@
+19561574054fc0e91713e3c92c9c0a2167bdb765994738e49e6cd3a60b06444b  index.html
+PASS 128 independent MDP transition matrices / every Bellman trace and optimal-policy enumeration 256 policies per case, max iteration diff 8.881784197001252e-16
+desktop PASS
+mobile PASS
+{"sha256": "19561574054fc0e91713e3c92c9c0a2167bdb765994738e49e6cd3a60b06444b", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 320 / VALUE ITERATION\n价值六格\n\n有限折扣MDP：走向奖励终点，但滑移可能把你带去负奖励。\n\n折扣 γ 滑移概率 非终点步奖励 迭代 迭代\n\nBellman残差 0.00000；误差上界 0.00"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 320 / VALUE ITERATION\n价值六格\n\n有限折扣MDP：走向奖励终点，但滑移可能把你带去负奖励。\n\n折扣 γ 滑移概率 非终点步奖励 迭代 迭代\n\nBellman残差 0.00000；误差上界 0.00"}, "errors": [], "external_requests": []}]}

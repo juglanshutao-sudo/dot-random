@@ -6,3 +6,4 @@
 - [git commit-tree](https://git-scm.com/docs/git-commit-tree.html)：独立真实Git验证可创建合成父对象。
 ## V0–V3
 V0红测，V1拓扑校验和可达最优集合，V2交互图，V3独立临时真实git merge-base --all 及Chromium实际场景。node build.cjs; node --test model.test.cjs; python oracle.py; CHROME_BIN=/path/to/chromium python browser_test.py。作者自测。
+v0.1.1 独评发现合法16字符宽字母在60链图裁边；保留红测，按实际SVG文字bbox扩展viewBox与可滚动最小宽。两宽逐文字回归。

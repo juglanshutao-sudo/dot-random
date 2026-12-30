@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS roots
+PASS small Bi
+PASS finite reference convergence
+PASS mean quadrature
+PASS ordering
+PASS bounds
+6 passed
+✔ test.cjs (1206.801122ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1217.29552
+
+$ python browser_test.py
+PASS offline 1440/320 finite truncation, convergence, extrema/labels, stale clear, reset

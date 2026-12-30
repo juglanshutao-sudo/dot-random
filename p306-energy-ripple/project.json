@@ -1,0 +1,31 @@
+{
+  "id": "P306",
+  "batch_id": "20261230-dot-20",
+  "path": "p306-energy-ripple",
+  "title": "飞轮能量波动账",
+  "summary": "理想飞轮峰谷动能、极值角速率、速度不均匀系数精确与近似",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "f5596f0ee952a2aed56b7ab4dc9a7107a66547df245b2126b11393d1a6691c9a",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/visual03/P306.md"
+  ]
+}

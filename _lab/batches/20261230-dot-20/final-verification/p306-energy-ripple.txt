@@ -1,0 +1,21 @@
+$ node --test test.cjs
+PASS energy identity
+PASS zero
+PASS small
+PASS limit
+PASS invalid energy
+PASS bounds
+PASS decimal energy boundary
+7 passed
+✔ test.cjs (1213.95249ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1245.224916
+
+$ python browser_test.py
+PASS offline 1440/320 zero-speed boundary, impossible energy, extreme bounds, SVG labels, stale clear, reset

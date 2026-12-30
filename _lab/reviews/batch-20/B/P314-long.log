@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[batch]/B/long-browser.py", line 21, in <module>
+    assert q.locator('#diagram circle').count()==60 and names[-2] in q.locator('#bases').inner_text();bbox('diagram')
+                                                                                                      ^^^^^^^^^^^^^^^
+  File "[batch]/B/long-browser.py", line 14, in bbox
+    assert x>=vx-1 and y>=vy-1 and x+bw<=vx+vw+1 and y+bh<=vy+vh+1,(w,k,data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (320, 'diagram', [21, 21, 437.80206298828125, 2142, 0, 0, 400, 2210])

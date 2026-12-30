@@ -1,125 +1,386 @@
 {
   "batch_id": "20261230-dot-20",
-  "status": "in_progress_not_accepted",
-  "base_commit": "a6c7f9e0f32129a533c3a26cd604ba9b5ce614aa",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "a6c7f9e0f32129a533c3a26cd604ba9b5ce614aa",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P305",
-      "concept": "Lumped versus convective slab series",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p305-slab-cooling",
-      "entry_sha256": "96b5ef9795302fc134dcce3dfbdade3ee2ce5957466d40f71233a0dc1e0ed60d"
+      "author": "mechanics03",
+      "title": "平板冷却双模型",
+      "summary": "无限平板Robin级数与集总热容实际误差、截断尾界和高精度验证",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "96b5ef9795302fc134dcce3dfbdade3ee2ce5957466d40f71233a0dc1e0ed60d",
+      "entry_blob_sha": "58627a437f6b8636b314d7012ad208788528233a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/A/P305.md",
+        "_lab/reviews/batch-20/B/P305.md",
+        "_lab/reviews/batch-20/root/P305.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P306",
-      "concept": "Flywheel classroom energy ripple",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "path": "p306-energy-ripple",
+      "author": "mechanics03",
+      "title": "飞轮能量波动账",
+      "summary": "理想飞轮峰谷动能、极值角速率、速度不均匀系数精确与近似",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f5596f0ee952a2aed56b7ab4dc9a7107a66547df245b2126b11393d1a6691c9a",
+      "entry_blob_sha": "9b766e02cb8ad8c2a7453f018d60e4c4bd8b3310",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/visual03/P306.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-20/visual03/P306-v0.1.0.md"
+      ]
     },
     {
       "id": "P307",
-      "concept": "First order RC all-pass",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p307-allpass-delay",
-      "entry_sha256": "2a9abc92d43cd41b0271e90b3c1eab412fc2fc142b45ff3fe7defcc6f7de06b2"
+      "author": "mechanics03",
+      "title": "全通相位时延谱",
+      "summary": "理想RC一阶全通复响应、Bode相位、幅值与群延迟教学",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2a9abc92d43cd41b0271e90b3c1eab412fc2fc142b45ff3fe7defcc6f7de06b2",
+      "entry_blob_sha": "4837eb3b1dfa72959dbf33bc9d11eb8712c4d415",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/visual03/P307.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P308",
-      "concept": "Involute ideal gear profile",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "path": "p308-involute-geometry",
+      "author": "mechanics03",
+      "title": "渐开线展线图",
+      "summary": "纯圆渐开线几何基圆、参考节圆、展线与局部压力角",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7206ede11106d3cd51e48b8ff431888e6920c8cea42ce7ade63a3158e7deb6a7",
+      "entry_blob_sha": "bb667a62a46b56c6bc685a7cf10528bae04611c2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/systems03/P308.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P309",
-      "concept": "Tetravex",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p309-edge-mosaic",
-      "entry_sha256": "a17c0be2877e6870bd9b097e22a90cc072f2daca6b8de646c469286fb4728d6e"
+      "author": "visual03",
+      "title": "数字拼边",
+      "summary": "四原创唯一固定方向Tetravex式边数拼砖，重复编号可交换撤销",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a17c0be2877e6870bd9b097e22a90cc072f2daca6b8de646c469286fb4728d6e",
+      "entry_blob_sha": "b0c9cf21fef17c2fe52e60fb06c2d04bc2cce7d0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/A/P309.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P310",
-      "concept": "4x4 Reversi",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "path": "p310-disc-duel",
+      "author": "visual03",
+      "title": "四方翻棋",
+      "summary": "四原创4×4翻棋残局，合法八向翻子、自动跳过、完整minimax",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "244eb3f19f3cf0901080403389699093bd118f2de0876b2c4529fa576866742c",
+      "entry_blob_sha": "8982ab840f8ba971ffadda14c5ed51cec54d0c51",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/A/P310.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P311",
-      "concept": "Analytic image downsampling experiment",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "path": "p311-pixel-filter",
+      "author": "visual03",
+      "title": "像素缩影",
+      "summary": "24组解析图案等源网格缩图最近邻与面积平均，精确连续积分对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "2077346dcb89bafdf563a2638e52b52f90b0bae5533776a22617f133ab61cb3b",
+      "entry_blob_sha": "e0a7163f85fc38afa43ae26ac7a1ab551e80da2b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/A/P311.md",
+        "_lab/reviews/batch-20/B/P311.md",
+        "_lab/reviews/batch-20/root/P311.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P312",
-      "concept": "Poincaré disk geodesic",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p312-disk-geodesic",
-      "entry_sha256": "a268a23cbfb2f279f83204ab3ec870b5a875500e3d22a483b25ca58cf6dad846"
+      "author": "visual03",
+      "title": "圆盘最短径",
+      "summary": "Poincaré圆盘正交测地弧、直径与距离，稳定Möbius变换图示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a268a23cbfb2f279f83204ab3ec870b5a875500e3d22a483b25ca58cf6dad846",
+      "entry_blob_sha": "f5b31c210dff11ac4dc31afd52b030b202c48b9f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/A/P312.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P313",
-      "concept": "CSS margin collapse",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p313-margin-collapse",
-      "entry_sha256": "c535135e54637871fe0408bf9cff5d184a40b39b7a311489882274d82d3b0adb"
+      "author": "utility03",
+      "title": "边距折叠观察站",
+      "summary": "正负边距折叠、隔离BFC与原生CSS距离",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "c535135e54637871fe0408bf9cff5d184a40b39b7a311489882274d82d3b0adb",
+      "entry_blob_sha": "16b2912ed207e2986cf6b140c56196337637a7e9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/B/P313.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P314",
-      "concept": "Git synthetic merge bases",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p314-merge-ancestry",
-      "entry_sha256": "d7ccc7750d8c81853eb44d32163fef7725695ae0e048e0a44dc449da232c59d7"
+      "author": "utility03",
+      "title": "祖先交汇图谱",
+      "summary": "合成Git父图的全部最佳共同祖先及真实本地Git oracle",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e4c9a83d478cbad19b97e51bf5459124ff07a98081690aea12c5fe6bbbe71835",
+      "entry_blob_sha": "4898256f54988b4e90a71e778a852287ce7259bc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/B/P314.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-20/B/P314-v0.1.0.md"
+      ]
     },
     {
       "id": "P315",
-      "concept": "Hash join vs sort merge experiment",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p315-join-study",
-      "entry_sha256": "059d42098f9910c71f3d4b02643b9abb03eb31f020d3d19acb6354d7d23a84cc"
+      "author": "utility03",
+      "title": "连接算法对照室",
+      "summary": "192组合hash与sort-merge真实等值多重集对照、操作量与独立quadratic oracle",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "059d42098f9910c71f3d4b02643b9abb03eb31f020d3d19acb6354d7d23a84cc",
+      "entry_blob_sha": "20ab65824ddc53ea3e389519a6e65a7cc66b3ee1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/A/P315.md",
+        "_lab/reviews/batch-20/B/P315.md",
+        "_lab/reviews/batch-20/root/P315.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P316",
-      "concept": "SQL window functions",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "path": "p316-window-frames",
+      "author": "utility03",
+      "title": "窗口同行实验台",
+      "summary": "合成SQL分区排名与ROWS/RANGE peer累计语义，SQLite oracle",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "54d4a8eb36051af30defa7eecf01c97382695161ff8f1f14057588baa25bd861",
+      "entry_blob_sha": "f92f4765c36bd436bd80e33444125fa3620516be",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/B/P316.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P317",
-      "concept": "Quickselect pivot experiment",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p317-pivot-selection",
-      "entry_sha256": "eea982496aae279ea7d3626a8bab1ea645cba3d73deabba07fb640d9bf2bcdfe"
+      "author": "systems03",
+      "title": "枢轴取舍",
+      "summary": "Quickselect三路分区的三种枢轴实际比较次数探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "eea982496aae279ea7d3626a8bab1ea645cba3d73deabba07fb640d9bf2bcdfe",
+      "entry_blob_sha": "0a4d6099057effc390ce567a8f9485a96c15b629",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/A/P317.md",
+        "_lab/reviews/batch-20/B/P317.md",
+        "_lab/reviews/batch-20/root/P317.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P318",
-      "concept": "Matrix chain parenthesization",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p318-matrix-chain",
-      "entry_sha256": "3af4a85102c9f17d9dd3afb7146792b8442a81aa9c24be21b9e30e17b670f83b"
+      "author": "systems03",
+      "title": "乘法括号棋",
+      "summary": "矩阵链最少标量乘法BigInt DP与括号重建",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3af4a85102c9f17d9dd3afb7146792b8442a81aa9c24be21b9e30e17b670f83b",
+      "entry_blob_sha": "d74e330bf3d134f88e990f2f51dc2c98636f712f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/B/P318.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P319",
-      "concept": "Burrows Wheeler transform",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p319-bwt",
-      "entry_sha256": "740c5a6d75ac34e909b564715b8baf3eec95cdc9541fa9e60ce7f92f34d45ef7"
+      "author": "systems03",
+      "title": "字符旋转阵",
+      "summary": "Burrows–Wheeler唯一哨兵正逆变换及LF真实轨迹",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "740c5a6d75ac34e909b564715b8baf3eec95cdc9541fa9e60ce7f92f34d45ef7",
+      "entry_blob_sha": "2bc4a17afa80e800c5d12f9d9793a4a76b0b8802",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/B/P319.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P320",
-      "concept": "Discounted MDP value iteration",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p320-grid-mdp",
-      "entry_sha256": "19561574054fc0e91713e3c92c9c0a2167bdb765994738e49e6cd3a60b06444b"
+      "author": "systems03",
+      "title": "价值六格",
+      "summary": "有限折扣MDP同步价值迭代、贝尔曼残差及动作",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "19561574054fc0e91713e3c92c9c0a2167bdb765994738e49e6cd3a60b06444b",
+      "entry_blob_sha": "9c7d2b8ccd8cfbebdcb511c88a36e3a9f4ca84c8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-20/B/P320.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

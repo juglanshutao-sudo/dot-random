@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ duplicates (35.027933ms)
+✔ unmatched (6.81029ms)
+✔ empty (0.176728ms)
+✔ lookups (0.31722ms)
+✔ strict (1.308882ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1440.598555
+
+$ python browser_test.py
+PASS actual disjoint/skew, max n=200, matching exported multiset, stale/invalid, offline dual widths

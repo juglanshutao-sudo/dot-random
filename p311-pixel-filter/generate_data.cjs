@@ -1,0 +1,1 @@
+let fs=require('fs'),M=require('./core.js'),rows=M.data();fs.writeFileSync('evidence/raw.json',JSON.stringify(rows,null,2)+'\n');fs.writeFileSync('evidence/experiment.csv',M.csv(rows));let wins=rows.filter(r=>r.areaMSE<r.nearestMSE-1e-12).length,loss=rows.filter(r=>r.areaMSE>r.nearestMSE+1e-12).length;console.log({n:rows.length,wins,loss,tie:rows.length-wins-loss});

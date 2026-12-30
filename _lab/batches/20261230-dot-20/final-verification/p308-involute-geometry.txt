@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS base point
+PASS pitch geometry
+PASS string length
+PASS local angle
+PASS zero pressure
+PASS bounds
+6 passed
+✔ test.cjs (905.354037ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1029.39493
+
+$ python browser_test.py
+PASS offline 1440/320 reference pitch, out-of-range button, extrema/labels, stale clear, reset

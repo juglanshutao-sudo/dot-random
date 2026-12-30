@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ ties (7.194683ms)
+✔ null peer and sum (0.29892ms)
+✔ partition (0.175031ms)
+✔ sort key and stable id (0.194328ms)
+✔ bad (0.317745ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 844.161797
+
+$ python browser_test.py
+PASS browser peer range/rows distinction, NULL sum, partition/reset, max signed, stale invalid, offline dual widths

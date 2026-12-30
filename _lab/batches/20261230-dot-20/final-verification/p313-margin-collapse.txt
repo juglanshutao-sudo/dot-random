@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ positive (4.174981ms)
+✔ negative (0.234857ms)
+✔ mixed (0.137476ms)
+✔ separation (5.940273ms)
+✔ bounds (0.550584ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 604.269823
+
+$ python browser_test.py
+PASS 28 native box distances, negative overlap, positive/zero, BFC nuances, offline two widths

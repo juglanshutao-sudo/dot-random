@@ -1,1 +1,32 @@
-{"id":"P319","title":"字符旋转阵","summary":"Burrows–Wheeler唯一哨兵正逆变换及LF真实轨迹","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p319-bwt","review":"independent_pending","references":["https://xlinux.nist.gov/dads/HTML/burrowsWheelerTransform.html","https://coursera.cs.princeton.edu/algs4/assignments/burrows/specification.php","https://www.cs.princeton.edu/courses/archive/spring03/cos226/assignments/burrows.html"]}
+{
+  "id": "P319",
+  "title": "字符旋转阵",
+  "summary": "Burrows–Wheeler唯一哨兵正逆变换及LF真实轨迹",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p319-bwt",
+  "references": [
+    "https://xlinux.nist.gov/dads/HTML/burrowsWheelerTransform.html",
+    "https://coursera.cs.princeton.edu/algs4/assignments/burrows/specification.php",
+    "https://www.cs.princeton.edu/courses/archive/spring03/cos226/assignments/burrows.html"
+  ],
+  "batch_id": "20261230-dot-20",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "740c5a6d75ac34e909b564715b8baf3eec95cdc9541fa9e60ce7f92f34d45ef7",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/B/P319.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

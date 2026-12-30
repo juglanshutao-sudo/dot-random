@@ -1,1 +1,31 @@
-{"id":"P315","batch_id":"20261230-dot-20","path":"p315-join-study","title":"连接算法对照室","summary":"192组合hash与sort-merge真实等值多重集对照、操作量与独立quadratic oracle","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P315",
+  "batch_id": "20261230-dot-20",
+  "path": "p315-join-study",
+  "title": "连接算法对照室",
+  "summary": "192组合hash与sort-merge真实等值多重集对照、操作量与独立quadratic oracle",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "059d42098f9910c71f3d4b02643b9abb03eb31f020d3d19acb6354d7d23a84cc",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/A/P315.md",
+    "_lab/reviews/batch-20/B/P315.md",
+    "_lab/reviews/batch-20/root/P315.md"
+  ]
+}

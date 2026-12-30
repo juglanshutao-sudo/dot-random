@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four reachable starts independent minimax (228.033029ms)
+✔ illegal move, forced pass (4.977802ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1023.209481
+
+$ python browser_test.py
+1440 PASS four optimal endgames
+320 PASS four optimal endgames

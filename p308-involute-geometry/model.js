@@ -1,0 +1,3 @@
+(function(g){function point(rb,t){let c=Math.cos(t),s=Math.sin(t),bx=rb*c,by=rb*s,x=rb*(c+t*s),y=rb*(s-t*c),radius=rb*Math.hypot(1,t);return {t,bx,by,x,y,radius,alpha:Math.atan(t)*180/Math.PI,polar:t-Math.atan(t),length:rb*t}}
+function solve(rp,alpha,t,end){let lim=(x,a,b)=>Number.isFinite(x)&&x>=a&&x<=b;if(!lim(rp,.1,1e4)||!lim(alpha,0,45)||!lim(end,.05,3)||!lim(t,0,end))throw Error('节圆半径0.1–10000mm，节圆压力角0–45°，曲线终点展角0.05–3rad，观察展角须在0–终点内');let ar=alpha*Math.PI/180,rb=rp*Math.cos(ar),tp=Math.tan(ar);return {rp,alpha,rb,tp,t,end,...point(rb,t),pitchPoint:point(rb,tp),pitchVisible:tp<=end}}
+let api={solve,point};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

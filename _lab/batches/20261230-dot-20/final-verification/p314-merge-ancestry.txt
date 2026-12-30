@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ fork (5.73758ms)
+✔ crisscross (1.116146ms)
+✔ ancestor reflexive (0.194586ms)
+✔ unrelated (0.177609ms)
+✔ invalid (0.387947ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 441.681896
+
+$ python browser_test.py
+PASS actual browser multi-base, ordinary, unrelated, cycle, stale, offline both widths

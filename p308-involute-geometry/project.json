@@ -1,0 +1,31 @@
+{
+  "id": "P308",
+  "batch_id": "20261230-dot-20",
+  "path": "p308-involute-geometry",
+  "title": "渐开线展线图",
+  "summary": "纯圆渐开线几何基圆、参考节圆、展线与局部压力角",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "7206ede11106d3cd51e48b8ff431888e6920c8cea42ce7ade63a3158e7deb6a7",
+  "reviewers": [
+    "systems03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/systems03/P308.md"
+  ]
+}

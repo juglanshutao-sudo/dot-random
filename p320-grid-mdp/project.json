@@ -1,1 +1,32 @@
-{"id":"P320","title":"价值六格","summary":"有限折扣MDP同步价值迭代、贝尔曼残差及动作","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p320-grid-mdp","review":"independent_pending","references":["https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html","https://www.cs.cmu.edu/~15281/coursenotes/mdps/index.html","https://www.uvm.edu/~cbcafier/cs2510/content/04_markov/markov_decision_process.html"]}
+{
+  "id": "P320",
+  "title": "价值六格",
+  "summary": "有限折扣MDP同步价值迭代、贝尔曼残差及动作",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p320-grid-mdp",
+  "references": [
+    "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html",
+    "https://www.cs.cmu.edu/~15281/coursenotes/mdps/index.html",
+    "https://www.uvm.edu/~cbcafier/cs2510/content/04_markov/markov_decision_process.html"
+  ],
+  "batch_id": "20261230-dot-20",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "19561574054fc0e91713e3c92c9c0a2167bdb765994738e49e6cd3a60b06444b",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/B/P320.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

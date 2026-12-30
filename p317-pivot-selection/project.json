@@ -1,1 +1,36 @@
-{"id":"P317","title":"枢轴取舍","summary":"Quickselect三路分区的三种枢轴实际比较次数探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p317-pivot-selection","review":"independent_pending","references":["https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/05DivideAndConquerI-2x2.pdf","https://mathweb.ucsd.edu/~sbuss/CourseWeb/Math261C_2014S/2014_03_31_Michelle_QuickSelect.pdf","https://people.orie.cornell.edu/vc333/orie5270/lectures/04/"]}
+{
+  "id": "P317",
+  "title": "枢轴取舍",
+  "summary": "Quickselect三路分区的三种枢轴实际比较次数探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p317-pivot-selection",
+  "references": [
+    "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/05DivideAndConquerI-2x2.pdf",
+    "https://mathweb.ucsd.edu/~sbuss/CourseWeb/Math261C_2014S/2014_03_31_Michelle_QuickSelect.pdf",
+    "https://people.orie.cornell.edu/vc333/orie5270/lectures/04/"
+  ],
+  "batch_id": "20261230-dot-20",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "eea982496aae279ea7d3626a8bab1ea645cba3d73deabba07fb640d9bf2bcdfe",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/A/P317.md",
+    "_lab/reviews/batch-20/B/P317.md",
+    "_lab/reviews/batch-20/root/P317.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

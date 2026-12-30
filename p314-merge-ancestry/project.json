@@ -1,1 +1,27 @@
-{"id":"P314","batch_id":"20261230-dot-20","path":"p314-merge-ancestry","title":"祖先交汇图谱","summary":"合成Git父图的全部最佳共同祖先及真实本地Git oracle","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P314",
+  "batch_id": "20261230-dot-20",
+  "path": "p314-merge-ancestry",
+  "title": "祖先交汇图谱",
+  "summary": "合成Git父图的全部最佳共同祖先及真实本地Git oracle",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "e4c9a83d478cbad19b97e51bf5459124ff07a98081690aea12c5fe6bbbe71835",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-20/B/P314.md"
+  ]
+}

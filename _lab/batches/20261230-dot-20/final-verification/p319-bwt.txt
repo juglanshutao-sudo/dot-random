@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all binary strings up to length 10, rotations oracle (261.208288ms)
+✔ boundary and invalid sentinel chains (5.296542ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1709.84883
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

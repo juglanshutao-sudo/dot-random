@@ -1,0 +1,6 @@
+const a=require('node:assert/strict'),m=require(require('node:path').resolve(__dirname,'../../../../p308-involute-geometry/model.js'));
+let cases=0;function check(rp,alpha,t,end){let q=m.solve(rp,alpha,t,end),base=rp*Math.cos(alpha*Math.PI/180),R=base*Math.sqrt(1+t*t),phi=t-Math.acos(base/R)*Math.sign(t),P=[R*Math.cos(phi),R*Math.sin(phi)];function near(x,y,tol=3e-8){a.ok(Math.abs(x-y)<=tol*Math.max(1,Math.abs(y),base),x+' != '+y)}near(q.rb,base);near(q.radius,R);near(q.x,P[0]);near(q.y,P[1]);near(Math.hypot(q.x-q.bx,q.y-q.by),base*t);near(Math.hypot(q.bx,q.by),base);let tang=[q.x-q.bx,q.y-q.by];near((q.bx*tang[0]+q.by*tang[1])/base,0);near(q.alpha,Math.acos(base/R)*180/Math.PI,1e-7);near(q.pitchPoint.radius,rp);a.equal(q.pitchVisible,Math.tan(alpha*Math.PI/180)<=end);cases++}
+let s=1,r=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/2**32);for(let i=0;i<1000;i++){let rp=.1+r()*9999.9,alpha=r()*45,end=.05+r()*2.95;check(rp,alpha,r()*end,end)}
+for(let rp of [.1,10000])for(let a of [0,45])for(let e of [.05,3])for(let t of [0,e])check(rp,a,t,e);
+for(let v of [[.09,20,0,1],[10001,20,0,1],[1,-.1,0,1],[1,46,0,1],[1,20,-1,1],[1,20,1.1,1],[1,20,0,.049],[1,20,0,3.01],[NaN,20,0,1]])a.throws(()=>m.solve(...v));
+console.log(cases,'independent polar/triangle/tangent/pitch circle geometry, 9 invalid boundaries PASS')

@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十批 · 20261230-dot-20
+
+**16 个新项目独立评审通过；二十批累计 320 个新项目，另有 1 个历史迁移作品。**
+
+[第二十批账本](_lab/batches/20261230-dot-20/state.json) · [独立评审](_lab/reviews/batch-20/) · [最终回归](_lab/batches/20261230-dot-20/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P305 | [平板冷却双模型](p305-slab-cooling/index.html) | 探索研发 | 0.1.0 | 3 |
+| P306 | [飞轮能量波动账](p306-energy-ripple/index.html) | 普通 | 0.1.1 | 1 |
+| P307 | [全通相位时延谱](p307-allpass-delay/index.html) | 普通 | 0.1.0 | 1 |
+| P308 | [渐开线展线图](p308-involute-geometry/index.html) | 普通 | 0.1.0 | 1 |
+| P309 | [数字拼边](p309-edge-mosaic/index.html) | 普通 | 0.1.0 | 1 |
+| P310 | [四方翻棋](p310-disc-duel/index.html) | 普通 | 0.1.0 | 1 |
+| P311 | [像素缩影](p311-pixel-filter/index.html) | 探索研发 | 0.1.0 | 3 |
+| P312 | [圆盘最短径](p312-disk-geodesic/index.html) | 普通 | 0.1.0 | 1 |
+| P313 | [边距折叠观察站](p313-margin-collapse/index.html) | 普通 | 0.1.0 | 1 |
+| P314 | [祖先交汇图谱](p314-merge-ancestry/index.html) | 普通 | 0.1.1 | 1 |
+| P315 | [连接算法对照室](p315-join-study/index.html) | 探索研发 | 0.1.0 | 3 |
+| P316 | [窗口同行实验台](p316-window-frames/index.html) | 普通 | 0.1.0 | 1 |
+| P317 | [枢轴取舍](p317-pivot-selection/index.html) | 探索研发 | 0.1.0 | 3 |
+| P318 | [乘法括号棋](p318-matrix-chain/index.html) | 普通 | 0.1.0 | 1 |
+| P319 | [字符旋转阵](p319-bwt/index.html) | 普通 | 0.1.0 | 1 |
+| P320 | [价值六格](p320-grid-mdp/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十九批 · 20261230-dot-19
 
 **16 个新项目独立评审通过；十九批累计 304 个新项目，另有 1 个历史迁移作品。**

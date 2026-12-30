@@ -1,0 +1,9 @@
+P305 96b5ef9795302fc134dcce3dfbdade3ee2ce5957466d40f71233a0dc1e0ed60d 140 continuous Robin brentq roots/orthogonal projection coefficients {False: 40, True: 100} max independent difference 4.440892098500626e-16 max lumped abs center/mean error 0.49700198782638794
+P311 2077346dcb89bafdf563a2638e52b52f90b0bae5533776a22617f133ab61cb3b 24 arrays exact rational chess partition, sinc sine, integer overlap matrix {'tie': 3, 'area better': 21} max area MSE 0.002913909578061035
+P317 eea982496aae279ea7d3626a8bab1ea645cba3d73deabba07fb640d9bf2bcdfe 192 actual inputs 576 policy runs exact sorting and RNG/partition traces {('random', 'first'): [48, 31886, 2537], ('random', 'random'): [48, 32515, 2165], ('random', 'median3'): [48, 32188, 1886], ('sorted', 'first'): [48, 2322753, 131328], ('sorted', 'random'): [48, 35493, 2188], ('sorted', 'median3'): [48, 20380, 1041], ('reverse', 'first'): [48, 999717, 98432], ('reverse', 'random'): [48, 33407, 2593], ('reverse', 'median3'): [48, 27042, 1053], ('duplicate', 'first'): [48, 22656, 1331], ('duplicate', 'random'): [48, 21633, 1184], ('duplicate', 'median3'): [48, 22486, 1343]}
+p305-slab-cooling 320 actual offline PASS
+p311-pixel-filter 320 actual offline PASS
+p317-pivot-selection 320 actual offline PASS
+p305-slab-cooling 1440 actual offline PASS
+p311-pixel-filter 1440 actual offline PASS
+p317-pivot-selection 1440 actual offline PASS

@@ -1,0 +1,5 @@
+const $=s=>document.querySelector(s),rows=M.data(),fmt=x=>x.toExponential(4);$('#sample').innerHTML=rows.map((r,i)=>'<option value="'+i+'">'+r.kind+' · f='+r.f+' · 24→'+r.dst+'</option>').join('');
+let wins=rows.filter(r=>r.areaMSE<r.nearestMSE-1e-12).length,loss=rows.filter(r=>r.areaMSE>r.nearestMSE+1e-12).length;$('#stats').textContent='24组：面积法 MSE较低 '+wins+'，较高 '+loss+'，容差1e-12内持平 '+(rows.length-wins-loss);
+function draw(id,data,n){let c=$('#'+id);c.width=c.height=n;let ctx=c.getContext('2d'),img=ctx.createImageData(n,n);data.forEach((v,i)=>{let z=Math.round(v*255);img.data.set([z,z,z,255],i*4)});ctx.putImageData(img,0,0)}
+function update(){let r=rows[+$('#sample').value];$('#state').textContent='最近邻 MSE='+fmt(r.nearestMSE)+'；面积 MSE='+fmt(r.areaMSE);for(let k of ['source','truth','nearest','area'])draw(k,r[k],k==='source'?r.src:r.dst)}
+$('#sample').onchange=update;$('#download').onclick=()=>{let u=URL.createObjectURL(new Blob([M.csv(rows)],{type:'text/csv'})),a=document.createElement('a');a.href=u;a.download='pixel-filter.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};update();
