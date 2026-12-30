@@ -1,0 +1,1 @@
+const T=require('node:test'),a=require('node:assert/strict'),S=require('./model.js');T('nested stays below',()=>a.equal(S.top(1,999,2),'B'));T('auto spills',()=>a.equal(S.top(null,999,2),'C'));T('tie later',()=>a.equal(S.top(2,999,2),'B'));T('negative',()=>a.equal(S.top(-2,-9,-3),'C'));T('invalid',()=>a.throws(()=>S.top(1,NaN,2)));

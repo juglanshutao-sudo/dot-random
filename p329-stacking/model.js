@@ -1,0 +1,1 @@
+const S={top(parent,child,other){if(!(parent===null||Number.isInteger(parent)&&Math.abs(parent)<=999)||![child,other].every(x=>Number.isInteger(x)&&Math.abs(x)<=999))throw Error('z-index整数 −999..999，父可auto');return (parent===null?child:parent)>other?'C':'B'}};if(typeof module!='undefined')module.exports=S;

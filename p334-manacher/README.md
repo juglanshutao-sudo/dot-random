@@ -1,0 +1,2 @@
+# 回文镜窗（P334）
+双击 index.html。最长连续回文子串，奇偶半径Manacher vs 朴素中心扩展，Unicode码点不归一化，空文本0，平局最早起点。字符比较次数含失败、不含越界，不是耗时。全部0–7长三元字符串3280个独立枚举子串oracle。参考/需求：Princeton Manacher https://algs4.cs.princeton.edu/53substring/Manacher.java.html；CPM2022研究 https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2022.20；DePaul课程代码 https://reed.cs.depaul.edu/jriely/ds2/code/doc-public/src-html/algs53/XManacher.html。V0子串oracle先红；V1奇偶半径；V2原文和实际计数半径；V3双宽真实浏览器最大2000。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

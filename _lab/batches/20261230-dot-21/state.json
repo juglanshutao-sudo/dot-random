@@ -6,8 +6,10 @@
     {
       "id": "P321",
       "concept": "刚体自由转动积分实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p321-rotation-invariants",
+      "entry_sha256": "3fbad39259b9feca5017883055fc6972d5c2da2ecc4a90599deb691355b07353"
     },
     {
       "id": "P322",
@@ -54,14 +56,18 @@
     {
       "id": "P329",
       "concept": "层叠上下文",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p329-stacking",
+      "entry_sha256": "3a4d3541816a3df84c0939266273eb13a7ac78198d1bdbcd97f7d1dea1266cf9"
     },
     {
       "id": "P330",
       "concept": "权限符号计算",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p330-mode-bits",
+      "entry_sha256": "3c9b6bfbee737c057e474094c070e5700fa958cdcdf6c6344ec3b3d064a67292"
     },
     {
       "id": "P331",
@@ -78,14 +84,18 @@
     {
       "id": "P333",
       "concept": "连通组件标记实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p333-ccl",
+      "entry_sha256": "8d5c263f6e11145f6e6d93ba76b2d3e613561b9f4ca2757ecc0d0025d0dc3c2a"
     },
     {
       "id": "P334",
       "concept": "回文中心",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p334-manacher",
+      "entry_sha256": "371d1c5013dc410bde43c065ad39376ba0de960abf6dc39ac1c171508ad957ea"
     },
     {
       "id": "P335",

@@ -1,0 +1,3 @@
+const fs=require('fs'),M=require('./model.js');let cases=[{I:[2,3,4],w:[.8,1,.2]},{I:[2,3,4],w:[.03,1,.03]},{I:[2,2,3],w:[.8,.2,1]},{I:[2,3,4],w:[0,0,2]}],out=[];
+for(let c of cases)for(let N of [20,50,100,200,500])for(let m of ['Euler','RK4']){let a=M.run(c.I,c.w,10,N,m);out.push({case:cases.indexOf(c),...a,initial:c.w})}
+fs.writeFileSync('evidence/experiment.json',JSON.stringify(out));fs.writeFileSync('evidence/summary.csv','case,method,N,completed,max_rel_energy,max_rel_L_squared\n'+out.map(x=>[x.case,x.m,x.N,x.status,x.maxE,x.maxL].join(',')).join('\n')+'\n');console.log(out.length,'traces');

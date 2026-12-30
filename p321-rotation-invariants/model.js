@@ -1,0 +1,7 @@
+const Model=(()=>{
+function deriv(I,w){return I.map((v,i)=>(I[(i+1)%3]-I[(i+2)%3])*w[(i+1)%3]*w[(i+2)%3]/v)}
+function invariant(I,w){return [I.reduce((s,v,i)=>s+v*w[i]**2,0)/2,I.reduce((s,v,i)=>s+(v*w[i])**2,0)]}
+const add=(w,k,h)=>w.map((x,i)=>x+h*k[i]);
+function step(I,w,h,m){let a=deriv(I,w);if(m==='Euler')return add(w,a,h);let b=deriv(I,add(w,a,h/2)),c=deriv(I,add(w,b,h/2)),d=deriv(I,add(w,c,h));return w.map((x,i)=>x+h*(a[i]+2*b[i]+2*c[i]+d[i])/6)}
+function run(I,w,T,N,m){if(I.length!==3||I.some(x=>!Number.isFinite(x)||x<1||x>10)||I.some((x,i)=>x>I[(i+1)%3]+I[(i+2)%3]))throw Error('主惯量1–10 kg·m²，满足三角不等式');if(w.length!==3||w.some(x=>!Number.isFinite(x)||Math.abs(x)>3)||w.every(x=>x===0))throw Error('角速度−3至3 rad/s且非全零');if(Math.max(...w.map(Math.abs))<.001)throw Error('至少一个初始分量绝对值≥0.001');if(!Number.isFinite(T)||T<.1||T>20||!Number.isInteger(N)||N<10||N>10000||!['Euler','RK4'].includes(m))throw Error('时长0.1–20s，步数10–10000');let h=T/N,[E,L]=invariant(I,w),rows=[],maxE=0,maxL=0,status='complete';for(let n=0;n<=N;n++){if(w.some(x=>!Number.isFinite(x)||Math.abs(x)>1e6)){status='stopped';break}let [e,l]=invariant(I,w),de=(e-E)/E,dl=(l-L)/L;maxE=Math.max(maxE,Math.abs(de));maxL=Math.max(maxL,Math.abs(dl));rows.push({t:n*h,w:[...w],de,dl});if(n<N)w=step(I,w,h,m)}return {I,T,N,h,m,E,L,maxE,maxL,status,rows,last:rows.at(-1).w}}
+return {run,deriv,invariant,step}})();if(typeof module!=='undefined')module.exports=Model;
