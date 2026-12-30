@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand SCC with isolates and self loop (3.407428ms)
+✔ 150 graphs independent Floyd reachability oracle (49.448566ms)
+✔ parse and invalid (2.214206ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 453.814623
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

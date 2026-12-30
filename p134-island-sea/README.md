@@ -5,4 +5,4 @@
 - [Puzzler Nurikabe guide](https://www.puzzler.com/puzzles-a-z/nurikabe)：规则及相邻数字间海等推理。
 - [Hare publishing guide](https://www.harepublishing.com/how-to-nurikabe-puzzles)：正交连通及岛完成后的海。
 ## 迭代
-V0 连通分组、候选岛、搜索生成与Node检验；V1 地图和模式；V2 暂定/擦除、撤销、禁区与全局提示；V3 真实浏览四关全部完成，错误标记无解及撤销、双屏离线。node --test test.cjs；python build.py；CHROME_BIN=[chromium] python browser_test.py。
+V0 连通分组、候选岛、搜索生成与Node检验；V1 地图和模式；V2 暂定/擦除、撤销、禁区与全局提示；V3 真实浏览四关全部完成，错误标记无解及撤销、双屏离线。node --test test.cjs；python build.py；CHROME_BIN=<local Chromium> python browser_test.py。

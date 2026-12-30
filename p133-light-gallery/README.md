@@ -5,4 +5,4 @@
 - [MIT OCW algorithmic lower bounds](https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/d31100411b981d21625aae116b68a0c9_ziViLYrf1Ak.pdf)：真实计算复杂性课程示例。
 - [Logic Masters India Nikoli selection](https://logicmastersindia.com/lmitests/dl.asp?attachmentid=22&view=1)：公开活动的光照规则说明。
 ## 迭代
-V0 射线/照明/墙约束/枚举与Node测试；V1 灯光格与数字墙；V2 放灯、撤销及全局提示；V3 Chromium实操四关完成、互照错误提示、移动离线。node --test test.cjs；python build.py；CHROME_BIN=[chromium] python browser_test.py。
+V0 射线/照明/墙约束/枚举与Node测试；V1 灯光格与数字墙；V2 放灯、撤销及全局提示；V3 Chromium实操四关完成、互照错误提示、移动离线。node --test test.cjs；python build.py；CHROME_BIN=<local Chromium> python browser_test.py。

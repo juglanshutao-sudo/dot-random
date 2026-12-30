@@ -4,7 +4,7 @@ from xml.etree import ElementTree as ET
 from playwright.sync_api import sync_playwright
 p=Path(__file__).parent
 with sync_playwright() as s:
- b=s.chromium.launch(executable_path=os.environ.get('CHROME_BIN','[chromium]'),args=['--no-sandbox']);x=b.new_page(viewport={'width':1120,'height':900});err=[];req=[];x.on('pageerror',lambda e:err.append(str(e)));x.on('request',lambda e:req.append(e.url));x.goto((p/'index.html').as_uri());assert x.locator('#board polygon').count()==10
+ b=s.chromium.launch(executable_path=os.environ.get('CHROME_BIN','/usr/bin/chromium'),args=['--no-sandbox']);x=b.new_page(viewport={'width':1120,'height':900});err=[];req=[];x.on('pageerror',lambda e:err.append(str(e)));x.on('request',lambda e:req.append(e.url));x.goto((p/'index.html').as_uri());assert x.locator('#board polygon').count()==10
  x.locator('#add').click();box=x.locator('#board').bounding_box();x.mouse.click(box['x']+box['width']*.45,box['y']+box['height']*.3);assert x.locator('#board polygon').count()==11
  x.locator('#select').click();site=x.locator('[data-site="10"]').bounding_box();x.mouse.move(site['x']+site['width']/2,site['y']+site['height']/2);x.mouse.down();x.mouse.move(site['x']+site['width']/2+30,site['y']+site['height']/2+20);x.mouse.up();assert x.evaluate('Math.abs(sites[10][0]-288)>10')
  x.locator('#x').fill('');x.locator('#apply').click();assert '无效' in x.locator('#status').inner_text();x.locator('#x').fill('320');x.locator('#y').fill('180');x.locator('#apply').click();assert x.evaluate('sites[10][0]===320&&sites[10][1]===180')

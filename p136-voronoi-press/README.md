@@ -5,4 +5,4 @@
 - [MathWorld Voronoi Diagram](https://mathworld.wolfram.com/VoronoiDiagram.html)：最近生成点意义。
 - [D3 Voronoi bounded cells API](https://github.com/d3/d3/blob/main/docs/d3-delaunay/voronoi.md)：实际工程边界裁切与独立SVG cell绘制需求，未复制代码。
 ## 迭代
-V0 半平面算法、面积守恒与顶点到各站点不等式单测；V1 矩形SVG镶嵌；V2 点编辑、避免重复、输出样式撤销、真实SVG；V3 实浏览添加拖动、输入及空值、样式、导出实际SVG/XML、多边形总面积、删除撤销、双屏离线。node --test test.cjs；python build.py；CHROME_BIN=[chromium] python browser_test.py。
+V0 半平面算法、面积守恒与顶点到各站点不等式单测；V1 矩形SVG镶嵌；V2 点编辑、避免重复、输出样式撤销、真实SVG；V3 实浏览添加拖动、输入及空值、样式、导出实际SVG/XML、多边形总面积、删除撤销、双屏离线。node --test test.cjs；python build.py；CHROME_BIN=<local Chromium> python browser_test.py。

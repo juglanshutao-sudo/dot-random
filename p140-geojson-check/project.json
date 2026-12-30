@@ -1,0 +1,27 @@
+{
+  "id": "P140",
+  "batch_id": "20261230-dot-09",
+  "path": "p140-geojson-check",
+  "title": "经纬环检",
+  "summary": "GeoJSON有限二维坐标边界、闭合环及内外环方向静态校验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "08e72a4de531cb3a799524761062f21ac9dfeb9d52c70dc43a8cd7c10774b394",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/B/P140.md"
+  ]
+}

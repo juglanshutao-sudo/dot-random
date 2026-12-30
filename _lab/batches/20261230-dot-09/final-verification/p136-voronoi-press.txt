@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ two sites split and singleton (1.298221ms)
+✔ partition area and all vertex distance inequalities (1.458281ms)
+✔ duplicates and boundary sites (0.908536ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 250.385569
+
+$ python browser_test.py
+PASS add, drag, numeric input, empty rejection, color, SVG polygons no hidden sites, area, delete/undo, mobile offline

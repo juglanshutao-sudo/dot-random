@@ -1,1 +1,36 @@
-{"id":"P142","title":"编辑距离窄带","summary":"全Levenshtein与带状阈值DP精确性及真实单元数实验","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p142-edit-distance","review":"independent_pending","references":["https://www-nlp.stanford.edu/IR-book/html/htmledition/edit-distance-1.html","https://www3.cs.stonybrook.edu/~skiena/392/brazil/lecture1.pdf","https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/sequence-dynamic-programming.html"]}
+{
+  "id": "P142",
+  "title": "编辑距离窄带",
+  "summary": "全Levenshtein与带状阈值DP精确性及真实单元数实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": false,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p142-edit-distance",
+  "references": [
+    "https://www-nlp.stanford.edu/IR-book/html/htmledition/edit-distance-1.html",
+    "https://www3.cs.stonybrook.edu/~skiena/392/brazil/lecture1.pdf",
+    "https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/sequence-dynamic-programming.html"
+  ],
+  "batch_id": "20261230-dot-09",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "cd7db2a443b3c09e301960604e54144ad40cfd932fcf9e54fba8e4120f35ebd3",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/A/P142.md",
+    "_lab/reviews/batch-09/B/P142.md",
+    "_lab/reviews/batch-09/root/P142.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

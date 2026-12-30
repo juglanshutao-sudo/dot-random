@@ -1,1 +1,31 @@
-{"id":"P130","batch_id":"20261230-dot-09","path":"p130-planar-resultant","title":"参考点力矩图","summary":"平面任意力系合力、参考点力矩、自由力偶及等效作用线","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P130",
+  "batch_id": "20261230-dot-09",
+  "path": "p130-planar-resultant",
+  "title": "参考点力矩图",
+  "summary": "平面任意力系合力、参考点力矩、自由力偶及等效作用线",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "f76aa6b7020749b41b19905c47beeefb98617f30fe2264b8ce2357d07aa406bd",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/visual03/P130.md"
+  ]
+}

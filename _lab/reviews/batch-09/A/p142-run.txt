@@ -1,0 +1,22 @@
+{"id":"P142","title":"编辑距离窄带","summary":"全Levenshtein与带状阈值DP精确性及真实单元数实验","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p142-edit-distance","review":"independent_pending","references":["https://www-nlp.stanford.edu/IR-book/html/htmledition/edit-distance-1.html","https://www3.cs.stonybrook.edu/~skiena/392/brazil/lecture1.pdf","https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/sequence-dynamic-programming.html"]}
+cd7db2a443b3c09e301960604e54144ad40cfd932fcf9e54fba8e4120f35ebd3  index.html
+97ff2c7ede631d63b821c223141a1e5183e0c27cf2a9b1f83f4c7ce611d72e0e  model.js
+114013e8d6c1949714860aabe7fe06a125d0fd86fbe9864dba78401eb2a56936  app.js
+4e5768dc5050dfe0d032af05dd83a7b00e78cc4c68099e33712d3d919fa2dd0e  evidence/experiment.json
+✔ hand and Unicode/empty (10.902171ms)
+✔ independent recursive oracle for 100 small pairs plus threshold (89.673037ms)
+✔ cell counts and invalid (2.193504ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 951.475397
+0 120 0 311000 3920
+2 120 40 311000 19120
+8 120 80 311000 89640
+360 archived threshold workloads +108 extra Unicode/max/empty/length-gap; exact complete distances, threshold outcomes, evaluated cell count and band membership
+320 known Levenshtein, emoji, length-gap no cells, max 32 UI band grid/threshold0, invalid clear, no errors/network/overflow
+1440 known Levenshtein, emoji, length-gap no cells, max 32 UI band grid/threshold0, invalid clear, no errors/network/overflow

@@ -1,0 +1,21 @@
+{"id":"P134","path":"p134-island-sea","title":"群岛水文图","summary":"四原创唯一Nurikabe岛屿面积与海域连通、禁区/全局提示","version":"0.1.0","exploration":false,"demand_evidence":false,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+aa1205023e8dabc3245c11ea5ca3f00e3123aa79272b9466773b448eebd4090f  index.html
+70f3e4cef0c22b1dde7e5d01013285bf1716ea1647ca9eaf7f2602a036ee5eed  core.js
+5f0f610bf44b8a8500d1d972a2fb4feb44e835f4c87550e437e266682fbf6e7c  ui.js
+✔ four generated maps unique valid (62.150526ms)
+✔ 2x2 sea and disconnected water (2.044529ms)
+✔ partial constraint and clue restrictions (24.085493ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 416.224084
+4 4 clues 2 independent subset candidates [6, 1] unique solution
+4 4 clues 4 independent subset candidates [1, 1, 1, 1] unique solution
+5 4 clues 4 independent subset candidates [2, 2, 1, 11] unique solution
+5 5 clues 5 independent subset candidates [1, 2, 1, 1, 2] unique solution
+320 four actual island/sea completions, clue locks, wrong mark dead-end, hint mode, undo/reset, no errors/network/overflow
+1440 four actual island/sea completions, clue locks, wrong mark dead-end, hint mode, undo/reset, no errors/network/overflow

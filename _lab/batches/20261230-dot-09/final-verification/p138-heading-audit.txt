@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ levels and parents (3.521222ms)
+✔ fenced code ignored and closing sequence (7.381571ms)
+✔ duplicate and empty (7.613937ms)
+✔ first non-h1 and no false promotion on close (0.253455ms)
+✔ html comments, setext and fence (0.569618ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 806.315761
+
+$ python browser_test.py
+PASS ATX, fence ignored, jump/duplicate/empty, TXT, stale, mobile/offline

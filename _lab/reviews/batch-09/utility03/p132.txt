@@ -1,0 +1,10 @@
+SHA cfe86c06a2506ede04a62cd4abbb43a0124b795a7c758501a89423d7f3caef8e
+PASS series-capacitor independent oracle {'mode': 'V', 'area': 100, 'd1': 1, 'd2': 2, 'k1': 2, 'k2': 4, 'V': 12, 'Q': 1}
+PASS series-capacitor independent oracle {'mode': 'V', 'area': 100, 'd1': 1, 'd2': 2, 'k1': 2, 'k2': 2, 'V': -12, 'Q': 1}
+PASS series-capacitor independent oracle {'mode': 'V', 'area': 1, 'd1': 0.1, 'd2': 20, 'k1': 1, 'k2': 100, 'V': 100, 'Q': 1}
+PASS series-capacitor independent oracle {'mode': 'V', 'area': 1000, 'd1': 20, 'd2': 0.1, 'k1': 100, 'k2': 1, 'V': 0, 'Q': 1}
+PASS series-capacitor independent oracle {'mode': 'Q', 'area': 100, 'd1': 1, 'd2': 2, 'k1': 2, 'k2': 4, 'V': 12, 'Q': -25}
+PASS series-capacitor independent oracle {'mode': 'Q', 'area': 1, 'd1': 20, 'd2': 0.1, 'k1': 1, 'k2': 100, 'V': 12, 'Q': 100}
+PASS series-capacitor independent oracle {'mode': 'Q', 'area': 1000, 'd1': 0.1, 'd2': 0.1, 'k1': 100, 'k2': 100, 'V': 12, 'Q': 0}
+PASS series-capacitor independent oracle {'mode': 'Q', 'area': 250, 'd1': 4, 'd2': 5, 'k1': 3, 'k2': 10, 'V': 12, 'Q': 3}
+PASS 8 cases, series/energy/field units, UI boundary, 320/1440 and offline

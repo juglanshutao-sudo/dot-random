@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第九批 · 20261230-dot-09
+
+**16 个新项目独立评审通过；九批累计 144 个新项目，另有 1 个历史迁移作品。**
+
+[第九批账本](_lab/batches/20261230-dot-09/state.json) · [独立评审](_lab/reviews/batch-09/) · [最终回归](_lab/batches/20261230-dot-09/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P129 | [格点平移实验](p129-advection-flux/index.html) | 探索研发 | 0.1.0 | 3 |
+| P130 | [参考点力矩图](p130-planar-resultant/index.html) | 普通 | 0.1.0 | 1 |
+| P131 | [桥路双半周](p131-bridge-wave/index.html) | 普通 | 0.1.0 | 1 |
+| P132 | [介质阶梯场](p132-dielectric-stack/index.html) | 普通 | 0.1.0 | 1 |
+| P133 | [夜馆点灯人](p133-light-gallery/index.html) | 普通 | 0.1.0 | 1 |
+| P134 | [群岛水文图](p134-island-sea/index.html) | 普通 | 0.1.0 | 1 |
+| P135 | [方核显微实验](p135-square-morph/index.html) | 探索研发 | 0.1.0 | 3 |
+| P136 | [多边窗花室](p136-voronoi-press/index.html) | 普通 | 0.1.0 | 1 |
+| P137 | [缓存时龄表](p137-cache-age/index.html) | 普通 | 0.1.0 | 1 |
+| P138 | [篇章骨架](p138-heading-audit/index.html) | 普通 | 0.1.0 | 1 |
+| P139 | [文件指纹账](p139-sha-manifest/index.html) | 普通 | 0.1.0 | 1 |
+| P140 | [经纬环检](p140-geojson-check/index.html) | 普通 | 0.1.0 | 1 |
+| P141 | [碰撞观测舱](p141-hash-collision/index.html) | 探索研发 | 0.1.0 | 3 |
+| P142 | [编辑距离窄带](p142-edit-distance/index.html) | 探索研发 | 0.1.0 | 3 |
+| P143 | [前缀积木树](p143-fenwick/index.html) | 普通 | 0.1.0 | 1 |
+| P144 | [有向回路群岛](p144-scc/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、13 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第八批 · 20261230-dot-08
 
 **16 个新项目独立评审通过；八批累计 128 个新项目，另有 1 个历史迁移作品。**

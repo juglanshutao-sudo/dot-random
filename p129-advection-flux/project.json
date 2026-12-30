@@ -1,1 +1,37 @@
-{"id":"P129","batch_id":"20261230-dot-09","path":"p129-advection-flux","title":"格点平移实验","summary":"周期有限体积迎风与Lax-Wendroff的质量、误差、超调及48轨迹固定实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":7,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+{
+  "id": "P129",
+  "batch_id": "20261230-dot-09",
+  "path": "p129-advection-flux",
+  "title": "格点平移实验",
+  "summary": "周期有限体积迎风与Lax-Wendroff的质量、误差、超调及48轨迹固定实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv",
+    "evidence/experiment.txt"
+  ],
+  "entry_sha256": "2798e547e7dc7468542f61efe9e270517b98e43bd70dbd8ae525518683b8c1f8",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/A/P129.md",
+    "_lab/reviews/batch-09/B/P129.md",
+    "_lab/reviews/batch-09/root/P129.md"
+  ]
+}

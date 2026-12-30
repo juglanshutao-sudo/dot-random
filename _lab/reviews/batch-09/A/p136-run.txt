@@ -1,0 +1,18 @@
+{"id":"P136","path":"p136-voronoi-press","title":"多边窗花室","summary":"可拖动生成点的有界Voronoi半平面裁切、多边形编辑与SVG导出","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+6f6b269d740705b23b43dee2f3e9b482c9c2fa76fa33a270570fe9bd0aed62e2  index.html
+2544f9bd123d188f00d86ca1c7779943e3a6aef2559c0e989933a43770f342b1  core.js
+ca3dde9a250e57f7030b990e56e64a46683aa22d324fbe779bdb6917e83e02e4  ui.js
+✔ two sites split and singleton (1.531587ms)
+✔ partition area and all vertex distance inequalities (1.954565ms)
+✔ duplicates and boundary sites (1.109806ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 323.153633
+55 site configurations including boundaries/corners/co-linear/degenerate symmetries and 30 sites; independent all line intersections+SciPy hull; max area error 2.219167072325945e-10
+320 actual add/drag/edit and invalid duplicate, undo/delete, export SVG nearest inequalities and area, hide sites, errors/network/overflow zero
+1440 actual add/drag/edit and invalid duplicate, undo/delete, export SVG nearest inequalities and area, hide sites, errors/network/overflow zero

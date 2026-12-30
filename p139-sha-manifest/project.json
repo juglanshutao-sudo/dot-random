@@ -1,1 +1,27 @@
-{"id":"P139","batch_id":"20261230-dot-09","path":"p139-sha-manifest","title":"文件指纹账","summary":"WebCrypto离线SHA256原始文件摘要清单生成与完整性比较","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P139",
+  "batch_id": "20261230-dot-09",
+  "path": "p139-sha-manifest",
+  "title": "文件指纹账",
+  "summary": "WebCrypto离线SHA256原始文件摘要清单生成与完整性比较",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "e43595c588f52f652891bbfd5225eb69bea64742c5fbc0693f385ea9492e7478",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/B/P139.md"
+  ]
+}

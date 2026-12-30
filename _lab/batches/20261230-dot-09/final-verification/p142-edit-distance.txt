@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand and Unicode/empty (2.605882ms)
+✔ independent recursive oracle for 100 small pairs plus threshold (36.567863ms)
+✔ cell counts and invalid (2.499781ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 339.050979
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -7,4 +7,4 @@
 - [scikit-image morphology API](https://scikit-image.org/docs/stable/api/skimage.morphology.html)：边界与分解。
 - [scikit-image Morphological Filtering tutorial](https://scikit-image.org/docs/stable/auto_examples/applications/plot_morphology.html)：掩膜邻域最小最大。
 ## 迭代
-V0 二维/一维与已知角点、常量边界、对偶性及全部实验Node测试；V1 四图并排；V2 实验计数、可选边界/运算、JSON/CSV；V3 Chromium实操边界、腐蚀、导出CSV所有行逐值复核、空零种子、双宽离线。node --test test.cjs；python build.py；CHROME_BIN=[chromium] python browser_test.py。
+V0 二维/一维与已知角点、常量边界、对偶性及全部实验Node测试；V1 四图并排；V2 实验计数、可选边界/运算、JSON/CSV；V3 Chromium实操边界、腐蚀、导出CSV所有行逐值复核、空零种子、双宽离线。node --test test.cjs；python build.py；CHROME_BIN=<local Chromium> python browser_test.py。

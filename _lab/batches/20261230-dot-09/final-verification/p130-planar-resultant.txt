@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ single force 3-4 (1.84298ms)
+✔ pure couple independent of reference (0.376247ms)
+✔ balanced force system (0.226294ms)
+✔ reference translation and free couple (0.442197ms)
+✔ line checked and signed moment (0.256368ms)
+✔ invalid input (0.547308ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 390.45046
+
+$ python browser_test.py
+PASS offline general/couple/balance, reference shift, add/remove, invalidation, 390px

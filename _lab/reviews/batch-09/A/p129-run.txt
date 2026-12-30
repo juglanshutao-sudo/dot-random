@@ -1,0 +1,23 @@
+{"id":"P129","batch_id":"20261230-dot-09","path":"p129-advection-flux","title":"格点平移实验","summary":"周期有限体积迎风与Lax-Wendroff的质量、误差、超调及48轨迹固定实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":7,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+2798e547e7dc7468542f61efe9e270517b98e43bd70dbd8ae525518683b8c1f8  index.html
+6c1ff82a7b3834ec5fb402c4e090764ccdbb413dfa69273fef58070ef4580372  model.js
+7c63e5054b634634f4742be1c9c2087fd001dabd533768fc6876f16cf1d6fa0f  app.js
+b81c95b5d74912b7f09580c49db626d9b76130f6912d662ab5bdabee2ea62ae6  evidence/experiment.csv
+✔ CFL1 exact translation both profiles (24.691838ms)
+✔ periodic square cell average mass and fractional shift (0.569579ms)
+✔ mass conserved stable both schemes (6.729578ms)
+✔ square produces overshoot only LW under stable condition (2.512089ms)
+✔ smooth LW improves vs upwind (16.702103ms)
+✔ same final T and step limits (0.559929ms)
+✔ unstable but finite and illegal rejected (46.690403ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 335.775603
+48 archived method trajectories + 18 extra; independent analytic cell averages, formula stencil, conservation/stability, local/global comparison. max stable global abs 3.36952687973735e-14 max reference 1.4210854715202004e-14
+320 CFL1 exact CSV all cells/frames, unstable finite, adjusted step, blanks clear, no errors/network/overflow
+1440 CFL1 exact CSV all cells/frames, unstable finite, adjusted step, blanks clear, no errors/network/overflow

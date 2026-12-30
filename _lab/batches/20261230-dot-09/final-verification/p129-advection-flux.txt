@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ CFL1 exact translation both profiles (43.105506ms)
+✔ periodic square cell average mass and fractional shift (4.372543ms)
+✔ mass conserved stable both schemes (10.547241ms)
+✔ square produces overshoot only LW under stable condition (8.141312ms)
+✔ smooth LW improves vs upwind (44.826556ms)
+✔ same final T and step limits (0.686047ms)
+✔ unstable but finite and illegal rejected (193.356647ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 922.349997
+
+$ python browser_test.py
+PASS offline CFL1/unstable, both inputs, cursor, CSV, invalidation, 390px

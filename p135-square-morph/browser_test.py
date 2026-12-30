@@ -3,7 +3,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 p=Path(__file__).parent
 with sync_playwright() as s:
- b=s.chromium.launch(executable_path=os.environ.get('CHROME_BIN','[chromium]'),args=['--no-sandbox']);x=b.new_page(viewport={'width':1120,'height':900});err=[];req=[];x.on('pageerror',lambda e:err.append(str(e)));x.on('request',lambda e:req.append(e.url));x.goto((p/'index.html').as_uri());x.locator('#pad').select_option('1');x.locator('#op').select_option('erode');assert '差异 0' in x.locator('#metric').inner_text()
+ b=s.chromium.launch(executable_path=os.environ.get('CHROME_BIN','/usr/bin/chromium'),args=['--no-sandbox']);x=b.new_page(viewport={'width':1120,'height':900});err=[];req=[];x.on('pageerror',lambda e:err.append(str(e)));x.on('request',lambda e:req.append(e.url));x.goto((p/'index.html').as_uri());x.locator('#pad').select_option('1');x.locator('#op').select_option('erode');assert '差异 0' in x.locator('#metric').inner_text()
  x.locator('#bench').click();expected=json.loads((p/'evidence/experiment.json').read_text());assert x.evaluate('summary')==expected['summary']
  with x.expect_download() as dl:x.locator('#csv').click()
  dl.value.save_as(p/'evidence/experiment.csv');data=list(csv.DictReader((p/'evidence/experiment.csv').open()));assert len(data)==288

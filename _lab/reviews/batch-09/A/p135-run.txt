@@ -1,0 +1,21 @@
+{"id":"P135","path":"p135-square-morph","title":"方核显微实验","summary":"正方形二值形态学直接与可分离腐蚀膨胀288组逐像素精确比较及合并计数","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+fd6d182fe1fb1e5021513c6aa687a1c3298dc730a00b1f1e8a677ff7d87f22e3  index.html
+e1aa3349a218d28de162ce5abdb6dd24d6a05b799388e79ae2cf4fc0d8d4fa8e  core.js
+3d32de9f8021d263d1e943345a36803e02c82f4aaa68b6999d1702fee8a2fbc9  ui.js
+e83956b0f8f10088c46f43d9c1002db2e4b9eb84d6286e146103987f405cec15  evidence/experiment.json
+f413ac488ababcd68a989b553668c63a712592ddb6ac442fc211865107c8da8d  evidence/experiment.csv
+✔ one pixel dilation square and boundary constant (40.877356ms)
+✔ all experimental pixels exact, counts k² and 2k (416.007325ms)
+✔ complement duality including padding (1.030126ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1033.23708
+288 archived + 64 border/constant/large-k cases; independent SciPy arrays exact both methods; archive counts and CSV exact
+pixels 221184 direct 8478720 separable 2506752
+320 actual 8 mode/pad/kernel combinations, direct/separable Canvas identical, operation counts, seed0/invalid, CSV288 exact, no network/errors/overflow
+1440 actual 8 mode/pad/kernel combinations, direct/separable Canvas identical, operation counts, seed0/invalid, CSV288 exact, no network/errors/overflow

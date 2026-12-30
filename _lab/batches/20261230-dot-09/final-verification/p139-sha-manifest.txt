@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ WebCrypto exact known vector (64.93791ms)
+✔ binary and Unicode byte oracle (3.033931ms)
+✔ parse exact and reject unsafe basename (10.732585ms)
+✔ duplicates and compare statuses (1.605906ms)
+✔ manifest raw byte flag roundtrip (3.56148ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 679.309991
+
+$ python browser_test.py
+PASS synthetic binary file upload input, native WebCrypto/Python SHA256 oracle, match/mismatch/missing/extra, manifest, mobile/offline

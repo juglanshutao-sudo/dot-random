@@ -1,0 +1,25 @@
+{"id":"P141","title":"碰撞观测舱","summary":"线性探测与拉链固定负载真实探测和碰撞分布","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p141-hash-collision","review":"independent_pending","references":["https://algs4.cs.princeton.edu/34hash/","https://web.eecs.utk.edu/~bvanderz/teaching/cs140Sp15/Notes/Hashing/","https://courses.cs.cornell.edu/cs2110/2026sp/lectures/lec20/"]}
+3d9f7f7a0f26ab14060980371f6b5d0b0ca55825a772292d74da9540a96060f5  index.html
+663fe6af8eb307176afc51c65bc71a08e898edc7a7f9789bae9b71c292a929de  model.js
+055f1b6936b5850b7c59e239a0c82a47ee9aac200f8b8b595a0e72dd87646e72  app.js
+c7549ebdffc0b500640bfb994ce0a428bccb043ad106335a787e5ccd4b961762  evidence/experiment.json
+✔ full table and duplicate (4.036139ms)
+✔ 100 random datasets independent Set and bounded probe (43.69297ms)
+✔ negative and validation (3.125559ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 650.014407
+spread 8 [[181, 181, 222], [18, 178, 42]]
+spread 24 [[894, 894, 2324], [171, 651, 380]]
+spread 32 [[2301, 2301, 20480], [304, 944, 643]]
+collision 8 [[720, 720, 1440], [560, 720, 1280]]
+collision 24 [[6000, 6000, 12000], [5520, 6000, 11520]]
+collision 32 [[10560, 10560, 20480], [9920, 10560, 20480]]
+120 archived workloads, 8 extra mixed duplicate/full/wrap/negative/safe-int cases, all traces, slots, probes exact
+320 full collision actual 32 buckets, exact aggregate, failed linear insert vs chain succeeds, duplicates/negative/empty, no network/errors/overflow
+1440 full collision actual 32 buckets, exact aggregate, failed linear insert vs chain succeeds, duplicates/negative/empty, no network/errors/overflow

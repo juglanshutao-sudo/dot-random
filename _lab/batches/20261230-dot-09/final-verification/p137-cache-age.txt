@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ corrected age and precedence (11.847789ms)
+✔ no-store, private, no-cache and exact expiry (0.433836ms)
+✔ date fallback (4.717431ms)
+✔ invalid header and no heuristic (4.578506ms)
+✔ stale s-maxage requires validation and unknown fails closed (0.338759ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1010.858962
+
+$ python browser_test.py
+PASS private/shared age, expiry equality, no-store, duplicate rejection, mobile/offline

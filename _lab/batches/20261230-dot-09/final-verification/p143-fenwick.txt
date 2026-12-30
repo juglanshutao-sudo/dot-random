@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand ranges and update paths (12.526871ms)
+✔ 100x100 direct sum oracle & interval invariants (153.654735ms)
+✔ invalid no mutation (3.966173ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 729.41019
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

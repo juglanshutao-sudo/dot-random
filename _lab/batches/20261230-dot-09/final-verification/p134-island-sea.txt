@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four generated maps unique valid (49.338927ms)
+✔ 2x2 sea and disconnected water (0.238824ms)
+✔ partial constraint and clue restrictions (6.075377ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 538.007832
+
+$ python browser_test.py
+PASS four unique Nurikabe solutions, bad partial, undo, offline mobile

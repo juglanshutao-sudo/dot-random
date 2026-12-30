@@ -1,150 +1,384 @@
 {
   "batch_id": "20261230-dot-09",
-  "target": 16,
   "mode": "create_batch",
-  "status": "source_checkpoint_not_accepted",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "0915c95c47ef8ae59df46bed3a314c646499fe2c",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P129",
-      "title": "周期平流迎风与Lax-Wendroff",
-      "author": "mechanics03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p129-advection-flux",
-      "entry_sha256": "2798e547e7dc7468542f61efe9e270517b98e43bd70dbd8ae525518683b8c1f8"
+      "author": "mechanics03",
+      "title": "格点平移实验",
+      "summary": "周期有限体积迎风与Lax-Wendroff的质量、误差、超调及48轨迹固定实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2798e547e7dc7468542f61efe9e270517b98e43bd70dbd8ae525518683b8c1f8",
+      "entry_blob_sha": "760ab512ae94fd146b251485f247edd58aabd78a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/A/P129.md",
+        "_lab/reviews/batch-09/B/P129.md",
+        "_lab/reviews/batch-09/root/P129.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P130",
-      "title": "平面力系合力与力矩",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p130-planar-resultant",
-      "entry_sha256": "f76aa6b7020749b41b19905c47beeefb98617f30fe2264b8ce2357d07aa406bd"
+      "author": "mechanics03",
+      "title": "参考点力矩图",
+      "summary": "平面任意力系合力、参考点力矩、自由力偶及等效作用线",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f76aa6b7020749b41b19905c47beeefb98617f30fe2264b8ce2357d07aa406bd",
+      "entry_blob_sha": "bfc96dad88ee0dd7ab19d3a4bf052db32d4fead0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/visual03/P130.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P131",
-      "title": "理想全波桥式整流",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p131-bridge-wave",
-      "entry_sha256": "a7336e331bffcb06a9a6eb5ce6395175408156a9a3fc5ab2fd21c1bd4faedadc"
+      "author": "mechanics03",
+      "title": "桥路双半周",
+      "summary": "理想四二极管全波桥整流导通对、输出波形及平均/RMS/功率",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a7336e331bffcb06a9a6eb5ce6395175408156a9a3fc5ab2fd21c1bd4faedadc",
+      "entry_blob_sha": "f5a7a78330d78e1a50e0c1c5cf5bb6b9eb9ea18e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/visual03/P131.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P132",
-      "title": "层状介质平板电容",
+      "path": "p132-dielectric-stack",
       "author": "mechanics03",
+      "title": "介质阶梯场",
+      "summary": "串联层状平板电容D连续、E与电位分配及固定Q/V能量校验",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cfe86c06a2506ede04a62cd4abbb43a0124b795a7c758501a89423d7f3caef8e",
+      "entry_blob_sha": "60659c25538e26e15837667a333a74fff622bb43",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/utility03/P132.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P133",
-      "title": "Akari灯光谜题",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p133-light-gallery",
-      "entry_sha256": "db6c7d07a9b3cf5e2dc46af92afa75faee9144d88a8668e6b350ad859a34cccb"
+      "author": "visual03",
+      "title": "夜馆点灯人",
+      "summary": "原创四关Akari互照约束/数字墙/全照明唯一解与提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "db6c7d07a9b3cf5e2dc46af92afa75faee9144d88a8668e6b350ad859a34cccb",
+      "entry_blob_sha": "887fbc0416b7d21e71c101ea2aedee4d6113d996",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/A/P133.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P134",
-      "title": "Nurikabe岛海谜题",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p134-island-sea",
-      "entry_sha256": "aa1205023e8dabc3245c11ea5ca3f00e3123aa79272b9466773b448eebd4090f"
+      "author": "visual03",
+      "title": "群岛水文图",
+      "summary": "四原创唯一Nurikabe岛屿面积与海域连通、禁区/全局提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "aa1205023e8dabc3245c11ea5ca3f00e3123aa79272b9466773b448eebd4090f",
+      "entry_blob_sha": "c48c4f0ebc549320fa7811454ce16368a0ae457d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/A/P134.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P135",
-      "title": "二值形态学可分离实验",
-      "author": "visual03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p135-square-morph",
-      "entry_sha256": "fd6d182fe1fb1e5021513c6aa687a1c3298dc730a00b1f1e8a677ff7d87f22e3"
+      "author": "visual03",
+      "title": "方核显微实验",
+      "summary": "正方形二值形态学直接与可分离腐蚀膨胀288组逐像素精确比较及合并计数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "fd6d182fe1fb1e5021513c6aa687a1c3298dc730a00b1f1e8a677ff7d87f22e3",
+      "entry_blob_sha": "8a95a4c5932207144ae877a25c71075154f1bf16",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/A/P135.md",
+        "_lab/reviews/batch-09/B/P135.md",
+        "_lab/reviews/batch-09/root/P135.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P136",
-      "title": "Voronoi镶嵌艺术",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p136-voronoi-press",
-      "entry_sha256": "6f6b269d740705b23b43dee2f3e9b482c9c2fa76fa33a270570fe9bd0aed62e2"
+      "author": "visual03",
+      "title": "多边窗花室",
+      "summary": "可拖动生成点的有界Voronoi半平面裁切、多边形编辑与SVG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "6f6b269d740705b23b43dee2f3e9b482c9c2fa76fa33a270570fe9bd0aed62e2",
+      "entry_blob_sha": "473570c03adfdf968523a3d2fc7bfbb46f2d9dfe",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/A/P136.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P137",
-      "title": "HTTP缓存头分析",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p137-cache-age",
-      "entry_sha256": "9aa174550d5a4a240c63211f05ff077693e8d6483ec384b78146efef5ea66cd6"
+      "author": "utility03",
+      "title": "缓存时龄表",
+      "summary": "HTTP缓存响应头有限教学模型，修正年龄/新鲜期与共享策略分析",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "9aa174550d5a4a240c63211f05ff077693e8d6483ec384b78146efef5ea66cd6",
+      "entry_blob_sha": "41848794587f221f00ea8018c4a92893608154e5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/B/P137.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P138",
-      "title": "Markdown标题目录审计",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p138-heading-audit",
-      "entry_sha256": "b55f95e0b6d1e22e5ad541587a3ef9846db1012542813f654928a846343784c0"
+      "author": "utility03",
+      "title": "篇章骨架",
+      "summary": "本地Markdown有限ATX标题结构/行号目录与层级告警",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "b55f95e0b6d1e22e5ad541587a3ef9846db1012542813f654928a846343784c0",
+      "entry_blob_sha": "62678cc3499e182b0da880ceee0d3b6c4341aa01",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/B/P138.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P139",
-      "title": "本地文件SHA256清单比较",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p139-sha-manifest",
-      "entry_sha256": "e43595c588f52f652891bbfd5225eb69bea64742c5fbc0693f385ea9492e7478"
+      "author": "utility03",
+      "title": "文件指纹账",
+      "summary": "WebCrypto离线SHA256原始文件摘要清单生成与完整性比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e43595c588f52f652891bbfd5225eb69bea64742c5fbc0693f385ea9492e7478",
+      "entry_blob_sha": "3dc1cceae4f8de28d1223046ad50dfaf4803a822",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/B/P139.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P140",
-      "title": "GeoJSON边界闭合方向",
+      "path": "p140-geojson-check",
       "author": "utility03",
+      "title": "经纬环检",
+      "summary": "GeoJSON有限二维坐标边界、闭合环及内外环方向静态校验",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "08e72a4de531cb3a799524761062f21ac9dfeb9d52c70dc43a8cd7c10774b394",
+      "entry_blob_sha": "b65ed85765c14e83c4f02ec99b5221d30e38ec49",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/B/P140.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-09/B/P140-before-freeze.md"
+      ]
     },
     {
       "id": "P141",
-      "title": "线性探测与拉链哈希表实验",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p141-hash-collision",
-      "entry_sha256": "3d9f7f7a0f26ab14060980371f6b5d0b0ca55825a772292d74da9540a96060f5"
+      "author": "systems03",
+      "title": "碰撞观测舱",
+      "summary": "线性探测与拉链固定负载真实探测和碰撞分布",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3d9f7f7a0f26ab14060980371f6b5d0b0ca55825a772292d74da9540a96060f5",
+      "entry_blob_sha": "b0cad000e9f7fce034074a6540d08cd9bb029be3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/A/P141.md",
+        "_lab/reviews/batch-09/B/P141.md",
+        "_lab/reviews/batch-09/root/P141.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P142",
-      "title": "全矩阵与带状编辑距离",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p142-edit-distance",
-      "entry_sha256": "cd7db2a443b3c09e301960604e54144ad40cfd932fcf9e54fba8e4120f35ebd3"
+      "author": "systems03",
+      "title": "编辑距离窄带",
+      "summary": "全Levenshtein与带状阈值DP精确性及真实单元数实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "cd7db2a443b3c09e301960604e54144ad40cfd932fcf9e54fba8e4120f35ebd3",
+      "entry_blob_sha": "d641c30fcbedff33850d399a4dfd883e9094c5d8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/A/P142.md",
+        "_lab/reviews/batch-09/B/P142.md",
+        "_lab/reviews/batch-09/root/P142.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P143",
-      "title": "Fenwick前缀和树",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p143-fenwick",
-      "entry_sha256": "1dd0eb4c0fd01fcb290dc8d5691d27fc875a1fb8f3ae09ad8d651d1ceca1bb55"
+      "author": "systems03",
+      "title": "前缀积木树",
+      "summary": "Fenwick树状数组真实区间、点更新和前缀/区间和可视化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "1dd0eb4c0fd01fcb290dc8d5691d27fc875a1fb8f3ae09ad8d651d1ceca1bb55",
+      "entry_blob_sha": "6ba8604c49489ec59ce075dbc66ecda0813cd463",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/B/P143.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P144",
-      "title": "强连通分量",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p144-scc",
-      "entry_sha256": "3cf80984bf3b32e7a94bfbd08e640e13fc25cfa6d7b5b716ecd1cb7fbe44a4f9"
+      "author": "systems03",
+      "title": "有向回路群岛",
+      "summary": "Tarjan与Kosaraju实际强连通分量及DFS事件对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3cf80984bf3b32e7a94bfbd08e640e13fc25cfa6d7b5b716ecd1cb7fbe44a4f9",
+      "entry_blob_sha": "45f3f7c8472e1a166ec77d58d672f58d2a8f34ba",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-09/B/P144.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 13,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

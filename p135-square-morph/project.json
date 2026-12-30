@@ -1,1 +1,30 @@
-{"id":"P135","path":"p135-square-morph","title":"方核显微实验","summary":"正方形二值形态学直接与可分离腐蚀膨胀288组逐像素精确比较及合并计数","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P135",
+  "path": "p135-square-morph",
+  "title": "方核显微实验",
+  "summary": "正方形二值形态学直接与可分离腐蚀膨胀288组逐像素精确比较及合并计数",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-09",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "fd6d182fe1fb1e5021513c6aa687a1c3298dc730a00b1f1e8a677ff7d87f22e3",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/A/P135.md",
+    "_lab/reviews/batch-09/B/P135.md",
+    "_lab/reviews/batch-09/root/P135.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

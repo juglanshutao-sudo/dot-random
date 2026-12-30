@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all originals unique (128.381401ms)
+✔ ray stops at wall and conflict (4.194998ms)
+✔ known partial extension (38.633986ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1241.551164
+
+$ python browser_test.py
+PASS four unique Akari levels, conflicting lights, undo, offline mobile

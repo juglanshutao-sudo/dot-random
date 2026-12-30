@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ full table and duplicate (1.447054ms)
+✔ 100 random datasets independent Set and bounded probe (21.371913ms)
+✔ negative and validation (0.480192ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 275.648205
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

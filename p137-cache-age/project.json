@@ -1,1 +1,27 @@
-{"id":"P137","batch_id":"20261230-dot-09","path":"p137-cache-age","title":"缓存时龄表","summary":"HTTP缓存响应头有限教学模型，修正年龄/新鲜期与共享策略分析","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P137",
+  "batch_id": "20261230-dot-09",
+  "path": "p137-cache-age",
+  "title": "缓存时龄表",
+  "summary": "HTTP缓存响应头有限教学模型，修正年龄/新鲜期与共享策略分析",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "9aa174550d5a4a240c63211f05ff077693e8d6483ec384b78146efef5ea66cd6",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/B/P137.md"
+  ]
+}

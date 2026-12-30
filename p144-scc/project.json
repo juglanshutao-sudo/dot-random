@@ -1,1 +1,32 @@
-{"id":"P144","title":"有向回路群岛","summary":"Tarjan与Kosaraju实际强连通分量及DFS事件对照","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p144-scc","review":"independent_pending","references":["https://www.cs.cornell.edu/courses/cs2112/2015fa/lectures/lec_traversals/","https://www2.seas.gwu.edu/~simhaweb/cs151/lectures/module7/module7.html","https://contest.cs.cmu.edu/295/s26/"]}
+{
+  "id": "P144",
+  "title": "有向回路群岛",
+  "summary": "Tarjan与Kosaraju实际强连通分量及DFS事件对照",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p144-scc",
+  "references": [
+    "https://www.cs.cornell.edu/courses/cs2112/2015fa/lectures/lec_traversals/",
+    "https://www2.seas.gwu.edu/~simhaweb/cs151/lectures/module7/module7.html",
+    "https://contest.cs.cmu.edu/295/s26/"
+  ],
+  "batch_id": "20261230-dot-09",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "3cf80984bf3b32e7a94bfbd08e640e13fc25cfa6d7b5b716ecd1cb7fbe44a4f9",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-09/B/P144.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

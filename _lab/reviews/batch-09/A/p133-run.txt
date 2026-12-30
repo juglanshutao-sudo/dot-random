@@ -1,0 +1,21 @@
+{"id":"P133","path":"p133-light-gallery","title":"夜馆点灯人","summary":"原创四关Akari互照约束/数字墙/全照明唯一解与提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+db6c7d07a9b3cf5e2dc46af92afa75faee9144d88a8668e6b350ad859a34cccb  index.html
+b26c97c7abdc6180fd1165f64de251683d75388cbda87e9be08934bf1c199697  core.js
+9d135ee1a27dbbf6c3754955622adca9a7a1260fd954e26305c9bde3674b475c  ui.js
+✔ all originals unique (81.855974ms)
+✔ ray stops at wall and conflict (4.850329ms)
+✔ known partial extension (8.439988ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 563.984356
+4 4 white 14 horizontal assignments 900 unique lights 6
+4 4 white 13 horizontal assignments 600 unique lights 4
+5 5 white 21 horizontal assignments 23328 unique lights 7
+5 5 white 20 horizontal assignments 20736 unique lights 5
+320 four actual complete lighting boards, wrong bulb/dead end, undo, toggle/remove/hint and reset, no errors/network/overflow
+1440 four actual complete lighting boards, wrong bulb/dead end, undo, toggle/remove/hint and reset, no errors/network/overflow

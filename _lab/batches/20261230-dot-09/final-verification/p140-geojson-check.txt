@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ outer CCW and hole CW (4.779573ms)
+✔ wrong winding and open ring (0.324133ms)
+✔ bounds invalid and partial extent (2.104771ms)
+✔ antimeridian direction skipped (1.308264ms)
+✔ degenerate and unsupported (0.46779ms)
+✔ bbox root reported once per actual path (0.397453ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 310.5381
+
+$ python browser_test.py
+PASS direction/bounds/orientation, invalid coordinate, antimeridian skip, JSON, unsupported/stale, mobile/offline
