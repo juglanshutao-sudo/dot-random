@@ -1,0 +1,37 @@
+✔ 一步精确 (13.335182ms)
+✔ 二步精确 (3.251649ms)
+✔ 奇偶支撑及计数 (11.268874ms)
+✖ 概率和及尾部 (39.013697ms)
+✔ 种子重复与差异 (19.478757ms)
+✔ 拒绝输入 (0.958719ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1051.441676
+
+✖ failing tests:
+
+test at test.cjs:5:1
+✖ 概率和及尾部 (39.013697ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    a.ok(Math.abs(z.sumG+z.tail-1)<1e-12)
+  
+      at TestContext.<anonymous> ([project]/p369-randomwalk-mass/test.cjs:5:98)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

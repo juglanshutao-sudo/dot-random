@@ -1,0 +1,2 @@
+# 异或蝶形（P383）
+双击 index.html。等长1–256的2幂BigInt序列，系数至多30位。Walsh-Hadamard二元加减蝶形、频域点乘、同变换整体除N得到精确XOR卷积。直接按i xor j累加对照；不等同线性卷积。300随机序列独立 output-index XOR及 Walsh 符号矩阵oracle和正逆核验。需求/参考：AtCoder XOR卷积 https://atcoder.jp/contests/abc265/editorial/4653；HMC Walsh-Hadamard教学 https://pages.hmc.edu/ruye/e161/lectures/wht/node4.html；OI算法 https://www.timothywang.ca/OI-wiki/math/poly/fwt/。V0独立oracle红；V1BigInt蝶形；V2真实阶段/输出；V3双宽实浏览器30位。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

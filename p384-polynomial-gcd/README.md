@@ -1,0 +1,2 @@
+# 有限域共因子（P384）
+双击 index.html。p为2–97小素数（试除核验），0–32整数系数绝对值≤100万，从低次到高次。归一模p、剥离尾0，有限域乘逆元长除，Euclid逐步余数，最终首一；gcd(0,0)=0约定。300小多项式枚举全部首一因式独立oracle，逐步乘积加余恒等式和次数下降核验。纯代数教育。需求/参考：HKUST多项式GCD https://www.math.hkust.edu.hk/~mamyan/ma2131/lecture.pdf；SDSU有限域 https://mosullivan.sdsu.edu/Teaching/Coding06/finite_fields.pdf；SFU有限域模GCD https://www.cecm.sfu.ca/personal/monaganm/teaching/TopicsinCA21/lec8/ModGcdZx.pdf。V0独立枚举红；V1模多项式除法；V2真实商余表；V3双宽实浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

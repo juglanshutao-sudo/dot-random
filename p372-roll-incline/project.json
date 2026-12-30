@@ -1,0 +1,24 @@
+{
+  "id": "P372",
+  "batch_id": "20261231-dot-24",
+  "path": "p372-roll-incline",
+  "title": "斜面纯滚动对照",
+  "summary": "同质量球柱环的纯滚动加速度、静摩擦条件及能量分配",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_verified_review_pending",
+  "review_status": "pending",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}
