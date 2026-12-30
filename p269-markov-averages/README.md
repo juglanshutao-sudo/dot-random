@@ -1,0 +1,3 @@
+# 概率的长跑（P269）
+双击 index.html。三个固定真实概率转移矩阵，任意合法初态，0–1000步；解析目标：遍历2状态(.6,.4)，当前p0=.6+(.5)^t*(p0初始−.6)；周期翻转目标(.5,.5)但当前交替；可约链吸收投影(0,p1+.4p0,p2+.6p0)。平均t=0..T，TV半L1。数值为浮点概率迭代、不是模拟个体轨迹。99组参数和全部步态/真实误差 evidence/experiment.json.gz，gzip -dc 原始sha见experiment.sha256，node experiment.cjs复现。独立闭式逐步核验33初态每个101步，并直接重新求平均。有限链Cesàro收敛不意味着逐时刻均收敛；非普适速率保证。公开需求及参考：Oxford概率计算 https://www.cs.ox.ac.uk/people/elias.koutsoupias/pc2017-18/lectures.html；LINE Solver有限链Cesaro定义 https://line-solver.sourceforge.net/sphinx-matlab/generated/api.mc.html；清华出版社马尔可夫链教材 https://www.tup.tsinghua.edu.cn/upload/books/yz/034563-01.pdf。
+V0先编写闭式oracle、模型未实现红；V1迭代与数据；V2 TV图与逐步表；V3双宽真实浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。
