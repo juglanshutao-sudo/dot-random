@@ -1,0 +1,5 @@
+function validate(a,b,...v){if(typeof a!=='string'||typeof b!=='string'||!(/^[A-Z]{0,40}$/).test(a)||!(/^[A-Z]{0,40}$/).test(b))throw Error('每条序列最多40个大写英文字母（可空）');if(v.some(x=>!Number.isInteger(x)||x<0||x>20)||v.length!==4)throw Error('得分和罚分必须为0–20整数')}
+function solve(a,b,m,mm,o,e){validate(a,b,m,mm,o,e);let n=a.length,k=b.length,dp=Array.from({length:n+1},()=>Array.from({length:k+1},()=>[-Infinity,-Infinity,-Infinity])),prev=dp.map(row=>row.map(()=>[-1,-1,-1]));dp[0][0][0]=0;function take(i,j,t,pi,pj,delta){for(let s=0;s<3;s++){let v=dp[pi][pj][s]+delta(s);if(v>dp[i][j][t]){dp[i][j][t]=v;prev[i][j][t]=s}}}
+for(let i=0;i<=n;i++)for(let j=0;j<=k;j++){if(i&&j)take(i,j,0,i-1,j-1,()=>a[i-1]===b[j-1]?m:-mm);if(i)take(i,j,1,i-1,j,s=>-(s===1?e:o));if(j)take(i,j,2,i,j-1,s=>-(s===2?e:o))}
+let sc=Math.max(...dp[n][k]),t=dp[n][k].indexOf(sc),i=n,j=k,cols=[];while(i||j){let s=prev[i][j][t],x=t===2?'-':a[i-1],y=t===1?'-':b[j-1],v=t===0?(x===y?m:-mm):-(s===t?e:o);cols.unshift({x,y,v,t});if(t!==2)i--;if(t!==1)j--;t=s}return {score:sc,cols,top:cols.map(c=>c.x).join(''),bottom:cols.map(c=>c.y).join(''),dp}}
+if(typeof module!=='undefined')module.exports={solve,validate}

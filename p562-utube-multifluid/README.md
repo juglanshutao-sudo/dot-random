@@ -1,0 +1,2 @@
+# 多流体 U 形管压差
+[Penn State hydrostatics](https://www.me.psu.edu/cimbala/Learning/Fluid/Hydrostatics/applications.htm) 连通液体同高等压；[Louisiana Tech multi-fluid manometer](https://www2.latech.edu/~sajones/June/Study%20Guides/ChII.pdf#page=3) 多段压力步进；[UT manometer exercise](https://caee.webhost.utexas.edu/prof/kinnas/319lab/Applets/manSoln.htm) 压差符号教学。静止不可混溶理想液体，底液不轻于上液；密度上100–1500、底1500–3000 kg/m³；端液柱0–2m，界面.1–2m。给定几何反求压差，不预测液位动态或绝对压力。底部参考同高，独立两侧等压/反向积分验证。

@@ -1,0 +1,5 @@
+# 路径文字游标观察台 P572 v0.1.0
+ 实际需求：地图路径、弧形标牌和信息图需要沿SVG路径排版，改变方向和startOffset会影响字符位置，不能用路径首尾坐标的直觉代替原生排版。核实：[MDN textPath](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/textPath)；[MDN startOffset](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/startOffset)；[MDN getStartPositionOfChar](https://developer.mozilla.org/en-US/docs/Web/API/SVGTextContentElement/getStartPositionOfChar) 与 [getEndPositionOfChar](https://developer.mozilla.org/en-US/docs/Web/API/SVGTextContentElement/getEndPositionOfChar)。打开 index.html 离线。
+ 固定合成 AXIS（20px monospace），一条直线280用户单位或固定三次Bezier曲线，正向/反向，6种startOffset百分比/数值。实际 getTotalLength、getPointAtLength、字符起止和旋转；绘制真实SVG与原生API观察标记。直线参考从同一SVG普通未沿路径的相同字符起止 advance 测量，按正向20+offset+advance或反向300−offset−advance以及y=70预测，曲线仅报告有限的真实原生位置，无通用曲线公式。输入即时重新获取实际数据，非墨迹范围。无任意长文本、pathLength重映射、复合语言字体和复杂字形的保证。
+ V0预先写直线路径方向和offset域Node测试缺模块失败；V1模型完成并通过；V2原生双宽各24情形，直线逐字符起止与独立解析参考精确容差，曲线确认实际位置有限，参数切换、无页面溢出、真实截图通过；V3 Python重核48原始记录的24直线状态与24曲线观测，最大坐标差见 evidence/v3-oracle.txt。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

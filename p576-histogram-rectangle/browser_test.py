@@ -1,0 +1,14 @@
+import os
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.environ['CHROME_BIN'],args=['--no-sandbox'])
+ for name,w,h in [('desktop',1440,900),('mobile',320,780)]:
+  pg=b.new_page(viewport={'width':w,'height':h},offline=True);errors=[];pg.on('pageerror',lambda e:errors.append(str(e)));pg.goto(Path('index.html').resolve().as_uri());assert '最大面积 10 · 柱区间 [2,3] · 高 5' in pg.locator('#result').inner_text()
+  pg.locator('#example').click();assert '最大面积 6 · 柱区间 [0,1]' in pg.locator('#result').inner_text()
+  pg.locator('#a').fill('');assert '输入已变更' in pg.locator('#result').inner_text();assert pg.locator('#graph').inner_html()==''
+  pg.locator('#go').click();assert '最大面积 0 · 无正矩形' in pg.locator('#result').inner_text()
+  pg.locator('#a').fill('-1');pg.locator('#go').click();assert '整数' in pg.locator('#err').inner_text()
+  pg.locator('#a').fill(','.join(['1000000']*80));pg.locator('#go').click();assert '最大面积 80000000' in pg.locator('#result').inner_text();assert pg.evaluate('document.documentElement.scrollWidth<=innerWidth')
+  pg.locator('#a').fill('2,1,5,6,2,3');pg.locator('#go').click();assert not errors and pg.evaluate('document.documentElement.scrollWidth<=innerWidth');pg.screenshot(path='evidence/'+name+'.png',full_page=True);pg.close();print(name,'PASS',flush=True)
+ b.close()

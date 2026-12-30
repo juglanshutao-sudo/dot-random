@@ -1,27 +1,35 @@
 {
   "batch_id": "20261231-dot-36",
-  "status": "source_checkpoint_not_accepted",
+  "status": "all_source_checkpoint_not_accepted",
   "base_commit": "6b0cd618699ec4b2a89879095de89e9edcdfd912",
   "projects": [
     {
       "id": "P561",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p561-newton-rings-sagitta",
+      "entry_sha256": "cbd1429988cccacfe76c7700e7ea7aabdc20142bea0b02e81165db2cece6ba80"
     },
     {
       "id": "P562",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p562-utube-multifluid",
+      "entry_sha256": "109abdc023d53ed148f4dd980f830f8d5799a3d2e4dcd48192f6c0deaead9c3a"
     },
     {
       "id": "P563",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p563-floating-star-neutral",
+      "entry_sha256": "ec246d3d0429337f49541d6400dfaed3cdbd780b46401b4d7e5fcfc93c40724c"
     },
     {
       "id": "P564",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p564-beam-unit-load-energy",
+      "entry_sha256": "67345d7e045570517735cef987d7b8177e9dfbf035712c9425a86f32f1b0cf7f"
     },
     {
       "id": "P565",
@@ -32,8 +40,10 @@
     },
     {
       "id": "P566",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p566-nine-mills",
+      "entry_sha256": "dadb0762df1a41ce160564163daedb52e6e9d7342c9b72fd72207f919092e1c5"
     },
     {
       "id": "P567",
@@ -44,28 +54,38 @@
     },
     {
       "id": "P568",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p568-projective-ratio",
+      "entry_sha256": "baf6a4f27099655eedb2a0f626d7f1120592e33ff4da137d12bf406ab15145f3"
     },
     {
       "id": "P569",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p569-multiline-clamp",
+      "entry_sha256": "c40244b68de09fdd1dd7bfaf3a6a778f648d84a2d817e39a500fc187d37bfcf5"
     },
     {
       "id": "P570",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p570-scroll-align",
+      "entry_sha256": "1ddc1c8cb3cc86453db11872b9bba79089b420259d4e0bff8ffa54d38fbc9e71"
     },
     {
       "id": "P571",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p571-zoom-transform",
+      "entry_sha256": "5b80497967bc3e344d559ea776d40d305fe74cfae18aa34dabac0a9db58ba358"
     },
     {
       "id": "P572",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p572-textpath-offset",
+      "entry_sha256": "a0153cffba12e17e7c4893e51acb388b6c091f0f38e746c46adb94c36cddaddc"
     },
     {
       "id": "P573",
@@ -83,13 +103,17 @@
     },
     {
       "id": "P575",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p575-affine-alignment",
+      "entry_sha256": "ef4f4e1046dd25f7d6b72ccc2891c0be1e64e9cae3478e2620c5d97c3e28a9a9"
     },
     {
       "id": "P576",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p576-histogram-rectangle",
+      "entry_sha256": "fdcba8e9608eac0513bc166fa474041853dc8c6696c92a57a066c517cc042f3e"
     }
   ]
 }

@@ -1,0 +1,5 @@
+# 多行截断显影台 P569 v0.1.0
+ 真实需求：摘要、商品卡、课程卡片需要限制多行高度，不同于单行 text-overflow。已核实：[MDN line-clamp](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-clamp) 原生多行和 legacy 三属性组合；[MDN text-overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow) 单行 inline 方向、不是块底溢出；[MDN wrapping](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Text/Wrapping_breaking_text)；[MDN Overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Flow_layout_and_overflow)。打开 index.html 离线。
+ 实际使用 legacy -webkit-line-clamp/-webkit-box/-webkit-box-orient:vertical/overflow:hidden；测宽120/180/220、限制1–4行、固定line-height24px且无padding/border，正常和限制文本同一原始字符串，不手造省略号；报告真实盒高/24可见行盒、原生scrollHeight/Range rect数量（后两者可能包含隐藏文字，不是可见字符）。输入即时更新，非法空值清旧。用户自输入仅本地，最多160 UTF16 units。仅普通文本/维持固定行盒；不声称跨引擎或复杂内联内容兼容。
+ V0 预写域与可见行数Node测试缺模块失败；V1模型通过；V2真实 Chromium两宽各36组（英文长文、中文长文、短文×3宽×4限行），72原始实际几何与文本保留、陈旧清理、无页面溢出、双截图；V3 Python独立核验所有实际盒高及行数并计算截断数、最大减少行盒等效数。作者测试非独评。非P538单行clip/ellipsis。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

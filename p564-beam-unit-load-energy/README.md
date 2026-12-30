@@ -1,0 +1,2 @@
+# 虚单位力与弯曲能
+[Auburn Castigliano](https://www.eng.auburn.edu/~htippur/mech6300/Castiglianos%20method.pdf#page=5) 简支跨中例题；[Rice examples](https://www.clear.rice.edu/mech400/Castigliano_examples.pdf#page=2) 单位力法与虚荷载；[Missouri S&T course goals](https://web.mst.edu/jthomas/classes/3201/09.html) 明确要求选择单位荷载位置方向以及弯矩乘积积分。悬臂端点力/简支跨中力，L=.5–3、EI=1–1000、P=-5–5、q=0–1。统一向下为正，真实虚拟弯矩同符号约定；观察点与真实加载点处分段Simpson。独立闭式式由弹性线公式核对，弯曲能同样有闭式。仅恒EI、小挠度、忽略剪切/轴向/扭转。超过 |δ|/L=.05 给示意提示，不为实际结构、安全或设计依据。

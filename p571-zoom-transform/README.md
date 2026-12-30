@@ -1,0 +1,5 @@
+# 缩放几何实验室 P571 v0.1.0（探索）
+ 真实需求：组件放大、编辑器画布、UI缩放时需区分布局尺寸与视觉缩放；zoom改变布局，transform通常不重新占位。核实：[MDN zoom](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/zoom)；[MDN CSSOM determining dimensions](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Object_Model/Determining_the_dimensions_of_elements)；[MDN currentCSSZoom](https://developer.mozilla.org/en-US/docs/Web/API/Element/currentCSSZoom)；[MDN scale](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/scale)。打开 index.html 离线。
+ 实验：6倍率(.5,.75,1,1.25,1.5,2)×3 transform-origin(左上/中心/右下)×2原生CSS模式，固定flex目标80×50、兄弟40×30、gap8，无padding/border/收缩。实际目标视觉rect、offset尺寸、父布局rect、兄弟位置、computed zoom。额外原点对于 zoom 无效；zoom兄弟移动且父布局随缩放，transform视觉外伸但父占位不变。实际统计见 evidence/v3-oracle.txt；72原始记录分别来自两宽。
+ V0 预先写解析几何与非法域Node测试缺模块失败；V1参考几何模型通过；V2 两宽各36组真实浏览器矩形与独立解析参考全部匹配，输入变化实时更新、截图与无页面溢出；V3独立 Python 重算视觉位置、父布局、兄弟偏移和 offset，统计最大误差与变动范围。作者测试非独评。边界：不推广根zoom、嵌套、可变尺寸、浏览器/OS/无障碍、性能；不使用动画。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

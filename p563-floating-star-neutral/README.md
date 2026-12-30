@@ -1,0 +1,2 @@
+# 不平衡星形负载的中性点
+此前 P52 仅平衡 Y/Δ，P435 对称分量变换；本项不平衡星形边界条件不同。 [NJIT three phase measurement](https://ecelabs.njit.edu/ece494/lab1.php) 明确有无中性线比较教学；[Loughborough AC theory](https://learn.lboro.ac.uk/pluginfile.php/504412/mod_resource/content/1/FE-4_Power_in_AC_Circuits_Three-phase_Systems.pdf#page=19) 中性线电流；[Cardiff thesis](https://orca.cardiff.ac.uk/id/eprint/84259/1/2015ThomasLJPhD.pdf#page=51) 不平衡中性点电位与返回路径。理想正序单位相压，R=.5–10、X=-5–5，无线阻抗及实际接地。I相→n；连接中性线返回取n→N。悬浮KCL，连接n=0。公式独立代入复 KVL/KCL 验证；不涉及实际设备安全。

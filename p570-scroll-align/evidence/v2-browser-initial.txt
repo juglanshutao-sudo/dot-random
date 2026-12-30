@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p570-scroll-align/browser_test.py", line 12, in <module>
+    assert a['before']==ini and a['after']==want and a['top']==t-want and a['bottom']==t-want+40 and a['max']==240 and a['windowDelta']==0,(a,want)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'i': 5, 'p': 40, 'm': 10, 'block': 'nearest', 'init': 120, 'before': 120, 'after': 120, 'top': 40, 'bottom': 80, 'max': 240, 'windowDelta': 0}, 110)

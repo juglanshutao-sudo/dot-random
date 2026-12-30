@@ -1,0 +1,2 @@
+# 牛顿环：球面弓高近似
+[Harvard demonstration](https://sciencedemonstrations.fas.harvard.edu/presentations/newtons-rings) 薄膜相移及球面关系；[UCSB Newton rings](https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/84.27.html) 直角三角形弓高关系；[UC Berkeley homework](https://inst.eecs.berkeley.edu/~ee119/archive/sp09/Homework/solutions/HW12_Spr2009_solns.pdf#page=5) 明确计算曲率半径教学需求。R=1–1000mm，λ=400–700nm，n=1–1.5，m=1–50。一次反射π相移且垂直局部薄膜条件，m暗=整数，m亮=m+1/2。几何关系精确并不代表真实波动光学精确。固定120组；mpmath 60位二分解球面弓高方程，独立验证半径和近轴误差。
