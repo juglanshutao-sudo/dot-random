@@ -1,0 +1,1 @@
+(function(g){function valid(t,w,d){return typeof t==='string'&&t.length>0&&t.length<=80&&!/[\x00-\x1f]/.test(t)&&[80,120,200].includes(w)&&['ltr','rtl'].includes(d)}function side(d){return d==='rtl'?'left':'right'}function overflows(scroll,client){return scroll>client}const api={valid,side,overflows};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

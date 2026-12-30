@@ -1,0 +1,2 @@
+# 两端口级联次序
+[OSU ESE470](https://web.engr.oregonstate.edu/~webbky/ESE470_files/Section%204%20Transmission%20Lines.pdf#page=26) 明确矩阵乘积级联教学；[Utah ECE5320](https://my.ece.utah.edu/~ece5320/ECE%205320--Notes%20for%20Chapter%204.pdf#page=17) 串联、并联基本矩阵；[UChicago dissertation Appendix C](https://knowledge.uchicago.edu/record/1723/files/Zhong_uchicago_0330D_14694.pdf#page=150) 级联定义。抽象无源归一化网络，R=.1–5、L/G/C/ω=0–5、Rₗ=.1–5。I₂朝负载，V₁=1∠0，不含源内阻。S·P 是先串后并，P·S 相反；独立代数展开检查 A、D、传输幅比，矩阵行列式=1。不涉及实际设备或电路设计。

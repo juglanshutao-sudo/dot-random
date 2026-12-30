@@ -1,6 +1,6 @@
 {
   "batch_id": "20261231-dot-34",
-  "status": "source_checkpoint_not_accepted",
+  "status": "all_source_checkpoint_not_accepted",
   "base_commit": "5548f58ed439ba216cb8db6e81c1dec0d42717da",
   "projects": [
     {
@@ -12,28 +12,38 @@
     },
     {
       "id": "P530",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p530-viscoelastic-step",
+      "entry_sha256": "f1e675d18e705765cf0739c91b83b46be163aa5f56fd17aa4447507b72ef2e24"
     },
     {
       "id": "P531",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p531-compound-pendulum",
+      "entry_sha256": "f4f46f9c311db44bc6b2fe506f1ab5ef141d655e7a7896508d761006c99268a1"
     },
     {
       "id": "P532",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p532-twoport-abcd-order",
+      "entry_sha256": "4a9285aee4b1334af92571a2f06a2ad7ab4ea2cfce2ddabed4248d3b75d5a697"
     },
     {
       "id": "P533",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p533-gravity-rooms",
+      "entry_sha256": "3132dc552046c9e1c280357ae9a81a8babe1ce3d592b9c8668d07ed835e7e6bc"
     },
     {
       "id": "P534",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p534-neutron",
+      "entry_sha256": "6c7121bfe50562744d08497754f288c23231706924f907e0bd5d32f2df88ffef"
     },
     {
       "id": "P535",
@@ -44,18 +54,24 @@
     },
     {
       "id": "P536",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p536-complex-sine",
+      "entry_sha256": "a07e7a4d6991573b839f13bdc926cbdfcb69943ac7cc6a3028f8e05b4f6bf788"
     },
     {
       "id": "P537",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p537-dialog-modal",
+      "entry_sha256": "7ce1ce873739bdf532fdca9c6b7373eca59fee36cea6a009cc98131e7540e43e"
     },
     {
       "id": "P538",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p538-text-overflow",
+      "entry_sha256": "8175787b0b624ed460309742ddda827d1655397bc9ddfe0f56b40db7060e4b42"
     },
     {
       "id": "P539",
@@ -87,13 +103,17 @@
     },
     {
       "id": "P543",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p543-triangulation-cost",
+      "entry_sha256": "663a01156d63e0bb6005027d84b9a6f04a896da436ed390a3441decff3bb48a7"
     },
     {
       "id": "P544",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p544-palindrome-cuts",
+      "entry_sha256": "5fabe5e4cd56b84771acbd50513ece2da8f2753a663350b2794f9efdaa2e42e8"
     }
   ]
 }

@@ -1,0 +1,1 @@
+(function(g){const sin=(x,y)=>[Math.sin(x)*Math.cosh(y),Math.cos(x)*Math.sinh(y)],cos=(x,y)=>[Math.cos(x)*Math.cosh(y),-Math.sin(x)*Math.sinh(y)];function critical(lo,hi){let a=[];for(let k=Math.ceil((lo-Math.PI/2)/Math.PI);Math.PI/2+k*Math.PI<=hi+1e-14;k++)a.push(Math.PI/2+k*Math.PI);return a}g.C={sin,cos,critical};if(typeof module!=='undefined')module.exports=g.C})(globalThis)

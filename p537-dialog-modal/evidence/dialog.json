@@ -1,0 +1,1333 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "viewport": 1440,
+      "step": "background closed",
+      "native": {
+        "mode": "closed",
+        "active": "outside",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "showModal autofocus",
+      "native": {
+        "mode": "modal",
+        "active": "field",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "modal Tab",
+      "native": {
+        "mode": "modal",
+        "active": "probe",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "modal second Tab",
+      "native": {
+        "mode": "modal",
+        "active": "close",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "modal Shift+Tab",
+      "native": {
+        "mode": "modal",
+        "active": "probe",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "modal probe denied",
+      "native": {
+        "mode": "modal",
+        "active": "probe",
+        "count": 1,
+        "probe": "\u80cc\u666f focus() \u672a\u83b7\u5f97\u7126\u70b9"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "Esc closes modal",
+      "native": {
+        "mode": "closed",
+        "active": "modal",
+        "count": 1,
+        "probe": "\u80cc\u666f focus() \u672a\u83b7\u5f97\u7126\u70b9"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "show autofocus",
+      "native": {
+        "mode": "nonmodal",
+        "active": "field",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "nonmodal probe succeeds",
+      "native": {
+        "mode": "nonmodal",
+        "active": "outside",
+        "count": 1,
+        "probe": "\u80cc\u666f focus() \u6210\u529f"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "nonmodal background click",
+      "native": {
+        "mode": "nonmodal",
+        "active": "outside",
+        "count": 2,
+        "probe": "\u80cc\u666f focus() \u6210\u529f"
+      },
+      "logs": [
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "close nonmodal",
+      "native": {
+        "mode": "closed",
+        "active": "nonmodal",
+        "count": 2,
+        "probe": "\u80cc\u666f focus() \u6210\u529f"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "explicit modal close",
+      "native": {
+        "mode": "closed",
+        "active": "modal",
+        "count": 2,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "background closed",
+      "native": {
+        "mode": "closed",
+        "active": "outside",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "showModal autofocus",
+      "native": {
+        "mode": "modal",
+        "active": "field",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "modal Tab",
+      "native": {
+        "mode": "modal",
+        "active": "probe",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "modal second Tab",
+      "native": {
+        "mode": "modal",
+        "active": "close",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "modal Shift+Tab",
+      "native": {
+        "mode": "modal",
+        "active": "probe",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "modal probe denied",
+      "native": {
+        "mode": "modal",
+        "active": "probe",
+        "count": 1,
+        "probe": "\u80cc\u666f focus() \u672a\u83b7\u5f97\u7126\u70b9"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "Esc closes modal",
+      "native": {
+        "mode": "closed",
+        "active": "modal",
+        "count": 1,
+        "probe": "\u80cc\u666f focus() \u672a\u83b7\u5f97\u7126\u70b9"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "show autofocus",
+      "native": {
+        "mode": "nonmodal",
+        "active": "field",
+        "count": 1,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "nonmodal probe succeeds",
+      "native": {
+        "mode": "nonmodal",
+        "active": "outside",
+        "count": 1,
+        "probe": "\u80cc\u666f focus() \u6210\u529f"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "nonmodal background click",
+      "native": {
+        "mode": "nonmodal",
+        "active": "outside",
+        "count": 2,
+        "probe": "\u80cc\u666f focus() \u6210\u529f"
+      },
+      "logs": [
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "close nonmodal",
+      "native": {
+        "mode": "closed",
+        "active": "nonmodal",
+        "count": 2,
+        "probe": "\u80cc\u666f focus() \u6210\u529f"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "dialog"
+        },
+        {
+          "kind": "cancel",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "explicit modal close",
+      "native": {
+        "mode": "closed",
+        "active": "modal",
+        "count": 2,
+        "probe": "\u5c1a\u672a\u5c1d\u8bd5"
+      },
+      "logs": [
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "focus",
+          "id": "other"
+        },
+        {
+          "kind": "focus",
+          "id": "outside"
+        },
+        {
+          "kind": "probe",
+          "id": "outside"
+        },
+        {
+          "kind": "click",
+          "id": "outside"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "nonmodal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "field"
+        },
+        {
+          "kind": "open",
+          "id": "modal"
+        },
+        {
+          "kind": "focus",
+          "id": "close"
+        },
+        {
+          "kind": "focus",
+          "id": "modal"
+        },
+        {
+          "kind": "close",
+          "id": "dialog"
+        }
+      ]
+    }
+  ]
+}

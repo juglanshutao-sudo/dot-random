@@ -1,0 +1,7 @@
+[project]/p538-text-overflow/browser_test.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  diff=ImageChops.difference(*imgs);box=diff.getbbox();n=sum(any(t) for t in diff.getdata());o=r[0]['scroll']>r[0]['client']
+Traceback (most recent call last):
+  File "[project]/p538-text-overflow/browser_test.py", line 15, in <module>
+    assert bool(n)==o,(txt,d,w,r,box,n)
+           ^^^^^^^^^^
+AssertionError: ('ABC', 'ltr', 80, [{'id': 'clip', 'client': 80, 'scroll': 80, 'range': 32.515625, 'css': 'clip', 'direction': 'ltr'}, {'id': 'ellipsis', 'client': 80, 'scroll': 80, 'range': 32.515625, 'css': 'ellipsis', 'direction': 'ltr'}], (0, 0, 80, 33), 399)

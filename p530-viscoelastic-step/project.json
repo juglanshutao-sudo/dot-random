@@ -1,0 +1,24 @@
+{
+  "id": "P530",
+  "batch_id": "20261231-dot-34",
+  "path": "p530-viscoelastic-step",
+  "title": "黏弹性阶跃响应",
+  "summary": "Maxwell 与 Kelvin–Voigt 理想线性模型的蠕变、松弛与瞬态限制",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 361,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

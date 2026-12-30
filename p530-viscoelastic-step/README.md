@@ -1,0 +1,2 @@
+# 黏弹性阶跃响应
+MIT [Engineering Viscoelasticity](https://web.mit.edu/course/3/3.11/www/modules/visco.pdf) 蠕变与松弛实验需求；[Miami University Kelvin-Voigt](https://sites.miamioh.edu/polymodmw/kelvin-voigt-model/) 明确应变阶跃奇点；[Columbia lecture](https://www.ldeo.columbia.edu/~benh/courses/Qclass/L02_GENL_VE.pdf) 串并联蠕变与恢复。E 1–100 MPa，η 1–200 MPa·s，q 0–5，线性仅课堂。Maxwell σ恒定：ε=σ/E+σt/η；ε恒定：σ=Eε exp(-t/τ)。KV 恒应力：ε=σ/E(1-exp(-t/τ))；恒应变：σ=Eε（t>0），理想起点黏壶冲量不可绘作有限数。归一化应力σ/E和应变均.01，独立公式核对。非实验拟合。

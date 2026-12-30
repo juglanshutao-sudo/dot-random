@@ -1,0 +1,3 @@
+[project]/p538-text-overflow/browser_test.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  diff=ImageChops.difference(*imgs);box=diff.getbbox();n=sum(any(t) for t in diff.getdata());o=r[0]['scroll']>r[0]['client']
+24 native text-overflow geometry and raster comparisons, stale invalidation, dual viewport PASS

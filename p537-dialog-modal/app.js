@@ -1,0 +1,7 @@
+const $=id=>document.getElementById(id),d=$('dialog');let logs=[],count=0,probe='尚未尝试';const ids=['outside','modal','nonmodal','close','field','dialog'];
+function who(){return document.activeElement.id||'other'}
+function read(){return {mode:M.mode(d.open,d.matches(':modal')),active:who(),count,probe}}
+function paint(){let s=read();$('counter').textContent='背景点击 '+count+' 次';$('status').textContent='状态 '+s.mode+' · 焦点 '+s.active;$('dmode').textContent=s.mode;$('dstatus').textContent='真实焦点 '+s.active+'；'+probe;$('events').replaceChildren();for(let r of logs){let tr=document.createElement('tr');for(let v of [r.kind,r.id]){let td=document.createElement('td');td.textContent=v;tr.append(td)}$('events').append(tr)}}
+function log(k,i){logs=M.append(logs,k,i);paint()}
+function open(m){if(d.open)return;probe='尚未尝试';m?d.showModal():d.show();log('open',m?'modal':'nonmodal')}
+$('modal').onclick=()=>open(true);$('nonmodal').onclick=()=>open(false);$('close').onclick=()=>d.close();$('probe').onclick=()=>{$('outside').focus();probe='背景 focus() '+(who()==='outside'?'成功':'未获得焦点');log('probe','outside')};$('outside').onclick=()=>{count++;log('click','outside')};d.addEventListener('close',()=>log('close','dialog'));d.addEventListener('cancel',()=>log('cancel','dialog'));document.addEventListener('focusin',e=>log('focus',ids.includes(e.target.id)?e.target.id:'other'));document.addEventListener('focusout',()=>requestAnimationFrame(paint));$('clear').onclick=()=>{logs=[];paint()};paint()

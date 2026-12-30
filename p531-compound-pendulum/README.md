@@ -1,0 +1,2 @@
+# 复摆等效摆长
+[CCNY Gravitation lab](https://gibbs.ccny.cuny.edu/teaching/s2021/labs/GravitationalAcceleration/GAcc.php) 等效摆长测量；[ASU demo](https://pirt.asu.edu/demos/3A15.20) 支点与质量分布教学；[Purdue meter stick](https://www.physics.purdue.edu/demos/display_page.php?item=1S-03) 质心无周期和均匀杆2L/3。模型为细杆与端点质点，均匀重力、无阻尼、小角度。L=.2–2m，m=.2–5kg，M=0–5kg，p=0–1。支点质心重合时无重力复原，数值阈值1e−12L。理论 d=k 最短周期针对不限制支点的公式；图只画杆内支点。独立直接积分 I=mL²(1/3−p+p²)+ML²(1−p)² 对照平行轴。
