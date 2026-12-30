@@ -1,0 +1,23 @@
+PASS COP
+PASS energy
+PASS difference
+PASS zero work
+PASS near equal
+PASS invalid
+[project]/p242-reversible-cop/model.js:1
+(function(g){function solve(Tc,Th,W){let lim=(x,a,b)=>Number.isFinite(x)&&x>=a&&x<=b;if(!lim(Tc,1,2000)||!lim(Th,1,2000)||Th-Tc<1e-6||!lim(W,0,1e6))throw Error('Tc,Th=1–2000 K，Th−Tc≥10⁻⁶K；输入功0–10⁶ kJ/周期');let dt=Th-Tc,copR=Tc/dt,copHP=Th/dt,Qc=W*copR,Qh=W+Qc;return {Tc,Th,W,dt,copR,copHP,Qc,Qh,entropyC:Qc/Tc,entropyH:Qh/Th}}
+                                                                                                                                                    ^
+
+Error: Tc,Th=1–2000 K，Th−Tc≥10⁻⁶K；输入功0–10⁶ kJ/周期
+    at solve ([project]/p242-reversible-cop/model.js:1:155)
+    at [project]/p242-reversible-cop/test.cjs:7:275
+    at t ([project]/p242-reversible-cop/test.cjs:1:98)
+    at Object.<anonymous> ([project]/p242-reversible-cop/test.cjs:7:163)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+
+Node.js v24.24.0

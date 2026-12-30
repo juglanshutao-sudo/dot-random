@@ -1,0 +1,21 @@
+fce925688de1145652e61b339816f3c57663c356640755b33788b8a525f58463  index.html
+337de49ad8d4946a047709137a8f9dc78081b89844d5f14d5e02e9492fe0145b  core.js
+24af4ad1827a9080f66d78741b93d26cd94723f6edbb6ad6efdf5742c8544c9c  ui.js
+✔ weighted row and column sums differ (9.602637ms)
+✔ four original unique binary boards (23.92146ms)
+✔ zero and max weights and unknown constraints (2.536422ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 403.492539
+4 independent residual-column pruning of weighted row subset choices unique
+5 independent residual-column pruning of weighted row subset choices unique
+5 independent residual-column pruning of weighted row subset choices unique
+6 independent residual-column pruning of weighted row subset choices unique
+[{"n": 4, "solution": [0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 0], "rows": [3, 4, 6, 5], "cols": [3, 7, 8, 2]}, {"n": 5, "solution": [0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 1, 0, 1, 1], "rows": [5, 11, 11, 3, 11], "cols": [6, 14, 2, 8, 11]}, {"n": 5, "solution": [0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 1, 0], "rows": [5, 13, 11, 6, 7], "cols": [2, 7, 7, 14, 6]}, {"n": 6, "solution": [0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0], "rows": [3, 12, 11, 16, 18, 4], "cols": [8, 9, 16, 10, 14, 9]}]
+320 four independent weighted subset solutions, wrong clue deadend, all row/col indicators, undo/hint/reset
+1440 four independent weighted subset solutions, wrong clue deadend, all row/col indicators, undo/hint/reset

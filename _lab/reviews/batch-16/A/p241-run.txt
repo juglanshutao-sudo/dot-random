@@ -1,0 +1,24 @@
+8db621eaa3dc723deb66c1a3d738955c1e300b2b8dc7718a6a49720922a7600d  index.html
+b97c2dc40b40831f27cde307a4ec9f7997f06f87de2e3c6e6eaccc71e6f40f1e  model.js
+02f17cf3b86ea7caf7fd28067fbbdb60c8d977af4998b935db08272fe12e0398  app.js
+1014c9cea594b318cdf36d970269a998d378bf631a0644dcf4357ab6c21a1cd4  evidence/experiment.csv
+5ba9edac27f1fee514c6a6c74f15af04635609e56de7fd202c9c143a85b083d2  evidence/experiment.json
+PASS zero
+PASS exact
+PASS cooling
+PASS tiny increment
+PASS absolute boundary
+PASS bounds
+6 passed
+✔ test.cjs (250.536572ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 267.157306
+108 archive + 32 boundary, 80 digit quartic physics/tiny difference & impossible/zeroK; max relative discrepancy 1.0947020416998963e-15 full CSV exact
+320 actual zeroK/impossible/tiny q/max heat and quartic check, 3 stale/invalid, SVG301 points
+1440 actual zeroK/impossible/tiny q/max heat and quartic check, 3 stale/invalid, SVG301 points

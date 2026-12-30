@@ -10,7 +10,10 @@ with sync_playwright() as p:
   pg.locator('#narrow').click();assert float(pg.locator('#stats b').first.inner_text())==300
   pg.locator('#Th').fill('300');assert '待重算' in pg.locator('#status').inner_text();assert pg.locator('#result tr').count()==0
   pg.locator('#solve').click();assert pg.locator('#stats b').count()==0
-  pg.locator('#Th').fill('300.00001');pg.locator('#W').fill('1000000');pg.locator('#solve').click();assert float(pg.locator('#stats b').first.inner_text())>1e7
+  pg.locator('#Th').fill('300.000001');pg.locator('#W').fill('1000000');pg.locator('#solve').click();assert float(pg.locator('#stats b').first.inner_text())==3e8
+  assert float(pg.locator('#stats b').nth(2).inner_text())==1e-6
+  pg.locator('#Th').fill('300.0000009999999');pg.locator('#solve').click();assert pg.locator('#stats b').count()==0
+  pg.locator('#Tc').fill('1');pg.locator('#Th').fill('1.000001');pg.locator('#solve').click();assert float(pg.locator('#stats b').first.inner_text())==1e6
   assert pg.evaluate('document.documentElement.scrollWidth<=innerWidth')
   pg.locator('#reset').click();assert pg.locator('#curve polyline').count()==2
   pg.screenshot(path=str(r/f'evidence/{name}.png'),full_page=True);assert not err;assert all(x.startswith('file:') for x in req);pg.close()

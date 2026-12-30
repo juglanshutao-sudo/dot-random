@@ -1,0 +1,22 @@
+e26ce9beaa83a502772f38dfb107766788558f14df7a3d19313933e20f772c7b  index.html
+87868824c8c0357c94e5e439d7bd66c4fdc7d84da0ce4a2e77b21ec54dfc35fb  core.js
+2ff262deeac0441b2bc77114217d9d07dfa4826c874b9c261cc1c435154ecc0a  ui.js
+✔ all 2925 distinct triples match direct rule (75.031813ms)
+✔ four deterministic boards have exact complete partition (122.01232ms)
+✔ no triples and empty success distinct (0.534405ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1009.263507
+9 cards; independent exact-cover partition, groups 6
+12 cards; independent exact-cover partition, groups 9
+15 cards; independent exact-cover partition, groups 18
+18 cards; independent exact-cover partition, groups 33
+2925 all deck triples, four original full-deck partitions
+[{"a": [9, 14, 22, 19, 3, 16, 6, 24, 1], "path": [[14, 19, 6], [22, 16, 1], [9, 3, 24]], "wrong": [9, 14, 22]}, {"a": [21, 19, 24, 12, 14, 20, 18, 9, 8, 25, 7, 3], "path": [[24, 9, 3], [21, 20, 25], [14, 18, 7], [19, 12, 8]], "wrong": [21, 19, 24]}, {"a": [9, 16, 14, 24, 19, 5, 6, 10, 20, 15, 11, 23, 12, 8, 3], "path": [[9, 24, 3], [16, 11, 12], [14, 20, 8], [19, 5, 15], [6, 10, 23]], "wrong": [9, 16, 24]}, {"a": [9, 10, 15, 25, 7, 14, 3, 2, 17, 18, 19, 6, 11, 22, 5, 24, 26, 1], "path": [[10, 19, 1], [9, 25, 5], [15, 6, 24], [14, 17, 11], [7, 3, 2], [18, 22, 26]], "wrong": [9, 10, 15]}]
+320 four decks independent partition, invalid triple, hint/undo/score/remove/reset, all cards removed
+1440 four decks independent partition, invalid triple, hint/undo/score/remove/reset, all cards removed
