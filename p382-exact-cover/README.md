@@ -1,0 +1,2 @@
+# 精确覆盖台（P382）
+双击 index.html。1–16行列二值矩阵，拒全零行，重复行独立ID。Algorithm X最少候选列启发式、显式删除冲突，再完整回溯所有解，无解/死路显示。非DLX链表实现。400随机小矩阵独立全部行子集枚举核对全解集合。需求/参考：Knuth原论文 https://ai.dmi.unibas.ch/research/reading_group/knuth-arxiv2000.pdf；UT Austin exact cover验证 https://www.cs.utexas.edu/~moore/acl2/workshop-2023/slides/hardin-dancing-links-rust-slides.pdf；Berkeley Sudoku应用 https://www.ocf.berkeley.edu/~jchu/publicportal/sudoku/sudoku.paper.html。V0子集oracle先红；V1算法；V2真实解和回溯表；V3双宽离线Chromium。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。
