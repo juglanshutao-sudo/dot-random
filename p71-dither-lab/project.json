@@ -1,1 +1,30 @@
-{"id":"P71","path":"p71-dither-lab","title":"色点观察室","summary":"最近邻与误差扩散色彩量化的144组固定配对实验、像素和块均值MSE及CSV","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P71",
+  "path": "p71-dither-lab",
+  "title": "色点观察室",
+  "summary": "最近邻与误差扩散色彩量化的144组固定配对实验、像素和块均值MSE及CSV",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-05",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "e0b408dac7e8764ccf224718a0dd19e7b236216ad715bd70d25fb24ce18a3756",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/A/P71.md",
+    "_lab/reviews/batch-05/B/P71.md",
+    "_lab/reviews/batch-05/root/P71.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

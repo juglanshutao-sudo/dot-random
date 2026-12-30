@@ -2,171 +2,385 @@
   "batch_id": "20261230-dot-05",
   "mode": "create_batch",
   "target": 16,
-  "status": "in_progress_not_reviewed",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "f7c952d984bcc5f7837d80271520f842708a992b",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P65",
-      "title": "传感器平滑滤波探索",
-      "author": "mechanics03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p65-sensor-smoothing",
-      "entry_sha256": "3b7d56a265a680a7dfb14f7ddcc62a7444517573a7c432619817a669e40acf27"
+      "author": "mechanics03",
+      "title": "平滑回声实验",
+      "summary": "匹配低频群延迟、白噪声方差的因果SMA/EMA，固定种子探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "3b7d56a265a680a7dfb14f7ddcc62a7444517573a7c432619817a669e40acf27",
+      "entry_blob_sha": "7a903f9588fbd1a1cc7a5e40e1097b84bc0ca3ba",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/A/P65.md",
+        "_lab/reviews/batch-05/B/P65.md",
+        "_lab/reviews/batch-05/root/P65.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P66",
-      "title": "复合截面形心惯性矩",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p66-section-centroid",
-      "entry_sha256": "fa0d81a55c2315e43b61c4eeb5671c0df07b2cb5474926bee635deb8e5090f8e"
+      "author": "mechanics03",
+      "title": "截面形心工坊",
+      "summary": "复合矩形、圆、三角形与教学孔洞的形心、惯性矩和惯性积",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "fa0d81a55c2315e43b61c4eeb5671c0df07b2cb5474926bee635deb8e5090f8e",
+      "entry_blob_sha": "e8177c3f02fed604893e983c9d654810e241ec84",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/visual03/P66.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P67",
-      "title": "直流电机耦合教学",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p67-dc-motor",
-      "entry_sha256": "0a2a72f4cf46aa51343d09c95c8074c126fad3b911a5ec3f00fa7ae21f2b9a9c"
+      "author": "mechanics03",
+      "title": "电机双域实验台",
+      "summary": "电流转速耦合的线性直流电机解析阶跃、稳态与功率守恒",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c99183531d888c71bc4b4ad24bb6eec7c0b04cfdbc0cd7f925d1e927f1a3fc10",
+      "entry_blob_sha": "17ecb9eebe473123925a044108cc539098344e7b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/visual03/P67.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-05/visual03/P67-v0.1.0.md"
+      ]
     },
     {
       "id": "P68",
-      "title": "分段圆轴扭转",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p68-torsion-sections",
-      "entry_sha256": "34ca7c9efa9bf6da811d253c8da10d2bbec396df97aa468023b6eca53b354b18"
+      "author": "mechanics03",
+      "title": "分段扭转图解",
+      "summary": "串联圆轴右侧扭矩累计、分段刚度、扭转角及支座平衡",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7b4d63c19498d3a8e434bff8bac590491623e53c91f39331f0dbf4cc28588393",
+      "entry_blob_sha": "1155b64bb5190642362e5bd2315cf24f70fcee23",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/visual03/P68.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-05/visual03/P68-v0.1.0.md"
+      ]
     },
     {
       "id": "P69",
-      "title": "灯阵翻转谜题",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p69-lights-out",
-      "entry_sha256": "4df6cc6460a5509e649cab380fc4fc343ecc18330fc3c8f6e1542ebfeffe5f38"
+      "author": "visual03",
+      "title": "熄光序列",
+      "summary": "灯阵翻转四关、模2消元及自由变量枚举验证最少步",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "4df6cc6460a5509e649cab380fc4fc343ecc18330fc3c8f6e1542ebfeffe5f38",
+      "entry_blob_sha": "a0da1854e2d25f1836eaf853590945e2af2a415d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/A/P69.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P70",
-      "title": "原创逻辑扫雷",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p70-mine-logic",
-      "entry_sha256": "de9e265a68f03d08a64929a4d76326c8ae2206cc18bb637f78fa3be4093a7722"
+      "author": "visual03",
+      "title": "地脉观察站",
+      "summary": "固定种子扫雷、首揭安全、触屏标雷与局部逻辑提示",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "de9e265a68f03d08a64929a4d76326c8ae2206cc18bb637f78fa3be4093a7722",
+      "entry_blob_sha": "3aa89adefa9534b1475ee561c43ec0d31837a509",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/A/P70.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P71",
-      "title": "色彩量化误差扩散",
-      "author": "visual03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p71-dither-lab",
-      "entry_sha256": "e0b408dac7e8764ccf224718a0dd19e7b236216ad715bd70d25fb24ce18a3756"
+      "author": "visual03",
+      "title": "色点观察室",
+      "summary": "最近邻与误差扩散色彩量化的144组固定配对实验、像素和块均值MSE及CSV",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e0b408dac7e8764ccf224718a0dd19e7b236216ad715bd70d25fb24ce18a3756",
+      "entry_blob_sha": "daf21f436a3b11ed3069f18ce7966cffe1429429",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/A/P71.md",
+        "_lab/reviews/batch-05/B/P71.md",
+        "_lab/reviews/batch-05/root/P71.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P72",
-      "title": "等距积木构图",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p72-isometric-blocks",
-      "entry_sha256": "3de6831d56a37696452ae520a351a2fa6725ca8a21a167d1a122077c0d467a9c"
+      "author": "visual03",
+      "title": "积木构图室",
+      "summary": "分层彩色积木编辑、等距投影旋转与可见面排序、SVG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3de6831d56a37696452ae520a351a2fa6725ca8a21a167d1a122077c0d467a9c",
+      "entry_blob_sha": "0d096c411a246428bbb7eba9a7878be76641668d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/A/P72.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P73",
-      "title": "本地书目重复审计",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p73-bib-audit",
-      "entry_sha256": "d54acf76841cc8c14a8d5b975f9b3ff636d804f897eba49fc8b80e810a17749f"
+      "author": "utility03",
+      "title": "书目查重台",
+      "summary": "本地 DOI/BibTeX 有限语法重复与字段冲突审计",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "d54acf76841cc8c14a8d5b975f9b3ff636d804f897eba49fc8b80e810a17749f",
+      "entry_blob_sha": "6f37b77f178a572c10568973cc1081eeac26c44f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/B/P73.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P74",
-      "title": "物理尺寸标签排版",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p74-label-grid",
-      "entry_sha256": "0cdf71faaf5f7b2bef2473a5da61cf3f39e44c491d93cabd57628d143d3d66fe"
+      "author": "utility03",
+      "title": "标签拼版尺",
+      "summary": "毫米物理标签排版、越界校验及等比例SVG输出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "0cdf71faaf5f7b2bef2473a5da61cf3f39e44c491d93cabd57628d143d3d66fe",
+      "entry_blob_sha": "3234cd653b70a89e60ab37e7042c9e9d3facea1a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/B/P74.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P75",
-      "title": "中文断行标点禁则",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p75-cn-linebreak",
-      "entry_sha256": "7147470f81f835e4642b7502d7f8ebf86dbf41a03aad01ccfc89441604d0dbb1"
+      "author": "utility03",
+      "title": "句读分栏",
+      "summary": "中文字素格宽模型的断行禁则与朴素结果比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "7147470f81f835e4642b7502d7f8ebf86dbf41a03aad01ccfc89441604d0dbb1",
+      "entry_blob_sha": "e9ac755457f5742129f57a2eff6435c213d18710",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/B/P75.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P76",
-      "title": "决策表覆盖冲突审计",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p76-rule-audit",
-      "entry_sha256": "a691f503ba38a7deb23bd2dd8861b9a3670c6c8229f74b84dbe9519dee6391ba"
+      "author": "utility03",
+      "title": "规则光谱",
+      "summary": "有限布尔决策表全枚举缺口、重叠、冲突与冗余规则",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a691f503ba38a7deb23bd2dd8861b9a3670c6c8229f74b84dbe9519dee6391ba",
+      "entry_blob_sha": "10d35dd0a029deb2a4a06cce9d46eb5915ce06d0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/B/P76.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P77",
-      "title": "最小生成树实验",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p77-mst-lab",
-      "entry_sha256": "26e82f957dba265ef949af0a33c085ada6c6ce7c20ffb53061d64d74dab76924"
+      "author": "systems03",
+      "title": "生成树切片",
+      "summary": "Kruskal与Prim真实图结构实验及遍历计数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "26e82f957dba265ef949af0a33c085ada6c6ce7c20ffb53061d64d74dab76924",
+      "entry_blob_sha": "726ab828669f74801f8c23f58ac0794375bc3513",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/A/P77.md",
+        "_lab/reviews/batch-05/B/P77.md",
+        "_lab/reviews/batch-05/root/P77.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P78",
-      "title": "Count-Min Sketch频数实验",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p78-count-min",
-      "entry_sha256": "aff9a281dce5aebc8598cae48d63dae2182e6c8d2c48eb6b3ae361c799331e43"
+      "author": "systems03",
+      "title": "频数薄片",
+      "summary": "Count-Min Sketch 真实流频数估计、碰撞诊断与原始误差分布",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "aff9a281dce5aebc8598cae48d63dae2182e6c8d2c48eb6b3ae361c799331e43",
+      "entry_blob_sha": "174b12e95cb227979084950c42ba9d92269ee1c4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/A/P78.md",
+        "_lab/reviews/batch-05/B/P78.md",
+        "_lab/reviews/batch-05/root/P78.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P79",
-      "title": "教学CPU流水线冒险",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p79-pipeline",
-      "entry_sha256": "21dd88cd4da789f651eab1b3751c80d633724051c47b1e4423e0f17dae075679"
+      "author": "systems03",
+      "title": "流水线显微镜",
+      "summary": "虚拟算术流水线真实逐拍数据冒险、转发和停顿比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "21dd88cd4da789f651eab1b3751c80d633724051c47b1e4423e0f17dae075679",
+      "entry_blob_sha": "4d8a2bb174e2d30e8db4e97b0ff29a0c793c1a2b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/B/P79.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P80",
-      "title": "IEEE754 双精度教学",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p80-float64",
-      "entry_sha256": "1508dff198739cae3b94b46ff9b0698f8cb5e3b6f28972c7afe88a3476e56f08"
+      "author": "systems03",
+      "title": "双精度解剖台",
+      "summary": "IEEE754 binary64 位翻转、精确有理数误差、中点偶数舍入与边界",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "1508dff198739cae3b94b46ff9b0698f8cb5e3b6f28972c7afe88a3476e56f08",
+      "entry_blob_sha": "42bc1d58f4ee058a4b6ba0cea1381aa361190cfd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-05/B/P80.md"
+      ],
+      "historical_review_reports": []
     }
   ],
-  "accepted": 0,
-  "checkpoint_note": "保存16个真实作者源码/独立评审的阶段快照；P67/68修后需最终冻结，未验收不计成品。"
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 12,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

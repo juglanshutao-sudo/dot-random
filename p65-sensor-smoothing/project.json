@@ -1,1 +1,37 @@
-{"id":"P65","batch_id":"20261230-dot-05","path":"p65-sensor-smoothing","title":"平滑回声实验","summary":"匹配低频群延迟、白噪声方差的因果SMA/EMA，固定种子探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":7,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/paired.csv","evidence/experiment.txt"]}
+{
+  "id": "P65",
+  "batch_id": "20261230-dot-05",
+  "path": "p65-sensor-smoothing",
+  "title": "平滑回声实验",
+  "summary": "匹配低频群延迟、白噪声方差的因果SMA/EMA，固定种子探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/paired.csv",
+    "evidence/experiment.txt"
+  ],
+  "entry_sha256": "3b7d56a265a680a7dfb14f7ddcc62a7444517573a7c432619817a669e40acf27",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/A/P65.md",
+    "_lab/reviews/batch-05/B/P65.md",
+    "_lab/reviews/batch-05/root/P65.md"
+  ]
+}

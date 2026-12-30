@@ -1,1 +1,27 @@
-{"id":"P74","batch_id":"20261230-dot-05","path":"p74-label-grid","title":"标签拼版尺","summary":"毫米物理标签排版、越界校验及等比例SVG输出","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P74",
+  "batch_id": "20261230-dot-05",
+  "path": "p74-label-grid",
+  "title": "标签拼版尺",
+  "summary": "毫米物理标签排版、越界校验及等比例SVG输出",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "0cdf71faaf5f7b2bef2473a5da61cf3f39e44c491d93cabd57628d143d3d66fe",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/B/P74.md"
+  ]
+}

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ normalize DOI prefix ASCII only (3.513789ms)
+✔ literal URL escaped DOI (0.451039ms)
+✔ same conflict and missing (0.924513ms)
+✔ parse multiline records (4.920582ms)
+✔ fail closed malformed and duplicate fields (1.607674ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 345.23726
+
+$ python browser_test.py
+PASS duplicate/conflict + CSV + malformed + stale + safe text + mobile + offline

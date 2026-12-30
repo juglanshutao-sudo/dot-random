@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ start punctuation fixed (9.031103ms)
+✔ end opening punctuation (1.561834ms)
+✔ hard break kept, unsatisfiable flagged (3.671665ms)
+✔ ASCII half and grapheme cluster (0.34623ms)
+✔ paired punctuation and input limits (4.523568ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 476.250847
+
+$ python browser_test.py
+PASS naive vs rules + original text + unsatisfiable + TXT + mobile/offline

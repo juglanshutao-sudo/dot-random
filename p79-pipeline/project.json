@@ -1,1 +1,32 @@
-{"id":"P79","title":"流水线显微镜","summary":"虚拟算术流水线真实逐拍数据冒险、转发和停顿比较","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p79-pipeline","review":"independent_pending","references":["https://www.cs.cornell.edu/courses/cs3410/2017sp/labs/lab5/","https://people.eecs.berkeley.edu/~kubitron/courses/cs152-S03/lectures/lec14-pipelining-details.pdf","https://www.csl.cornell.edu/courses/ece4750-bak/handouts/ece4750-T02-proc-uarch.pdf"]}
+{
+  "id": "P79",
+  "title": "流水线显微镜",
+  "summary": "虚拟算术流水线真实逐拍数据冒险、转发和停顿比较",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p79-pipeline",
+  "references": [
+    "https://www.cs.cornell.edu/courses/cs3410/2017sp/labs/lab5/",
+    "https://people.eecs.berkeley.edu/~kubitron/courses/cs152-S03/lectures/lec14-pipelining-details.pdf",
+    "https://www.csl.cornell.edu/courses/ece4750-bak/handouts/ece4750-T02-proc-uarch.pdf"
+  ],
+  "batch_id": "20261230-dot-05",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "21dd88cd4da789f651eab1b3751c80d633724051c47b1e4423e0f17dae075679",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/B/P79.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ causal filter impulse (5.485458ms)
+✔ N=1 identity (0.272212ms)
+✔ step delays measured on zero noise (47.441511ms)
+✔ constant/seed deterministic (50.993327ms)
+✔ fundamental preserved with N=1 (14.572768ms)
+✔ invalid input rejected (3.461284ms)
+✔ notch zero gain has undefined phase (8.925611ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 638.372706
+
+$ python browser_test.py
+PASS offline chart, N=1, stale invalidate, CSV 1200 rows, blank rejection, zero seed, 390px

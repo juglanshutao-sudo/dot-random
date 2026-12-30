@@ -1,1 +1,26 @@
-{"id":"P69","path":"p69-lights-out","title":"熄光序列","summary":"灯阵翻转四关、模2消元及自由变量枚举验证最少步","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P69",
+  "path": "p69-lights-out",
+  "title": "熄光序列",
+  "summary": "灯阵翻转四关、模2消元及自由变量枚举验证最少步",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-05",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "4df6cc6460a5509e649cab380fc4fc343ecc18330fc3c8f6e1542ebfeffe5f38",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/A/P69.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

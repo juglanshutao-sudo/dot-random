@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ complete disjoint (34.289872ms)
+✔ same and different overlapping outputs (0.609094ms)
+✔ combined redundancy not just pairwise (8.975155ms)
+✔ empty rules all missing (0.358018ms)
+✔ validate variables patterns output (9.649831ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1140.755372
+
+$ python browser_test.py
+PASS gaps/conflicts/overlap + filter + full CSV + complete preset + invalid/stale + mobile/offline

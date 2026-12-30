@@ -12,6 +12,8 @@ with sync_playwright() as p:
  assert float(pg.locator('#result tr').last.locator('td').nth(3).inner_text())==-10
  pg.get_by_role('button',name='空心轴').click();assert pg.locator('#shaft rect').count()==4
  pg.locator('[data-k=d]').first.fill('40');assert pg.locator('#stats b').count()==0;pg.locator('#solve').click();assert '内径' in pg.locator('#status').inner_text()
+ pg.locator('[data-k=D]').first.fill('2.3');pg.locator('[data-k=d]').first.fill('2.2');pg.locator('#solve').click();assert pg.locator('#result tr').count()==2
+ pg.locator('[data-k=d]').first.fill('2.21');pg.locator('#solve').click();assert '内径' in pg.locator('#status').inner_text()
  pg.get_by_role('button',name='阶梯轴').click();pg.locator('[data-k=T]').first.fill('');pg.locator('#solve').click();assert pg.locator('#result tr').count()==0
  pg.get_by_role('button',name='阶梯轴').click();pg.locator('#add').click();pg.locator('#solve').click();assert pg.locator('#result tr').count()==4
  pg.get_by_role('button',name='删除轴段 4').click();pg.locator('#solve').click();assert pg.locator('#result tr').count()==3

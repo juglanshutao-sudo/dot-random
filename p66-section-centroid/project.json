@@ -1,1 +1,31 @@
-{"id":"P66","batch_id":"20261230-dot-05","path":"p66-section-centroid","title":"截面形心工坊","summary":"复合矩形、圆、三角形与教学孔洞的形心、惯性矩和惯性积","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P66",
+  "batch_id": "20261230-dot-05",
+  "path": "p66-section-centroid",
+  "title": "截面形心工坊",
+  "summary": "复合矩形、圆、三角形与教学孔洞的形心、惯性矩和惯性积",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "fa0d81a55c2315e43b61c4eeb5671c0df07b2cb5474926bee635deb8e5090f8e",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/visual03/P66.md"
+  ]
+}

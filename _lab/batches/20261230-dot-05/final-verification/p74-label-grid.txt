@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ fits A4 (1.222111ms)
+✔ exact fractional fit (0.254294ms)
+✔ overflow margin classified (0.586468ms)
+✔ strict dimensions (1.431807ms)
+✔ SVG mm & no imported content (0.70852ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 315.442399
+
+$ python browser_test.py
+PASS A4 + physical SVG/XML + overflow + blank + mobile/offline

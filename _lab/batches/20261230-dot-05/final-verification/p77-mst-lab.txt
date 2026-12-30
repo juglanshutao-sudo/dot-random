@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand graph (2.322603ms)
+✔ enumerate all edge subsets for small graphs (20.752879ms)
+✔ disconnect, duplicate and empty validation (0.472029ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 194.017706
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

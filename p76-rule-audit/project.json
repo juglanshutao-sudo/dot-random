@@ -1,1 +1,27 @@
-{"id":"P76","batch_id":"20261230-dot-05","path":"p76-rule-audit","title":"规则光谱","summary":"有限布尔决策表全枚举缺口、重叠、冲突与冗余规则","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P76",
+  "batch_id": "20261230-dot-05",
+  "path": "p76-rule-audit",
+  "title": "规则光谱",
+  "summary": "有限布尔决策表全枚举缺口、重叠、冲突与冗余规则",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "a691f503ba38a7deb23bd2dd8861b9a3670c6c8229f74b84dbe9519dee6391ba",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/B/P76.md"
+  ]
+}

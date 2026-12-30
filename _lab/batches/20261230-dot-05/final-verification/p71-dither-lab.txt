@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ palette enforcement and nearest error bound (615.597425ms)
+✔ known constant MSE (10.445319ms)
+✔ repeatability and experimental size (3194.261147ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4283.777886
+
+$ python browser_test.py
+PASS 144 paired runs and every CSV value, blank/zero seed, mobile

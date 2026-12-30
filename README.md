@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第五批 · 20261230-dot-05
+
+**16 个新项目独立评审通过；五批累计 80 个新项目，另有 1 个历史迁移作品。**
+
+[第五批账本](_lab/batches/20261230-dot-05/state.json) · [独立评审](_lab/reviews/batch-05/) · [最终回归](_lab/batches/20261230-dot-05/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P65 | [平滑回声实验](p65-sensor-smoothing/index.html) | 探索研发 | 0.1.0 | 3 |
+| P66 | [截面形心工坊](p66-section-centroid/index.html) | 普通 | 0.1.0 | 1 |
+| P67 | [电机双域实验台](p67-dc-motor/index.html) | 普通 | 0.1.1 | 1 |
+| P68 | [分段扭转图解](p68-torsion-sections/index.html) | 普通 | 0.1.1 | 1 |
+| P69 | [熄光序列](p69-lights-out/index.html) | 普通 | 0.1.0 | 1 |
+| P70 | [地脉观察站](p70-mine-logic/index.html) | 普通 | 0.1.1 | 1 |
+| P71 | [色点观察室](p71-dither-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P72 | [积木构图室](p72-isometric-blocks/index.html) | 普通 | 0.1.0 | 1 |
+| P73 | [书目查重台](p73-bib-audit/index.html) | 普通 | 0.1.1 | 1 |
+| P74 | [标签拼版尺](p74-label-grid/index.html) | 普通 | 0.1.0 | 1 |
+| P75 | [句读分栏](p75-cn-linebreak/index.html) | 普通 | 0.1.0 | 1 |
+| P76 | [规则光谱](p76-rule-audit/index.html) | 普通 | 0.1.0 | 1 |
+| P77 | [生成树切片](p77-mst-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P78 | [频数薄片](p78-count-min/index.html) | 探索研发 | 0.1.0 | 3 |
+| P79 | [流水线显微镜](p79-pipeline/index.html) | 普通 | 0.1.0 | 1 |
+| P80 | [双精度解剖台](p80-float64/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、12 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四批 · 20261230-dot-04
 
 **16 个新项目独立评审通过；四批累计 64 个新项目，另有 1 个历史迁移作品。**

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand RAW chain: no forwarding cycles 11, with 7 (9.990627ms)
+✔ latest producer WAW and RAW independent sequential check (47.199024ms)
+✔ independent instructions and illegal inputs (2.241623ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 498.799782
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

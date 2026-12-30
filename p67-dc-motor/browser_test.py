@@ -7,6 +7,8 @@ with sync_playwright() as p:
  pg=b.new_page(viewport={'width':1280,'height':1000});e=[];req=[]
  pg.on('pageerror',lambda x:e.append(str(x)));pg.on('request',lambda x:req.append(x.url))
  pg.goto((r/'index.html').as_uri());assert abs(float(pg.locator('#stats b').first.inner_text())-4.1666667)<1e-5
+ assert pg.locator('#current text').nth(6).text_content()=='0'
+ assert pg.evaluate("Array.from(document.querySelectorAll('#current text,#speed text')).every(el=>el.getBBox().x>=0 && el.getBBox().x+el.getBBox().width<=700)")
  pg.get_by_role('button',name='反向电源').click();assert float(pg.locator('#stats b').nth(1).inner_text())<0
  pg.get_by_role('button',name='零输入').click();assert float(pg.locator('#stats b').nth(1).inner_text())==0
  pg.get_by_role('button',name='解耦').click();assert float(pg.locator('#stats b').first.inner_text())==6

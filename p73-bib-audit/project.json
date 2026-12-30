@@ -1,1 +1,27 @@
-{"id":"P73","batch_id":"20261230-dot-05","path":"p73-bib-audit","title":"书目查重台","summary":"本地 DOI/BibTeX 有限语法重复与字段冲突审计","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P73",
+  "batch_id": "20261230-dot-05",
+  "path": "p73-bib-audit",
+  "title": "书目查重台",
+  "summary": "本地 DOI/BibTeX 有限语法重复与字段冲突审计",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "d54acf76841cc8c14a8d5b975f9b3ff636d804f897eba49fc8b80e810a17749f",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-05/B/P73.md"
+  ]
+}

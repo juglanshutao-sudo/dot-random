@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four rotations and equal projected edges (4.503028ms)
+✔ occluded internal faces, all rotations sorted (5.847279ms)
+✔ SVG unique cells and deterministic faces (18.153958ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 352.708758
+
+$ python browser_test.py
+PASS placed/colored layers, occlusion, rotation, SVG geometry, erase/undo, mobile

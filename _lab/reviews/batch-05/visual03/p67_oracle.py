@@ -25,6 +25,8 @@ with sync_playwright() as s:
   assert g.locator('#stats b').count()==0 and g.locator('#cursor').is_disabled()
   g.locator('#solve').click()
   assert g.locator('#stats b').count()==3
+  assert g.evaluate("Array.from(document.querySelectorAll('#current text,#speed text')).every(el=>{let b=el.getBBox();return b.x>=0&&b.x+b.width<=700&&b.y>=0&&b.y+b.height<=215})")
+  if c==cases[0]: assert g.locator('#current text').nth(6).text_content()=='0'
   for idx in [0,1,100,400,800]:
    g.locator('#cursor').fill(str(idx));t=idx*c['duration']/800
    ss,actual=oracle(c,t)

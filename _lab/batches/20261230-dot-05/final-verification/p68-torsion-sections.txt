@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ single solid shaft (1.581028ms)
+✔ right torque cumulative signs (0.190596ms)
+✔ negative torque and cancellation (0.246984ms)
+✔ hollow gives lower J and greater twist (0.305575ms)
+✔ equal identical series equals one segment (0.155343ms)
+✔ reject invalid dimensions and blanks (0.377559ms)
+✔ decimal thickness boundary robust to binary rounding (0.169886ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 201.405556
+
+$ python browser_test.py
+PASS offline shaft, opposite signs cancellation, hollow, blank/invalid, stale invalidation, add/remove, 390px

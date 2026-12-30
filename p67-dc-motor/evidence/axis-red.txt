@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p67-dc-motor/browser_test.py", line 10, in <module>
+    assert pg.locator('#current text').nth(6).text_content()=='0'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

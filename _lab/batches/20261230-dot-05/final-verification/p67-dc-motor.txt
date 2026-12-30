@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ initial and steady statics (16.960373ms)
+✔ decoupled exact exponentials (5.928106ms)
+✔ closed form compares independent RK4 under and overdamped cases (105.711054ms)
+✔ power balance and signed load (8.811107ms)
+✔ zero source and load (1.019349ms)
+✔ parameter errors (3.662303ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 575.563399
+
+$ python browser_test.py
+PASS offline steady, reverse, zero input, decoupling, cursor/power balance, invalidation/blank rejection, 390px

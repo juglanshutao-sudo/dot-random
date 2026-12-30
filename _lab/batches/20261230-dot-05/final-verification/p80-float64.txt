@@ -1,0 +1,17 @@
+$ node --test test.cjs
+✔ known binary64 patterns & boundaries (4.613741ms)
+✔ tie and exact directional error (0.723984ms)
+✔ adjacent patterns and reject invalid (0.321662ms)
+✔ 200 Python struct/Fraction independently generated references (27.643056ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 222.300736
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

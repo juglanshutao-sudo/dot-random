@@ -1,0 +1,29 @@
+✔ single solid shaft (3.469409ms)
+✔ right torque cumulative signs (1.466582ms)
+✔ negative torque and cancellation (0.235599ms)
+✔ hollow gives lower J and greater twist (0.34211ms)
+✔ equal identical series equals one segment (2.902796ms)
+✔ reject invalid dimensions and blanks (1.71138ms)
+✖ decimal thickness boundary robust to binary rounding (3.936518ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 248.956945
+
+✖ failing tests:
+
+test at test.cjs:9:1
+✖ decimal thickness boundary robust to binary rounding (3.936518ms)
+  Error: 第1段参数无效；内径须至少比外径小0.1 mm
+      at Object.solve ([project]/p68-torsion-sections/model.js:3:150)
+      at TestContext.<anonymous> ([project]/p68-torsion-sections/test.cjs:9:71)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
