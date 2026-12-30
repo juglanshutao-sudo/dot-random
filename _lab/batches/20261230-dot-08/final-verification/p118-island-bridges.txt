@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four originals unique and legal (56.131464ms)
+✔ crosses, island blocking and disconnected false solution (1.553121ms)
+✔ partial search and max bridge counts (0.281395ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 405.550237
+
+$ python browser_test.py
+PASS four unique bridge networks, undo, mobile offline

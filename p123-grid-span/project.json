@@ -1,1 +1,27 @@
-{"id":"P123","batch_id":"20261230-dot-08","path":"p123-grid-span","title":"网格占位尺","summary":"显式CSS Grid轨道跨格占用、冲突/越界检查及安全CSS导出","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P123",
+  "batch_id": "20261230-dot-08",
+  "path": "p123-grid-span",
+  "title": "网格占位尺",
+  "summary": "显式CSS Grid轨道跨格占用、冲突/越界检查及安全CSS导出",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "17290c50a3d4b76cc6f845b3b3bd8b97519859d8d04fdcb2cefa21c3789e436c",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/B/P123.md"
+  ]
+}

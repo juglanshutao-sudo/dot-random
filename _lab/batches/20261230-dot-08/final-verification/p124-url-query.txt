@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ plus, repeated, absent and empty (2.772663ms)
+✔ strict UTF8 and percent errors (2.716998ms)
+✔ component set differences (0.261051ms)
+✔ URL normalization and raw fragment/query (0.468479ms)
+✔ empty separators and URL invalid (0.394617ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 353.399619
+
+$ python browser_test.py
+PASS normalization/plus/duplicates/bare/empty/UTF8 error, JSON, mobile/offline/no navigation

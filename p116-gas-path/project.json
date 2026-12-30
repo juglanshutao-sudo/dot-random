@@ -1,0 +1,31 @@
+{
+  "id": "P116",
+  "batch_id": "20261230-dot-08",
+  "path": "p116-gas-path",
+  "title": "气体四径图",
+  "summary": "理想气体四准静态路径PV与PVT状态、功热内能及积分校验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "47a528c109c1fecb9cceeb2c9e2a70cc0b4c0b9a86b708c38a15de2e021a2e31",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/utility03/P116.md"
+  ]
+}

@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第八批 · 20261230-dot-08
+
+**16 个新项目独立评审通过；八批累计 128 个新项目，另有 1 个历史迁移作品。**
+
+[第八批账本](_lab/batches/20261230-dot-08/state.json) · [独立评审](_lab/reviews/batch-08/) · [最终回归](_lab/batches/20261230-dot-08/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P113 | [弦波格点实验](p113-wave-cfl/index.html) | 探索研发 | 0.1.0 | 3 |
+| P114 | [绳股守恒图](p114-rope-block/index.html) | 普通 | 0.1.0 | 1 |
+| P115 | [环流轴场图](p115-loop-field/index.html) | 普通 | 0.1.0 | 1 |
+| P116 | [气体四径图](p116-gas-path/index.html) | 普通 | 0.1.0 | 1 |
+| P117 | [交叉算盘](p117-cross-sums/index.html) | 普通 | 0.1.0 | 1 |
+| P118 | [潮汐桥务局](p118-island-bridges/index.html) | 普通 | 0.1.1 | 1 |
+| P119 | [距离地形图](p119-distance-field/index.html) | 探索研发 | 0.1.0 | 3 |
+| P120 | [折面档案](p120-cube-nets/index.html) | 普通 | 0.1.0 | 1 |
+| P121 | [事件追踪尺](p121-event-log/index.html) | 普通 | 0.1.0 | 1 |
+| P122 | [网段位图](p122-cidr-lab/index.html) | 普通 | 0.1.0 | 1 |
+| P123 | [网格占位尺](p123-grid-span/index.html) | 普通 | 0.1.0 | 1 |
+| P124 | [查询串解码镜](p124-url-query/index.html) | 普通 | 0.1.0 | 1 |
+| P125 | [圆周率采样场](p125-pi-sampling/index.html) | 探索研发 | 0.1.0 | 3 |
+| P126 | [地形寻路勘测](p126-grid-path/index.html) | 探索研发 | 0.1.0 | 3 |
+| P127 | [词缀枝桠](p127-trie/index.html) | 普通 | 0.1.0 | 1 |
+| P128 | [归并层析台](p128-merge-sort/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、13 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第七批 · 20261230-dot-07
 
 **16 个新项目独立评审通过；七批累计 112 个新项目，另有 1 个历史迁移作品。**

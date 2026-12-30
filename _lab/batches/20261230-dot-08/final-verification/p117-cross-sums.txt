@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all originals unique and horizontal/vertical distinct sums (1815.715625ms)
+✔ reject repeated and impossible (0.253331ms)
+✔ partial search and invalid coordinates (5.437406ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2211.662045
+
+$ python browser_test.py
+PASS four unique sum solutions, duplicate rejection, undo, offline mobile

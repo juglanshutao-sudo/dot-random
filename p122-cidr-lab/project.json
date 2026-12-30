@@ -1,1 +1,27 @@
-{"id":"P122","batch_id":"20261230-dot-08","path":"p122-cidr-lab","title":"网段位图","summary":"IPv4 CIDR 位图、精确数学边界、/31与/32地址语义","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P122",
+  "batch_id": "20261230-dot-08",
+  "path": "p122-cidr-lab",
+  "title": "网段位图",
+  "summary": "IPv4 CIDR 位图、精确数学边界、/31与/32地址语义",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "5e57727d8cd57f6616e68788f0de8a02668c8c59ad1e43179dc87e875c4e4064",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/B/P122.md"
+  ]
+}

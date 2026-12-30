@@ -1,0 +1,22 @@
+{"id":"P119","path":"p119-distance-field","title":"距离地形图","summary":"二值前景EDT暴力基准、3–4与1–√2 Chamfer二遍近似，36组20736像素误差","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+c3eb16fbe60d3989415d4e25b47d8a8e84288bfe9db11371ea9fc1f1ae2e1b5b  index.html
+ef848db89cfe42cc0beeecf5b93cf9fb1f24de7232c4c1869ce6be2b4b60d0b5  core.js
+006af47249765f66a526ca6f9625551283260b0fe19b65c4798d9ceb1c99e06d  ui.js
+faf79ed73582abb3c439eea3a378ec8eef6f4b16e3cb65c43433c337001b6605  evidence/experiment.json
+8afa0f55dc1d90d24e3979959439498327c4d227ab44b5bc6c6d875a4bfa6acb  evidence/summary.csv
+714362574b36787f85def5e176012ed24562e5be6cea81ec88e1b9ec1cdc8576  evidence/pixels.csv
+✔ single source exact and chamfer known non-axial (19.948617ms)
+✔ two pass vs independent octile min (181.709429ms)
+✔ fixed experiment full count & no octile underestimation (147.720144ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 610.405106
+36 archived masks, 20736 pixels, 8 extra extreme masks; independent SciPy EDT and exact weighted-grid closed form; max abs 7.105427357601002e-15
+3–4 low error groups 36 vs octile 0 under 3243 0
+320 4 Canvas maps, weight toggle/no octile underestimate, seed0/invalid labelled, real CSV36+20736 rows exact, no errors/network/overflow
+1440 4 Canvas maps, weight toggle/no octile underestimate, seed0/invalid labelled, real CSV36+20736 rows exact, no errors/network/overflow

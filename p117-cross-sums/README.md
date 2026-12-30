@@ -5,4 +5,4 @@
 - [Japan Bowl Nikoli Workshop](https://japanbowl.org/wp-content/uploads/2021/04/JB-2021-Nikoli-Workshop.pdf)：现实竞赛工作坊讲授组合数及交叉和，独立原创题。
 - [Logic Masters India Nikoli selection](https://logicmastersindia.com/lmitests/dl.asp?attachmentid=22)：求和与不重复规则的公开活动说明。
 ## 迭代
-V0 生成/搜索、行列覆盖约束及Node测试；V1 黑格斜线及数字面板；V2 局部红错、提示及撤销；V3 实浏览四关全部填对、重数/死路拒绝、双屏离线。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+V0 生成/搜索、行列覆盖约束及Node测试；V1 黑格斜线及数字面板；V2 局部红错、提示及撤销；V3 实浏览四关全部填对、重数/死路拒绝、双屏离线。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。

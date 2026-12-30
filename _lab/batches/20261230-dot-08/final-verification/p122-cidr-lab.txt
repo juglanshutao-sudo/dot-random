@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ subnet /26 (9.337331ms)
+✔ p2p and /32 (1.426845ms)
+✔ /0 exact range (1.403735ms)
+✔ strict dotted decimal (2.477675ms)
+✔ membership inclusive and independent host role (0.223812ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 679.091866
+
+$ python browser_test.py
+PASS Python ipaddress oracle /26,/31,/32,/0, invalid, membership, mobile/offline

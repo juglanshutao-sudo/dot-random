@@ -1,1 +1,36 @@
-{"id":"P125","title":"圆周率采样场","summary":"等预算独立均匀与分层随机估π的真实固定种子误差分布","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p125-pi-sampling","review":"independent_pending","references":["https://www.cs.cornell.edu/courses/cs5630/2026sp/notes/monte-carlo-notes.pdf","https://people.duke.edu/~ccc14/sta-663-2020/notebooks/S14D_Monte_Carlo_Integration.html","https://graphics.stanford.edu/papers/veach_thesis/thesis-bw.pdf"]}
+{
+  "id": "P125",
+  "title": "圆周率采样场",
+  "summary": "等预算独立均匀与分层随机估π的真实固定种子误差分布",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": false,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p125-pi-sampling",
+  "references": [
+    "https://www.cs.cornell.edu/courses/cs5630/2026sp/notes/monte-carlo-notes.pdf",
+    "https://people.duke.edu/~ccc14/sta-663-2020/notebooks/S14D_Monte_Carlo_Integration.html",
+    "https://graphics.stanford.edu/papers/veach_thesis/thesis-bw.pdf"
+  ],
+  "batch_id": "20261230-dot-08",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "9714f7e68efcd6fc3208ab185c94b120275ae766fd17267eebf25a4baa63997c",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/A/P125.md",
+    "_lab/reviews/batch-08/B/P125.md",
+    "_lab/reviews/batch-08/root/P125.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,1 +1,36 @@
-{"id":"P126","title":"地形寻路勘测","summary":"带权四邻域Dijkstra和A*真实路径代价与扩展数对照","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p126-grid-path","review":"independent_pending","references":["https://web.stanford.edu/class/ee365/lectures/astar.pdf","https://courses.grainger.illinois.edu/cs440/fa2024/lectures/astar.html","https://www.cs.cornell.edu/courses/cs312/2007sp/recitations/rec26.html"]}
+{
+  "id": "P126",
+  "title": "地形寻路勘测",
+  "summary": "带权四邻域Dijkstra和A*真实路径代价与扩展数对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": false,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p126-grid-path",
+  "references": [
+    "https://web.stanford.edu/class/ee365/lectures/astar.pdf",
+    "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/astar.html",
+    "https://www.cs.cornell.edu/courses/cs312/2007sp/recitations/rec26.html"
+  ],
+  "batch_id": "20261230-dot-08",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "2311a9b72ccbd52c2186b502b1d665b53fdca2d65765dd8531c559b8f5f251be",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/A/P126.md",
+    "_lab/reviews/batch-08/B/P126.md",
+    "_lab/reviews/batch-08/root/P126.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

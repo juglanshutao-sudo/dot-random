@@ -1,1 +1,27 @@
-{"id":"P121","batch_id":"20261230-dot-08","path":"p121-event-log","title":"事件追踪尺","summary":"严格UTC合成JSONL事件排序、ID跨度及歧义告警","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P121",
+  "batch_id": "20261230-dot-08",
+  "path": "p121-event-log",
+  "title": "事件追踪尺",
+  "summary": "严格UTC合成JSONL事件排序、ID跨度及歧义告警",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "5ede1890cbe40f0a19f10ac1e536d8374c7447ef39c99e3b02d8948470276116",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/B/P121.md"
+  ]
+}

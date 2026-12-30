@@ -1,1 +1,31 @@
-{"id":"P115","batch_id":"20261230-dot-08","path":"p115-loop-field","title":"环流轴场图","summary":"理想同轴圆环Biot–Savart轴场方向、中心及双环有符号叠加","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P115",
+  "batch_id": "20261230-dot-08",
+  "path": "p115-loop-field",
+  "title": "环流轴场图",
+  "summary": "理想同轴圆环Biot–Savart轴场方向、中心及双环有符号叠加",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "77754698444f50fc05bf352225cddf438700defc85f7bc152ed985009a505379",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/visual03/P115.md"
+  ]
+}

@@ -1,0 +1,25 @@
+{"id":"P126","title":"地形寻路勘测","summary":"带权四邻域Dijkstra和A*真实路径代价与扩展数对照","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p126-grid-path","review":"independent_pending","references":["https://web.stanford.edu/class/ee365/lectures/astar.pdf","https://courses.grainger.illinois.edu/cs440/fa2024/lectures/astar.html","https://www.cs.cornell.edu/courses/cs312/2007sp/recitations/rec26.html"]}
+2311a9b72ccbd52c2186b502b1d665b53fdca2d65765dd8531c559b8f5f251be  index.html
+65d55093f08b8006f7f3acef7f879d612a5944bd36a6ec51b8537863aceee1fd  model.js
+aaa4d428cf8949f03196bb5a7b4167283258a10cf67e7c0a939ef9ff20d2a8b3  app.js
+d4ec94f1227f04bef80d6a5a279b1a2ad695697a9d6306d1e1da835f70183d7f  evidence/experiment.json
+✔ hand weighted grid with obstacle and zero cost (8.50299ms)
+✔ 100 small fixed graphs independent Bellman Ford oracle (720.623645ms)
+✔ invalid and consistency (4.384036ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1314.944582
+open 40 0 10880 10880
+weighted 40 0 10452 10749
+blocks 40 17 6343 6530
+120 archived + 75 extra grids: independent heap-based search, exact costs/path/expanded order, zero and disconnected cases
+Traceback (most recent call last):
+  File "[review]/P126-browser.py", line 28, in <module>
+    run(n,0,k);txt=page.locator('#d text').all_inner_texts();vals=[1 if x in ['S','G'] else None if x=='×' else int(x) for x in txt];assert len(vals)==n*n
+                                                                                                                ^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'

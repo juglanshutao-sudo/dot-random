@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ isothermal expansion hand work (2.117792ms)
+✔ isobaric expansion constant P (0.870278ms)
+✔ isochoric work zero and T target (0.506543ms)
+✔ adiabatic compression and expansion (2.063728ms)
+✔ numeric integral agrees and first law holds (4.71619ms)
+✔ zero change and invalid (2.283196ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 243.55898
+
+$ python browser_test.py
+PASS offline four paths, signed compression, cursor, invalidation, 390px

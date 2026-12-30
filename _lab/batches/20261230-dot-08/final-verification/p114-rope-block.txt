@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ single fixed pulley only changes direction (4.739002ms)
+✔ movable with redirect two supports (1.005595ms)
+✔ two moving sheaves four supports (0.243855ms)
+✔ rope length and work invariant (3.739464ms)
+✔ zero pull and weight valid (0.248616ms)
+✔ invalid mode/number (0.46889ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 707.264692
+
+$ python browser_test.py
+PASS offline 1/2/4 supports, pull/lift endpoint, invalidation, 390px

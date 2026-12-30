@@ -1,0 +1,11 @@
+SHA 47a528c109c1fecb9cceeb2c9e2a70cc0b4c0b9a86b708c38a15de2e021a2e31
+PASS SI midpoint/energy {'mode': 'isoT', 'n': 1, 'T1': 300, 'V1': 10, 'V2': 20, 'T2': 450, 'gamma': 1.4}
+PASS SI midpoint/energy {'mode': 'isoT', 'n': 10, 'T1': 1000, 'V1': 0.5, 'V2': 0.1, 'T2': 50, 'gamma': 1.667}
+PASS SI midpoint/energy {'mode': 'isoP', 'n': 0.1, 'T1': 150, 'V1': 100, 'V2': 20, 'T2': 50, 'gamma': 1.1}
+PASS SI midpoint/energy {'mode': 'isoP', 'n': 10, 'T1': 1000, 'V1': 0.5, 'V2': 2.5, 'T2': 50, 'gamma': 1.667}
+PASS SI midpoint/energy {'mode': 'isoV', 'n': 0.1, 'T1': 150, 'V1': 100, 'V2': 20, 'T2': 50, 'gamma': 1.1}
+PASS SI midpoint/energy {'mode': 'isoV', 'n': 10, 'T1': 1000, 'V1': 0.5, 'V2': 0.1, 'T2': 3000, 'gamma': 1.667}
+PASS SI midpoint/energy {'mode': 'adia', 'n': 10, 'T1': 1000, 'V1': 0.5, 'V2': 0.1, 'T2': 50, 'gamma': 1.667}
+PASS SI midpoint/energy {'mode': 'adia', 'n': 0.1, 'T1': 150, 'V1': 100, 'V2': 500, 'T2': 50, 'gamma': 1.1}
+PASS SI midpoint/energy {'mode': 'isoT', 'n': 1, 'T1': 300, 'V1': 10, 'V2': 10, 'T2': 300, 'gamma': 1.4}
+PASS 9 SI numerical-work oracle cases + invalid/stale/slider + 320/1440 offline

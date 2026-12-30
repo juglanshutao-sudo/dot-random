@@ -1,0 +1,18 @@
+{"id":"P120","path":"p120-cube-nets","title":"折面档案","summary":"枚举35自由六连方、法向折叠验证11立方网、物理毫米打印SVG","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+890b874d9f708e122763042d143b3779e6c68f9d88db48517f0e02b2cb3ef3f5  index.html
+f4ed4914a164af163263842df2fe99d0c647178e0eb79784edbffa93cae32a8b  core.js
+5d0f1ceec07f9727463d8b13b59ec68fd4c5c4e5a6744b9ec97df277c24c1a25  ui.js
+✔ all free hexominoes and 11 nets (92.59937ms)
+✔ known cross net and straight invalid (0.505915ms)
+✔ SVG cut/fold counts and physical width (45.291736ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 393.0767
+216 fixed, 35 free hexominoes independently generated; signed rotation hinge validation 11 valid/24 invalid; all valid SVG 5 folds+14 cuts, 40mm
+320 35/24/11 real gallery filters, invalid export disabled, all11 actual SVG40mm cuts/folds, blank retained, no network/error/overflow
+1440 35/24/11 real gallery filters, invalid export disabled, all11 actual SVG40mm cuts/folds, blank retained, no network/error/overflow

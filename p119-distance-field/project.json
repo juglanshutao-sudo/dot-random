@@ -1,1 +1,30 @@
-{"id":"P119","path":"p119-distance-field","title":"距离地形图","summary":"二值前景EDT暴力基准、3–4与1–√2 Chamfer二遍近似，36组20736像素误差","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P119",
+  "path": "p119-distance-field",
+  "title": "距离地形图",
+  "summary": "二值前景EDT暴力基准、3–4与1–√2 Chamfer二遍近似，36组20736像素误差",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-08",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "c3eb16fbe60d3989415d4e25b47d8a8e84288bfe9db11371ea9fc1f1ae2e1b5b",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/A/P119.md",
+    "_lab/reviews/batch-08/B/P119.md",
+    "_lab/reviews/batch-08/root/P119.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all free hexominoes and 11 nets (154.819043ms)
+✔ known cross net and straight invalid (0.539188ms)
+✔ SVG cut/fold counts and physical width (73.066303ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 895.060048
+
+$ python browser_test.py
+PASS 35/11/24 counts, physical SVG 5 fold/14 cut lines, invalid export disabled, mobile offline

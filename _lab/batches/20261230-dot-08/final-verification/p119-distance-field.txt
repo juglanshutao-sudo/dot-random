@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ single source exact and chamfer known non-axial (39.132772ms)
+✔ two pass vs independent octile min (557.1351ms)
+✔ fixed experiment full count & no octile underestimation (267.269962ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1475.735444
+
+$ python browser_test.py
+PASS 36 summary rows, 20736 pixel records, source zeros, octile bound, zero seed, mobile offline

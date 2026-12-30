@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ out of order and exact UTC span (12.845488ms)
+✔ missing and duplicate start (1.206481ms)
+✔ strict UTC invalid time, leap second rejected (4.226906ms)
+✔ reversed endpoint and equal time (1.881722ms)
+✔ schema validation duplicate key and literal message (0.305345ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 766.922853
+
+$ python browser_test.py
+PASS span/duration, duplicates, order, JSON, invalid/stale, mobile/offline

@@ -1,0 +1,22 @@
+{"id":"P113","batch_id":"20261230-dot-08","path":"p113-wave-cfl","title":"弦波格点实验","summary":"一维无损弦波CTCS有限差分、色散/CFL稳定性与12组解析参照实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+31c727518aeb778e15039adba7963c3876a81b40f684f1636189ba27a0cc4089  index.html
+ebb4252e61ff1c50e6905cd896ddededc5abba93db56909a4869d4a5641b4970  model.js
+57b7a0cdbd997dee9bfc4f8c3ccbbdbc06d5c39901d4cf1830f92c16b13f3897  app.js
+3d089559e209853e59cd68c816401cb675f0372631e50c260dd70b5239d6dcfc  evidence/experiment.csv
+✔ first step zero velocity and boundary (28.434098ms)
+✔ CFL 1 exact grid station wave (7.68648ms)
+✔ adjust uniform step to common final time (9.00209ms)
+✔ dispersion and refinement (23.475402ms)
+✔ unstable high mode finite at worst range (23.901228ms)
+✔ invalid inputs (0.614894ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 553.251944
+12 archived +10 boundary trajectories, independent tridiagonal spectrum and recurrence; modal cosine/cosh global reference when well-conditioned; max normalized global error 1.527541981793945e-12
+320 C=1 exact CSV, cursor/unstable finite, finite-grid stable and adjusted timestep; blank invalid, no errors/network/overflow
+1440 C=1 exact CSV, cursor/unstable finite, finite-grid stable and adjusted timestep; blank invalid, no errors/network/overflow

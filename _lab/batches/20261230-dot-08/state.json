@@ -1,135 +1,384 @@
 {
   "batch_id": "20261230-dot-08",
-  "status": "15_source_checkpoints_not_accepted",
-  "baseline": "f157b7dff28c0b9f3ebf5ca6ba94dd3e22507b98",
+  "mode": "create_batch",
   "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "f157b7dff28c0b9f3ebf5ca6ba94dd3e22507b98",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P113",
-      "candidate": "弦波数值色散实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p113-wave-cfl",
-      "entry_sha256": "31c727518aeb778e15039adba7963c3876a81b40f684f1636189ba27a0cc4089"
+      "author": "mechanics03",
+      "title": "弦波格点实验",
+      "summary": "一维无损弦波CTCS有限差分、色散/CFL稳定性与12组解析参照实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "31c727518aeb778e15039adba7963c3876a81b40f684f1636189ba27a0cc4089",
+      "entry_blob_sha": "1fccd5c3839c81a2d0215a6cfe49cbf95004fd51",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/A/P113.md",
+        "_lab/reviews/batch-08/B/P113.md",
+        "_lab/reviews/batch-08/root/P113.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P114",
-      "candidate": "滑轮绳长约束",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p114-rope-block",
-      "entry_sha256": "c18ebcd1f639f972a09a7d3468adfbc3e1dd15dd96d62f548eb2953a5f0c7346"
+      "author": "mechanics03",
+      "title": "绳股守恒图",
+      "summary": "单定轮、两股四股动滑轮连续绳长与载荷受力、位移及功约束",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c18ebcd1f639f972a09a7d3468adfbc3e1dd15dd96d62f548eb2953a5f0c7346",
+      "entry_blob_sha": "dd7d39fde4cae043c296a819e01062b628ad185c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/visual03/P114.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P115",
-      "candidate": "电流环轴向磁场",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p115-loop-field",
-      "entry_sha256": "77754698444f50fc05bf352225cddf438700defc85f7bc152ed985009a505379"
+      "author": "mechanics03",
+      "title": "环流轴场图",
+      "summary": "理想同轴圆环Biot–Savart轴场方向、中心及双环有符号叠加",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "77754698444f50fc05bf352225cddf438700defc85f7bc152ed985009a505379",
+      "entry_blob_sha": "02b8143268fd59a29bc860e4ab3f9e84fc30e46c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/visual03/P115.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P116",
-      "candidate": "理想气体PVT过程",
+      "path": "p116-gas-path",
+      "author": "mechanics03",
+      "title": "气体四径图",
+      "summary": "理想气体四准静态路径PV与PVT状态、功热内能及积分校验",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "47a528c109c1fecb9cceeb2c9e2a70cc0b4c0b9a86b708c38a15de2e021a2e31",
+      "entry_blob_sha": "7ca6fa1b278a6a8c2bbce2e30743bb4d036b4338",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/utility03/P116.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P117",
-      "candidate": "Kakuro交叉求和",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p117-cross-sums",
-      "entry_sha256": "1a085c8dd6ffefe5de4195ea679bf53bf19614a7be4589109e2211bee5655f2d"
+      "author": "visual03",
+      "title": "交叉算盘",
+      "summary": "原创四关交叉求和唯一解、横竖不重复、局部检查与全局提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "1a085c8dd6ffefe5de4195ea679bf53bf19614a7be4589109e2211bee5655f2d",
+      "entry_blob_sha": "233e504942e4e9576189b52e2231b0e78f094e8c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/A/P117.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P118",
-      "candidate": "岛桥连通谜题",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p118-island-bridges",
-      "entry_sha256": "4e6fdb9414762c90989aa71ae2145c0a31d3bd87f1e5188ec082066b4aa07d78"
+      "author": "visual03",
+      "title": "潮汐桥务局",
+      "summary": "四原创唯一岛桥网络谜题、度数交叉连通验证及可行解提示",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "4e6fdb9414762c90989aa71ae2145c0a31d3bd87f1e5188ec082066b4aa07d78",
+      "entry_blob_sha": "7b7b4d9bed2e74b4fd70a53813f11937c20aa5d2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/A/P118.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-08/A/P118-v0.1.0.md"
+      ]
     },
     {
       "id": "P119",
-      "candidate": "栅格距离变换实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p119-distance-field",
-      "entry_sha256": "c3eb16fbe60d3989415d4e25b47d8a8e84288bfe9db11371ea9fc1f1ae2e1b5b"
+      "author": "visual03",
+      "title": "距离地形图",
+      "summary": "二值前景EDT暴力基准、3–4与1–√2 Chamfer二遍近似，36组20736像素误差",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c3eb16fbe60d3989415d4e25b47d8a8e84288bfe9db11371ea9fc1f1ae2e1b5b",
+      "entry_blob_sha": "4a06ba43ca8b50ece1071b95ef067911f5e9aac8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/A/P119.md",
+        "_lab/reviews/batch-08/B/P119.md",
+        "_lab/reviews/batch-08/root/P119.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P120",
-      "candidate": "立方体展开网",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p120-cube-nets",
-      "entry_sha256": "890b874d9f708e122763042d143b3779e6c68f9d88db48517f0e02b2cb3ef3f5"
+      "author": "visual03",
+      "title": "折面档案",
+      "summary": "枚举35自由六连方、法向折叠验证11立方网、物理毫米打印SVG",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "890b874d9f708e122763042d143b3779e6c68f9d88db48517f0e02b2cb3ef3f5",
+      "entry_blob_sha": "7c556a7fdac3773bde522b93ca193a1335af114a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/A/P120.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P121",
-      "candidate": "日志跨度关联",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p121-event-log",
-      "entry_sha256": "5ede1890cbe40f0a19f10ac1e536d8374c7447ef39c99e3b02d8948470276116"
+      "author": "utility03",
+      "title": "事件追踪尺",
+      "summary": "严格UTC合成JSONL事件排序、ID跨度及歧义告警",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "5ede1890cbe40f0a19f10ac1e536d8374c7447ef39c99e3b02d8948470276116",
+      "entry_blob_sha": "3274cec92003f2e9eabd8e824def88d91b550953",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/B/P121.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P122",
-      "candidate": "CIDR子网",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p122-cidr-lab",
-      "entry_sha256": "5e57727d8cd57f6616e68788f0de8a02668c8c59ad1e43179dc87e875c4e4064"
+      "author": "utility03",
+      "title": "网段位图",
+      "summary": "IPv4 CIDR 位图、精确数学边界、/31与/32地址语义",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "5e57727d8cd57f6616e68788f0de8a02668c8c59ad1e43179dc87e875c4e4064",
+      "entry_blob_sha": "02c64d8f32041315631bfdf1bba0c0f9f4fd0a17",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/B/P122.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P123",
-      "candidate": "CSS Grid跨度",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p123-grid-span",
-      "entry_sha256": "17290c50a3d4b76cc6f845b3b3bd8b97519859d8d04fdcb2cefa21c3789e436c"
+      "author": "utility03",
+      "title": "网格占位尺",
+      "summary": "显式CSS Grid轨道跨格占用、冲突/越界检查及安全CSS导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "17290c50a3d4b76cc6f845b3b3bd8b97519859d8d04fdcb2cefa21c3789e436c",
+      "entry_blob_sha": "3f86d6366cf21c55d91cc7a2697130fc64cb65d9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/B/P123.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P124",
-      "candidate": "URL查询编码",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p124-url-query",
-      "entry_sha256": "89e00e7f0e354baa6136b40a332de10d1e452b9d537b9240a03c319e4a6457ff"
+      "author": "utility03",
+      "title": "查询串解码镜",
+      "summary": "本地URL/query纯字符串解析、组件与form编码差异及严格UTF8验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "89e00e7f0e354baa6136b40a332de10d1e452b9d537b9240a03c319e4a6457ff",
+      "entry_blob_sha": "f8fa50c3b55be37ed44fb67fe23968329dc90ca3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/B/P124.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P125",
-      "candidate": "分层蒙特卡洛估计",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p125-pi-sampling",
-      "entry_sha256": "9714f7e68efcd6fc3208ab185c94b120275ae766fd17267eebf25a4baa63997c"
+      "author": "systems03",
+      "title": "圆周率采样场",
+      "summary": "等预算独立均匀与分层随机估π的真实固定种子误差分布",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "9714f7e68efcd6fc3208ab185c94b120275ae766fd17267eebf25a4baa63997c",
+      "entry_blob_sha": "1d88f5f4b5f4640cc8559b4964d3fc166705eb20",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/A/P125.md",
+        "_lab/reviews/batch-08/B/P125.md",
+        "_lab/reviews/batch-08/root/P125.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P126",
-      "candidate": "A星与Dijkstra实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p126-grid-path",
-      "entry_sha256": "2311a9b72ccbd52c2186b502b1d665b53fdca2d65765dd8531c559b8f5f251be"
+      "author": "systems03",
+      "title": "地形寻路勘测",
+      "summary": "带权四邻域Dijkstra和A*真实路径代价与扩展数对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2311a9b72ccbd52c2186b502b1d665b53fdca2d65765dd8531c559b8f5f251be",
+      "entry_blob_sha": "881a0d9f229fb4521d146caebf7ec926f8fb33a9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/A/P126.md",
+        "_lab/reviews/batch-08/B/P126.md",
+        "_lab/reviews/batch-08/root/P126.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P127",
-      "candidate": "Trie前缀树",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p127-trie",
-      "entry_sha256": "47ccc8e182a5bab0e0366771d0c5b769a53bd884a7650c5cd639d80fa92b523f"
+      "author": "systems03",
+      "title": "词缀枝桠",
+      "summary": "Unicode Trie前缀字典真实插删、精确及前缀查询",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "47ccc8e182a5bab0e0366771d0c5b769a53bd884a7650c5cd639d80fa92b523f",
+      "entry_blob_sha": "1a755f69e4084c561d93889c5cc9bc3c792122ae",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/B/P127.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P128",
-      "candidate": "归并逆序数",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p128-merge-sort",
-      "entry_sha256": "3c226953f5bc9523bbd0b68994716a9e96778c514b5a3c14dd14a374f93da767"
+      "author": "systems03",
+      "title": "归并层析台",
+      "summary": "稳定双键排序和逆序数真实逐层归并及原始ID保留",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3c226953f5bc9523bbd0b68994716a9e96778c514b5a3c14dd14a374f93da767",
+      "entry_blob_sha": "7396b019af1fe4a8f42d327bba52c5005860e4f4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-08/B/P128.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 13,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

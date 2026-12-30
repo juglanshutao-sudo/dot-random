@@ -1,0 +1,22 @@
+{"id":"P125","title":"圆周率采样场","summary":"等预算独立均匀与分层随机估π的真实固定种子误差分布","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p125-pi-sampling","review":"independent_pending","references":["https://www.cs.cornell.edu/courses/cs5630/2026sp/notes/monte-carlo-notes.pdf","https://people.duke.edu/~ccc14/sta-663-2020/notebooks/S14D_Monte_Carlo_Integration.html","https://graphics.stanford.edu/papers/veach_thesis/thesis-bw.pdf"]}
+9714f7e68efcd6fc3208ab185c94b120275ae766fd17267eebf25a4baa63997c  index.html
+24122d13288aed5931b8e7705b631a4d5cbc46a266489fe53fac725edb6be364  model.js
+6ac73eb728bb0894f40379b233acb922d13cb6974c707f9d2f5812dd1f857253  app.js
+ead22525d366c6286c8f6611948fa3222ed9e639b7636449d71eee12be51cdda  evidence/experiment.json
+✔ actual budget, one sample per stratum and direct geometry (68.766965ms)
+✔ deterministic and exact sample counts (5.818562ms)
+✔ bad seeds sizes and mode (13.070238ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 829.746454
+m 8 RMSE 0.214669597589197 0.08729606370958573 stratified wins 43
+m 16 RMSE 0.11440733450714505 0.028756566432458285 stratified wins 53
+m 32 RMSE 0.0547641325696133 0.010950116411007382 stratified wins 55
+192 archived seed/grid pairs x2, plus24 extra sample maps: exact RNG coordinates, membership, hits, errors and ensemble stats
+320 64/4096 SVG points per method, actual geometry and hit count, strata occupancy, seed0 and invalid, no network/error/overflow
+1440 64/4096 SVG points per method, actual geometry and hit count, strata occupancy, seed0 and invalid, no network/error/overflow

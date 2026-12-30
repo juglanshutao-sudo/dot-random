@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ first step zero velocity and boundary (11.434534ms)
+✔ CFL 1 exact grid station wave (4.842089ms)
+✔ adjust uniform step to common final time (3.697476ms)
+✔ dispersion and refinement (4.900822ms)
+✔ unstable high mode finite at worst range (8.839164ms)
+✔ invalid inputs (3.930501ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 269.682227
+
+$ python browser_test.py
+PASS offline stable/unstable, exact CFL1, cursor, CSV, invalidation, 390px

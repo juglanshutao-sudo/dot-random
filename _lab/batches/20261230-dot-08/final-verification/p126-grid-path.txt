@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand weighted grid with obstacle and zero cost (7.140229ms)
+✔ 100 small fixed graphs independent Bellman Ford oracle (260.229415ms)
+✔ invalid and consistency (0.803937ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 715.458209
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

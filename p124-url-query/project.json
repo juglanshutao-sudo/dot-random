@@ -1,1 +1,27 @@
-{"id":"P124","batch_id":"20261230-dot-08","path":"p124-url-query","title":"查询串解码镜","summary":"本地URL/query纯字符串解析、组件与form编码差异及严格UTF8验证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P124",
+  "batch_id": "20261230-dot-08",
+  "path": "p124-url-query",
+  "title": "查询串解码镜",
+  "summary": "本地URL/query纯字符串解析、组件与form编码差异及严格UTF8验证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "89e00e7f0e354baa6136b40a332de10d1e452b9d537b9240a03c319e4a6457ff",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/B/P124.md"
+  ]
+}

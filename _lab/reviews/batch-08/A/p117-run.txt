@@ -1,0 +1,21 @@
+{"id":"P117","path":"p117-cross-sums","title":"交叉算盘","summary":"原创四关交叉求和唯一解、横竖不重复、局部检查与全局提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+1a085c8dd6ffefe5de4195ea679bf53bf19614a7be4589109e2211bee5655f2d  index.html
+d8809cdd4ab1fb05278935096d0e3790e49d838fef91e9ab0f506fbbe45c5049  core.js
+7f936a71e470f76e8cde72df00b68ee82ead0194b0c292d0f24f3d45478213f9  ui.js
+✔ all originals unique and horizontal/vertical distinct sums (2347.955135ms)
+✔ reject repeated and impossible (0.321207ms)
+✔ partial search and invalid coordinates (3.299895ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2596.46488
+4 white cells 4 runs, one unique solution, all incorrect fixed digits impossible
+6 white cells 5 runs, one unique solution, all incorrect fixed digits impossible
+6 white cells 5 runs, one unique solution, all incorrect fixed digits impossible
+10 white cells 7 runs, one unique solution, all incorrect fixed digits impossible
+320 all four puzzles, wrong digit global dead end, undo, actual hints/keypad and whole sums, reset, no network/errors/overflow
+1440 all four puzzles, wrong digit global dead end, undo, actual hints/keypad and whole sums, reset, no network/errors/overflow

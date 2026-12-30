@@ -7,4 +7,4 @@
 - [SciPy Chamfer transform](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.distance_transform_cdt.html)：3×3传播邻域与其他度量。
 - [SciPy brute-force transform](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.distance_transform_bf.html)：独立基准的计算方式。
 ## 迭代
-V0 精确暴力、二遍扫描和独立octile公式测试；V1 四栅格同尺度；V2 固定实验/计数/原始CSV；V3 真实浏览器36汇总行逐值验证、20736像素记录、前景零及octile下界、空/零种子、双屏。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+V0 精确暴力、二遍扫描和独立octile公式测试；V1 四栅格同尺度；V2 固定实验/计数/原始CSV；V3 真实浏览器36汇总行逐值验证、20736像素记录、前景零及octile下界、空/零种子、双屏。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。

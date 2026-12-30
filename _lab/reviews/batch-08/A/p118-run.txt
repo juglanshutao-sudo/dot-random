@@ -1,0 +1,21 @@
+{"id":"P118","path":"p118-island-bridges","title":"潮汐桥务局","summary":"四原创唯一岛桥网络谜题、度数交叉连通验证及可行解提示","version":"0.1.0","exploration":false,"demand_evidence":false,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+f72ef586c46bb8ba640bd585c2ecc9c8237cf2295d51728c2a48a46ed1e61c5b  index.html
+dde397ce40b5783cf5c7dd9b8b189156896eb8f38fbb05b7feaf9740b15b59d4  core.js
+fb8a30ea574ce26aaa78c51bbd013f9fcd08fe7b17a9aa215229c14acbde290b  ui.js
+✔ four originals unique and legal (232.863517ms)
+✔ crosses, island blocking and disconnected false solution (3.611077ms)
+✔ partial search and max bridge counts (0.24605ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 857.570315
+4 islands 4 edges 81 assignments 1 degree-feasible; unique connected noncrossing
+6 islands 7 edges 2187 assignments 3 degree-feasible; unique connected noncrossing
+8 islands 10 edges 59049 assignments 1 degree-feasible; unique connected noncrossing
+9 islands 12 edges 531441 assignments 1 degree-feasible; unique connected noncrossing
+320 actual four full bridge layouts, wrong non-neighbor, single/double line counts, hints, undo/reset, no error/network/overflow
+1440 actual four full bridge layouts, wrong non-neighbor, single/double line counts, hints, undo/reset, no error/network/overflow

@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ center and far field (3.103628ms)
+✔ signed direction and zero (2.928586ms)
+✔ identical coincident double (4.444415ms)
+✔ equal opposite coil cancellation at midpoint (0.364841ms)
+✔ separate unequal contributions and turns (1.237957ms)
+✔ invalid geometry and input (0.576578ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 243.540121
+
+$ python browser_test.py
+PASS offline two/one coils, opposite cancellation, signed field, invalidation, 390px

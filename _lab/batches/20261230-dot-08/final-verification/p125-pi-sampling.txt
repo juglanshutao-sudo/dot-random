@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ actual budget, one sample per stratum and direct geometry (33.174315ms)
+✔ deterministic and exact sample counts (14.624137ms)
+✔ bad seeds sizes and mode (0.636904ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 510.350166
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,1 +1,37 @@
-{"id":"P113","batch_id":"20261230-dot-08","path":"p113-wave-cfl","title":"弦波格点实验","summary":"一维无损弦波CTCS有限差分、色散/CFL稳定性与12组解析参照实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+{
+  "id": "P113",
+  "batch_id": "20261230-dot-08",
+  "path": "p113-wave-cfl",
+  "title": "弦波格点实验",
+  "summary": "一维无损弦波CTCS有限差分、色散/CFL稳定性与12组解析参照实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv",
+    "evidence/experiment.txt"
+  ],
+  "entry_sha256": "31c727518aeb778e15039adba7963c3876a81b40f684f1636189ba27a0cc4089",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-08/A/P113.md",
+    "_lab/reviews/batch-08/B/P113.md",
+    "_lab/reviews/batch-08/root/P113.md"
+  ]
+}

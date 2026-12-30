@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ stable pair and strict inversion hand case (2.836356ms)
+✔ 100 random arrays oracle sorting and inversion (28.055227ms)
+✔ parse reject invalid / empty sort (0.82985ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 394.928068
+
+$ python browser_test.py
+desktop PASS
+mobile PASS
