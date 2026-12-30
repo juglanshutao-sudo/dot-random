@@ -1,0 +1,24 @@
+814ece03c41d037dc0e856994d742e87fb1cef68827d43a1b0304f26c7a41b15  index.html
+66d18e425743c0f50a8b49f98c5b9915dae52534b203d6177167338bf3299c8d  model.js
+8577b53c8ab70750f206d060cee068d782ce1eb6c30c4a2259b2d430ac826381  app.js
+bf5af887067e322585fd111095efaedfd3b4514d73c8476dc131935794cd0922  evidence/experiment.csv
+b7b09a5b18af8dd60cb78b9d4eb6ce74e812394e89506009a001926f547f991c  evidence/experiment.json.gz
+PASS manufactured eigensystem
+PASS CG converges
+PASS SD vs CG
+PASS cap
+PASS exact initial
+PASS invalid
+6 passed
+✔ test.cjs (834.540865ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 852.989092
+72 archived + 96 boundary trajectories; 10832 states, SPD eig/solve, true residual and recurrence replay; max residual diff 2.7653148156482187e-16
+320 actual exact init zero-step, kappa1 and max n24/k10000, cap, six stale and invalid
+1440 actual exact init zero-step, kappa1 and max n24/k10000, cap, six stale and invalid

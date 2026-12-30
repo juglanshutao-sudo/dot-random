@@ -1,0 +1,7 @@
+independent scalar CG recurrence local max difference 0
+P257 814ece03c41d037dc0e856994d742e87fb1cef68827d43a1b0304f26c7a41b15 72 9756 SPD spectrum, solve, local descent & trace residual work {('sd', 'converged'): 22, ('cg', 'converged'): 36, ('sd', 'cap'): 14} max finite precision normalized A-direction overlap 0.9997676708543459 near-converged/other overlaps >.02 17 16
+P269 99d5832c62b09fe24f674525a91394c9f7852b949152c977c6ebf0ae1831513b 99 8646 actual matrix power stochastic row sums and TV, projected stationary {'ergodic': 33, 'periodic': 33, 'reducible': 33}
+p257-spd-directions 1440 actual offline PASS
+p269-markov-averages 1440 actual offline PASS
+p257-spd-directions 320 actual offline PASS
+p269-markov-averages 320 actual offline PASS

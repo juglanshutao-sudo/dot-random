@@ -1,0 +1,6 @@
+P263 eb34e4d0318f8102c15d9783fb882dca4e2aa92a75ddf02850c9b92e4f9ffda2 54 2232 input points, independent Qhull+integer convex containment {'MC': 36, 'tie': 18} raw SHA 0d96f8b0f7b43ecf1ac691099b1e44ecd111cc97d0975534169b66a040ac9092
+Traceback (most recent call last):
+  File "[review]/root/independent-263-267.py", line 42, in <module>
+    assert v==r[m]['value'] and r[m]['ops']==ops
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p260-specific-energy/browser_test.py", line 15, in <module>
+    pg.locator('#'+btn).click();assert '当前允许E范围内无法演示' in pg.locator('#status').inner_text();assert pg.locator('#E').input_value()=='10000';assert pg.locator('#result tr').count()==2
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

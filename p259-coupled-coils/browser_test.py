@@ -10,6 +10,9 @@ with sync_playwright() as p:
   pg.locator('#L2').fill('10');assert '待重算' in pg.locator('#status').inner_text();assert pg.locator('#result tr').count()==0
   pg.locator('#perfect').click();assert float(pg.locator('#stats b').nth(1).inner_text())==0
   pg.locator('#M').fill('10.1');pg.locator('#solve').click();assert '超过' in pg.locator('#status').inner_text()
+  for id,v in [('L1','.001'),('L2','.081'),('M','.009'),('i1','9'),('i2','-1')]:pg.locator('#'+id).fill(v)
+  pg.locator('#solve').click();assert '正半定' in pg.locator('#status').inner_text();assert float(pg.locator('#result tr').nth(2).locator('td').nth(1).inner_text())==0
+  pg.locator('#M').fill('.008999999999999');pg.locator('#solve').click();assert '正定' in pg.locator('#status').inner_text();assert float(pg.locator('#result tr').nth(2).locator('td').nth(1).inner_text())>0
   for id,v in [('L1','1000000'),('L2','1000000'),('M','1000000'),('i1','1000'),('i2','-1000')]:pg.locator('#'+id).fill(v)
   pg.locator('#solve').click();assert pg.locator('#result tr').count()==5;assert pg.evaluate('document.documentElement.scrollWidth<=innerWidth')
   assert pg.locator('#diagram text').evaluate_all('(xs)=>xs.every(x=>{let b=x.getBBox();return b.x>=0&&b.x+b.width<=700&&b.y>=0&&b.y+b.height<=230})')

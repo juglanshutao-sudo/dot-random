@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p259-coupled-coils/browser_test.py", line 14, in <module>
+    pg.locator('#solve').click();assert '正半定' in pg.locator('#status').inner_text();assert float(pg.locator('#result tr').nth(2).locator('td').nth(1).inner_text())==0
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

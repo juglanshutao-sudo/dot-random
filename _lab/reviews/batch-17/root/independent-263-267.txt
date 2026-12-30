@@ -1,0 +1,6 @@
+P263 eb34e4d0318f8102c15d9783fb882dca4e2aa92a75ddf02850c9b92e4f9ffda2 54 2232 input points, independent Qhull+integer convex containment {'MC': 36, 'tie': 18} raw SHA 0d96f8b0f7b43ecf1ac691099b1e44ecd111cc97d0975534169b66a040ac9092
+P267 8fd22a7bcffc26727fdebf93342be4faf9f3eb993b475294ae88e135b78dcf37 180 Fraction exact decimal/binary and actual add-sub replay {'pairwise': 125, 'naive': 104, 'kahan': 152} {'naive': 22, 'kahan': 22, 'pairwise': 16}
+p263-hull-comparison 1440 actual offline PASS
+p267-float-summation 1440 actual offline PASS
+p263-hull-comparison 320 actual offline PASS
+p267-float-summation 320 actual offline PASS

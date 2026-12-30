@@ -1,0 +1,5 @@
+9eeb76fb7ff866a702cd5b235400ceb451aa445c748edc00995d8e2d74ea3570  index.html
+PASS 166 independent quadratic DP all prefix LIS lengths and reconstructed path, equality and max length
+desktop PASS
+mobile PASS
+{"sha256": "9eeb76fb7ff866a702cd5b235400ceb451aa445c748edc00995d8e2d74ea3570", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 271 / LIS\n递增长链\n\n保留原顺序，允许跳过元素，找到最长严格递增子序列。\n\n逗号整数求解\n\nLIS 长度 4；值 2, 3, 6, 7；键比较 11\n\n原数组 · 绿色=实际重建子序列\n5 #0\n2 #1\n8"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 271 / LIS\n递增长链\n\n保留原顺序，允许跳过元素，找到最长严格递增子序列。\n\n逗号整数求解\n\nLIS 长度 4；值 2, 3, 6, 7；键比较 11\n\n原数组 · 绿色=实际重建子序列\n5 #0\n2 #1\n8"}, "errors": [], "external_requests": []}]}

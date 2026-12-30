@@ -1,0 +1,20 @@
+8f8de71c764d100927db7712ef8f368b89a4b5337491003e227d4667ae804b65  index.html
+4d47095de0a86744abd93ae6fe97509d336727d7c2111abb05542ddb1cbd9047  core.js
+7db6ad9e9b8a69a5a39a8306fab50f436194f03ea87094177d7364501e87b98f  ui.js
+✔ four original unique dual-connected maps (2192.537851ms)
+✔ reject monochrome 2x2 and disconnected either color (3.673214ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3596.53317
+4 independent row-bitmask no 2x2 and final two-color connectivity unique
+5 independent row-bitmask no 2x2 and final two-color connectivity unique
+5 independent row-bitmask no 2x2 and final two-color connectivity unique
+6 independent row-bitmask no 2x2 and final two-color connectivity unique
+[{"n": 4, "givens": [1, 1, -1, 0, -1, -1, -1, -1, -1, 0, 1, -1, 1, -1, 0, -1], "solution": [1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0]}, {"n": 5, "givens": [-1, -1, 1, 1, 1, 1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, -1, -1, 0, -1, 0, -1, -1, 0, 1], "solution": [1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1]}, {"n": 5, "givens": [1, -1, -1, -1, -1, -1, -1, 1, -1, -1, -1, 0, 1, -1, -1, -1, -1, 1, 0, 1, 1, -1, -1, -1, 0], "solution": [1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 0]}, {"n": 6, "givens": [-1, -1, -1, -1, -1, 1, -1, 0, 1, 0, -1, -1, -1, -1, 1, 0, 1, 0, -1, -1, 1, 0, -1, -1, -1, 0, 1, 0, -1, -1, 1, -1, -1, 0, -1, -1], "solution": [1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0]}]
+320 all four independent two-color solutions, locked/invalid hint/undo/reset
+1440 all four independent two-color solutions, locked/invalid hint/undo/reset

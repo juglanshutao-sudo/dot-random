@@ -1,0 +1,33 @@
+PASS series
+PASS perfect equal
+PASS energy
+PASS zero M
+PASS coupling reject
+PASS bounds
+node:internal/assert/utils:77
+    throw err;
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(a.semidefinite)
+
+    at [project]/p259-coupled-coils/test.cjs:7:170
+    at t ([project]/p259-coupled-coils/test.cjs:1:98)
+    at Object.<anonymous> ([project]/p259-coupled-coils/test.cjs:7:101)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

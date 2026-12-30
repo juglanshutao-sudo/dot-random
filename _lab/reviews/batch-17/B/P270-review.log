@@ -1,0 +1,5 @@
+e3562e3da14ae282e1a1165790dff92f6c1fae85cfbcb8ec55a07d82de2c0b74  index.html
+PASS 153 simple graphs independent edge/vertex deletion connected-component oracle; all cut/bridge IDs
+desktop PASS
+mobile PASS
+{"sha256": "e3562e3da14ae282e1a1165790dff92f6c1fae85cfbcb8ec55a07d82de2c0b74", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 270 / LOW-LINK\n断点断桥\n\n删去哪条边或哪个节点会使连通分量数增加？\n\n节点数 每行无向边 起点,终点分析\n\n桥 3 条；割点 2 个：2, 3\n\n实际 DFS low-link 表\n节点\t父节点\tdis"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 270 / LOW-LINK\n断点断桥\n\n删去哪条边或哪个节点会使连通分量数增加？\n\n节点数 每行无向边 起点,终点分析\n\n桥 3 条；割点 2 个：2, 3\n\n实际 DFS low-link 表\n节点\t父节点\tdis"}, "errors": [], "external_requests": []}]}
