@@ -1,0 +1,8 @@
+const a=require('node:assert/strict'),m=require(require('node:path').resolve(__dirname,'../../../../p276-cutout-mass/model.js'));let cases=0;
+function oracle(v){let [W,H,d,R,X,Y,w,h,x,y]=v,den=d/1e6;let A=W*H-Math.PI*R*R-w*h, sx=W*H*W/2-Math.PI*R*R*X-w*h*x,sy=W*H*H/2-Math.PI*R*R*Y-w*h*y,cx=sx/A,cy=sy/A;
+let ox=W*H**3/3-Math.PI*R*R*(Y*Y+R*R/4)-w*((y+h/2)**3-(y-h/2)**3)/3,oy=H*W**3/3-Math.PI*R*R*(X*X+R*R/4)-h*((x+w/2)**3-(x-w/2)**3)/3;
+return{mass:A*den,area:A/1e6,cx:cx/1000,cy:cy/1000,Ix:(ox-A*cy*cy)*den/1e6,Iy:(oy-A*cx*cx)*den/1e6,Jc:(ox+oy-A*(cx*cx+cy*cy))*den/1e6,Jo:(ox+oy)*den/1e6}}
+function check(v){let r=m.solve(...v),q=oracle(v);for(let k of Object.keys(q))a.ok(Math.abs(r[k]-q[k])<=Math.max(1e-14,Math.abs(q[k])*1e-8),k+': '+r[k]+' vs '+q[k]+' '+v);a.ok(r.Ix>0&&r.Iy>0);a.ok(r.cx>=0&&r.cx<=v[0]/1000&&r.cy>=0&&r.cy<=v[1]/1000);cases++}
+let s=42,r=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/2**32);for(let i=0;i<1000;i++){let W=10+r()*9980,H=10+r()*9980,R=Math.min(W,H)*(.005+.10*r()),w=W*(.02+.2*r()),h=H*(.02+.2*r()),X=W*.25,Y=H*.25,x=W*.75,y=H*.75,d=.001+r()*9999;check([W,H,d,R,X,Y,w,h,x,y])}
+for(let v of [[10000,.22,.001,.1,.11,.11,.1,.1,9999.94,.11],[.22,10000,10000,.1,.11,.11,.1,.1,.11,9999.94],[10000,10000,10000,.1,.11,.11,9999.5,9999.98,5000.24,5000],[1,1,.001,.1,.11,.11,.1,.1,.325,.11],[.6,.22,1,.1,.11,.11,.1,.1,.27,.11]])check(v)
+for(let v of [[200,100,10,10,50,50,20,20,50,50],[200,100,10,10,10,50,20,20,150,50],[200,100,10,10,50,50,20,20,190,50],[200,100,10,10,50,50,20,20,70.009,50],[200,100,0,10,50,50,20,20,150,50],[200,100,10,10,50,NaN,20,20,150,50]])a.throws(()=>m.solve(...v));console.log(cases,'independent origin moment and translation oracle; 6 invalid inputs PASS');

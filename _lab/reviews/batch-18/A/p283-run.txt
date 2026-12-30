@@ -1,0 +1,20 @@
+f511dad45cac07e4475565dc0f9eb7375172b4a547be35f422b2f4eb65697cdb  index.html
+f0498b29cd4c6da47d2c24fc9edebe0ade5436dc1a09606d61f06c870451c87a  model.js
+03fff5862d7cf6fa871a7e2e635e866e6bb4a3e51381f003543046759117d92e  app.js
+70201a25463da00f5c5c80d6c96bf14347beb62fb5e1f4a53622adfde81b3a0b  evidence/experiment.json
+✔ counterexample last free (14.23131ms)
+✔ last line cost (0.403944ms)
+✔ fitting (35.643864ms)
+✔ ties (0.271506ms)
+✔ invalid (0.678374ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2854.37979
+432 archived + 1266 boundaries incl width5/80, 200 words, tied breaks; independent forward DAG, greedy max-prefix & all costs/checks exact
+320 actual greedy counterexample, last rule, 200x80 legal words paste, width5/invalid/stale, full432 JSON
+1440 actual greedy counterexample, last rule, 200x80 legal words paste, width5/invalid/stale, full432 JSON

@@ -1,0 +1,5 @@
+a66212e9b3ab82adf27fd9b04d32d31cbfcc46cf56c313d5102615297ae81c84  index.html
+PASS 150 independent 2-SAT truth-table exhaustive and valid conflict implication witnesses
+desktop PASS
+mobile PASS
+{"sha256": "a66212e9b3ab82adf27fd9b04d32d31cbfcc46cf56c313d5102615297ae81c84", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 287 / 2-SAT\n二元逻辑证书\n\n每个子句两个文字，用蕴含图判定可满足并给出解或冲突证书。\n\n变量数 每行 a,b 表示 a ∨ b，负数表示否定求解\n\n可满足 SAT\n\n赋值或双向冲突路径\n\nx1=1，x2=0"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 287 / 2-SAT\n二元逻辑证书\n\n每个子句两个文字，用蕴含图判定可满足并给出解或冲突证书。\n\n变量数 每行 a,b 表示 a ∨ b，负数表示否定求解\n\n可满足 SAT\n\n赋值或双向冲突路径\n\nx1=1，x2=0"}, "errors": [], "external_requests": []}]}

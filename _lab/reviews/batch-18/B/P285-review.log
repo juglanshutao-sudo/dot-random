@@ -1,0 +1,6 @@
+d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6  index.html
+PASS 135 original generated streams 17280 samples independent exact Fraction central variance, naive/Welford binary64 reproductions and errors
+PASS 71 independent tiny/cancel/subnormal/extreme exact rounding cases including root legal generated tiny n1
+desktop PASS
+mobile PASS
+{"sha256": "d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 285 / ONLINE VARIANCE\n消差实验台\n\n同一批浮点样本，朴素平方和与Welford逐步更新的误差如何不同？\n\n样本数 偏移 尺度 种子 次序 \n原始\n升序\n降序\n实验\n\n参照方差 3.04364220"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 285 / ONLINE VARIANCE\n消差实验台\n\n同一批浮点样本，朴素平方和与Welford逐步更新的误差如何不同？\n\n样本数 偏移 尺度 种子 次序 \n原始\n升序\n降序\n实验\n\n参照方差 3.04364220"}, "errors": [], "external_requests": []}]}

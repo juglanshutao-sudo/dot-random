@@ -1,0 +1,19 @@
+d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6  index.html
+20bc678be9e20930939f98ca61e67ac5cec6d236424fc63bfa07a375a239a15d  model.js
+a6203b9df3c3c5118f8561c0119907dfa887c503ea12e3c3bf87fc00a0e08f41  app.js
+66b08cbfdffdfe783e377ad58e5219f887d91d6fde0f0472c8b35473b32b9e7c  evidence/experiment.json.gz
+95db0cf806d44556e2022a7e634a8f985d02f4dbe7d8478fb6a32c68708da0a4  -
+✔ exact simple rational, floating cancellation (243.728999ms)
+✔ generated deterministic, invalid (15.528593ms)
+✔ cancellation below former bound and subnormal inputs (32.287782ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3544.431565
+135 archived + 73 generated boundary + 10 direct subnormal/underflow/adjacent float cases; correctly rounded exact centered Fraction variance and algorithm replays
+320 actual repaired tiny cancellation singleton, max4096 & zero variance, exact fraction/actual variance, all5 stale & invalid
+1440 actual repaired tiny cancellation singleton, max4096 & zero variance, exact fraction/actual variance, all5 stale & invalid

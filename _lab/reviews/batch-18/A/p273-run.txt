@@ -1,0 +1,24 @@
+2f38095bbf988f9635d0cb50988693998928d820f0f8b0b53f594874c4dd879d  index.html
+a70493bc269d19079b2768910de0842a23cc0c067a474801bc63608743aa3287  model.js
+fd60e72f19642ddea1add0f891d9c6f94e384bde5aabceff9a777efecc508b8d  app.js
+7e74f5e5f38b5df156c3354d930db84e49457c97641fe0cee1404812c50a1bc3  evidence/experiment.csv
+c2fcdcdfe482ec49e6daae669ce0bf390a33568d1a1664f17fd12afd81f59e69  evidence/experiment.json
+PASS zero pivot
+PASS tiny pivot
+PASS random manufactured
+PASS known truth
+PASS Hilbert error
+PASS invalid
+6 passed
+✔ test.cjs (233.968416ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 285.398714
+136 archived + 48 boundaries; exact LCG, vectorized elimination/pivot replay and 80-digit rounded-system residual and oracle; CSV exact
+320 zero pivot, singular eps1, max14 Hilbert/random, tiny pivot, matrix/plot, all4 stale and blank
+1440 zero pivot, singular eps1, max14 Hilbert/random, tiny pivot, matrix/plot, all4 stale and blank

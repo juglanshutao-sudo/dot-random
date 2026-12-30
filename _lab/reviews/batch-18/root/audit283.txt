@@ -1,0 +1,4 @@
+P283 independent direct join DAG Dijkstra; all 432 cases verify cost/feasibility/greedy/checks {(False, 'short'): [72, 10, 1974, 1894, 8054], (True, 'short'): [72, 57, 12010, 6292, 8054], (False, 'varied'): [72, 43, 67645, 60103, 1355], (True, 'varied'): [72, 46, 74353, 66307, 1355], (False, 'lopsided'): [72, 45, 56359, 51151, 3022], (True, 'lopsided'): [72, 57, 68503, 61107, 3022]}
+sha f511dad45cac07e4475565dc0f9eb7375172b4a547be35f422b2f4eb65697cdb
+320 actual offline improvement + stale + max width PASS
+1440 actual offline improvement + stale + max width PASS

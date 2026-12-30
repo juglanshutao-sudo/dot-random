@@ -1,0 +1,1 @@
+git check-ignore CLI input build/ itself matches build/* because trailing slash exposes empty segment; simulator treats slash as a type marker and tests canonical path build (directory on disk). Native oracle updated to check canonical no-trailing-slash path.

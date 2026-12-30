@@ -1,0 +1,10 @@
+P279 250133e2c46d5f7256e32c1dca7b21cbf88adc4e1488c484bc090c1d11aea372 all exact rational curve pole/connectivity, intercepts and saddle {'B': 81, 'fixed_correct': 68, 'A': 68, 'cross': 7} ties indices [12, 50, 51, 102, 103, 154, 155]
+P285 d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6 135 exact input centered fractions + recurrences {'naive better': 20, 'negative naive': 35, 'tie': 6, 'Welford better': 109} absolute max {'naive': 1744830464.0000002, 'welford': 0.2560928806196898}
+p279-saddle-decider 320 offline state tests PASS
+p279-saddle-decider 1440 offline state tests PASS
+zero variance case 320 参照方差 0.000000000e+0；朴素 0.000000000e+0；Welford 0.000000000e+0
+legal tiny cancellation sample PASS 320
+p285-stream-variance 320 offline state tests PASS
+zero variance case 1440 参照方差 0.000000000e+0；朴素 0.000000000e+0；Welford 0.000000000e+0
+legal tiny cancellation sample PASS 1440
+p285-stream-variance 1440 offline state tests PASS
