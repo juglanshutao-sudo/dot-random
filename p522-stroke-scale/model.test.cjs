@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),M=require('./model.js'),test=require('node:test');
+test('perpendicular factor vs non-scaling',()=>{let v=M.config('200','50','8','h');assert.deepEqual(M.expected(v,1),{normal:4,constant:8,length:200});assert.deepEqual(M.expected(v,.75),{normal:3,constant:8,length:150});v=M.config('200','50','8','v');assert.deepEqual(M.expected(v,1),{normal:16,constant:8,length:50})});
+test('invalid domains',()=>{for(let a of [['49','50','8','h'],['201','50','8','h'],['100','50','0','h'],['100','50','13','h'],['100','50','8','bad']])assert.throws(()=>M.config(...a))});

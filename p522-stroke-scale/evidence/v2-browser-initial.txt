@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p522-stroke-scale/browser_test.py", line 19, in <module>
+    assert abs(th-expected)<=1.5 and abs(le-length)<=1.5,(width,sx,sy,sw,d,r,th,expected,le,length)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (320, 50, 50, 4, 'h', {'id': 'normal', 'k': 0.7294117647058823, 'width': 248, 'height': 175.046875, 'expected': {'normal': 1.4588235294117646, 'constant': 4, 'length': 36.470588235294116}}, 1.5909090909090908, 1.4588235294117646, 9.281818181818181, 36.470588235294116)

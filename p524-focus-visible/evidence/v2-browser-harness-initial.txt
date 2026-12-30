@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "[project]/p524-focus-visible/browser_test.py", line 17, in <module>
+    page.keyboard.press('Tab');check('initial Tab','button',True)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[project]/p524-focus-visible/browser_test.py", line 11, in check
+    page.wait_for_function('([id,v])=>read().active===id && read().rows.find(r=>r.id===id).visible===v',[target,visible])
+TypeError: Page.wait_for_function() takes 2 positional arguments but 3 were given

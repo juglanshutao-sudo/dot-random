@@ -1,0 +1,1209 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "viewport": 1440,
+      "step": "initial Tab",
+      "expected": {
+        "id": "button",
+        "visible": true
+      },
+      "native": {
+        "active": "button",
+        "rows": [
+          {
+            "id": "button",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "next Tab",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "next Tab",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "next Tab",
+      "expected": {
+        "id": "check",
+        "visible": true
+      },
+      "native": {
+        "active": "check",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "Shift+Tab",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer button",
+      "expected": {
+        "id": "button",
+        "visible": false
+      },
+      "native": {
+        "active": "button",
+        "rows": [
+          {
+            "id": "button",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer link",
+      "expected": {
+        "id": "link",
+        "visible": false
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer text",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer button again",
+      "expected": {
+        "id": "button",
+        "visible": false
+      },
+      "native": {
+        "active": "button",
+        "rows": [
+          {
+            "id": "button",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "associated label",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer then keyboard Tab",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer checkbox",
+      "expected": {
+        "id": "check",
+        "visible": false
+      },
+      "native": {
+        "active": "check",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "keyboard screenshot",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "step": "final keyboard",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "initial Tab",
+      "expected": {
+        "id": "button",
+        "visible": true
+      },
+      "native": {
+        "active": "button",
+        "rows": [
+          {
+            "id": "button",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "next Tab",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "next Tab",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "next Tab",
+      "expected": {
+        "id": "check",
+        "visible": true
+      },
+      "native": {
+        "active": "check",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "Shift+Tab",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "pointer button",
+      "expected": {
+        "id": "button",
+        "visible": false
+      },
+      "native": {
+        "active": "button",
+        "rows": [
+          {
+            "id": "button",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "pointer link",
+      "expected": {
+        "id": "link",
+        "visible": false
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "pointer text",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "pointer button again",
+      "expected": {
+        "id": "button",
+        "visible": false
+      },
+      "native": {
+        "active": "button",
+        "rows": [
+          {
+            "id": "button",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "associated label",
+      "expected": {
+        "id": "text",
+        "visible": true
+      },
+      "native": {
+        "active": "text",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "pointer then keyboard Tab",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "pointer checkbox",
+      "expected": {
+        "id": "check",
+        "visible": false
+      },
+      "native": {
+        "active": "check",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": true,
+            "visible": false,
+            "outline": "dashed 2px rgb(85, 122, 161)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "keyboard screenshot",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "step": "final keyboard",
+      "expected": {
+        "id": "link",
+        "visible": true
+      },
+      "native": {
+        "active": "link",
+        "rows": [
+          {
+            "id": "button",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "link",
+            "focus": true,
+            "visible": true,
+            "outline": "solid 3px rgb(222, 135, 43)"
+          },
+          {
+            "id": "text",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          },
+          {
+            "id": "check",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(0, 0, 0)"
+          },
+          {
+            "id": "disabled",
+            "focus": false,
+            "visible": false,
+            "outline": "none 0px rgb(69, 64, 100)"
+          }
+        ]
+      }
+    }
+  ]
+}
