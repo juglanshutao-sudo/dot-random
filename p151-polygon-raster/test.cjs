@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),c=require('./core')
+t('half-open exact pixel centers on sides, vertex and horizontal edges',()=>{let p=[[2,2],[10,2],[10,10],[2,10]],x=c.ray(p),y=c.scan(p);a.deepEqual(x.out,y.out);a.equal(x.out.reduce((s,v)=>s+v,0),4);a.equal(x.out[0],1);a.equal(x.out[2],0);a.equal(x.out[2*c.W],0);let q=[[2,2],[18,10],[2,18]];a.deepEqual(c.ray(q).out,c.scan(q).out);a.deepEqual(c.ray(q).out,c.ray(q.reverse()).out)})
+t('all fixed results exact and actual edge count',()=>{let r=c.experiment();a.equal(r.length,48);a.ok(r.every(x=>x.diff===0&&x.filledRay===x.filledScan&&x.rayVisits===x.edges*c.W*c.H&&x.scanVisits===x.edges*c.H&&x.rayCrossings===x.scanCrossings*c.W&&x.fillWrites===x.filledScan))})
+t('clipping negative or outside grid spans',()=>{let p=[[-14,-14],[30,-14],[30,50],[-14,50]];a.deepEqual(c.ray(p).out,c.scan(p).out);a.equal(c.scan(p).out.reduce((s,v)=>s+v,0),7*12)})

@@ -1,0 +1,1 @@
+Initial Chromium cross-runtime stats equality check failed at summary comparison. Built-in Array.sort comparator call count differs between Node and Chromium even when sorted output is identical. Replace with explicit deterministic insertion-sort comparator loop, retain actual count and rerun all data.

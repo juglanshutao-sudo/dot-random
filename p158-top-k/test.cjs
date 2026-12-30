@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('stable tie and k=0 / k>N',()=>{let x=[3,5,5,1,5];a.deepEqual(M.top(x,2).result.map(r=>r.id),[1,2]);a.deepEqual(M.top(x,0).result,[]);a.equal(M.top(x,9).result.length,5);a.equal(M.top(x,2).retained,2)});
+test('100 fixed streams independent stable rank oracle at varied k',()=>{for(let s=0;s<100;s++){let x=M.generate(s,100,['uniform','ascending','ties'][s%3]);for(let k of [1,7,50,100]){let o=x.map((v,id)=>({v,id})).sort((a,b)=>b.v-a.v||a.id-b.id).slice(0,k),r=M.top(x,k);a.deepEqual(r.result,o);a.deepEqual(M.full(x,k).result,o);a.ok(r.retained<=k)}}});
+test('count example and invalid',()=>{a.equal(M.top([3,2,1],1).scanCompares,2);a.equal(M.top([1,2,3],3).retained,3);a.throws(()=>M.top([1,NaN],2));a.throws(()=>M.full([1],-1));});

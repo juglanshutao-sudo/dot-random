@@ -1,0 +1,1 @@
+const fs=require('node:fs');let s=fs.readFileSync('index.in.html','utf8');for(let [mark,file] of [['/*MODEL*/','model.js'],['/*APP*/','app.js']])s=s.replace(mark,fs.readFileSync(file,'utf8').replace(/<\/script/gi,'<\\/script'));fs.writeFileSync('index.html',s);
