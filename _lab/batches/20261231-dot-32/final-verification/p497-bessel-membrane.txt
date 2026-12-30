@@ -1,0 +1,14 @@
+$ node --test test.cjs
+PASS 612 assertions: order and radial nodes, root residual, bracket, quadrature convergence, exact low roots and guards
+✔ test.cjs (1309.332416ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1340.360619
+
+$ python browser_test.py
+PASS actual offline 1440/320, alternate input, invalid data, stale clear, reset, SVG bounds

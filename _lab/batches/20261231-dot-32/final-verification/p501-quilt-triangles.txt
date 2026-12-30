@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ axis aligned white and one triangular nonrectangle (6.443969ms)
+✔ all original levels unique independently via boundary rectangles (984.580097ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1368.673041
+
+$ python browser_test.py
+1440 4 original unique puzzles solved, all triangle orientations, hint/undo/reset, no overflow/errors
+320 4 original unique puzzles solved, all triangle orientations, hint/undo/reset, no overflow/errors

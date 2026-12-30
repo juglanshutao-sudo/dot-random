@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三十二批 · 20261231-dot-32
+
+**16 个新项目独立评审通过；三十二批累计 512 个新项目，另有 1 个历史迁移作品。**
+
+[第三十二批账本](_lab/batches/20261231-dot-32/state.json) · [独立评审](_lab/reviews/batch-32/) · [最终回归](_lab/batches/20261231-dot-32/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P497 | [圆膜零点收敛谱](p497-bessel-membrane/index.html) | 探索研发 | 0.1.0 | 3 |
+| P498 | [棱镜最小偏向角](p498-prism-min-deviation/index.html) | 普通 | 0.1.0 | 1 |
+| P499 | [双悬挂惯量账](p499-atwood-pulley-inertia/index.html) | 普通 | 0.1.0 | 1 |
+| P500 | [表头量程双变换](p500-galvanometer-ranges/index.html) | 普通 | 0.1.0 | 1 |
+| P501 | [白域菱裁](p501-quilt-triangles/index.html) | 普通 | 0.1.0 | 1 |
+| P502 | [连群行动线](p502-connect-tactics/index.html) | 普通 | 0.1.0 | 1 |
+| P503 | [切角收敛曲册](p503-chaikin-limit/index.html) | 探索研发 | 0.1.0 | 3 |
+| P504 | [复对数航迹](p504-log-winding/index.html) | 普通 | 0.1.0 | 1 |
+| P505 | [裁切坐标双镜](p505-clip-units/index.html) | 普通 | 0.1.0 | 1 |
+| P506 | [响应选图观察站](p506-srcset-choice/index.html) | 普通 | 0.1.0 | 1 |
+| P507 | [滤镜次序色谱](p507-filter-order/index.html) | 探索研发 | 0.1.0 | 3 |
+| P508 | [SVG命中区域显影台](p508-svg-hit-test/index.html) | 普通 | 0.1.0 | 1 |
+| P509 | [斐波那契三径](p509-fib-mod/index.html) | 探索研发 | 0.1.0 | 3 |
+| P510 | [状态折叠表](p510-dfa-minimize/index.html) | 普通 | 0.1.0 | 1 |
+| P511 | [最小覆盖窗](p511-min-window/index.html) | 普通 | 0.1.0 | 1 |
+| P512 | [路径接班簿](p512-dag-path-cover/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三十一批 · 20261231-dot-31
 
 **16 个新项目独立评审通过；三十一批累计 496 个新项目，另有 1 个历史迁移作品。**

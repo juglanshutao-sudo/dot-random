@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 480 random reachable DFA product-BFS witness/minimality/language equivalence oracles
+✔ test.cjs (429.314806ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 446.751985
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ fill/stroke/bbox independent of paint, painted depends (1.770832ms)
+✔ bounded inputs (4.547838ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 358.747719
+
+$ python browser_test.py
+560 actual elementFromPoint native hits, eight physical click event dispatches, analytic circle and bbox checks; invalid/stale/no overflow PASS

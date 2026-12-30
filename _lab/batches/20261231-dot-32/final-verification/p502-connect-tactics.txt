@@ -1,0 +1,18 @@
+$ node --test test.cjs
+actual terminal games 79 /80; moves checked 5426
+✔ line count includes behind, friendly leap and enemy blocking (3.50877ms)
+✔ connection and outcome including simultaneous draw (2.541054ms)
+✔ independent move-set and component oracle across 80 games (1735.128013ms)
+✔ threefold repeat and forbidden pass (0.361847ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2181.886177
+
+$ python browser_test.py
+1440 full replay 13 moves, captures, terminal undo reset, no overflow/errors
+320 full replay 13 moves, captures, terminal undo reset, no overflow/errors

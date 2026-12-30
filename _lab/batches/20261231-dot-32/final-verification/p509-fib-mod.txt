@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 1506 unreduced exact Fibonacci modulus oracles, operation formula checks and 100000/60-digit boundary
+✔ test.cjs (1076.647972ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1123.525629
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

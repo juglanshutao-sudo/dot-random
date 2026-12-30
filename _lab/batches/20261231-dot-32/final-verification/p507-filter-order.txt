@@ -1,0 +1,15 @@
+$ node --test model.test.cjs
+✔ ordered and stage clipping (3.793382ms)
+✔ domain (3.021533ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 355.961418
+
+$ python browser_test.py
+Filtered native pixels: 3136 stage max 1 final max 127 stage >2 0 final >2 260
+98 actual native screenshots, geometry sampling all centers, theory/actual comparisons and invalid/stale/no overflow PASS

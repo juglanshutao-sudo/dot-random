@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ relative and user units on distinct boxes (4.571721ms)
+✔ boundary and invalid (0.435425ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 355.130988
+
+$ python browser_test.py
+162 native SVG parameter states × 4 scenes =648 actual raster regions compared independent intersections, invalid/stale/no overflow PASS

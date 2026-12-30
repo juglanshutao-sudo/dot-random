@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ declared sizes and target estimate (1.877297ms)
+✔ bounded controls and invalid dimensions (0.531232ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 345.282124
+
+$ python browser_test.py
+40 fresh offline Chromium pages (2 viewports,4 DPR,5 sizes) currentSrc parsed actual candidate and independently checked slot estimate; rapid edits, stale, no overflow PASS

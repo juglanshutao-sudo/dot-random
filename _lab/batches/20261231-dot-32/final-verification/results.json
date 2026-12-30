@@ -1,0 +1,354 @@
+[
+  {
+    "path": "p497-bessel-membrane",
+    "entry_sha256": "1326b448fe5426dd50e3c62ad4a54b9795dc402db8f6f5a1d8c091c5e90bace4",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p498-prism-min-deviation",
+    "entry_sha256": "cf75491cd43311754375dfb785ac1faf6cb30450169f0940afe094ac1155f323",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p499-atwood-pulley-inertia",
+    "entry_sha256": "2b508e15c15b12cbb8e557b6109b8a0da840d670d01a88924e4ae25c2090d55c",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p500-galvanometer-ranges",
+    "entry_sha256": "9cd1426ff89869466298a11aa702436fe1886abb5c2736816991c561295422e0",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p501-quilt-triangles",
+    "entry_sha256": "943bc2bbcc6ed0b2446dbd095245dd34fc1b72e483d7135e57646b9b63ab9e0d",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p502-connect-tactics",
+    "entry_sha256": "24c2c47267640b9ea691b1fd853d051637e4d74a8998beb42b320b67cea946c3",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p503-chaikin-limit",
+    "entry_sha256": "2c84d7abde84b9940db1b3611503334a1ead88ce667630ae484108baadb80022",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p504-log-winding",
+    "entry_sha256": "835f0d6225f9bf8dbf0b70bbb2e45797d93d7282df24667f8107bdce09b85803",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p505-clip-units",
+    "entry_sha256": "aabd80b28f723264b65e2117d07879623c9537f951f231cd584fe8ff46ecf3f8",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p506-srcset-choice",
+    "entry_sha256": "b3ab9ed74b90bbf1b9d01d693509f4f7a772f3a5dd9635608ce8087ac62ed67d",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p507-filter-order",
+    "entry_sha256": "638b7277954f79335d1068255557b005ad8ac62d0696272ae336ddf7fef2ad25",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p508-svg-hit-test",
+    "entry_sha256": "5f329650abc70387db9305ab5f30247417b084dc57d758e1309d3a5ac7b4c4b6",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p509-fib-mod",
+    "entry_sha256": "2698d489b083ec318c3f8a55be470c29f37c5bb328dcef64ff86c0091f735036",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p510-dfa-minimize",
+    "entry_sha256": "17b282dfaaa9dfcc97a879a9b61d98501005c74ecfeb2aeb833d444aa40a8e6f",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p511-min-window",
+    "entry_sha256": "24793c8a53c1fe9755dcbf9f516103ae8bca87ba70dbcd73921479d0932274d7",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p512-dag-path-cover",
+    "entry_sha256": "90623d8d8b4319c5deca4faf25df409d07a90be99191aa151ef760b7754a4aec",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

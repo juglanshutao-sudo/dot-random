@@ -1,0 +1,17 @@
+$ node --test test.cjs
+independent sequential checks 293 circles x2400
+✔ centered clockwise, counterclockwise, exact negative axis (96.177358ms)
+✔ independent sequential unwrap of well-separated random circles (722.394838ms)
+✔ near origin but allowed analytic phase (6.819767ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1227.483619
+
+$ python browser_test.py
+1440 3 presets/3 positions, winding, branch cut, stale/near-origin reject, SVG bounds/no overflow
+320 3 presets/3 positions, winding, branch cut, stale/near-origin reject, SVG bounds/no overflow

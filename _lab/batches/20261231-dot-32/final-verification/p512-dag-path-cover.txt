@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 420 independent edge-subset exhaustive oracle with arbitrary DAG label orders, vertex-disjoint witnesses, cycles and n12
+✔ test.cjs (561.557778ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 586.498453
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

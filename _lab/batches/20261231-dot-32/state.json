@@ -1,103 +1,382 @@
 {
   "batch_id": "20261231-dot-32",
-  "base_commit": "b2319bb895a753e351e5da71f35215c43c429c32",
-  "status": "all_source_and_independent_reviews_saved_final_regression_pending",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "b2319bb895a753e351e5da71f35215c43c429c32",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P497",
-      "status": "source_checkpoint_not_accepted",
       "path": "p497-bessel-membrane",
-      "entry_sha256": "1326b448fe5426dd50e3c62ad4a54b9795dc402db8f6f5a1d8c091c5e90bace4"
+      "author": "engineering28",
+      "title": "圆膜零点收敛谱",
+      "summary": "固定边界圆膜 Bessel 正零点、McMahon 渐近近似与积分求根误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "1326b448fe5426dd50e3c62ad4a54b9795dc402db8f6f5a1d8c091c5e90bace4",
+      "entry_blob_sha": "0b3dbcdd6442d345e371d7628099aef01a1634e7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/A/P497.md",
+        "_lab/reviews/batch-32/B/P497.md",
+        "_lab/reviews/batch-32/root/P497.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P498",
-      "status": "source_checkpoint_not_accepted",
       "path": "p498-prism-min-deviation",
-      "entry_sha256": "cf75491cd43311754375dfb785ac1faf6cb30450169f0940afe094ac1155f323"
+      "author": "engineering28",
+      "title": "棱镜最小偏向角",
+      "summary": "等外介质理想折射棱镜两面 Snell 角度及最小偏向的可行性",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cf75491cd43311754375dfb785ac1faf6cb30450169f0940afe094ac1155f323",
+      "entry_blob_sha": "aafef3f6992604cd1b68264b9ecbc700c914a726",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/systems28/P498.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P499",
-      "status": "source_checkpoint_not_accepted",
       "path": "p499-atwood-pulley-inertia",
-      "entry_sha256": "2b508e15c15b12cbb8e557b6109b8a0da840d670d01a88924e4ae25c2090d55c"
+      "author": "engineering28",
+      "title": "双悬挂惯量账",
+      "summary": "理想 Atwood 滑轮转动惯量、两侧张力差及能量平衡",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2b508e15c15b12cbb8e557b6109b8a0da840d670d01a88924e4ae25c2090d55c",
+      "entry_blob_sha": "e0ab498b912a4a8617f3713154f76764bb53133d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/systems28/P499.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P500",
-      "status": "source_checkpoint_not_accepted",
       "path": "p500-galvanometer-ranges",
-      "entry_sha256": "9cd1426ff89869466298a11aa702436fe1886abb5c2736816991c561295422e0"
+      "author": "engineering28",
+      "title": "表头量程双变换",
+      "summary": "理想检流表头分流与串联倍压的量程变换及满偏核对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "9cd1426ff89869466298a11aa702436fe1886abb5c2736816991c561295422e0",
+      "entry_blob_sha": "e67f879eb61461d928e56259f517dccd4eb58b44",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/root/P500.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P501",
-      "status": "source_checkpoint_not_accepted",
       "path": "p501-quilt-triangles",
-      "entry_sha256": "943bc2bbcc6ed0b2446dbd095245dd34fc1b72e483d7135e57646b9b63ab9e0d"
+      "author": "visual28",
+      "title": "白域菱裁",
+      "summary": "四个原创唯一 Shakashaka 半三角与白域矩形谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "943bc2bbcc6ed0b2446dbd095245dd34fc1b72e483d7135e57646b9b63ab9e0d",
+      "entry_blob_sha": "8a31fbdd52cb9de86a0705153e454bb5fda83e8e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/A/P501.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P502",
-      "status": "source_checkpoint_not_accepted",
       "path": "p502-connect-tactics",
-      "entry_sha256": "24c2c47267640b9ea691b1fd853d051637e4d74a8998beb42b320b67cea946c3"
+      "author": "visual28",
+      "title": "连群行动线",
+      "summary": "6×6 LOA 双人线计数移动、八邻连通与重复判和",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "24c2c47267640b9ea691b1fd853d051637e4d74a8998beb42b320b67cea946c3",
+      "entry_blob_sha": "cd70983bda30b1d50762b31ba5b82e18c13a4075",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/A/P502.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P503",
-      "status": "source_checkpoint_not_accepted",
       "path": "p503-chaikin-limit",
-      "entry_sha256": "2c84d7abde84b9940db1b3611503334a1ead88ce667630ae484108baadb80022"
+      "author": "visual28",
+      "title": "切角收敛曲册",
+      "summary": "8条闭合多边形的Chaikin切角与二次B样条面积/距离代理实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "2c84d7abde84b9940db1b3611503334a1ead88ce667630ae484108baadb80022",
+      "entry_blob_sha": "24c4990bc48f2d1263fc544371c8faedc2fbca59",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/A/P503.md",
+        "_lab/reviews/batch-32/B/P503.md",
+        "_lab/reviews/batch-32/root/P503.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P504",
-      "status": "source_checkpoint_not_accepted",
       "path": "p504-log-winding",
-      "entry_sha256": "835f0d6225f9bf8dbf0b70bbb2e45797d93d7282df24667f8107bdce09b85803"
+      "author": "visual28",
+      "title": "复对数航迹",
+      "summary": "圆轨迹主值复对数分支切割、解析连续相位与有向绕数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "835f0d6225f9bf8dbf0b70bbb2e45797d93d7282df24667f8107bdce09b85803",
+      "entry_blob_sha": "96ababcb517d1e0d35232f3ff38bd834a83aa310",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/A/P504.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P505",
-      "status": "source_checkpoint_not_accepted",
       "path": "p505-clip-units",
-      "entry_sha256": "aabd80b28f723264b65e2117d07879623c9537f951f231cd584fe8ff46ecf3f8"
+      "author": "utility28",
+      "title": "裁切坐标双镜",
+      "summary": "SVG clipPathUnits 归一化/用户坐标真实裁切像素实验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "aabd80b28f723264b65e2117d07879623c9537f951f231cd584fe8ff46ecf3f8",
+      "entry_blob_sha": "9243a0d2b052e5e79982aa837432ba034b3ad7c8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/B/P505.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P506",
-      "status": "source_checkpoint_not_accepted",
       "path": "p506-srcset-choice",
-      "entry_sha256": "b3ab9ed74b90bbf1b9d01d693509f4f7a772f3a5dd9635608ce8087ac62ed67d"
+      "author": "utility28",
+      "title": "响应选图观察站",
+      "summary": "HTML原生srcset/sizes、实际currentSrc与DPR实验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "b3ab9ed74b90bbf1b9d01d693509f4f7a772f3a5dd9635608ce8087ac62ed67d",
+      "entry_blob_sha": "77400cafb74e89c72452483728970859a750004a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/B/P506.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P507",
-      "status": "source_checkpoint_not_accepted",
       "path": "p507-filter-order",
-      "entry_sha256": "638b7277954f79335d1068255557b005ad8ac62d0696272ae336ddf7fef2ad25"
+      "author": "utility28",
+      "title": "滤镜次序色谱",
+      "summary": "CSS brightness/contrast 原生像素对照逐级与最终裁切",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "638b7277954f79335d1068255557b005ad8ac62d0696272ae336ddf7fef2ad25",
+      "entry_blob_sha": "6eee352e399b3a98c7b0a0d96a6780f6415185eb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/A/P507.md",
+        "_lab/reviews/batch-32/B/P507.md",
+        "_lab/reviews/batch-32/root/P507.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P508",
-      "status": "source_checkpoint_not_accepted",
       "path": "p508-svg-hit-test",
-      "entry_sha256": "5f329650abc70387db9305ab5f30247417b084dc57d758e1309d3a5ac7b4c4b6"
+      "author": "utility28",
+      "title": "SVG命中区域显影台",
+      "summary": "SVG pointer-events fill/stroke/bounding-box 原生命中与点击",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "5f329650abc70387db9305ab5f30247417b084dc57d758e1309d3a5ac7b4c4b6",
+      "entry_blob_sha": "8fab66fbf5588725e3eaa44e508498646d57a935",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/B/P508.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P509",
-      "status": "source_checkpoint_not_accepted",
       "path": "p509-fib-mod",
-      "entry_sha256": "2698d489b083ec318c3f8a55be470c29f37c5bb328dcef64ff86c0091f735036"
+      "author": "systems28",
+      "title": "斐波那契三径",
+      "summary": "模Fibonacci快速倍增、矩阵幂与线性递推真实计数探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2698d489b083ec318c3f8a55be470c29f37c5bb328dcef64ff86c0091f735036",
+      "entry_blob_sha": "1ff0a54afe374f95e756ba74dceb73582dcbb3a5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/A/P509.md",
+        "_lab/reviews/batch-32/B/P509.md",
+        "_lab/reviews/batch-32/root/P509.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P510",
-      "status": "source_checkpoint_not_accepted",
       "path": "p510-dfa-minimize",
-      "entry_sha256": "17b282dfaaa9dfcc97a879a9b61d98501005c74ecfeb2aeb833d444aa40a8e6f"
+      "author": "systems28",
+      "title": "状态折叠表",
+      "summary": "DFA划分细分与独立最短可区分后缀表",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "17b282dfaaa9dfcc97a879a9b61d98501005c74ecfeb2aeb833d444aa40a8e6f",
+      "entry_blob_sha": "350206fd86450ab5fef1731b07a82ce152288d4d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/B/P510.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P511",
-      "status": "source_checkpoint_not_accepted",
       "path": "p511-min-window",
-      "entry_sha256": "24793c8a53c1fe9755dcbf9f516103ae8bca87ba70dbcd73921479d0932274d7"
+      "author": "systems28",
+      "title": "最小覆盖窗",
+      "summary": "字符多重集最小滑动窗口与穷举核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "24793c8a53c1fe9755dcbf9f516103ae8bca87ba70dbcd73921479d0932274d7",
+      "entry_blob_sha": "0000a482c71db1eb828a2a32af3b57858b0a029a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/B/P511.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P512",
-      "status": "source_checkpoint_not_accepted",
       "path": "p512-dag-path-cover",
-      "entry_sha256": "90623d8d8b4319c5deca4faf25df409d07a90be99191aa151ef760b7754a4aec"
+      "author": "systems28",
+      "title": "路径接班簿",
+      "summary": "DAG顶点不交最小路径覆盖、最大匹配及独立分拆核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "90623d8d8b4319c5deca4faf25df409d07a90be99191aa151ef760b7754a4aec",
+      "entry_blob_sha": "ccb8679738c97b2431ffcef5d9b2481ff8fc115c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-32/B/P512.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }
