@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('24 projected triangles × 153 samples independent ray oracle',()=>{let r=m.experiment();a.equal(r.length,24);for(let c of r){a.equal(c.samples.length,153);a.ok(c.maxCorrect<1e-10);if(c.depth.every(v=>v===c.depth[0]))a.ok(c.maxAffine<1e-10);else a.ok(c.maxAffine>.001)}})
+t('edge/vertex, nondegenerate and near-face rejection',()=>{let c=m.cases()[0];let q=m.point(c,[1,0,0]);a.deepEqual(q.correct,[0,0]);a.throws(()=>m.prepare({...c,depth:[.19,1,1]}));a.throws(()=>m.prepare({...c,screen:[[0,0],[.5,.5],[1,1]]}));a.throws(()=>m.prepare({...c,depth:[NaN,1,1]}))})
+t('near-degenerate accepted narrow projection independent oracle remains stable',()=>{let c={screen:[[0,0],[.001,0],[0,.001]],depth:[12,.2,.2]},p=m.point(c,[.5,.5,0]);a.ok(Math.abs(p.truth[0]-(60/61))<1e-12);a.ok(p.errCorrect<1e-12)})
