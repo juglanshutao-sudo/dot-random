@@ -1,0 +1,33 @@
+PASS DC loaded
+PASS corner
+PASS high
+PASS KCL complex
+PASS amplitude
+PASS invalid
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+0 !== 90
+
+    at [project]/p227-capacitive-divider/test.cjs:7:256
+    at t ([project]/p227-capacitive-divider/test.cjs:1:98)
+    at Object.<anonymous> ([project]/p227-capacitive-divider/test.cjs:7:127)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 90,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

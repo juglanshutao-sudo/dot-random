@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p227-capacitive-divider/browser_test.py", line 12, in <module>
+    pg.locator('#solve').click();assert '下溢' in pg.locator('#status').inner_text();assert '90°' in pg.locator('#detail').inner_text()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
