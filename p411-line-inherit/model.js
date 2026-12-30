@@ -1,0 +1,1 @@
+const L={calc(p,c,k,mode){if(![p,c,k].every(Number.isFinite)||p<10||p>48||c<10||c>48||k<.75||k>2.5||!['number','em','px'].includes(mode))throw Error('父/子字号10–48px，factor .75–2.5');let parent=p*k,child=mode==='number'?c*k:parent;return {parent,child,height:3*child}}};if(typeof module!='undefined')module.exports=L;

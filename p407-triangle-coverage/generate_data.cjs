@@ -1,0 +1,1 @@
+const M=require('./core.js'),fs=require('fs');const records=M.cases.flatMap((t,i)=>[1,2,4,8].map(n=>({id:i+1,t,n,...M.run(t,n)})));fs.writeFileSync('evidence/raw.json',JSON.stringify(records));fs.writeFileSync('evidence/metrics.csv','case,n,mae,max,work\n'+records.map(z=>[z.id,z.n,z.mae,z.max,z.work].join(',')).join('\n'));

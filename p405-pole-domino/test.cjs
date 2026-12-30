@@ -1,0 +1,1 @@
+const a=require('node:assert/strict'),{test}=require('node:test'),M=require('./core.js');test('four exact unique solutions',()=>{for(const l of M.levels){let s=M.solve(l);a.equal(s.length,1);a.deepEqual(s[0],l.sol);a.ok(M.valid(l,l.sol));a.ok(!M.valid(l,Array(8).fill(0)));}});test('cycle',()=>{a.equal(M.next(0),1);a.equal(M.next(1),-1);a.equal(M.next(-1),0)});

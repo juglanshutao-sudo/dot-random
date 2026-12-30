@@ -1,0 +1,1 @@
+const L={calc(w,c,n,mode){if(![w,c,n].every(Number.isInteger)||w<180||w>900||c<40||c>w-80||n<1||n>160||!['word','spaces'].includes(mode))throw Error('表宽180–900、首列40..W−80、长度1–160整数');return{fixed:[c,(w-c)/2,(w-c)/2],text:mode==='word'?'W'.repeat(n):Array(n).fill('word').join(' ')}}};if(typeof module!='undefined')module.exports=L;

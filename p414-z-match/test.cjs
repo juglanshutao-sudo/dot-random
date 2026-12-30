@@ -1,0 +1,3 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),{solve}=require('./model')
+test('exhaustive binary strings',()=>{for(let n=0;n<8;n++)for(let k=0;k<2**n;k++)for(let p of ['a','b','aa','ab','ba','aaa']){let t=Array.from({length:n},(_,i)=>k>>i&1?'a':'b').join(''),r=solve(p,t),q=[...p,Symbol('divider'),...t];a.deepEqual(r.rows.map(x=>x.z),q.map((_,i)=>{if(!i)return 0;let j=0;while(i+j<q.length&&q[j]===q[i+j])j++;return j}));a.deepEqual(r.matches,Array.from({length:n},(_,i)=>i).filter(i=>t.slice(i,i+p.length)===p))}})
+test('edge cases',()=>{a.deepEqual(solve('😀','😀😀').matches,[0,1]);a.deepEqual(solve('$','$').matches,[0]);a.throws(()=>solve('','a'))})
