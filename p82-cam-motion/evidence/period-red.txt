@@ -1,0 +1,36 @@
+✔ cycle and stage points (5.555005ms)
+✔ cycloid velocity midpoint and zero accel (1.960878ms)
+✔ SHM derivative at middle and seam jump (4.81347ms)
+✔ finite difference checks derivatives (0.780547ms)
+✔ polar geometry follows rotation (0.465185ms)
+✔ invalid angle sum and parameters (2.300744ms)
+✖ 360 is periodic right-sided seam even for harmonic (2.257687ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 291.143778
+
+✖ failing tests:
+
+test at test.cjs:9:1
+✖ 360 is periodic right-sided seam even for harmonic (2.257687ms)
+  AssertionError [ERR_ASSERTION]: 0 != 1279.100730381181
+      at near ([project]/p82-cam-motion/test.cjs:2:28)
+      at TestContext.<anonymous> ([project]/p82-cam-motion/test.cjs:9:101)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('clockwise wrap & equality',()=>{let ring=[{h:10,node:'A'},{h:20,node:'B'}];a.equal(M.owner(ring,10),'A');a.equal(M.owner(ring,11),'B');a.equal(M.owner(ring,21),'A')});
+test('add/remove monotonic and direct oracle',()=>{for(let s=0;s<25;s++){let r=M.compare(['A','B','C'],['A','B','C','D'],8,s,300);for(let x of r.rows){if(x.before!==x.after)a.equal(x.after,'D');let h=x.h,ring=r.afterRing;let o=ring.find(v=>v.h>=h)||ring[0];a.equal(x.after,o.node)}let t=M.compare(['A','B','C'],['A','C'],8,s,300);for(let x of t.rows)if(x.before!==x.after)a.equal(x.before,'B');a.deepEqual(M.compare(['A'],['A'],1,s,10).moved,0)}});
+test('invalid and deterministic',()=>{a.throws(()=>M.ring([],1));a.throws(()=>M.ring(['A','A'],1));a.throws(()=>M.compare(['A'],['B'],0,0,10));a.deepEqual(M.compare(['A','B'],['A','B','C'],4,0,50),M.compare(['A','B'],['A','B','C'],4,0,50));});

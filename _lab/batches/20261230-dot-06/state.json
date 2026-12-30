@@ -1,6 +1,6 @@
 {
   "batch_id": "20261230-dot-06",
-  "status": "4_source_checkpoints_not_accepted",
+  "status": "14_source_checkpoints_not_accepted",
   "baseline": "a60a112f7be5eac0e022ae7f2f2596f2f56547cb",
   "target": 16,
   "runner": "Dot only",
@@ -17,7 +17,9 @@
       "id": "P82",
       "candidate": "凸轮从动件几何",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p82-cam-motion",
+      "entry_sha256": "7dfae8d32dc4022423f1333009b681a8b8a9430a57a05448c6615df95a2f3ec4"
     },
     {
       "id": "P83",
@@ -43,19 +45,25 @@
       "id": "P86",
       "candidate": "彩色路径连接",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p86-color-connections",
+      "entry_sha256": "fb75e19ba31cf4c1f68f5c1ac2f8a70c79140d487207c16e28d775ff6b35641b"
     },
     {
       "id": "P87",
       "candidate": "几何边缘抗锯齿实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p87-edge-sampling",
+      "entry_sha256": "9f094aa5e01d3631650f75faae69ce8eea8eeb2fef986f64ea072998b1b223d8"
     },
     {
       "id": "P88",
       "candidate": "像素动画编辑器",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p88-pixel-flipbook",
+      "entry_sha256": "143af113928dcfc0e6ba5e3e9354c820e12fc450e53163117b51ce940bad8804"
     },
     {
       "id": "P89",
@@ -69,19 +77,25 @@
       "id": "P90",
       "candidate": "字符编码字节检验",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p90-encoding-scope",
+      "entry_sha256": "73ca5d843fd0933845e720656911cec05e3554d83f23a13c28f784d3744ec96e"
     },
     {
       "id": "P91",
       "candidate": "组合测试覆盖",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p91-pairwise-fixture",
+      "entry_sha256": "55e30b8146ce1887188989264ebe16b1f09d9a30cf1d2fcbfd652eaa0a996001"
     },
     {
       "id": "P92",
       "candidate": "交叉表聚合核对",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p92-pivot-reconcile",
+      "entry_sha256": "31324ca141acf3bef2736d81acbffa276fe3378b4e05cb0530c70cc64ec1c11e"
     },
     {
       "id": "P93",
@@ -95,19 +109,25 @@
       "id": "P94",
       "candidate": "KD树近邻实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p94-neighbor-lab",
+      "entry_sha256": "816f853b0031a2b674b56b4da414006c8e7c92cac856ec8890ccb8af1416a0b9"
     },
     {
       "id": "P95",
       "candidate": "一致性哈希环",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p95-hash-ring",
+      "entry_sha256": "dfb5187ebb973f5f7cdfcde539dcbb756e57b2f1b0c13fc849e67c915939b8b7"
     },
     {
       "id": "P96",
       "candidate": "SECDED纠错",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p96-secded",
+      "entry_sha256": "26c18f50d57b827f9af5364a1f8be428c5a8b09ca19571a5b5ca57b0da9d4aaf"
     }
   ]
 }

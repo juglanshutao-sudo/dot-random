@@ -1,0 +1,13 @@
+✔ UTF8 and supplementary (16.185968ms)
+✔ UTF16 endian (2.990712ms)
+✔ invalid overlong/surrogate/out of range/truncated (4.151654ms)
+✔ UTF16 malformed and unpaired text (0.388453ms)
+✔ BOM literal and hex lexical checks (4.937046ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 306.183653

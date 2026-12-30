@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('tie including duplicates chooses smallest id',()=>{let pts=[{id:3,x:0,y:0},{id:2,x:2,y:0},{id:1,x:0,y:0}];a.equal(M.nearest(pts,{x:1,y:0}).point.id,1);a.equal(M.nearest(pts,{x:0,y:0}).distance2,0)});
+test('600 queries independent sort oracle',()=>{for(let s=0;s<60;s++){let p=M.generate(120,s,['uniform','cluster','line'][s%3]);for(let i=0;i<10;i++){let q={x:i*10,y:(s*7+i*13)%101},r=M.nearest(p,q),o=p.map(x=>({id:x.id,d:(x.x-q.x)**2+(x.y-q.y)**2})).sort((a,b)=>a.d-b.d||a.id-b.id)[0];a.equal(r.point.id,o.id);a.equal(r.distance2,o.d);a.ok(r.visits<=p.length);a.equal(M.linear(p,q).point.id,o.id)}}});
+test('bad points and query',()=>{a.throws(()=>M.nearest([],{x:0,y:0}));a.throws(()=>M.nearest([{id:1,x:0,y:0}],{x:NaN,y:0}));a.throws(()=>M.linear([{id:1,x:0,y:0},{id:1,x:1,y:0}],{x:0,y:0}));});
