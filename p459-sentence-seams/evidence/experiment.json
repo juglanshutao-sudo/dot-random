@@ -1,0 +1,1096 @@
+{
+  "browser": "143.0.7499.0",
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/143.0.7499.0 Safari/537.36",
+  "samples": [
+    {
+      "locale": "en-US",
+      "resolved": "en-US",
+      "text": "Dr. Lin packed the lens. She left before noon.",
+      "expected": [
+        25
+      ],
+      "native": [
+        4,
+        25
+      ],
+      "regex": [
+        4,
+        25
+      ],
+      "nativeParts": [
+        "Dr. ",
+        "Lin packed the lens. ",
+        "She left before noon."
+      ],
+      "regexParts": [
+        "Dr. ",
+        "Lin packed the lens. ",
+        "She left before noon."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "labels": [
+        "Dr. Lin packed the lens. ",
+        "She left before noon."
+      ],
+      "label": "缩写",
+      "id": 1
+    },
+    {
+      "locale": "en-US",
+      "resolved": "en-US",
+      "text": "The tray weighs 2.75 grams. Record the reading.",
+      "expected": [
+        28
+      ],
+      "native": [
+        28
+      ],
+      "regex": [
+        18,
+        28
+      ],
+      "nativeParts": [
+        "The tray weighs 2.75 grams. ",
+        "Record the reading."
+      ],
+      "regexParts": [
+        "The tray weighs 2.",
+        "75 grams. ",
+        "Record the reading."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "labels": [
+        "The tray weighs 2.75 grams. ",
+        "Record the reading."
+      ],
+      "label": "小数",
+      "id": 2
+    },
+    {
+      "locale": "en-US",
+      "resolved": "en-US",
+      "text": "He asked, “Ready?” We nodded.",
+      "expected": [
+        19
+      ],
+      "native": [
+        19
+      ],
+      "regex": [
+        17
+      ],
+      "nativeParts": [
+        "He asked, “Ready?” ",
+        "We nodded."
+      ],
+      "regexParts": [
+        "He asked, “Ready?",
+        "” We nodded."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "labels": [
+        "He asked, “Ready?” ",
+        "We nodded."
+      ],
+      "label": "引号",
+      "id": 3
+    },
+    {
+      "locale": "en-US",
+      "resolved": "en-US",
+      "text": "A. B. Cole drew the map. The ink dried.",
+      "expected": [
+        25
+      ],
+      "native": [
+        3,
+        6,
+        25
+      ],
+      "regex": [
+        3,
+        6,
+        25
+      ],
+      "nativeParts": [
+        "A. ",
+        "B. ",
+        "Cole drew the map. ",
+        "The ink dried."
+      ],
+      "regexParts": [
+        "A. ",
+        "B. ",
+        "Cole drew the map. ",
+        "The ink dried."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1,
+        "f1": 0.5
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1,
+        "f1": 0.5
+      },
+      "labels": [
+        "A. B. Cole drew the map. ",
+        "The ink dried."
+      ],
+      "label": "首字母",
+      "id": 4
+    },
+    {
+      "locale": "en-US",
+      "resolved": "en-US",
+      "text": "Rain stopped. A blue box remains",
+      "expected": [
+        14
+      ],
+      "native": [
+        14
+      ],
+      "regex": [
+        14
+      ],
+      "nativeParts": [
+        "Rain stopped. ",
+        "A blue box remains"
+      ],
+      "regexParts": [
+        "Rain stopped. ",
+        "A blue box remains"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "Rain stopped. ",
+        "A blue box remains"
+      ],
+      "label": "无结尾符",
+      "id": 5
+    },
+    {
+      "locale": "en-US",
+      "resolved": "en-US",
+      "text": "🌟 The lamp glows.\nA kite rises! One more?",
+      "expected": [
+        19,
+        33
+      ],
+      "native": [
+        19,
+        33
+      ],
+      "regex": [
+        19,
+        33
+      ],
+      "nativeParts": [
+        "🌟 The lamp glows.\n",
+        "A kite rises! ",
+        "One more?"
+      ],
+      "regexParts": [
+        "🌟 The lamp glows.\n",
+        "A kite rises! ",
+        "One more?"
+      ],
+      "nativeScore": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "🌟 The lamp glows.\n",
+        "A kite rises! ",
+        "One more?"
+      ],
+      "label": "段落与emoji",
+      "id": 6
+    },
+    {
+      "locale": "de-DE",
+      "resolved": "de-DE",
+      "text": "Prof. Kern prüft den Sensor. Dann notiert er die Werte.",
+      "expected": [
+        29
+      ],
+      "native": [
+        6,
+        29
+      ],
+      "regex": [
+        6,
+        29
+      ],
+      "nativeParts": [
+        "Prof. ",
+        "Kern prüft den Sensor. ",
+        "Dann notiert er die Werte."
+      ],
+      "regexParts": [
+        "Prof. ",
+        "Kern prüft den Sensor. ",
+        "Dann notiert er die Werte."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "labels": [
+        "Prof. Kern prüft den Sensor. ",
+        "Dann notiert er die Werte."
+      ],
+      "label": "缩写",
+      "id": 7
+    },
+    {
+      "locale": "de-DE",
+      "resolved": "de-DE",
+      "text": "Die Schale wiegt 3,5 Gramm. Sie ist leer.",
+      "expected": [
+        28
+      ],
+      "native": [
+        28
+      ],
+      "regex": [
+        28
+      ],
+      "nativeParts": [
+        "Die Schale wiegt 3,5 Gramm. ",
+        "Sie ist leer."
+      ],
+      "regexParts": [
+        "Die Schale wiegt 3,5 Gramm. ",
+        "Sie ist leer."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "Die Schale wiegt 3,5 Gramm. ",
+        "Sie ist leer."
+      ],
+      "label": "小数逗号",
+      "id": 8
+    },
+    {
+      "locale": "de-DE",
+      "resolved": "de-DE",
+      "text": "Sie fragte: „Fertig?“ Wir nickten.",
+      "expected": [
+        22
+      ],
+      "native": [
+        22
+      ],
+      "regex": [
+        20
+      ],
+      "nativeParts": [
+        "Sie fragte: „Fertig?“ ",
+        "Wir nickten."
+      ],
+      "regexParts": [
+        "Sie fragte: „Fertig?",
+        "“ Wir nickten."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "labels": [
+        "Sie fragte: „Fertig?“ ",
+        "Wir nickten."
+      ],
+      "label": "引号",
+      "id": 9
+    },
+    {
+      "locale": "de-DE",
+      "resolved": "de-DE",
+      "text": "Wirklich?! Das Licht ist grün.",
+      "expected": [
+        11
+      ],
+      "native": [
+        11
+      ],
+      "regex": [
+        11
+      ],
+      "nativeParts": [
+        "Wirklich?! ",
+        "Das Licht ist grün."
+      ],
+      "regexParts": [
+        "Wirklich?! ",
+        "Das Licht ist grün."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "Wirklich?! ",
+        "Das Licht ist grün."
+      ],
+      "label": "多符号",
+      "id": 10
+    },
+    {
+      "locale": "de-DE",
+      "resolved": "de-DE",
+      "text": "Der Wind dreht.\nEin Blatt fällt.",
+      "expected": [
+        16
+      ],
+      "native": [
+        16
+      ],
+      "regex": [
+        16
+      ],
+      "nativeParts": [
+        "Der Wind dreht.\n",
+        "Ein Blatt fällt."
+      ],
+      "regexParts": [
+        "Der Wind dreht.\n",
+        "Ein Blatt fällt."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "Der Wind dreht.\n",
+        "Ein Blatt fällt."
+      ],
+      "label": "段落",
+      "id": 11
+    },
+    {
+      "locale": "de-DE",
+      "resolved": "de-DE",
+      "text": "Wir sammeln z. B. blaue Steine. Das Glas bleibt offen.",
+      "expected": [
+        32
+      ],
+      "native": [
+        15,
+        32
+      ],
+      "regex": [
+        15,
+        18,
+        32
+      ],
+      "nativeParts": [
+        "Wir sammeln z. ",
+        "B. blaue Steine. ",
+        "Das Glas bleibt offen."
+      ],
+      "regexParts": [
+        "Wir sammeln z. ",
+        "B. ",
+        "blaue Steine. ",
+        "Das Glas bleibt offen."
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1,
+        "f1": 0.5
+      },
+      "labels": [
+        "Wir sammeln z. B. blaue Steine. ",
+        "Das Glas bleibt offen."
+      ],
+      "label": "小句内缩写",
+      "id": 12
+    },
+    {
+      "locale": "zh-CN",
+      "resolved": "zh-CN",
+      "text": "纸船转了一圈。水面平静下来。",
+      "expected": [
+        7
+      ],
+      "native": [
+        7
+      ],
+      "regex": [
+        7
+      ],
+      "nativeParts": [
+        "纸船转了一圈。",
+        "水面平静下来。"
+      ],
+      "regexParts": [
+        "纸船转了一圈。",
+        "水面平静下来。"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "纸船转了一圈。",
+        "水面平静下来。"
+      ],
+      "label": "全角标点",
+      "id": 13
+    },
+    {
+      "locale": "zh-CN",
+      "resolved": "zh-CN",
+      "text": "她问：“准备好了吗？”小组点头。",
+      "expected": [
+        11
+      ],
+      "native": [
+        11
+      ],
+      "regex": [
+        10
+      ],
+      "nativeParts": [
+        "她问：“准备好了吗？”",
+        "小组点头。"
+      ],
+      "regexParts": [
+        "她问：“准备好了吗？",
+        "”小组点头。"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "labels": [
+        "她问：“准备好了吗？”",
+        "小组点头。"
+      ],
+      "label": "引语",
+      "id": 14
+    },
+    {
+      "locale": "zh-CN",
+      "resolved": "zh-CN",
+      "text": "步长设为0.25秒。再试一次。",
+      "expected": [
+        10
+      ],
+      "native": [
+        10
+      ],
+      "regex": [
+        6,
+        10
+      ],
+      "nativeParts": [
+        "步长设为0.25秒。",
+        "再试一次。"
+      ],
+      "regexParts": [
+        "步长设为0.",
+        "25秒。",
+        "再试一次。"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "labels": [
+        "步长设为0.25秒。",
+        "再试一次。"
+      ],
+      "label": "小数",
+      "id": 15
+    },
+    {
+      "locale": "zh-CN",
+      "resolved": "zh-CN",
+      "text": "云层散开了……远处出现一束光。",
+      "expected": [
+        7
+      ],
+      "native": [],
+      "regex": [
+        7
+      ],
+      "nativeParts": [
+        "云层散开了……远处出现一束光。"
+      ],
+      "regexParts": [
+        "云层散开了……",
+        "远处出现一束光。"
+      ],
+      "nativeScore": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "云层散开了……",
+        "远处出现一束光。"
+      ],
+      "label": "省略号",
+      "id": 16
+    },
+    {
+      "locale": "zh-CN",
+      "resolved": "zh-CN",
+      "text": "先打开文件! 下一步是校验？结束。",
+      "expected": [
+        7,
+        14
+      ],
+      "native": [
+        7,
+        14
+      ],
+      "regex": [
+        7,
+        14
+      ],
+      "nativeParts": [
+        "先打开文件! ",
+        "下一步是校验？",
+        "结束。"
+      ],
+      "regexParts": [
+        "先打开文件! ",
+        "下一步是校验？",
+        "结束。"
+      ],
+      "nativeScore": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "先打开文件! ",
+        "下一步是校验？",
+        "结束。"
+      ],
+      "label": "混合标点",
+      "id": 17
+    },
+    {
+      "locale": "zh-CN",
+      "resolved": "zh-CN",
+      "text": "🌿 风停了。\n叶片仍轻轻摆动",
+      "expected": [
+        8
+      ],
+      "native": [
+        8
+      ],
+      "regex": [
+        8
+      ],
+      "nativeParts": [
+        "🌿 风停了。\n",
+        "叶片仍轻轻摆动"
+      ],
+      "regexParts": [
+        "🌿 风停了。\n",
+        "叶片仍轻轻摆动"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "🌿 风停了。\n",
+        "叶片仍轻轻摆动"
+      ],
+      "label": "emoji与换行",
+      "id": 18
+    },
+    {
+      "locale": "ja-JP",
+      "resolved": "ja-JP",
+      "text": "窓を開けた。風が入ってきた。",
+      "expected": [
+        6
+      ],
+      "native": [
+        6
+      ],
+      "regex": [
+        6
+      ],
+      "nativeParts": [
+        "窓を開けた。",
+        "風が入ってきた。"
+      ],
+      "regexParts": [
+        "窓を開けた。",
+        "風が入ってきた。"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "窓を開けた。",
+        "風が入ってきた。"
+      ],
+      "label": "全角标点",
+      "id": 19
+    },
+    {
+      "locale": "ja-JP",
+      "resolved": "ja-JP",
+      "text": "「準備はいい？」皆がうなずいた。",
+      "expected": [
+        8
+      ],
+      "native": [
+        8
+      ],
+      "regex": [
+        7
+      ],
+      "nativeParts": [
+        "「準備はいい？」",
+        "皆がうなずいた。"
+      ],
+      "regexParts": [
+        "「準備はいい？",
+        "」皆がうなずいた。"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "labels": [
+        "「準備はいい？」",
+        "皆がうなずいた。"
+      ],
+      "label": "对话括号",
+      "id": 20
+    },
+    {
+      "locale": "ja-JP",
+      "resolved": "ja-JP",
+      "text": "幅は2.5メートルだ。次に高さを測る。",
+      "expected": [
+        11
+      ],
+      "native": [
+        11
+      ],
+      "regex": [
+        4,
+        11
+      ],
+      "nativeParts": [
+        "幅は2.5メートルだ。",
+        "次に高さを測る。"
+      ],
+      "regexParts": [
+        "幅は2.",
+        "5メートルだ。",
+        "次に高さを測る。"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "labels": [
+        "幅は2.5メートルだ。",
+        "次に高さを測る。"
+      ],
+      "label": "小数",
+      "id": 21
+    },
+    {
+      "locale": "ja-JP",
+      "resolved": "ja-JP",
+      "text": "本当？！赤い灯が点いた。",
+      "expected": [
+        4
+      ],
+      "native": [
+        4
+      ],
+      "regex": [
+        4
+      ],
+      "nativeParts": [
+        "本当？！",
+        "赤い灯が点いた。"
+      ],
+      "regexParts": [
+        "本当？！",
+        "赤い灯が点いた。"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "本当？！",
+        "赤い灯が点いた。"
+      ],
+      "label": "多符号",
+      "id": 22
+    },
+    {
+      "locale": "ja-JP",
+      "resolved": "ja-JP",
+      "text": "雲が消えた…山が見える。",
+      "expected": [
+        6
+      ],
+      "native": [],
+      "regex": [
+        6
+      ],
+      "nativeParts": [
+        "雲が消えた…山が見える。"
+      ],
+      "regexParts": [
+        "雲が消えた…",
+        "山が見える。"
+      ],
+      "nativeScore": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "雲が消えた…",
+        "山が見える。"
+      ],
+      "label": "省略号",
+      "id": 23
+    },
+    {
+      "locale": "ja-JP",
+      "resolved": "ja-JP",
+      "text": "箱を置いた。\n中には小さな石がある",
+      "expected": [
+        7
+      ],
+      "native": [
+        7
+      ],
+      "regex": [
+        7
+      ],
+      "nativeParts": [
+        "箱を置いた。\n",
+        "中には小さな石がある"
+      ],
+      "regexParts": [
+        "箱を置いた。\n",
+        "中には小さな石がある"
+      ],
+      "nativeScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "regexScore": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "labels": [
+        "箱を置いた。\n",
+        "中には小さな石がある"
+      ],
+      "label": "段落",
+      "id": 24
+    }
+  ]
+}

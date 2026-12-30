@@ -1,0 +1,38 @@
+{
+  "total": 216,
+  "results": [
+    {
+      "q": 3,
+      "cases": 72,
+      "matches": 3104,
+      "hashChecks": 27768,
+      "candidates": 21610,
+      "collisions": 18506,
+      "verifications": 131569,
+      "kmpPrefix": 882,
+      "kmpSearch": 39382
+    },
+    {
+      "q": 101,
+      "cases": 72,
+      "matches": 3104,
+      "hashChecks": 27768,
+      "candidates": 3185,
+      "collisions": 81,
+      "verifications": 30824,
+      "kmpPrefix": 882,
+      "kmpSearch": 39382
+    },
+    {
+      "q": 1000003,
+      "cases": 72,
+      "matches": 3104,
+      "hashChecks": 27768,
+      "candidates": 3104,
+      "collisions": 0,
+      "verifications": 30728,
+      "kmpPrefix": 882,
+      "kmpSearch": 39382
+    }
+  ]
+}
