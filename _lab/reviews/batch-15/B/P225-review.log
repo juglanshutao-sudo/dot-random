@@ -1,0 +1,4 @@
+7630e67023b09620bfbad8a44357ed0fc9107b30849abf8489a0195c9a81a45f  index.html
+PASS all 189 runs 13888 states independent Butcher tableaux longdouble one-step scaled delta 4.0345885873398595e-15 analytic logistic error 2.220446049250313e-16
+PASS offline 1440/320 trajectory, coarse failure, stale clear, invalid, reset
+{"sha256": "7630e67023b09620bfbad8a44357ed0fc9107b30849abf8489a0195c9a81a45f", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 3, "text": "DOT RANDOM / P225 / LOGISTIC STEP\n增长步长实验\n\n归一化Logistic ODE · Euler / Heun / RK4 · 解析真解\n\n等时间、等步数，不等计算次数\n实验参数\n初始值 y₀\n增长率 r\n"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 3, "text": "DOT RANDOM / P225 / LOGISTIC STEP\n增长步长实验\n\n归一化Logistic ODE · Euler / Heun / RK4 · 解析真解\n\n等时间、等步数，不等计算次数\n实验参数\n初始值 y₀\n增长率 r\n"}, "errors": [], "external_requests": []}]}

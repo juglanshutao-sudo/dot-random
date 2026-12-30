@@ -5,3 +5,7 @@
 - Michigan Tech workshop 中的教学三角/梯形压力图：https://ctt.web.prod.trans.mtu.edu/sites/default/files/resources/bridge/2023/Bridge_Abutment_Example-workshop_slides.pdf#page=31
 - SUSTech repository dissertation p27–28，矩形偏心压力与三角接触宽：https://repository.sustech.edu/bitstream/handle/123456789/21208/Development%20and%20Application....pdf?isAllowed=y&sequence=1#page=28
 node test.cjs；node build.cjs；CHROME_BIN=实际Chromium路径 python browser_test.py。作者验证非独评。
+
+v0.1.1：中三分线十进制边界按 |6|e|−B|≤4ε max(6|e|,B) 识别机器舍入，边界 qmin 精确为0，中三分线仍全宽；真实越界（例如 B=.6,e=.1000000001）仍部分接触。原红证据与7/7单测、双宽真实回归保留。
+
+v0.1.2：偏心作用线箭头超图域时截在边缘并明确“箭头超图域”，标签独立置于安全横向范围内，避免误示作用线真实位置或裁切文字。新增±20和长小数偏心、最小宽度的真实SVG边界复验（两宽），保留v0.1.1失败记录。

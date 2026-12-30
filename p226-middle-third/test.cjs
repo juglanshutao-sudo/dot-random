@@ -4,4 +4,4 @@ t('middle third boundary',()=>{let a=solve(3,2,600,.5);close(a.left,0);close(a.r
 t('triangle',()=>{let a=solve(3,2,600,1);close(a.width,1.5);close(a.right,400);close(a.moment,600)});
 t('mirror',()=>{let a=solve(3,2,600,-1);close(a.left,400);close(a.moment,-600)});
 t('edge impossible',()=>{assert.equal(solve(3,2,600,1.5).mode,'none');assert.equal(solve(3,2,600,2).total,null)});
-t('bounds',()=>{assert.throws(()=>solve(0,2,600,0));assert.throws(()=>solve(3,2,0,0));assert.throws(()=>solve(3,2,600,NaN))});console.log(n+' passed')
+t('bounds',()=>{assert.throws(()=>solve(0,2,600,0));assert.throws(()=>solve(3,2,0,0));assert.throws(()=>solve(3,2,600,NaN))});t('decimal boundary',()=>{for(let [B,e] of [[.6,.1],[.3,.05]]){let a=solve(B,2,600,e);assert.equal(a.mode,'full');assert.equal(a.left,0);assert.equal(solve(B,2,600,e+1e-10).mode,'partial');assert.equal(solve(B,2,600,-e).right,0)}});console.log(n+' passed')

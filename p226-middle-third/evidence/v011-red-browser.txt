@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p226-middle-third/browser_test.py", line 10, in <module>
+    pg.locator('#B').fill('.6');pg.locator('#e').fill('.1');pg.locator('#solve').click();assert '全宽无拉' in pg.locator('#status').inner_text();assert float(pg.locator('#stats b').first.inner_text())==0
+                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,25 @@
+7630e67023b09620bfbad8a44357ed0fc9107b30849abf8489a0195c9a81a45f  index.html
+77f96c1ed73c6e05fb72eae1dc77649943ea5bb33d19da38e61148e5a9054de8  model.js
+b9094e10b0fc42ab0515b71bf83c7ed3120761c049be4ebdc0f2b90fa673abb7  app.js
+67366baa5e19bb5b90f1f85469070702604b504f06d199eb3584c93a13631cbc  evidence/experiment.csv
+a34abb30f615ca380092bd41edbdc22980aef3ed5f08eed0001c93cac5439654  evidence/experiment.json.gz
+26c152654645b5b78e9d1d023f8fd895ef0c35f0c25400955d7abcc5e2e88acf  -
+PASS exact
+PASS equilibria
+PASS methods convergence
+PASS overshoot
+PASS zero growth
+PASS bad params
+6 passed
+✔ test.cjs (346.299362ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 375.072102
+189 archive + 54 boundaries, 161434 samples, independent Butcher local updates/analytic logistic; max normalized local discrepancy 3.0358667258223197e-16 truth delta 2.220446049250313e-16
+320 actual coarse failure, equilibria/zero rate, max8192 & eval count, four stale and invalid
+1440 actual coarse failure, equilibria/zero rate, max8192 & eval count, four stale and invalid

@@ -1,0 +1,9 @@
+P225 7630e67023b09620bfbad8a44357ed0fc9107b30849abf8489a0195c9a81a45f 189 13888 {'complete': 164, 'outside': 17, 'diverged': 8}
+euler observed order 1.002677671255225
+heun observed order 1.9622267026061468
+rk4 observed order 3.961602491974352
+P237 ada59c699f07fe6d4ad27b67f3f7af3aa9d69f5f9faa898130d2569ad09b4778 480 133120 output records; exact counters {('merge', 'unstable'): 0, ('quick', 'unstable'): 299}
+p225-logistic-step 1440 actual offline browser PASS
+p237-sort-stability 1440 actual offline browser PASS
+p225-logistic-step 320 actual offline browser PASS
+p237-sort-stability 320 actual offline browser PASS
