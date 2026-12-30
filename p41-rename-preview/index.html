@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>命名推演台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1ed;color:#152b29;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1240px;margin:auto;padding:28px clamp(12px,3vw,40px) 42px}header{display:grid;grid-template-columns:1fr auto;align-items:end;gap:18px;border-top:5px solid #254b43;padding:14px 0 20px}.kicker{color:#326154;font-size:12px;letter-spacing:.3em;font-weight:800}h1{font-size:clamp(42px,6vw,76px);letter-spacing:-.07em;line-height:1;margin:8px 0}p{margin:8px 0;color:#52726b}.badge{border:1px solid #6b9588;border-radius:20px;padding:8px 12px;color:#285849;font-weight:700}section{background:#fafff8;border:1px solid #cbd8cd;padding:20px;border-radius:13px;margin-bottom:14px}h2{margin:0 0 14px;font-size:20px}label{display:block;color:#49645d;font-size:13px;font-weight:700;margin:8px 0 5px}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:7px;padding:10px 14px;background:#285a4a;color:white;font-weight:750}button.secondary{background:#e8efe8;color:#284e42;border:1px solid #b5cab9}button:disabled{opacity:.45;cursor:not-allowed}input,select,textarea{color:#152b29;background:white;width:100%;border:1px solid #b9ccc0;border-radius:6px;padding:9px}textarea{font-family:ui-monospace,monospace;resize:vertical;height:168px}input:focus,textarea:focus,select:focus,button:focus-visible{outline:3px solid #a5c962;outline-offset:2px}.stack{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{min-width:0}.rule-fields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.chips{margin:10px 0;display:flex;gap:8px;flex-wrap:wrap}.chip{padding:5px 10px;border-radius:6px;background:#dfeadd;color:#1b5545;font-weight:700;overflow-wrap:anywhere}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}.stat{background:#e4efe5;border-radius:9px;padding:10px;display:grid}.stat b{font-size:28px;color:#1b594c}.table{max-height:450px;overflow:auto;border:1px solid #c9d7cc;border-radius:7px}table{width:100%;border-collapse:collapse;min-width:530px}th,td{padding:10px;text-align:left;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid #e1e8e2}th{position:sticky;top:0;background:#d9eadf;font-size:13px;z-index:1}td:nth-child(1),td:nth-child(2){width:32%;font-family:ui-monospace,monospace}td.warn{color:#a74c1a}td.ok{color:#1b765b}.message{color:#a34018;min-height:1.3em}footer{color:#52726b;font-size:12px}@media(max-width:750px){main{padding:15px 10px}header{display:block}.badge{display:inline-block}section{padding:13px}.stack{grid-template-columns:1fr}.rule-fields{grid-template-columns:1fr}h1{font-size:43px}.stat b{font-size:23px}input,select,textarea{font-size:16px}}
+</style><main><header><div><div class="kicker">FAIRY / 041 · SAFE REHEARSAL</div><h1>命名推演台</h1><p>先检查规则与冲突，再决定怎么处理。此工具只生成文字计划，绝不会改动任何文件。</p></div><span class="badge">离线 · 无文件权限</span></header>
+<div class="stack"><section><h2>01 · 原始名单</h2><label for="source">一行一个文件名（同一目录，不含路径）</label><textarea id="source">PPT-lecture-01.pdf
+PPT-lecture-02.pdf
+ppt-lecture-01.pdf
+photo.final.JPG</textarea><label for="mode">目标命名模型</label><select id="mode"><option value="win">Windows · 大小写不敏感（近似）</option><option value="posix">POSIX · 大小写敏感（近似）</option></select></section>
+<section><h2>02 · 规则顺序</h2><div class="rule-fields"><div><label for="type">规则</label><select id="type"><option value="replace">字面替换</option><option value="prefix">加前缀</option><option value="suffix">加后缀</option><option value="number">三位编号</option><option value="lower">转小写</option><option value="upper">转大写</option></select></div><div><label for="a">文字 A</label><input id="a" value="PPT-"></div><div><label for="b">替换 B</label><input id="b" value="讲义-"></div></div><div class="row" style="margin-top:12px"><button id="add">加入规则</button><button class="secondary" id="undo">撤销一步</button><button class="secondary" id="clear">清空</button></div><p>全部规则只作用于文件主名，保留最后一个扩展名；隐藏文件例外。</p><div id="rules" class="chips"></div><p id="message" role="alert" class="message"></p></section></div>
+<section><div class="row" style="justify-content:space-between"><h2>03 · 计划预演</h2><button id="export" class="secondary">导出 JSON 计划</button></div><div class="stats"><div class="stat"><span>可预演变更</span><b id="ready">0</b></div><div class="stat"><span>需人工核对</span><b id="review">0</b></div><div class="stat"><span>保持原样</span><b id="same">0</b></div></div><div class="table"><table><thead><tr><th>原名</th><th>新名</th><th>结论（仅名单内）</th></tr></thead><tbody id="rows"></tbody></table></div></section><footer>注意：本工具不读取目录、权限、真实占用或文件系统 Unicode 规则。跨平台结果须人工确认。JSON 不含执行命令。</footer></main>
+<script>'use strict';
+const Rename = (() => {
+  const split = name => {let i=name.lastIndexOf('.');return i>0?[name.slice(0,i),name.slice(i)]:[name,'']};
+  const transform=(name,rules,index) => {let [stem,ext]=split(name); for(const rule of rules){const a=String(rule.a??''), b=String(rule.b??''); switch(rule.type){
+    case 'replace': if(a==='')throw Error('查找文本不能为空');stem=stem.split(a).join(b);break;
+    case 'prefix':stem=a+stem;break; case 'suffix':stem+=a;break;
+    case 'lower':stem=stem.toLowerCase();break;case 'upper':stem=stem.toUpperCase();break;
+    case 'number':stem=String(index+1).padStart(3,'0')+'-'+stem;break;
+    default:throw Error('未知规则');
+  }}return stem+ext;};
+  const violation=(v,mode)=>{if(!v||v==='.'||v==='..'||/[\/\x00]/.test(v))return '不是单个有效文件名';if(mode==='win'&&(/[<>:"\\|?*\x00-\x1f]/.test(v)||/[ .]$/.test(v)||/^(con|prn|aux|nul|com[1-9¹²³]|lpt[1-9¹²³])(?:\.|$)/i.test(v)))return 'Windows 禁止字符、设备名或尾随点/空格';return '';};
+  const read=text=>text.replace(/\r\n/g,'\n').split('\n').filter(x=>x!=='');
+  function plan(text,rules,mode='win'){
+    if(!['win','posix'].includes(mode))throw Error('未知文件系统模型');
+    let names=read(text);if(names.length>3000)throw Error('最多 3000 行');const key=mode==='win'?v=>v.toLowerCase():v=>v;
+    const rows=names.map((from,i)=>{let to=transform(from,rules,i);return {from,to,status:'',issues:[],index:i+1}});
+    const old=new Map(), next=new Map();
+    for(const row of rows){const x=key(row.from),y=key(row.to);if(!old.has(x))old.set(x,[]);if(!next.has(y))next.set(y,[]);old.get(x).push(row);next.get(y).push(row)}
+    for(const row of rows){
+      let a=violation(row.from,mode),b=violation(row.to,mode);if(a)row.issues.push('源：'+a);if(b)row.issues.push('目标：'+b);
+      if(old.get(key(row.from)).length>1)row.issues.push('重复源名');
+      if(next.get(key(row.to)).length>1)row.issues.push('目标名称冲突');
+      let held=old.get(key(row.to))||[]; if(held.some(r=>r!==row)&&next.get(key(row.to)).length===1)row.issues.push('目标暂被另一源名占用，需人工分阶段');
+      if(mode==='win'&&row.from!==row.to&&key(row.from)===key(row.to))row.issues.push('仅大小写变化，需确认系统行为');
+      row.status=row.issues.length?'review':row.from===row.to?'same':'ready';
+    }return rows;
+  }
+  return {split,transform,violation,read,plan};
+})();
+if(typeof module!=='undefined')module.exports=Rename;
+</script><script>const $=id=>document.getElementById(id), rules=[];let results=[];
+const names={replace:'替换',prefix:'前缀',suffix:'后缀',number:'编号',lower:'小写',upper:'大写'};
+function render(){try{results=Rename.plan($('source').value,rules,$('mode').value);$('message').textContent='';$('export').disabled=results.length===0;$('rows').replaceChildren();for(const r of results){const tr=document.createElement('tr');[r.from,r.to,r.issues.join('；')|| (r.status==='same'?'保持原样':'名单内无冲突')].forEach((v,i)=>{const td=document.createElement('td');td.textContent=v;if(i===2)td.className=r.status==='review'?'warn':'ok';tr.append(td)});$('rows').append(tr)};for(const k of ['ready','review','same'])$(k).textContent=results.filter(r=>r.status===k).length;}catch(e){$('message').textContent=e.message;results=[];$('rows').replaceChildren();for(const k of ['ready','review','same'])$(k).textContent='—';$('export').disabled=true}
+  $('rules').replaceChildren(...rules.map((r,i)=>{const d=document.createElement('span');d.className='chip';d.textContent=(i+1)+' '+names[r.type]+(r.a?' · '+r.a:'')+(r.type==='replace'?' → '+r.b:'');return d}));$('undo').disabled=!rules.length;$('clear').disabled=!rules.length;
+}
+function fields(){const k=$('type').value;$('a').disabled=!['replace','prefix','suffix'].includes(k);$('b').disabled=k!=='replace'}
+$('type').addEventListener('change',fields);
+$('add').addEventListener('click',()=>{const type=$('type').value,a=$('a').value,b=$('b').value;if(type==='replace'&&!a){$('message').textContent='查找内容不可为空';return;}rules.push({type,a:$('a').disabled?'':a,b:$('b').disabled?'':b});render()});
+$('undo').onclick=()=>{rules.pop();render()};$('clear').onclick=()=>{rules.length=0;render()};
+$('source').oninput=render;$('mode').onchange=render;
+$('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({format:'rename-rehearsal-v1',scope:'文字计划，不可直接执行',mode:$('mode').value,rules,rows:results},null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='rename-plan.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+fields();render();
+</script></html>

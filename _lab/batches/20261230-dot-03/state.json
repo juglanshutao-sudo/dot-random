@@ -75,16 +75,20 @@
       "title": "文件命名预演",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p41-rename-preview",
+      "entry_sha256": "edf01a5b57662a6c8e34407b0e53a52ec02ccdd5c0532f9d080a15336739d615"
     },
     {
       "id": "P42",
       "title": "字幕时间轴校验",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p42-srt-clock",
+      "entry_sha256": "11da8a1b53106d3595d525edc30b4f1d80b602bc3f2805377de124e33b3e1fe3"
     },
     {
       "id": "P43",
@@ -107,16 +111,20 @@
       "title": "最大流算法实验",
       "author": "systems03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p45-flow-benches",
+      "entry_sha256": "0ec2ea2f183bf79755a9b42f126e724e53210082c71a16751c8bbbc1797974cb"
     },
     {
       "id": "P46",
       "title": "Bloom过滤器实验",
       "author": "systems03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p46-bloom-lab",
+      "entry_sha256": "a95a43812a6b23db5970f7c8b50de7e87fd28a7336c85f4cf8a13db516626310"
     },
     {
       "id": "P47",
@@ -136,5 +144,5 @@
     }
   ],
   "accepted": 0,
-  "checkpoint_note": "独立开发中；禁止将此分支视为已验收成品。"
+  "checkpoint_note": "保存4个作者源码及实测快照；可能有复验待完成，未验收不计成品。"
 }

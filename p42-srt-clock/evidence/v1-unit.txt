@@ -1,0 +1,13 @@
+✔ time roundtrip (1.954731ms)
+✔ parse warning overlap (1.251666ms)
+✔ exact offset keeps non-time bytes and line endings (1.603087ms)
+✔ reject malformed, negative, fractional, overflow (1.492474ms)
+✔ duplicate and nested overlaps (0.774605ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 226.598528
