@@ -1,1 +1,32 @@
-{"id":"P255","title":"多词同扫","summary":"Aho–Corasick真实失败指针、重叠及重复模式搜索","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p255-aho-corasick","review":"independent_pending","references":["https://www.cambridge.org/core/books/abs/finitestate-techniques/ahocorasick-algorithm/A12DB330C6EED71290F8F32A10207AF9","https://research.cs.wisc.edu/techreports/1986/TR661.pdf","https://users.aalto.fi/~tarhio/papers/jea.pdf"]}
+{
+  "id": "P255",
+  "title": "多词同扫",
+  "summary": "Aho–Corasick真实失败指针、重叠及重复模式搜索",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p255-aho-corasick",
+  "references": [
+    "https://www.cambridge.org/core/books/abs/finitestate-techniques/ahocorasick-algorithm/A12DB330C6EED71290F8F32A10207AF9",
+    "https://research.cs.wisc.edu/techreports/1986/TR661.pdf",
+    "https://users.aalto.fi/~tarhio/papers/jea.pdf"
+  ],
+  "batch_id": "20261230-dot-16",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "d780019e91a257228298114b4234f6dd70a96dc9402fedabf960acf37816db08",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/B/P255.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

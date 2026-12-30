@@ -1,1 +1,31 @@
-{"id":"P244","batch_id":"20261230-dot-16","path":"p244-circular-couette","title":"同轴剪切环","summary":"理想同轴圆柱圆周Couette速度、剪应力及两壁反向扭矩","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P244",
+  "batch_id": "20261230-dot-16",
+  "path": "p244-circular-couette",
+  "title": "同轴剪切环",
+  "summary": "理想同轴圆柱圆周Couette速度、剪应力及两壁反向扭矩",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "693bc67cca6beab26df008d6ed0a537238fa8b9ce4c4dcbb3943ff6bfa237c80",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/utility03/P244.md"
+  ]
+}

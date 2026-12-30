@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS zero
+PASS exact
+PASS cooling
+PASS tiny increment
+PASS absolute boundary
+PASS bounds
+6 passed
+✔ test.cjs (621.512997ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 688.705494
+
+$ python browser_test.py
+PASS offline 1440/320 small delta, absolute zero bound, impossible, stale clear, invalid, reset

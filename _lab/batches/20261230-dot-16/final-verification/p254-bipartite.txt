@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all five vertex simple graphs independent coloring (1223.800577ms)
+✔ loops parallel isolated (1.404641ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2409.682778
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

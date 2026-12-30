@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS uncompensated
+PASS exact balance
+PASS overcompensation
+PASS current vector
+PASS active invariant
+PASS invalid
+6 passed
+✔ test.cjs (662.880465ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 704.813739
+
+$ python browser_test.py
+PASS offline 1440/320 exact balance, overcorrection, extreme bounds, stale clear, reset

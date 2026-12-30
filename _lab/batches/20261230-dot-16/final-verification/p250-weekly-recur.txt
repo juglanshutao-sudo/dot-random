@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ week (14.865937ms)
+✔ COUNT before exclusions (3.677912ms)
+✔ inclusive until (1.415817ms)
+✔ weekstart (1.419147ms)
+✔ invalid and export (5.600528ms)
+✔ range end (0.34543ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 746.189903
+
+$ python browser_test.py
+PASS COUNT/EXDATE, inclusive UNTIL, valid ICS download, invalid BYDAY and stale export disabled, offline dual widths

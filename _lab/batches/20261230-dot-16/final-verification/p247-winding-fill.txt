@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ known same vs opposite orientation and boundary (11.55161ms)
+✔ all sample classifications match independent vertical ray oracle (560.371318ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2109.207107
+
+$ python browser_test.py
+1440 PASS all 12 raw metrics and every non-boundary native isPointInFill point per rule, CSV
+320 PASS all 12 raw metrics and every non-boundary native isPointInFill point per rule, CSV

@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS no slip
+PASS solid rotation
+PASS torque
+PASS counter rotation
+PASS thin gap
+PASS bounds
+6 passed
+✔ test.cjs (1090.837571ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1151.163345
+
+$ python browser_test.py
+PASS offline 1440/320 solid rotation, thin gap/extreme bounds, SVG labels, stale clear, reset

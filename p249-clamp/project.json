@@ -1,1 +1,27 @@
-{"id":"P249","batch_id":"20261230-dot-16","path":"p249-clamp","title":"响应式斜率尺","summary":"CSS clamp两视口尺寸反推及真实多视口DOM字号校验","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P249",
+  "batch_id": "20261230-dot-16",
+  "path": "p249-clamp",
+  "title": "响应式斜率尺",
+  "summary": "CSS clamp两视口尺寸反推及真实多视口DOM字号校验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "fc689ccd3b3bf65f1b8f16ee4a97f8d27d3bfabfa1312273deeabf440031ac08",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/B/P249.md"
+  ]
+}

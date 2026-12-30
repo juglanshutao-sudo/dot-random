@@ -1,1 +1,32 @@
-{"id":"P256","title":"区间索引窗","summary":"增强BST区间全重叠查询、闭与半开剪枝证据","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p256-interval-index","review":"independent_pending","references":["https://graphics.stanford.edu/courses/cs161-18-winter/LectureSlides/18cs161-02-21_v2.pdf","https://algs4.cs.princeton.edu/93intersection/IntervalST.java.html","https://mitocw.ups.edu.ec/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/video-lectures/lecture-11-augmenting-data-structures-dynamic-order-statistics-interval-trees/"]}
+{
+  "id": "P256",
+  "title": "区间索引窗",
+  "summary": "增强BST区间全重叠查询、闭与半开剪枝证据",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p256-interval-index",
+  "references": [
+    "https://graphics.stanford.edu/courses/cs161-18-winter/LectureSlides/18cs161-02-21_v2.pdf",
+    "https://algs4.cs.princeton.edu/93intersection/IntervalST.java.html",
+    "https://mitocw.ups.edu.ec/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/video-lectures/lecture-11-augmenting-data-structures-dynamic-order-statistics-interval-trees/"
+  ],
+  "batch_id": "20261230-dot-16",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "9135d2eca01d8364f81f6aa69ba1c521ec43038ab5133b2b66619b62ebeddf6d",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/B/P256.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

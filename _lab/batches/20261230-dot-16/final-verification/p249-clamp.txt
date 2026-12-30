@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ ascending (5.223827ms)
+✔ descending (0.527018ms)
+✔ constant (2.389994ms)
+✔ endpoints (2.48337ms)
+✔ invalid (1.643276ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 624.695074
+
+$ python browser_test.py
+PASS actual iframe five viewport/font sizes, reversed/constant, invalid, dual width offline

@@ -1,0 +1,8 @@
+1440 checked 19 independent reversible heat-balance systems, boundary, stale, offline
+320 checked 19 independent reversible heat-balance systems, boundary, stale, offline
+DEFECTS [(1440, [300, 300.000001, 1], 'rejected valid', 'Tc,Th=1–2000 K，Th−Tc≥10⁻⁶K；输入功0–10⁶ kJ/周期'), (1440, [1, 1.000001, 1], 'rejected valid', 'Tc,Th=1–2000 K，Th−Tc≥10⁻⁶K；输入功0–10⁶ kJ/周期'), (320, [300, 300.000001, 1], 'rejected valid', 'Tc,Th=1–2000 K，Th−Tc≥10⁻⁶K；输入功0–10⁶ kJ/周期'), (320, [1, 1.000001, 1], 'rejected valid', 'Tc,Th=1–2000 K，Th−Tc≥10⁻⁶K；输入功0–10⁶ kJ/周期')]
+Traceback (most recent call last):
+  File "[review]/visual03/review_p242.py", line 36, in <module>
+    print('DEFECTS',defects);assert not defects
+                                    ^^^^^^^^^^^
+AssertionError

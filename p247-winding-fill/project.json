@@ -1,1 +1,30 @@
-{"id":"P247","path":"p247-winding-fill","title":"绕向填充实验室","summary":"12复杂路径奇偶与非零绕数的双射线逐点实证及SVG原生核对","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P247",
+  "path": "p247-winding-fill",
+  "title": "绕向填充实验室",
+  "summary": "12复杂路径奇偶与非零绕数的双射线逐点实证及SVG原生核对",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-16",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "6b1911c3cc8cfd2972a439f1107320ddb88c4e155a2a40fddb56375dbe26282a",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/A/P247.md",
+    "_lab/reviews/batch-16/B/P247.md",
+    "_lab/reviews/batch-16/root/P247.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

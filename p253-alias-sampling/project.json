@@ -1,1 +1,36 @@
-{"id":"P253","title":"权重抽签台","summary":"Alias与CDF二分真实离散有放回抽样及误差和计数","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p253-alias-sampling","review":"independent_pending","references":["https://lips.cs.princeton.edu/the-alias-method-efficient-sampling-with-many-discrete-outcomes/","https://pbr-book.org/4ed/Sampling_Algorithms/The_Alias_Method","https://link.springer.com/article/10.1007/s00180-021-01159-3"]}
+{
+  "id": "P253",
+  "title": "权重抽签台",
+  "summary": "Alias与CDF二分真实离散有放回抽样及误差和计数",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p253-alias-sampling",
+  "references": [
+    "https://lips.cs.princeton.edu/the-alias-method-efficient-sampling-with-many-discrete-outcomes/",
+    "https://pbr-book.org/4ed/Sampling_Algorithms/The_Alias_Method",
+    "https://link.springer.com/article/10.1007/s00180-021-01159-3"
+  ],
+  "batch_id": "20261230-dot-16",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "cf1e78b8a0ad34a1f9d09fa2873c31cda6ce03b12b3de84178996f6ba9bad195",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/A/P253.md",
+    "_lab/reviews/batch-16/B/P253.md",
+    "_lab/reviews/batch-16/root/P253.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

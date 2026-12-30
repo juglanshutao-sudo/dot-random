@@ -1,1 +1,31 @@
-{"id":"P251","batch_id":"20261230-dot-16","path":"p251-decimal-round","title":"舍入边界实验室","summary":"精确十进制与同向Number舍入1200组合、Python Decimal核验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P251",
+  "batch_id": "20261230-dot-16",
+  "path": "p251-decimal-round",
+  "title": "舍入边界实验室",
+  "summary": "精确十进制与同向Number舍入1200组合、Python Decimal核验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "e8f16b89dace8ce437fdaa234cd38a57ea962224b2cc9d3e5e92deb2224f27a3",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/A/P251.md",
+    "_lab/reviews/batch-16/B/P251.md",
+    "_lab/reviews/batch-16/root/P251.md"
+  ]
+}

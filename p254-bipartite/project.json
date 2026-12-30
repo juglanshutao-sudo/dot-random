@@ -1,1 +1,32 @@
-{"id":"P254","title":"奇圈证人","summary":"无向图BFS二染色和奇数边闭环反证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p254-bipartite","review":"independent_pending","references":["https://algs4.cs.princeton.edu/41graph/BipartiteX.java.html","https://student.cs.uwaterloo.ca/~cs341/lectures/w22/lec12.pdf","https://www.cis.upenn.edu/~cis1210/current/lectures/notes.pdf"]}
+{
+  "id": "P254",
+  "title": "奇圈证人",
+  "summary": "无向图BFS二染色和奇数边闭环反证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p254-bipartite",
+  "references": [
+    "https://algs4.cs.princeton.edu/41graph/BipartiteX.java.html",
+    "https://student.cs.uwaterloo.ca/~cs341/lectures/w22/lec12.pdf",
+    "https://www.cis.upenn.edu/~cis1210/current/lectures/notes.pdf"
+  ],
+  "batch_id": "20261230-dot-16",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "e15b85dcf0d8da8b00e5ee69ba166845f205e102f37e2859401b0dc2fdfd47e0",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/B/P254.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

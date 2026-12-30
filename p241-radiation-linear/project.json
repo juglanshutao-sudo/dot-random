@@ -1,1 +1,37 @@
-{"id":"P241","batch_id":"20261230-dot-16","path":"p241-radiation-linear","title":"辐射切线实验","summary":"Stefan-Boltzmann精确辐射平衡与环境温度一阶近似真实误差实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.json"]}
+{
+  "id": "P241",
+  "batch_id": "20261230-dot-16",
+  "path": "p241-radiation-linear",
+  "title": "辐射切线实验",
+  "summary": "Stefan-Boltzmann精确辐射平衡与环境温度一阶近似真实误差实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv",
+    "evidence/experiment.json"
+  ],
+  "entry_sha256": "8db621eaa3dc723deb66c1a3d738955c1e300b2b8dc7718a6a49720922a7600d",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/A/P241.md",
+    "_lab/reviews/batch-16/B/P241.md",
+    "_lab/reviews/batch-16/root/P241.md"
+  ]
+}

@@ -1,0 +1,21 @@
+$ node --test test.cjs
+PASS COP
+PASS energy
+PASS difference
+PASS zero work
+PASS near equal
+PASS invalid
+PASS exact decimal minimum gap
+7 passed
+✔ test.cjs (790.913331ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 824.296445
+
+$ python browser_test.py
+PASS offline 1440/320 COP, equal blocked, narrow extremes, stale clear, reset

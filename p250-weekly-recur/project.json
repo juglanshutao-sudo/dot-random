@@ -1,1 +1,27 @@
-{"id":"P250","batch_id":"20261230-dot-16","path":"p250-weekly-recur","title":"每周重复预演表","summary":"UTC周RRULE有限重复、BYDAY/WKST、COUNT/UNTIL与EXDATE及ICS导出","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P250",
+  "batch_id": "20261230-dot-16",
+  "path": "p250-weekly-recur",
+  "title": "每周重复预演表",
+  "summary": "UTC周RRULE有限重复、BYDAY/WKST、COUNT/UNTIL与EXDATE及ICS导出",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "172dc75b1d066de758a556d2f6463b4560a7091afcd1e64536738eea2d5570c5",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-16/B/P250.md"
+  ]
+}

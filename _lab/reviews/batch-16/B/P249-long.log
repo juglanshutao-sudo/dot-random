@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[review]/B/long-browser.py", line 20, in <module>
+    if id==249:assert q.locator('#result').is_visible() and q.locator('#rows tr').count()>=4
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

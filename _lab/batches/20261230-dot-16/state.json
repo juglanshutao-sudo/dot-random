@@ -1,135 +1,384 @@
 {
   "batch_id": "20261230-dot-16",
-  "base_commit": "c7d4277b43ccf7d1cc736cdf044858c5dd10a9a5",
-  "status": "developing",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "c7d4277b43ccf7d1cc736cdf044858c5dd10a9a5",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P241",
-      "topic": "辐射平衡线性化",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p241-radiation-linear",
-      "entry_sha256": "8db621eaa3dc723deb66c1a3d738955c1e300b2b8dc7718a6a49720922a7600d"
+      "author": "mechanics03",
+      "title": "辐射切线实验",
+      "summary": "Stefan-Boltzmann精确辐射平衡与环境温度一阶近似真实误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "8db621eaa3dc723deb66c1a3d738955c1e300b2b8dc7718a6a49720922a7600d",
+      "entry_blob_sha": "89f48979631b2a4c399a08e70958f08dd52ca44e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/A/P241.md",
+        "_lab/reviews/batch-16/B/P241.md",
+        "_lab/reviews/batch-16/root/P241.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P242",
-      "topic": "Carnot热泵制冷COP",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p242-reversible-cop",
-      "entry_sha256": "3d65ae53ae5b6811acfe8cead1b3518198bb97a5ee237039ccdfd59591c1c35b"
+      "author": "mechanics03",
+      "title": "逆循环热量账",
+      "summary": "理想逆Carnot热泵/冰箱COP、每周期能量与熵平衡",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "3d65ae53ae5b6811acfe8cead1b3518198bb97a5ee237039ccdfd59591c1c35b",
+      "entry_blob_sha": "8252394e599e59aa73a5fd9c8946709b5e2f189a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/visual03/P242.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-16/visual03/P242-v0.1.0.md"
+      ]
     },
     {
       "id": "P243",
-      "topic": "单相无功补偿",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p243-reactive-balance",
-      "entry_sha256": "43852244483c814afa3881eab3e4c2c4daea706eb70fd36f4d7f263d414c1d4a"
+      "author": "mechanics03",
+      "title": "无功矢量对照",
+      "summary": "单相理想感性负载并联电容补偿前后功率、源电流及过补偿",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "43852244483c814afa3881eab3e4c2c4daea706eb70fd36f4d7f263d414c1d4a",
+      "entry_blob_sha": "4db9f1b40efd371dc1fbc0d21a24d45efbb6422f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/visual03/P243.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P244",
-      "topic": "圆周Couette流",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p244-circular-couette",
-      "entry_sha256": "693bc67cca6beab26df008d6ed0a537238fa8b9ce4c4dcbb3943ff6bfa237c80"
+      "author": "mechanics03",
+      "title": "同轴剪切环",
+      "summary": "理想同轴圆柱圆周Couette速度、剪应力及两壁反向扭矩",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "693bc67cca6beab26df008d6ed0a537238fa8b9ce4c4dcbb3943ff6bfa237c80",
+      "entry_blob_sha": "290f195d612f1bdd26bbe3fb7f857426067fbd45",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/utility03/P244.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P245",
-      "topic": "Kakurasu加权格",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p245-weight-ledger",
-      "entry_sha256": "fce925688de1145652e61b339816f3c57663c356640755b33788b8a525f58463"
+      "author": "visual03",
+      "title": "权重格账簿",
+      "summary": "四原创唯一Kakurasu行列位置加权选格谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "fce925688de1145652e61b339816f3c57663c356640755b33788b8a525f58463",
+      "entry_blob_sha": "f44bb382262e6b159e7f13165632b7121122ed8c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/A/P245.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P246",
-      "topic": "三属性模3配组",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p246-triplet-vault",
-      "entry_sha256": "e26ce9beaa83a502772f38dfb107766788558f14df7a3d19313933e20f772c7b"
+      "author": "visual03",
+      "title": "三相配组舱",
+      "summary": "原创三属性模3三张配组及可解分割提示卡牌",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e26ce9beaa83a502772f38dfb107766788558f14df7a3d19313933e20f772c7b",
+      "entry_blob_sha": "01787b8df2f96fc4b8dd4980500f060109fba9e7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/A/P246.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P247",
-      "topic": "多边形填充规则",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p247-winding-fill",
-      "entry_sha256": "6b1911c3cc8cfd2972a439f1107320ddb88c4e155a2a40fddb56375dbe26282a"
+      "author": "visual03",
+      "title": "绕向填充实验室",
+      "summary": "12复杂路径奇偶与非零绕数的双射线逐点实证及SVG原生核对",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "6b1911c3cc8cfd2972a439f1107320ddb88c4e155a2a40fddb56375dbe26282a",
+      "entry_blob_sha": "bf1af86a6ee67d1f2abdce3af842bc0e75c6f2f5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/A/P247.md",
+        "_lab/reviews/batch-16/B/P247.md",
+        "_lab/reviews/batch-16/root/P247.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P248",
-      "topic": "圆反演",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p248-circle-inversion",
-      "entry_sha256": "3feb34c1559bd20315603eba0d6151ea253446171f743f1c4e7a9f3015626e22"
+      "author": "visual03",
+      "title": "镜圆互反图册",
+      "summary": "点圆反演、自反验证、过中心圆化直线与SVG图册",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3feb34c1559bd20315603eba0d6151ea253446171f743f1c4e7a9f3015626e22",
+      "entry_blob_sha": "e8bb85703702b43d1d92b565422bfee112d49007",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/A/P248.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P249",
-      "topic": "CSS clamp响应尺寸",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p249-clamp",
-      "entry_sha256": "fc689ccd3b3bf65f1b8f16ee4a97f8d27d3bfabfa1312273deeabf440031ac08"
+      "author": "utility03",
+      "title": "响应式斜率尺",
+      "summary": "CSS clamp两视口尺寸反推及真实多视口DOM字号校验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "fc689ccd3b3bf65f1b8f16ee4a97f8d27d3bfabfa1312273deeabf440031ac08",
+      "entry_blob_sha": "29d84644552f58f88516f1412da0e6aeb91af400",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/B/P249.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P250",
-      "topic": "UTC weekly RRULE",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p250-weekly-recur",
-      "entry_sha256": "172dc75b1d066de758a556d2f6463b4560a7091afcd1e64536738eea2d5570c5"
+      "author": "utility03",
+      "title": "每周重复预演表",
+      "summary": "UTC周RRULE有限重复、BYDAY/WKST、COUNT/UNTIL与EXDATE及ICS导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "172dc75b1d066de758a556d2f6463b4560a7091afcd1e64536738eea2d5570c5",
+      "entry_blob_sha": "0d2447e8c8d2b881b61f61971268d2727a55e7af",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/B/P250.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P251",
-      "topic": "十进制舍入实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p251-decimal-round",
-      "entry_sha256": "e8f16b89dace8ce437fdaa234cd38a57ea962224b2cc9d3e5e92deb2224f27a3"
+      "author": "utility03",
+      "title": "舍入边界实验室",
+      "summary": "精确十进制与同向Number舍入1200组合、Python Decimal核验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e8f16b89dace8ce437fdaa234cd38a57ea962224b2cc9d3e5e92deb2224f27a3",
+      "entry_blob_sha": "cff1d903046d9df274033f689200e24ff6fbb26c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/A/P251.md",
+        "_lab/reviews/batch-16/B/P251.md",
+        "_lab/reviews/batch-16/root/P251.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P252",
-      "topic": "Markdown相对链接检查",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p252-relative-link-manifest",
-      "entry_sha256": "dc7aef4d26dbe3b6a942033c84eb702f0e9511cc7e3f00046168257e728d356a"
+      "author": "utility03",
+      "title": "相对链接核对簿",
+      "summary": "离线虚拟文件清单校验Markdown相对路径及百分号、查询片段边界",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "dc7aef4d26dbe3b6a942033c84eb702f0e9511cc7e3f00046168257e728d356a",
+      "entry_blob_sha": "8fbad093ba050082c43f4be821458f6a7675cdc5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/B/P252.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P253",
-      "topic": "Alias权重抽样",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p253-alias-sampling",
-      "entry_sha256": "cf1e78b8a0ad34a1f9d09fa2873c31cda6ce03b12b3de84178996f6ba9bad195"
+      "author": "systems03",
+      "title": "权重抽签台",
+      "summary": "Alias与CDF二分真实离散有放回抽样及误差和计数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "cf1e78b8a0ad34a1f9d09fa2873c31cda6ce03b12b3de84178996f6ba9bad195",
+      "entry_blob_sha": "26ebb8138c7b36a4daf1442080c2bb4c5f648b10",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/A/P253.md",
+        "_lab/reviews/batch-16/B/P253.md",
+        "_lab/reviews/batch-16/root/P253.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P254",
-      "topic": "二染色奇圈",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p254-bipartite",
-      "entry_sha256": "e15b85dcf0d8da8b00e5ee69ba166845f205e102f37e2859401b0dc2fdfd47e0"
+      "author": "systems03",
+      "title": "奇圈证人",
+      "summary": "无向图BFS二染色和奇数边闭环反证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e15b85dcf0d8da8b00e5ee69ba166845f205e102f37e2859401b0dc2fdfd47e0",
+      "entry_blob_sha": "8f0727fa91974572f6864cb8042a7ece374281e3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/B/P254.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P255",
-      "topic": "Aho-Corasick",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p255-aho-corasick",
-      "entry_sha256": "d780019e91a257228298114b4234f6dd70a96dc9402fedabf960acf37816db08"
+      "author": "systems03",
+      "title": "多词同扫",
+      "summary": "Aho–Corasick真实失败指针、重叠及重复模式搜索",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d780019e91a257228298114b4234f6dd70a96dc9402fedabf960acf37816db08",
+      "entry_blob_sha": "d12d30750aedf92559d59c959c7ab29ae493f283",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/B/P255.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P256",
-      "topic": "区间树查询",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p256-interval-index",
-      "entry_sha256": "9135d2eca01d8364f81f6aa69ba1c521ec43038ab5133b2b66619b62ebeddf6d"
+      "author": "systems03",
+      "title": "区间索引窗",
+      "summary": "增强BST区间全重叠查询、闭与半开剪枝证据",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "9135d2eca01d8364f81f6aa69ba1c521ec43038ab5133b2b66619b62ebeddf6d",
+      "entry_blob_sha": "e0cb467423ff2a0968fe077188b1af4bc9f16d28",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-16/B/P256.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

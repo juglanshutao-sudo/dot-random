@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ all 2925 distinct triples match direct rule (92.724891ms)
+✔ four deterministic boards have exact complete partition (223.730564ms)
+✔ no triples and empty success distinct (0.302707ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1490.387409
+
+$ python browser_test.py
+1440 PASS 4 full card partitions, hints, score, undo, offline
+320 PASS 4 full card partitions, hints, score, undo, offline

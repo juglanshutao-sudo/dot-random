@@ -1,0 +1,1 @@
+Independent B review: frozen version/entry SHA, all raw experiment rows reproduced independently; algorithms and boundary cases w/ external or analytic oracle; temporary copy actual Chromium desktop/mobile interaction plus independent file:// offline 1440x900/320x844 zero external requests/errors/overflow. Report precise limits and preserve before-fix history. No source edits.
