@@ -1,0 +1,3 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),{solve}=require('./model')
+test('signed exhaustive gcd and affine verification',()=>{for(let A=-10n;A<=10n;A++)for(let B=-10n;B<=10n;B++)for(let C=-15n;C<=15n;C++){let g=0n;for(let i=1n;i<=10n;i++)if(A%i===0n&&B%i===0n)g=i;let r=solve(A,B,C);if(!A&&!B){a.equal(r.kind,C===0n?'all':'none');continue}a.equal(r.kind,C%g===0n?'line':'none');if(r.kind==='line'){a.equal(r.g,g);for(let t of [-3n,0n,8n])a.equal(A*(r.x+t*r.dx)+B*(r.y+t*r.dy),C)}}})
+test('large and invalid',()=>{let X=10n**30n-1n,r=solve(X,X-1n,1n);a.equal(X*r.x+(X-1n)*r.y,1n);a.throws(()=>solve(10n**30n,1n,1n));})

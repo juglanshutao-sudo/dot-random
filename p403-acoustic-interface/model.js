@@ -1,0 +1,3 @@
+const Model=(()=>{function dec(v){let [m,e='0']=String(v).split('e'),[i,f='']=m.split('.');return[BigInt(i+f),+e-f.length]}function sub(a,b){let e=Math.min(a[1],b[1]);return[a[0]*10n**BigInt(a[1]-e)-b[0]*10n**BigInt(b[1]-e),e]}const num=a=>Number(a[0]+'e'+a[1]);
+function solve(Z1,Z2,P){if(![Z1,Z2,P].every(Number.isFinite)||[Z1,Z2].some(x=>x<1||x>1e12)||P<0||P>1e6||P!==0&&P<1e-9)throw Error('Z=1–1e12 Pa·s/m；P=0或1e−9–1e6 Pa RMS');let sum=Z1+Z2,r=num(sub(dec(Z2),dec(Z1)))/sum,t=2*Z2/sum,R=r*r,T=4*(Z1/sum)*(Z2/sum),pi=P,pr=P*r,pt=P*t,vi=P/Z1,vr=-P*r/Z1,vt=2*P/sum,Ii=P*P/Z1,Ir=Ii*R,It=Ii*T;return {Z1,Z2,P,r,t,R,T,pi,pr,pt,vi,vr,vt,Ii,Ir,It}}
+return {solve}})();if(typeof module!=='undefined')module.exports=Model;

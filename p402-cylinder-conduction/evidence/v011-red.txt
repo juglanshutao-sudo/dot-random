@@ -1,0 +1,38 @@
+✔ 同材等效 (40.501167ms)
+✔ 反向热流 (0.387526ms)
+✔ 等温 (52.445106ms)
+✔ 薄层不丢失 (8.663307ms)
+✔ 近邻温差 (11.727373ms)
+✔ 非法 (9.599079ms)
+✖ 非等温亚正规热流下溢 (19.049558ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1258.83293
+
+✖ failing tests:
+
+test at test.cjs:8:1
+✖ 非等温亚正规热流下溢 (19.049558ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  undefined !== 1
+  
+      at TestContext.<anonymous> ([project]/p402-cylinder-conduction/test.cjs:8:270)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

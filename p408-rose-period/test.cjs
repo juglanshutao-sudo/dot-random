@@ -1,0 +1,2 @@
+const a=require('node:assert/strict'),{test}=require('node:test'),M=require('./core.js');test('reduce parity and period',()=>{a.deepEqual(M.config(6,10),{p:3,q:5,m:5,petals:3});a.deepEqual(M.config(6,4),{p:3,q:2,m:4,petals:6});a.deepEqual(M.config(4,5),{p:4,q:5,m:10,petals:8});});
+test('closure for all controls',()=>{for(let u=1;u<=12;u++)for(let v=1;v<=12;v++){let z=M.config(u,v),p=M.at(z,.123),q=M.at(z,.123+z.m*Math.PI);a.ok(Math.hypot(p[0]-q[0],p[1]-q[1])<2e-12);for(let k=1;k<z.m;k++){let b=M.at(z,.123+k*Math.PI);a.ok(Math.hypot(p[0]-b[0],p[1]-b[1])>1e-7)}}});

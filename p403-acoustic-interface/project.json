@@ -1,0 +1,24 @@
+{
+  "id": "P403",
+  "batch_id": "20261231-dot-26",
+  "path": "p403-acoustic-interface",
+  "title": "声波阻抗界面",
+  "summary": "理想正入射声压与粒子速度、反射透射能流守恒",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_verified_review_pending",
+  "review_status": "pending",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

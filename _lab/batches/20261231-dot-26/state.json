@@ -7,25 +7,33 @@
       "id": "P401",
       "title": "单缝衍射取样实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p401-slit-quadrature",
+      "entry_sha256": "831e3da780b815b8e968ac97607b090a2e80f89083cf3095b8826c0b4f9c87e3"
     },
     {
       "id": "P402",
       "title": "圆筒径向热传导",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p402-cylinder-conduction",
+      "entry_sha256": "41d15d561a73edf0db0a3fff8979c973423617dfb0c9d7be51879d5efba9d751"
     },
     {
       "id": "P403",
       "title": "波阻抗界面",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p403-acoustic-interface",
+      "entry_sha256": "c4759d349f1d5b2bdc153aa09bebeb8bb59fadacab8f1039dc3ed1f08804ac33"
     },
     {
       "id": "P404",
       "title": "自重悬链线",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p404-catenary-sag",
+      "entry_sha256": "d929c1a7df37c5e40d2c662e1f121620cf3404fb38c0acb3c5860b16c67d3767"
     },
     {
       "id": "P405",
@@ -55,7 +63,9 @@
       "id": "P408",
       "title": "玫瑰曲线",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p408-rose-period",
+      "entry_sha256": "1202f9ff9477ba38edd28417075bd67e9a06d8081e71785fc75c7d50663d107c"
     },
     {
       "id": "P409",
@@ -69,7 +79,9 @@
       "id": "P410",
       "title": "下载文件名解析",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p410-disposition-parse",
+      "entry_sha256": "d6931a2d15d192bb2388cee5e707fa5e4aa484812c1593f1bdfaeb49bbb08506"
     },
     {
       "id": "P411",
@@ -83,7 +95,9 @@
       "id": "P412",
       "title": "本地数字格式化",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p412-number-locale",
+      "entry_sha256": "0e8ba3d6a695576b8e87e74fe1d761a84314548eec9579ff6ef84124bd5fd082"
     },
     {
       "id": "P413",
@@ -105,13 +119,17 @@
       "id": "P415",
       "title": "最近共同祖先",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p415-lca",
+      "entry_sha256": "e4520d8a62e86cd09c2d4fa4c1cbdc11e829ccde8ea14a95e531bfbb5e855f5b"
     },
     {
       "id": "P416",
       "title": "线性丢番图",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p416-diophantine",
+      "entry_sha256": "055c9d1a1abaec21076edea14dbaaae38538386c1d16e5f590f7d776ea8a323d"
     }
   ]
 }
