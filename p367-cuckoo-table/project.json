@@ -1,1 +1,32 @@
-{"id":"P367","batch_id":"20261231-dot-23","title":"布谷搬家","summary":"Cuckoo双表确定性搬移与有限尝试回滚教具","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p367-cuckoo-table","review":"independent_pending","references":["https://www.sciencedirect.com/science/article/pii/S0196677403001925","https://courses.csail.mit.edu/6.851/fall17/scribe/lec10.pdf","https://web.stanford.edu/class/archive/cs/cs166/cs166.1216/lectures/07/Slides07.pdf"]}
+{
+  "id": "P367",
+  "batch_id": "20261231-dot-23",
+  "title": "布谷搬家",
+  "summary": "Cuckoo双表确定性搬移与有限尝试回滚教具",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p367-cuckoo-table",
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S0196677403001925",
+    "https://courses.csail.mit.edu/6.851/fall17/scribe/lec10.pdf",
+    "https://web.stanford.edu/class/archive/cs/cs166/cs166.1216/lectures/07/Slides07.pdf"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "4d29fb5625f7a98fb21f6c430c6638fc8e15b4300ac9116bbe5d707ac424370c",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-23/B/P367.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

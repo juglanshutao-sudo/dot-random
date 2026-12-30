@@ -1,0 +1,6 @@
+384 cases exact independent Python UTF8 incl seed splits, incremental/fatal/BOM; complete group count 240 stream exact 240 separate exact 75 separate replacements 1468 truncated 144 one replacement 144
+export keys ['text', 'size', 'tail', 'seed', 'bytes', 'chunks', 'boundary', 'stream', 'separate', 'streamReplacement', 'separateReplacement', 'streamFatal', 'separateFatal', 'streamExact', 'separateExact']
+320 actual offline BOM+multibyte+partial+seed boundary+export+invalid PASS
+export keys ['text', 'size', 'tail', 'seed', 'bytes', 'chunks', 'boundary', 'stream', 'separate', 'streamReplacement', 'separateReplacement', 'streamFatal', 'separateFatal', 'streamExact', 'separateExact']
+1440 actual offline BOM+multibyte+partial+seed boundary+export+invalid PASS
+SHA256 d090f47acc770dc2737a08a428457ae7f4fd6816e7f4ed6ccf71a1781a8b3855

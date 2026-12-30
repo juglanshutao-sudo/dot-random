@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ inverse and transformed cline residual (10.604292ms)
+✔ affine and pole/singular (0.823804ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 194.919571
+
+$ python browser_test.py
+1440 PASS six complex values, line, pole and singular
+320 PASS six complex values, line, pole and singular

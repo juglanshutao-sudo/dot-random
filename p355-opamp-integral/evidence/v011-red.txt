@@ -1,0 +1,60 @@
+✔ 初值 (1.858076ms)
+✔ 正弦半周 (0.679209ms)
+✔ 方波半周 (0.211696ms)
+✔ 完整周期返回初值 (1.408815ms)
+✔ DC偏置 (1.70033ms)
+✔ 非法 (1.222739ms)
+✖ 近整数周期稳定相位 (32.450044ms)
+✖ 近半周期稳定输入 (4.505985ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 6
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 422.842381
+
+✖ failing tests:
+
+test at test.cjs:8:1
+✖ 近整数周期稳定相位 (32.450044ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    a.ok(Math.abs(x.input/(-2*Math.PI*1e-14)-1)<1e-14)
+  
+      at TestContext.<anonymous> ([project]/p355-opamp-integral/test.cjs:8:76)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at test.cjs:9:1
+✖ 近半周期稳定输入 (4.505985ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    a.ok(Math.abs(z.input/(v*2*Math.PI*1e-14)-1)<1e-14)
+  
+      at TestContext.<anonymous> ([project]/p355-opamp-integral/test.cjs:9:124)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

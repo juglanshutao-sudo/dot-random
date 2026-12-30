@@ -1,0 +1,5 @@
+1e0adc7ad01cdd182c40dbce486a35845b000c3e5639fb5261876aaf93300af7  index.html
+PASS all 192 regenerated matrices with NumPy dense and SciPy CSR exact; total dense slots 178176 nnz 45174
+desktop PASS
+mobile PASS
+{"sha256": "1e0adc7ad01cdd182c40dbce486a35845b000c3e5639fb5261876aaf93300af7", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 365 / CSR MATVEC\n稀疏乘向量\n\n完全相同的矩阵和向量，稠密乘法与CSR压缩行遍历比较。\n\n行 列 密度参数 种子 分布 \n均匀\n带状\n块状\n实验\n\n非零 81 / 576；实际率 14.06%；逐项输出"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 365 / CSR MATVEC\n稀疏乘向量\n\n完全相同的矩阵和向量，稠密乘法与CSR压缩行遍历比较。\n\n行 列 密度参数 种子 分布 \n均匀\n带状\n块状\n实验\n\n非零 81 / 576；实际率 14.06%；逐项输出"}, "errors": [], "external_requests": []}]}

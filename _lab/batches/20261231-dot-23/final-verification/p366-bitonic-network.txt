@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all 0/1 inputs length up to 16 network (4187.551436ms)
+✔ signed multiset and stage replay (1.691662ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4595.106102
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

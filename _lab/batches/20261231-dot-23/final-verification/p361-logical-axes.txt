@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ horizontal ltr (8.172683ms)
+✔ horizontal rtl (1.759493ms)
+✔ vertical rl (1.192427ms)
+✔ vertical lr rtl (0.167238ms)
+✔ strict bounds (0.321593ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 603.412902
+
+$ python browser_test.py
+PASS 18 actual logical direction DOM rectangles incl signed margins, all 6 modes/directions, dual widths offline

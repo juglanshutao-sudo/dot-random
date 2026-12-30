@@ -1,1 +1,26 @@
-{"id":"P358","batch_id":"20261231-dot-23","path":"p358-isolation-grid","title":"孤岛棋局","summary":"小型Isolation移动与阻塞，双人及3×3完整minimax蓝AI","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P358",
+  "batch_id": "20261231-dot-23",
+  "path": "p358-isolation-grid",
+  "title": "孤岛棋局",
+  "summary": "小型Isolation移动与阻塞，双人及3×3完整minimax蓝AI",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "f12145e8986b486d61ec44195f442ca92900d879a1c500383d3495b6004f713d",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-23/A/P358.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

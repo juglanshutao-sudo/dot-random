@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十三批 · 20261231-dot-23
+
+**16 个新项目独立评审通过；二十三批累计 368 个新项目，另有 1 个历史迁移作品。**
+
+[第二十三批账本](_lab/batches/20261231-dot-23/state.json) · [独立评审](_lab/reviews/batch-23/) · [最终回归](_lab/batches/20261231-dot-23/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P353 | [有限线段磁场求积](p353-wire-quadrature/index.html) | 探索研发 | 0.1.0 | 3 |
+| P354 | [偏振链光强实验](p354-malus-chain/index.html) | 普通 | 0.1.0 | 1 |
+| P355 | [运放积分波形台](p355-opamp-integral/index.html) | 普通 | 0.1.1 | 1 |
+| P356 | [旋槽加速度矢量台](p356-slot-acceleration/index.html) | 普通 | 0.1.0 | 1 |
+| P357 | [水箱列阵](p357-water-rooms/index.html) | 普通 | 0.1.0 | 1 |
+| P358 | [孤岛棋局](p358-isolation-grid/index.html) | 普通 | 0.1.0 | 1 |
+| P359 | [矩形裁线实验](p359-line-clipping/index.html) | 探索研发 | 0.1.0 | 3 |
+| P360 | [复映射图册](p360-mobius-atlas/index.html) | 普通 | 0.1.0 | 1 |
+| P361 | [逻辑坐标换向板](p361-logical-axes/index.html) | 普通 | 0.1.0 | 1 |
+| P362 | [结构约束核对台](p362-schema-limited/index.html) | 普通 | 0.1.0 | 1 |
+| P363 | [字节断流实验](p363-utf8-stream/index.html) | 探索研发 | 0.1.0 | 3 |
+| P364 | [温标双轨尺](p364-temperature-affine/index.html) | 普通 | 0.1.0 | 1 |
+| P365 | [稀疏乘向量](p365-csr-matvec/index.html) | 探索研发 | 0.1.0 | 3 |
+| P366 | [双调排序线](p366-bitonic-network/index.html) | 普通 | 0.1.0 | 1 |
+| P367 | [布谷搬家](p367-cuckoo-table/index.html) | 普通 | 0.1.0 | 1 |
+| P368 | [区间缩码](p368-arithmetic-interval/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十二批 · 20261230-dot-22
 
 **16 个新项目独立评审通过；二十二批累计 352 个新项目，另有 1 个历史迁移作品。**

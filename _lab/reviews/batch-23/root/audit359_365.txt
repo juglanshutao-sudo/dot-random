@@ -1,0 +1,8 @@
+P359 228 exact rational slab instances, accepted/rejected 101 127 counts codes/intersections/rounds/constraints/ratios [533, 77, 305, 658, 486]
+P365 192 actual matrices scipy CSR reconstruction+exact integer matvec, dense/sparse mul 178176 45174 CSR slots fewer/more/tie [159, 33, 0]
+p359-line-clipping 320 actual offline UI PASS
+p365-csr-matvec 320 actual offline UI PASS
+p359-line-clipping 1440 actual offline UI PASS
+p365-csr-matvec 1440 actual offline UI PASS
+p359-line-clipping SHA256 36458fe5ba9ebfb546c5ac752295c7ca34cd28448d93e6428f50026120477402
+p365-csr-matvec SHA256 1e0adc7ad01cdd182c40dbce486a35845b000c3e5639fb5261876aaf93300af7

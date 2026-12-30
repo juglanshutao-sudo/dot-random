@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 双正交 (4.430875ms)
+✔ 三片悖论 (0.27624ms)
+✔ 线偏输入 (0.169161ms)
+✔ 线偏正交 (0.634075ms)
+✔ 十进制正交及近邻 (0.512231ms)
+✔ 非法 (0.477781ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 337.920668
+
+$ python browser_test.py
+PASS offline 1440/320 cross, three, near-orthogonal, four, invalid and stale clear

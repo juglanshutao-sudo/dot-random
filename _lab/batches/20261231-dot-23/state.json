@@ -1,135 +1,384 @@
 {
   "batch_id": "20261231-dot-23",
-  "base_commit": "351bb6d147532403d70e7b398f28be0344b73555",
-  "status": "in_progress",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "351bb6d147532403d70e7b398f28be0344b73555",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P353",
-      "concept": "有限直导线磁场数值积分",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p353-wire-quadrature",
-      "entry_sha256": "ee3003cfda5cb760622ecd69352e88175019ae7c09b3854bb06afd7a783c6807"
+      "author": "mechanics03",
+      "title": "有限线段磁场求积",
+      "summary": "理想有限电流线段Biot–Savart中点、梯形与解析式真实求积对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ee3003cfda5cb760622ecd69352e88175019ae7c09b3854bb06afd7a783c6807",
+      "entry_blob_sha": "0cafab7e7b377913ea01051e77ef5e9ae2f78bb2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/A/P353.md",
+        "_lab/reviews/batch-23/B/P353.md",
+        "_lab/reviews/batch-23/root/P353.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P354",
-      "concept": "偏振片光强",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p354-malus-chain",
-      "entry_sha256": "5f613365c6a712acda2c5c653e1e2e6136e14aee95e702ac7ad40330b7b7f396"
+      "author": "mechanics03",
+      "title": "偏振链光强实验",
+      "summary": "理想多片线偏振片Malus投影与三片透射",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "5f613365c6a712acda2c5c653e1e2e6136e14aee95e702ac7ad40330b7b7f396",
+      "entry_blob_sha": "251832fe4a2f8f7f8ab5f0f2587a3a74a612efa6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/visual03/P354.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P355",
-      "concept": "理想积分器时域",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p355-opamp-integral",
-      "entry_sha256": "e1724e7ab81265ad008884d52a0a64320bd9d6e32bef649c4d0c2268293ff6e2"
+      "author": "mechanics03",
+      "title": "运放积分波形台",
+      "summary": "理想反相运放积分器正弦、方波、偏置和初值时域可视化",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "4f88573cedd856df5975b40cdce28056b080ed504e3ac1d4a48dc4510b369450",
+      "entry_blob_sha": "a4d245f52179d4c8d6c2cfd17b2b9dbb72b9a7a2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/visual03/P355.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-23/visual03/P355-v0.1.0.md"
+      ]
     },
     {
       "id": "P356",
-      "concept": "旋转盘径向滑块",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p356-slot-acceleration",
-      "entry_sha256": "b839206b0c04ab8a21a1bd564d00fc1a9b79bc55b29672bef85bb0051eea0a4d"
+      "author": "mechanics03",
+      "title": "旋槽加速度矢量台",
+      "summary": "固定中心径向滑块相对、牵连、科氏加速度矢量分解",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "b839206b0c04ab8a21a1bd564d00fc1a9b79bc55b29672bef85bb0051eea0a4d",
+      "entry_blob_sha": "6e08f8e949472098d93cdb6e751e8763c6637371",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/utility03/P356.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P357",
-      "concept": "水箱逻辑谜题",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p357-water-rooms",
-      "entry_sha256": "10965ae3fa346bbfdc281635acf5b6414ff11b1f507a708ba1111624bc1e4b72"
+      "author": "visual03",
+      "title": "水箱列阵",
+      "summary": "四原创唯一Aquarium水箱水位同行列计数，实际填排和提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "10965ae3fa346bbfdc281635acf5b6414ff11b1f507a708ba1111624bc1e4b72",
+      "entry_blob_sha": "a6117ae49696e4cd04457803e6650a8054d3696a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/A/P357.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P358",
-      "concept": "Isolation走棋",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p358-isolation-grid",
-      "entry_sha256": "f12145e8986b486d61ec44195f442ca92900d879a1c500383d3495b6004f713d"
+      "author": "visual03",
+      "title": "孤岛棋局",
+      "summary": "小型Isolation移动与阻塞，双人及3×3完整minimax蓝AI",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f12145e8986b486d61ec44195f442ca92900d879a1c500383d3495b6004f713d",
+      "entry_blob_sha": "ac679e88ed282e639de46e67a9413ec467d50958",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/A/P358.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P359",
-      "concept": "线段裁剪实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p359-line-clipping",
-      "entry_sha256": "36458fe5ba9ebfb546c5ac752295c7ca34cd28448d93e6428f50026120477402"
+      "author": "visual03",
+      "title": "矩形裁线实验",
+      "summary": "228精确有理线段裁剪两法及独立边界Oracle、不同操作计数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "36458fe5ba9ebfb546c5ac752295c7ca34cd28448d93e6428f50026120477402",
+      "entry_blob_sha": "77a471f3aee41925331173727cc63108a56f65c4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/A/P359.md",
+        "_lab/reviews/batch-23/B/P359.md",
+        "_lab/reviews/batch-23/root/P359.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P360",
-      "concept": "莫比乌斯变换",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p360-mobius-atlas",
-      "entry_sha256": "7d17a6bd52b438ee7ae1b1e62bbc38c4dfe5d16536d28bf21e102d903d6afbd5"
+      "author": "visual03",
+      "title": "复映射图册",
+      "summary": "参数化Möbius复平面网格及圆/线像，解析逆和极点边界",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "7d17a6bd52b438ee7ae1b1e62bbc38c4dfe5d16536d28bf21e102d903d6afbd5",
+      "entry_blob_sha": "009940fa000863889575054445372708d9c99a10",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/A/P360.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P361",
-      "concept": "CSS逻辑方向",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p361-logical-axes",
-      "entry_sha256": "30b89f663c57d857dedc725221c4a11f715b609e01f127d5274ee3bd519d7a9f"
+      "author": "utility03",
+      "title": "逻辑坐标换向板",
+      "summary": "CSS writing-mode与direction逻辑inset/margin真实DOM坐标",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "30b89f663c57d857dedc725221c4a11f715b609e01f127d5274ee3bd519d7a9f",
+      "entry_blob_sha": "3646c63cf0b9b8f06b6b8f1c0ffbbbecadd62f14",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/B/P361.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P362",
-      "concept": "JSON Schema子集",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p362-schema-limited",
-      "entry_sha256": "ab59224ee3f9e9c2e79b52dfe167fe6fb1db83d99ae772e8e7f63afd4645a22b"
+      "author": "utility03",
+      "title": "结构约束核对台",
+      "summary": "JSON Schema 2020-12有限只读安全子集与精确实例路径",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ab59224ee3f9e9c2e79b52dfe167fe6fb1db83d99ae772e8e7f63afd4645a22b",
+      "entry_blob_sha": "ba5b62db8c65e4bc9bc1b821bd05208eb89df2ef",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/B/P362.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P363",
-      "concept": "UTF8分片解码实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p363-utf8-stream",
-      "entry_sha256": "d090f47acc770dc2737a08a428457ae7f4fd6816e7f4ed6ccf71a1781a8b3855"
+      "author": "utility03",
+      "title": "字节断流实验",
+      "summary": "真实UTF8流式与独立解码跨界/尾截断实验及Python独立oracle",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d090f47acc770dc2737a08a428457ae7f4fd6816e7f4ed6ccf71a1781a8b3855",
+      "entry_blob_sha": "d161a1f7bbff8d3bb801a66b947cbd1295f7761f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/A/P363.md",
+        "_lab/reviews/batch-23/B/P363.md",
+        "_lab/reviews/batch-23/root/P363.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P364",
-      "concept": "温度仿射换算",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p364-temperature-affine",
-      "entry_sha256": "c80e626f9ac5da48a86047e06806177bc9241b5474410d55d5992dbd0607a2f4"
+      "author": "utility03",
+      "title": "温标双轨尺",
+      "summary": "绝对温度点与温差K/°C/°F有理精确仿射换算",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "c80e626f9ac5da48a86047e06806177bc9241b5474410d55d5992dbd0607a2f4",
+      "entry_blob_sha": "de62b9baf56e888bb63cfd549508939283f07603",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/B/P364.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P365",
-      "concept": "CSR矩阵向量实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p365-csr-matvec",
-      "entry_sha256": "1e0adc7ad01cdd182c40dbce486a35845b000c3e5639fb5261876aaf93300af7"
+      "author": "systems03",
+      "title": "稀疏乘向量",
+      "summary": "CSR与稠密矩阵向量乘实际乘加、存储槽与正负非零分布探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "1e0adc7ad01cdd182c40dbce486a35845b000c3e5639fb5261876aaf93300af7",
+      "entry_blob_sha": "34a856106e37a161ece5bfd13656d66dd433744b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/A/P365.md",
+        "_lab/reviews/batch-23/B/P365.md",
+        "_lab/reviews/batch-23/root/P365.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P366",
-      "concept": "Bitonic排序网",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p366-bitonic-network",
-      "entry_sha256": "11cdf6ca1a58e8e2c14e27cc00669ec85e7dce17248e774acc1a29a4ece9c7c2"
+      "author": "systems03",
+      "title": "双调排序线",
+      "summary": "Bitonic完整固定比较器网络与真实阶段交换",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "11cdf6ca1a58e8e2c14e27cc00669ec85e7dce17248e774acc1a29a4ece9c7c2",
+      "entry_blob_sha": "bed5b1a446d50e3e445b0e27bfa37ca13a4fe126",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/B/P366.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P367",
-      "concept": "Cuckoo双哈希",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p367-cuckoo-table",
-      "entry_sha256": "4d29fb5625f7a98fb21f6c430c6638fc8e15b4300ac9116bbe5d707ac424370c"
+      "author": "systems03",
+      "title": "布谷搬家",
+      "summary": "Cuckoo双表确定性搬移与有限尝试回滚教具",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "4d29fb5625f7a98fb21f6c430c6638fc8e15b4300ac9116bbe5d707ac424370c",
+      "entry_blob_sha": "51c4f25aad67d4fbdfd6795f21fe948612fbbc3b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/B/P367.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P368",
-      "concept": "精确算术编码",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p368-arithmetic-interval",
-      "entry_sha256": "b5b0c0153f77cadfeb777ddb26fa90f2c0c5ad00e5ed2fa79373326b5cef92b0"
+      "author": "systems03",
+      "title": "区间缩码",
+      "summary": "有限符号BigInt精确算术区间编码与无损解码",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b5b0c0153f77cadfeb777ddb26fa90f2c0c5ad00e5ed2fa79373326b5cef92b0",
+      "entry_blob_sha": "0346b15736534025e3e8c29b6e4a46916b9260a5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-23/B/P368.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

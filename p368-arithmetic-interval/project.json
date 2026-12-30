@@ -1,1 +1,32 @@
-{"id":"P368","batch_id":"20261231-dot-23","title":"区间缩码","summary":"有限符号BigInt精确算术区间编码与无损解码","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p368-arithmetic-interval","review":"independent_pending","references":["https://ics.uci.edu/~dhirschb/pubs/DC-Sec3.html","https://web.stanford.edu/class/ee477/lectures2011/lecture4.pdf","https://www.ittc.ku.edu/~jsv/Papers/HoV94.arithmetic_coding.pdf"]}
+{
+  "id": "P368",
+  "batch_id": "20261231-dot-23",
+  "title": "区间缩码",
+  "summary": "有限符号BigInt精确算术区间编码与无损解码",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p368-arithmetic-interval",
+  "references": [
+    "https://ics.uci.edu/~dhirschb/pubs/DC-Sec3.html",
+    "https://web.stanford.edu/class/ee477/lectures2011/lecture4.pdf",
+    "https://www.ittc.ku.edu/~jsv/Papers/HoV94.arithmetic_coding.pdf"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "b5b0c0153f77cadfeb777ddb26fa90f2c0c5ad00e5ed2fa79373326b5cef92b0",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-23/B/P368.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

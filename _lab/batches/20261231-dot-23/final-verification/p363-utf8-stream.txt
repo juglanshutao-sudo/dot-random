@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ ASCII (2.14994ms)
+✔ split multibyte (0.775271ms)
+✔ incomplete tail (0.80387ms)
+✔ BOM preserved (0.252364ms)
+✔ strict (0.743795ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.884866
+
+$ python browser_test.py
+PASS actual TextDecoder split and truncation, export exact independent Python, stale blank, offline dual widths

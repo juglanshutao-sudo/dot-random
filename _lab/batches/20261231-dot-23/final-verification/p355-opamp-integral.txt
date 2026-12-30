@@ -1,0 +1,20 @@
+$ node --test test.cjs
+✔ 初值 (1.785943ms)
+✔ 正弦半周 (0.525591ms)
+✔ 方波半周 (0.142132ms)
+✔ 完整周期返回初值 (0.379319ms)
+✔ DC偏置 (0.123714ms)
+✔ 非法 (0.482031ms)
+✔ 近整数周期稳定相位 (0.400555ms)
+✔ 近半周期稳定输入 (0.407591ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 319.30138
+
+$ python browser_test.py
+PASS offline 1440/320 initial, square jump, extreme DC, invalid and stale clear

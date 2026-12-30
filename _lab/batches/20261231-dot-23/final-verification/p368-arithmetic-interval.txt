@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all short ternary strings and exact independent interval (36.239063ms)
+✔ half-open boundaries, empty, big, invalid (3.237304ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 287.756294
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

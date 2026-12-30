@@ -1,1 +1,32 @@
-{"id":"P366","batch_id":"20261231-dot-23","title":"双调排序线","summary":"Bitonic完整固定比较器网络与真实阶段交换","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p366-bitonic-network","review":"independent_pending","references":["https://xlinux.nist.gov/dads/HTML/bitonicSort.html","https://mcube.lab.nycu.edu.tw/~cfung/docs/books/cormen2001algorithms.pdf","https://www.hwlang.de/algorithmen/sortieren/bitonic/bitonicen.htm"]}
+{
+  "id": "P366",
+  "batch_id": "20261231-dot-23",
+  "title": "双调排序线",
+  "summary": "Bitonic完整固定比较器网络与真实阶段交换",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p366-bitonic-network",
+  "references": [
+    "https://xlinux.nist.gov/dads/HTML/bitonicSort.html",
+    "https://mcube.lab.nycu.edu.tw/~cfung/docs/books/cormen2001algorithms.pdf",
+    "https://www.hwlang.de/algorithmen/sortieren/bitonic/bitonicen.htm"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "11cdf6ca1a58e8e2c14e27cc00669ec85e7dce17248e774acc1a29a4ece9c7c2",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-23/B/P366.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

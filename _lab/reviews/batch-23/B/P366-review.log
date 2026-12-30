@@ -1,0 +1,6 @@
+f8baf9a78803c66b97a0fcf5be8c468ca4a7e4a472e0e42aa297c569831916d5  index.html
+Traceback (most recent call last):
+  File "[workspace]/P366-oracle.py", line 7, in <module>
+    assert len(z['stages'])==expected_stages and z['count']==n//2*expected_stages
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

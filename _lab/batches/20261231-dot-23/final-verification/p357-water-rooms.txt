@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four original unique tank puzzles independent 2^16 wet masks (2276.824317ms)
+✔ one tank same level covers disconnected row arms (0.296506ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3086.940521
+
+$ python browser_test.py
+1440 PASS 4 complete tank puzzles
+320 PASS 4 complete tank puzzles

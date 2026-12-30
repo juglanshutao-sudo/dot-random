@@ -4,21 +4,29 @@
   "path": "p355-opamp-integral",
   "title": "运放积分波形台",
   "summary": "理想反相运放积分器正弦、方波、偏置和初值时域可视化",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "exploration": false,
   "demand_evidence": true,
   "gallery_category": "工程与研究",
   "entry": "index.html",
   "readme": "README.md",
-  "status": "author_verified_review_pending",
-  "review_status": "pending",
-  "tests_passed": 6,
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 8,
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
   ],
   "evidence": [
     "evidence/unit-tests.txt",
-    "evidence/browser-tests.txt"
+    "evidence/browser-tests.txt",
+    "evidence/v011-red.txt"
+  ],
+  "entry_sha256": "4f88573cedd856df5975b40cdce28056b080ed504e3ac1d4a48dc4510b369450",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-23/visual03/P355.md"
   ]
 }

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ object paths (2.10301ms)
+✔ enum deep (0.525972ms)
+✔ array and boolean schemas (0.312506ms)
+✔ unsupported (0.697587ms)
+✔ own keys (0.472871ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 380.852362
+
+$ python browser_test.py
+PASS actual browser precise errors, valid instance, long path wraps, unsupported external ref no fetch, offline dual widths
