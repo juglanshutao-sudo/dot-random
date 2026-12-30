@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'),M=require('./model');let count=0;function c(a,b,e=1e-10){assert.ok(Math.abs(a-b)<e*Math.max(1,Math.abs(a),Math.abs(b)));count++}function ok(x){assert.ok(x);count++}
+for(let L of [.1,1,10])for(let m of [.01,.5,10])for(let t of [1,10,30,45,60,80]){let z=M.solve(L,m,t);c(z.r*z.r+z.h*z.h,L*L);c(z.vertical,0);c(z.horizontal,0);c(z.T*z.w,2*Math.PI);c(z.v*z.T,2*Math.PI*z.r);c(z.ac,z.v*z.v/z.r);c(z.ac,z.g*Math.tan(t*Math.PI/180));c(z.periodRatio,Math.sqrt(Math.cos(t*Math.PI/180)));ok(z.tensionRatio>=1&&z.tensionRatio<6);}
+let a=M.solve(1,1,30),b=M.solve(4,2,30);c(b.T/a.T,2);c(b.r/a.r,4);c(b.F/a.F,2);c(M.solve(1,10,30).T,a.T);
+for(let v of [[0,1,30],[1,0,30],[1,1,0],[1,1,81]]){assert.throws(()=>M.solve(...v));count++}console.log('PASS',count,'assertions: 54 ideal cases, geometry, force residuals, angular/circular kinematics, scaling and bounds')

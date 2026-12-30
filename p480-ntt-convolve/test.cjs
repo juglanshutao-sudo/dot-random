@@ -1,0 +1,7 @@
+const assert=require('node:assert/strict'),{run,ntt,pow,P,parse}=require('./model.js');const mod=x=>(x%P+P)%P;
+function naive(a,b){const c=Array(a.length+b.length-1).fill(0n);a.forEach((x,i)=>b.forEach((y,j)=>c[i+j]=(c[i+j]+BigInt(x)*BigInt(y))%BigInt(P)));return c.map(x=>Number((x+BigInt(P))%BigInt(P)))}
+function dft(a){const n=a.length,w=pow(3,(P-1)/n);return a.map((_,k)=>mod(a.reduce((s,x,i)=>mod(s+x*pow(w,i*k)),0)))}
+for(const n of [1,2,4,8,16,32,64,128,256]){let a=Array.from({length:n},(_,i)=>(i*i*32768+i)%P),f=ntt(a,false);assert.deepEqual(f.values,dft(a));assert.deepEqual(ntt(f.values,true).values,a);assert.equal(pow(f.root,n),1);if(n>1)assert.notEqual(pow(f.root,n/2),1)}
+let s=7,cases=0;function random(){s=(Math.imul(s,1664525)+1013904223)>>>0;return s}
+for(let i=0;i<300;i++){let n=1+random()%128,m=1+random()%128;let a=Array.from({length:n},()=>random()%2000001-1000000),b=Array.from({length:m},()=>random()%2000001-1000000);const r=run(a,b);assert.deepEqual(r.output,naive(a,b));cases++}
+assert.deepEqual(run([1,2,3],[4,5]).output,[4,13,22,15]);assert.deepEqual(run([-1],[2]).output,[65535]);assert.deepEqual(run([0,0],[0,0]).output,[0,0,0]);assert.throws(()=>ntt([1,2,3],false));assert.throws(()=>run([], [1]));assert.throws(()=>run([1000001],[1]));assert.throws(()=>parse('1e3'));console.log('PASS',cases,'BigInt oracle random linear convolutions, independent DFT and roundtrips for 1–256 powers of two, edge cases');

@@ -1,0 +1,18 @@
+{
+  "id": "P476",
+  "batch_id": "20261231-dot-30",
+  "path": "p476-containing-block",
+  "title": "绝对定位基准显影台",
+  "summary": "CSS position/transform改变absolute包含块和padding边界实测",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "a79630a298f49a2a23e24f3610effed468d4b25d9574bd6f5430639e52c47532",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

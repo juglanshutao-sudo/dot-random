@@ -1,0 +1,11 @@
+const P=65537,G=3,mod=x=>(x%P+P)%P;
+function pow(a,n){if(!Number.isSafeInteger(n)||n<0)throw Error('幂须非负整数');let x=mod(a),r=1;while(n){if(n%2)r=mod(r*x);x=mod(x*x);n=Math.floor(n/2)}return r}
+function valid(a){if(!Array.isArray(a)||a.length<1||a.length>128||a.some(x=>!Number.isInteger(x)||Math.abs(x)>1000000))throw Error('每个多项式1–128项，整数系数−1000000至1000000')}
+function parse(s){s=s.trim();if(!/^[+-]?\d+(?:(?:\s*,\s*|\s+)[+-]?\d+)*$/.test(s))throw Error('输入逗号或空格分隔的整数系数');const a=s.split(/\s*,\s*|\s+/).map(Number);valid(a);return a}
+function ntt(input,inverse){if(!Array.isArray(input)||input.length<1||input.length>256||(input.length&(input.length-1))||input.some(x=>!Number.isInteger(x)||x<0||x>=P))throw Error('变换长度须为1–256的2次幂，域内系数');const n=input.length;if((P-1)%n||pow(G,P-1)!==1||pow(G,(P-1)/2)===1)throw Error('原根检查失败');let root=pow(G,(P-1)/n);if(inverse)root=pow(root,P-2);if(pow(root,n)!==1||(n>1&&pow(root,n/2)===1))throw Error('单位根阶错误');
+ const a=input.slice(),trace=[{label:'输入',values:a.slice(),w:null}];for(let i=1,j=0;i<n;i++){let bit=n>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;if(i<j)[a[i],a[j]]=[a[j],a[i]]}trace.push({label:'位逆序',values:a.slice(),w:null});
+ let butterflies=0;for(let len=2;len<=n;len*=2){const wlen=pow(root,n/len);for(let i=0;i<n;i+=len){let w=1;for(let j=0;j<len/2;j++){const u=a[i+j],v=mod(a[i+j+len/2]*w);a[i+j]=mod(u+v);a[i+j+len/2]=mod(u-v);w=mod(w*wlen);butterflies++}}trace.push({label:'长度 '+len,values:a.slice(),w:wlen})}
+ if(inverse){const inv=pow(n,P-2);for(let i=0;i<n;i++)a[i]=mod(a[i]*inv);trace.push({label:'乘 N⁻¹',values:a.slice(),w:inv})}
+ return {values:a,root,trace,butterflies}}
+function run(a,b){valid(a);valid(b);const need=a.length+b.length-1;let n=1;while(n<need)n*=2;const x=Array(n).fill(0),y=x.slice();a.forEach((v,i)=>x[i]=mod(v));b.forEach((v,i)=>y[i]=mod(v));const A=ntt(x,false),B=ntt(y,false),product=A.values.map((v,i)=>mod(v*B.values[i])),C=ntt(product,true),output=C.values.slice(0,need);const oracle=Array(need).fill(0);a.forEach((v,i)=>b.forEach((w,j)=>oracle[i+j]=mod(oracle[i+j]+mod(v)*mod(w))));if(output.some((v,i)=>v!==oracle[i])||C.values.slice(need).some(Boolean))throw Error('朴素模卷积核验失败');return {a,b,n,need,A,B,product,C,output,oracle}}
+if(typeof module!=='undefined')module.exports={run,ntt,pow,parse,P,G};

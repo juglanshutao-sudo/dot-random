@@ -1,0 +1,24 @@
+{
+  "id": "P480",
+  "batch_id": "20261231-dot-30",
+  "title": "模域蝶形",
+  "summary": "固定有限域NTT线性卷积与精确朴素模核验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p480-ntt-convolve",
+  "references": [
+    "https://math.mit.edu/~djk/18.310/Lecture-Notes/fft_mult.html",
+    "https://www.cs.drexel.edu/~johnsojr/sp03/cs300/lectures/lec10.html",
+    "https://people.eecs.berkeley.edu/~fateman/papers/shortfft.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

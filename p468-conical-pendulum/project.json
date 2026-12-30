@@ -1,0 +1,24 @@
+{
+  "id": "P468",
+  "batch_id": "20261231-dot-30",
+  "path": "p468-conical-pendulum",
+  "title": "圆锥摆双视图",
+  "summary": "理想圆锥摆的几何、角速度、周期、绳张力与力平衡",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 494,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}
