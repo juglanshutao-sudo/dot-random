@@ -6,8 +6,10 @@
     {
       "id": "P337",
       "concept": "水箱排液事件积分实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p337-drain-event",
+      "entry_sha256": "2b6a045111b895ed0573f656ac40c7d2de455ad3a6038c6ef13b9675e930a178"
     },
     {
       "id": "P338",
@@ -54,14 +56,18 @@
     {
       "id": "P345",
       "concept": "变换原点",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p345-pivot-coordinates",
+      "entry_sha256": "4f7f132c855f4ac0ec081db85b106eace143c4199528019c544ae03ea499e9f8"
     },
     {
       "id": "P346",
       "concept": "HTTP条件请求",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p346-conditional-request",
+      "entry_sha256": "ee85bd7851160b9ea2349bb1cb6a327e39bf8b6c66fce0ced979871c3067e909"
     },
     {
       "id": "P347",
@@ -78,14 +84,18 @@
     {
       "id": "P349",
       "concept": "双向最短路实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p349-bidirectional-bfs",
+      "entry_sha256": "a8bd5393b2088bc285091ce7a3f2e5a25674124fc61f2ea3d1057b10fffdaf02"
     },
     {
       "id": "P350",
       "concept": "Bareiss行列式",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p350-bareiss",
+      "entry_sha256": "0a3e9a875a67cf67f09a683ac90967dc84498fee72aa24e40167c648cad447b4"
     },
     {
       "id": "P351",

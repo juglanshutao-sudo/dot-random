@@ -1,0 +1,28 @@
+{
+  "id": "P337",
+  "batch_id": "20261230-dot-22",
+  "path": "p337-drain-event",
+  "title": "排液事件实验台",
+  "summary": "Torricelli恒截面ODE中Euler与中点法、排空事件检测及解析误差",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_verified_review_pending",
+  "review_status": "pending",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.json.gz",
+    "evidence/raw-sha256.txt",
+    "evidence/summary.csv",
+    "evidence/oracle-tests.txt"
+  ]
+}

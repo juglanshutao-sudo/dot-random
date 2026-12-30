@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./model');
+function oracle(A){let n=A.length,sum=0n;function rec(cols,p,prod,inv){if(cols.length===n){sum+=(inv%2?-prod:prod);return}for(let j=0;j<n;j++)if(!cols.includes(j))rec([...cols,j],p+1,prod*A[p][j],inv+cols.filter(v=>v>j).length)}rec([],0,1n,0);return sum}
+t('permutation expansion random small matrices',()=>{let s=1,r=n=>Math.floor(((s=Math.imul(s,1664525)+1013904223>>>0)/2**32)*n);for(let z=0;z<350;z++){let n=1+z%6,A=Array.from({length:n},()=>Array.from({length:n},()=>BigInt(r(11)-5)));a.equal(m.solve(A).det,oracle(A))}});
+t('row swap singular big exact and invalid',()=>{a.equal(m.solve([[0n,1n],[1n,0n]]).det,-1n);a.equal(m.solve([[1n,2n],[2n,4n]]).det,0n);a.equal(m.solve([[10n**29n,0n],[0n,10n**29n]]).det,10n**58n);a.throws(()=>m.solve([[1n,2n]]));a.throws(()=>m.solve([[1]]));a.throws(()=>m.parse('1,,2'));a.equal(m.solve([[0n]]).det,0n)});
