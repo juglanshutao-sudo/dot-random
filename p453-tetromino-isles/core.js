@@ -1,0 +1,9 @@
+(function(root,f){if(typeof module==='object')module.exports=f();else root.M=f()})(globalThis,()=>{
+const neigh=(i,n)=>[i%n?i-1:-1,i%n<n-1?i+1:-1,i>=n?i-n:-1,i<n*(n-1)?i+n:-1].filter(x=>x>=0)
+function connected(c,n){if(c.length===0)return false;let q=[c[0]],s=new Set(q);for(let i=0;i<q.length;i++)for(let j of neigh(q[i],n))if(c.includes(j)&&!s.has(j)){q.push(j);s.add(j)}return q.length===c.length}
+function kind(c,n){if(c.length!==4||!connected(c,n))return null;let x=c.map(i=>i%n),y=c.map(i=>i/n|0),w=Math.max(...x)-Math.min(...x)+1,h=Math.max(...y)-Math.min(...y)+1;if(w===1||h===1)return 'I';if(w===2&&h===2)return null;if(c.some(i=>neigh(i,n).filter(j=>c.includes(j)).length===3))return 'T';let max=Math.max(...x.map(a=>x.filter(b=>a===b).length),...y.map(a=>y.filter(b=>a===b).length));return max===3?'L':'S'}
+function valid(p,b){if(b.length!==p.n*p.n||b.some(x=>x!==0&&x!==1))return false;let n=p.n,groups=[...new Set(p.regions)],kinds={};for(let g of groups){let cells=b.flatMap((v,i)=>v&&p.regions[i]===g?[i]:[]);kinds[g]=kind(cells,n);if(!kinds[g])return false}
+ let black=b.flatMap((v,i)=>v?[i]:[]);if(!connected(black,n))return false;for(let i of black){if(i%n<n-1&&i<n*(n-1)&&b[i+1]&&b[i+n]&&b[i+n+1])return false;for(let j of neigh(i,n))if(b[j]&&p.regions[i]!==p.regions[j]&&kinds[p.regions[i]]===kinds[p.regions[j]])return false}return true}
+function solve(p){let g=[...new Set(p.regions)],choices=g.map(i=>{let c=p.regions.flatMap((v,j)=>v===i?[j]:[]),r=[];for(let a=0;a<c.length;a++)for(let b=a+1;b<c.length;b++)for(let d=b+1;d<c.length;d++)for(let e=d+1;e<c.length;e++){let q=[c[a],c[b],c[d],c[e]];if(kind(q,p.n))r.push(q)}return r}),out=[];function rec(i,b){if(i===choices.length){if(valid(p,b))out.push(b.slice());return}for(let cells of choices[i]){for(let c of cells)b[c]=1;rec(i+1,b);for(let c of cells)b[c]=0}}rec(0,Array(p.n*p.n).fill(0));return out}
+return {kind,valid,solve,neigh}
+})

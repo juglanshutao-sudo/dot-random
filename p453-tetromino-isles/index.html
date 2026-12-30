@@ -1,0 +1,254 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>连岛拼四格</title><style>
+*{box-sizing:border-box}body{margin:0;background:#e8e6dc;color:#2e322c;font-family:system-ui,sans-serif}main{max-width:950px;margin:auto;padding:18px}header{border-bottom:2px solid #34392d}h1{margin:3px 0;font-size:clamp(30px,5vw,52px)}.tag{font-weight:800;letter-spacing:.12em;color:#9c6034;font-size:12px}p{line-height:1.6}.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:14px;margin-top:14px}.panel{background:#fffdf6;border:1px solid #c8c2ae;border-radius:11px;padding:13px}button,select{font:inherit;padding:8px;border:1px solid #b2ad9a;border-radius:5px;cursor:pointer;background:#fffdf6;color:#34392d}#board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:420px;margin:13px auto;gap:0}.cell{padding:0;aspect-ratio:1;border:1px solid #b8ab92;border-radius:0;background:var(--region);color:#403e31;font-size:clamp(15px,5vw,24px);display:grid;place-items:center}.cell.black{background:#263c34;color:#fff}.cell.white{color:#776f55}.controls{display:flex;flex-wrap:wrap;gap:7px}.mode[aria-pressed=true],.action{background:#344b3e;color:#fff}.sample{display:flex;gap:8px;flex-wrap:wrap}.minigrid{display:grid;grid-template-columns:repeat(4,10px);grid-template-rows:repeat(3,10px);gap:1px}.minigrid i{background:#e8e5d9}.minigrid i.on{background:#344b3e}.rule{font-size:13px}#status{font-weight:700;color:#66513a;min-height:2em}#counts{display:flex;flex-wrap:wrap;gap:5px;font-size:12px;margin:8px 0}#counts span{padding:5px 8px;border-radius:5px;background:#ece9dc}@media(max-width:680px){main{padding:10px}.layout{grid-template-columns:1fr}}
+</style><main><header><div class="tag">P453 · LITS / 四格区域逻辑</div><h1>连岛拼四格</h1><p>每个粗线区域恰填一个 L、I、T 或 S 四连格。所有黑格必须连成一体，不能出现黑色 2×2 方块，相邻同型四连格不可共享边。</p></header><div class="layout"><section class="panel"><label>关卡 <select id="level"><option value="0">1 · 石桥</option><option value="1">2 · 岩壁</option><option value="2">3 · 转岬</option><option value="3">4 · 回湾</option></select></label><div id="board" aria-label="LITS 五乘五棋盘"></div><div id="counts"></div><div class="controls"><button id="black" class="mode" aria-pressed="true">涂黑</button><button id="white" class="mode" aria-pressed="false">标白</button><button id="erase" class="mode" aria-pressed="false">擦除</button><button id="undo">撤销</button><button id="reset">重开</button><button id="hint">提示一格</button><button id="check" class="action">核对</button></div><p id="status" role="status"></p></section><aside class="panel"><h2>四类形状</h2><div class="sample" id="sample"></div><p>旋转与镜像后的同一种字母仍然算同型。彩色浅底与粗线用于辨认区域，深绿为涂黑，白点代表留白。每个区域的黑格数与合法局部形状显示在棋盘下方。</p><p>所有格必须明确涂黑或标白才可核对。四题使用固定随机种子生成并以穷举确认唯一解。</p></aside></div></main><script>(function(root,f){if(typeof module==='object')module.exports=f();else root.M=f()})(globalThis,()=>{
+const neigh=(i,n)=>[i%n?i-1:-1,i%n<n-1?i+1:-1,i>=n?i-n:-1,i<n*(n-1)?i+n:-1].filter(x=>x>=0)
+function connected(c,n){if(c.length===0)return false;let q=[c[0]],s=new Set(q);for(let i=0;i<q.length;i++)for(let j of neigh(q[i],n))if(c.includes(j)&&!s.has(j)){q.push(j);s.add(j)}return q.length===c.length}
+function kind(c,n){if(c.length!==4||!connected(c,n))return null;let x=c.map(i=>i%n),y=c.map(i=>i/n|0),w=Math.max(...x)-Math.min(...x)+1,h=Math.max(...y)-Math.min(...y)+1;if(w===1||h===1)return 'I';if(w===2&&h===2)return null;if(c.some(i=>neigh(i,n).filter(j=>c.includes(j)).length===3))return 'T';let max=Math.max(...x.map(a=>x.filter(b=>a===b).length),...y.map(a=>y.filter(b=>a===b).length));return max===3?'L':'S'}
+function valid(p,b){if(b.length!==p.n*p.n||b.some(x=>x!==0&&x!==1))return false;let n=p.n,groups=[...new Set(p.regions)],kinds={};for(let g of groups){let cells=b.flatMap((v,i)=>v&&p.regions[i]===g?[i]:[]);kinds[g]=kind(cells,n);if(!kinds[g])return false}
+ let black=b.flatMap((v,i)=>v?[i]:[]);if(!connected(black,n))return false;for(let i of black){if(i%n<n-1&&i<n*(n-1)&&b[i+1]&&b[i+n]&&b[i+n+1])return false;for(let j of neigh(i,n))if(b[j]&&p.regions[i]!==p.regions[j]&&kinds[p.regions[i]]===kinds[p.regions[j]])return false}return true}
+function solve(p){let g=[...new Set(p.regions)],choices=g.map(i=>{let c=p.regions.flatMap((v,j)=>v===i?[j]:[]),r=[];for(let a=0;a<c.length;a++)for(let b=a+1;b<c.length;b++)for(let d=b+1;d<c.length;d++)for(let e=d+1;e<c.length;e++){let q=[c[a],c[b],c[d],c[e]];if(kind(q,p.n))r.push(q)}return r}),out=[];function rec(i,b){if(i===choices.length){if(valid(p,b))out.push(b.slice());return}for(let cells of choices[i]){for(let c of cells)b[c]=1;rec(i+1,b);for(let c of cells)b[c]=0}}rec(0,Array(p.n*p.n).fill(0));return out}
+return {kind,valid,solve,neigh}
+})
+</script><script>const P=[
+  {
+    "n": 5,
+    "regions": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      0,
+      0,
+      2,
+      2,
+      3,
+      0,
+      1,
+      2,
+      2,
+      3,
+      0,
+      1,
+      2,
+      2,
+      3,
+      1,
+      1,
+      1,
+      3,
+      3
+    ],
+    "solution": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "n": 5,
+    "regions": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      1,
+      2,
+      3,
+      3,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "solution": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "n": 5,
+    "regions": [
+      3,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      1,
+      3,
+      0,
+      2,
+      1,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "solution": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "n": 5,
+    "regions": [
+      3,
+      3,
+      3,
+      1,
+      1,
+      3,
+      0,
+      2,
+      2,
+      1,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2
+    ],
+    "solution": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+]
+,$=s=>document.querySelector(s),cols=['#f6e6c7','#e4edd4','#e5d8c5','#d8e7df'];let p,board,prev,mode=1,done;
+$('#sample').innerHTML=[['L',[0,4,8,9]],['I',[0,1,2,3]],['T',[0,1,2,5]],['S',[0,1,5,6]]].map(([name,c])=>`<div><b>${name}</b><div class="minigrid">${Array.from({length:12},(_,i)=>`<i class="${c.includes(i)?'on':''}"></i>`).join('')}</div></div>`).join('');
+function reset(){p=P[+$('#level').value];board=Array(25).fill(-1);prev=[];done=false;$('#status').textContent='选择工具后点击格子。';draw()}
+function draw(){let box=$('#board');box.replaceChildren();for(let i=0;i<25;i++){let b=document.createElement('button');b.className='cell';b.dataset.i=i;b.style.setProperty('--region',cols[p.regions[i]]);b.classList.toggle('black',board[i]===1);b.classList.toggle('white',board[i]===0);b.textContent=board[i]===0?'•':'';b.setAttribute('aria-label',`第${(i/5|0)+1}行第${i%5+1}列，区域${p.regions[i]+1}，${board[i]===1?'黑':board[i]===0?'白':'待定'}`);
+ for(let [name,v] of [['Top',i>=5?i-5:-1],['Bottom',i<20?i+5:-1],['Left',i%5?i-1:-1],['Right',i%5<4?i+1:-1]])if(v<0||p.regions[v]!==p.regions[i])b.style['border'+name]='2px solid #514b3b';
+ b.onclick=()=>{if(done)return;prev.push(board.slice());board[i]=board[i]===mode?-1:mode;$('#status').textContent='已修改，完成后核对。';draw()};box.append(b)}
+ $('#counts').innerHTML=[0,1,2,3].map(r=>{let c=board.flatMap((v,i)=>v===1&&p.regions[i]===r?[i]:[]);return `<span>区域 ${r+1}：${c.length}/4 ${M.kind(c,5)||'—'}</span>`}).join('')
+}
+for(let[id,v]of [['black',1],['white',0],['erase',-1]])$('#'+id).onclick=()=>{mode=v;for(let k of ['black','white','erase'])$('#'+k).setAttribute('aria-pressed',k===id)};
+$('#level').onchange=reset;$('#reset').onclick=reset;$('#undo').onclick=()=>{if(prev.length){board=prev.pop();done=false;$('#status').textContent='撤销。';draw()}};
+$('#hint').onclick=()=>{if(done)return;let i=board.findIndex((v,i)=>v!==p.solution[i]);if(i<0){$('#status').textContent='已经正确，请核对。';return}prev.push(board.slice());board[i]=p.solution[i];$('#status').textContent='已提示一格。';draw()}
+$('#check').onclick=()=>{if(board.includes(-1)){$('#status').textContent='仍有待定格。';return}if(M.valid(p,board)){done=true;$('#status').textContent='正确！所有四连格规则均满足。'}else $('#status').textContent='尚未满足区域形状、连通、2×2 或同型邻接规则。'};reset()
+</script></html>
