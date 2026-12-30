@@ -1,0 +1,5 @@
+# 网格盒消隐观察台 P540 v0.1.0
+ 需要原生 grid 容器中定位被中间 wrapper 包裹的元素，不想搬动 DOM 时，display:contents 可以改变 CSS 盒树；须先理解实际布局影响。真实需求/参考：[MDN grid 与其它布局](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Relationship_with_other_layout_methods) 对 contents 的 grid 示例；[MDN grid basic concepts](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts) 对直接子元素 grid placement；[MDN grid 与 accessibility](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Accessibility) 提醒 flatten markup 的风险。只检查 CSS 布局和 DOM 父子数，不作辅助技术判断。
+ 打开 index.html 离线。两边相同三直接子节点，wrapper 持有 B/C/D；固定行40px、列均分、gap 0/8/16、列2/3/4，实际原生矩形与 wrapper getClientRects() 数量显示。正常 wrapper 内三个16px高盒溢出是刻意展示，contents 各子盒填满40px的独立网格行。切换控件随浏览器布局立即刷新结果，窄屏面板上下叠放；不模拟 DOM重排。
+ V0 几何预言和域限制测试先缺模块失败；V1 Node 模型验证通过；V2 1440与320原生各18种情形直接测量36组，验证5个元素几何、wrapper盒1/0、DOM节点3/3、页面宽度与离线截图；V3 Python独立按步长/自动放置重算保存的36组原始数据，最大误差见 evidence/v3-oracle.txt。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

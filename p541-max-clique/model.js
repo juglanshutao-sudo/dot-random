@@ -1,0 +1,8 @@
+function parseGraph(ns,raw){const n=Number(ns);if(!/^\d+$/.test(ns.trim())||!Number.isInteger(n)||n<1||n>14)throw Error('节点数须为1–14');if(raw.length>2000)throw Error('边文本过长');let A=Array.from({length:n},()=>Array(n).fill(false));for(let line of raw.trim().split(/\n/).filter(x=>x.trim())){let a=line.trim().split(/\s+/);if(a.length!==2||a.some(x=>!/^\d+$/.test(x)))throw Error('每行两个非负整数');let [i,j]=a.map(Number);if(i===j||i>=n||j>=n||A[i][j])throw Error('边须在范围内、无环且不重复');A[i][j]=A[j][i]=true}return A}
+function seedGraph(n,d,s){if(!Number.isInteger(n)||n<1||n>14||!Number.isInteger(d)||d<0||d>100||!Number.isInteger(s)||s<0||s>4294967295)throw Error('输入越界');let A=Array.from({length:n},()=>Array(n).fill(false));for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){s=(Math.imul(s,1664525)+1013904223)>>>0;A[i][j]=A[j][i]=s/4294967296<d/100}return A}
+function solve(A){let n=A.length,best=[],nodes=0,prunes=0;let order=Array.from({length:n},(_,i)=>i).sort((a,b)=>A[b].filter(Boolean).length-A[a].filter(Boolean).length||a-b);
+function dfs(C,R){nodes++;if(C.length>best.length)best=C.slice();if(C.length+R.length<=best.length){prunes++;return}while(R.length){if(C.length+R.length<=best.length){prunes++;return}let v=R.shift();dfs([...C,v],R.filter(u=>A[v][u]))}}
+dfs([],order);
+let exact=[],subsets=0,checks=0;for(let mask=0;mask<2**n;mask++){subsets++;let a=Array.from({length:n},(_,i)=>i).filter(i=>mask&(1<<i)),ok=true;outer:for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length;j++){checks++;if(!A[a[i]][a[j]]){ok=false;break outer}}if(ok&&a.length>exact.length)exact=a}
+return {best,exact,nodes,prunes,subsets,checks}}
+if(typeof module!=='undefined')module.exports={parseGraph,seedGraph,solve};

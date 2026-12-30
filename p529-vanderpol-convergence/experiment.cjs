@@ -1,0 +1,1 @@
+const fs=require('fs'),M=require('./model');let data=M.experiment();fs.writeFileSync('evidence/experiment.json',JSON.stringify(data.map(({samples,...r})=>r)));

@@ -1,0 +1,1 @@
+const {curves}=require('./core');const assert=require('node:assert/strict');const x=[0,1,2,3],y=[0,0,1,1];let c=curves(x,y);for(let i=0;i<4;i++)for(let f of c)assert.ok(Math.abs(f(x[i])-y[i])<1e-10);assert.ok(c[0](.5)<0);assert.equal(c[1](.5),0);console.log('PASS knot/plateau overshoot');

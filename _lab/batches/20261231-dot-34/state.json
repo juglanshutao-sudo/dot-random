@@ -1,12 +1,14 @@
 {
   "batch_id": "20261231-dot-34",
-  "status": "planned_not_accepted",
+  "status": "source_checkpoint_not_accepted",
   "base_commit": "5548f58ed439ba216cb8db6e81c1dec0d42717da",
   "projects": [
     {
       "id": "P529",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p529-vanderpol-convergence",
+      "entry_sha256": "a522b6ffc4b7f4d271835d881d4f92b3c3c97f2a956b2b6d6373e0f5f2c69a5b"
     },
     {
       "id": "P530",
@@ -35,8 +37,10 @@
     },
     {
       "id": "P535",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p535-monotone-splines",
+      "entry_sha256": "f663ad716c7a04dae9fbc6182c8603980a97938be4bf12e9fd2ed41506fa5dc3"
     },
     {
       "id": "P536",
@@ -55,23 +59,31 @@
     },
     {
       "id": "P539",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p539-text-metrics",
+      "entry_sha256": "78d60676e987cfb2850e439f655a564655310c9bd836cae950be2bf23a9a0277"
     },
     {
       "id": "P540",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p540-contents-grid",
+      "entry_sha256": "0a9b68938903aca149ab75c7bf6be1b4269de5c09ac5a938b14bc085e40b2aaa"
     },
     {
       "id": "P541",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p541-max-clique",
+      "entry_sha256": "eb224b4d019574f48915939855851e51f3bd75544127d1d9d0ec0897e669f247"
     },
     {
       "id": "P542",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p542-stream-median",
+      "entry_sha256": "471e14c8cac6dcc95895b0bb13b0ffc771d0cd4a440433d9db99205d5fe0fbb0"
     },
     {
       "id": "P543",

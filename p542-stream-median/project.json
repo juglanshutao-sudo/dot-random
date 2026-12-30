@@ -1,0 +1,24 @@
+{
+  "id": "P542",
+  "batch_id": "20261231-dot-34",
+  "title": "双堆中位数仪",
+  "summary": "流式双堆在线中位数与排序数组对照、逐前缀不变量",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p542-stream-median",
+  "references": [
+    "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/syllabus",
+    "https://moss.cs.iit.edu/cs331/notebooks/heaps.html",
+    "https://cims.nyu.edu/~joannakl/aps_s21/slides/05-non-linear-ds_2.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

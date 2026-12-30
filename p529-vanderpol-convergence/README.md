@@ -1,0 +1,3 @@
+# Van der Pol 松弛振荡实验
+无量纲 x''−μ(1−x²)x'+x=0，初值(2,0)，μ∈[0,8]。Caltech [relaxation oscillator demo](https://www.its.caltech.edu/~mcc/Chaos_Course/Lesson3/Demo2.html)特别指出快速变化部分需要细步长；[K-State phase plane lab](https://www.math.ksu.edu/~albin/teaching/math240_fall2017/labs/06_phase_plane.html)要求观察极限环；[UMN nonlinear systems](https://www.d.umn.edu/~mhampton/ODELA/Nonlinear/)给出一阶系统；[CMU numerical events](https://ulissigroup.cheme.cmu.edu/F22-06-325/notes/ode_events_extra_example.html)有数值事件定位。独立 SciPy DOP853 高精度参考，24组同初值状态与周期误差；不认为过零线性插值是四阶，不外推到任意μ或h。此处周期为有限后期两个向上过零间隔，不声称精确极限周期。无物理设备、无声响。
+复现 node build.cjs; node test.cjs; node experiment.cjs; python oracle.py; CHROME_BIN=... python browser_test.py.
