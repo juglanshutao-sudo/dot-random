@@ -1,0 +1,6 @@
+# 尺寸隔离实验室 P555 v0.1.0（探索）
+ 真实需求：组件独立布局常用 size containment，但 auto/max-content尺寸会失去实际子内容贡献，因此需知道占位尺寸、矩形实际内容和兄弟项位置如何变化；不能仅以性能优化口号替代布局验证。已核实：[MDN contain](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/contain)；[MDN contain-intrinsic-size](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/contain-intrinsic-size)；[MDN using containment](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Using)；[CSS Box Sizing Level4](https://www.w3.org/TR/css-sizing-4/)。打开 index.html 离线运行。
+ 方法：原生 inline-block max-content / grid max-content 两布局 × 3固定实际子矩形(64×24、120×70、180×110) × 3显式占位(0×0、80×40、220×100) × 2 contain 值。实测 item/outer/child/sibling bounding rect。grid兄弟宽50、高30、gap8，align-items:start；不含border/padding。72组原始两屏记录，独立几何按是否contain选取实际/占位内在尺寸，grid 再加兄弟与间隙。量化差值及实际子盒超界数量见 evidence/v3-oracle.txt。固定实验矩阵独立于当前控件；控件改变实时重新测量。
+ V0 先写已知几何与非法域 Node 测试缺模块失败；V1 模型实现通过；V2 原生两宽各36组，全部几何及尺寸占位逻辑匹配，实时输入与页面无溢出，截图；V3 Python重新解析72组实际原始记录计算最大最小差和超界项。作者自测非独评。
+ 边界：显式0px与none不同；非 content-visibility、auto 记忆、paint containment、复杂布局、百分比、文字、性能跑分；实际仅本引擎与合成矩形，不推广性能或用户体验。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

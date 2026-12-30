@@ -1,0 +1,1 @@
+const G=require('./core'),A=require('node:assert/strict');for(let l of require('./levels.json')){let n=0;for(let m=0;m<65536;m++){let a=Array.from({length:16},(_,i)=>(m>>i)&1);if(G.valid(l,a)){A.deepEqual(a,l.solution);n++}}A.equal(n,1)}console.log('PASS 4 unique / 262144 candidate board enumerations')

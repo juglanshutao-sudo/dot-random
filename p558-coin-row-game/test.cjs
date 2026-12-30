@@ -1,0 +1,4 @@
+const assert=require('assert/strict'),{parse,solve,play}=require('./model.js');let s=8,cases=0;
+function brute(a){function go(q,turn,p1,p2){if(!q.length)return p1-p2;return (turn?Math.min:Math.max)(go(q.slice(1),!turn,p1+(turn?0:q[0]),p2+(turn?q[0]:0)),go(q.slice(0,-1),!turn,p1+(turn?0:q.at(-1)),p2+(turn?q.at(-1):0)))}return go(a,false,0,0)}
+for(let n=1;n<=12;n++)for(let j=0;j<50;j++){let a=Array.from({length:n},()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return (s>>>16)%21});let dp=solve(a);assert.equal(dp.diff,brute(a));let g=play(a,dp,[]);assert.equal(g.p1-g.p2,dp.diff);assert.deepEqual(g.moves.map(m=>m.i).sort((a,b)=>a-b),a.map((_,i)=>i));cases++}
+assert.equal(solve([8,15,3,7]).diff,11);assert.throws(()=>parse('-1'));assert.throws(()=>parse('1.2'));console.log(cases+' exhaustive minimax game trees vs interval DP, optimal replay and item conservation PASS');

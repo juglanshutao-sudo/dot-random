@@ -1,0 +1,3 @@
+(function(g){function near(i){let x=i%4,y=i/4|0;return [x?i-1:-1,x<3?i+1:-1,y?i-4:-1,y<3?i+4:-1].filter(v=>v>=0)}
+function valid(l,a){if(a.length!==16||a.some(v=>v!==0&&v!==1))return false;let n=l.c.map((_,r)=>a.filter((v,i)=>v&&l.g[i]===r).length);if(n.some((v,r)=>!v||l.c[r]&&v!==l.c[r]))return false;for(let i=0;i<16;i++)for(let j of near(i))if(l.g[i]!==l.g[j]&&(n[l.g[i]]===n[l.g[j]]||a[i]&&a[j]))return false;
+for(let r=0;r<n.length;r++){let root=a.findIndex((v,i)=>v&&l.g[i]===r),seen=new Set([root]),q=[root];while(q.length)for(let j of near(q.pop()))if(a[j]&&l.g[j]===r&&!seen.has(j)){seen.add(j);q.push(j)}if(seen.size!==n[r])return false}return true}g.G={valid};if(typeof module!=='undefined')module.exports=g.G})(globalThis)

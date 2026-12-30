@@ -1,0 +1,4 @@
+function parse(s){if(s.length>1000||!s.trim())throw Error('输入1–40个币值');let a=s.trim().split(/[,\s]+/);if(a.length>40||a.some(x=>!/^\d+$/.test(x)||Number(x)>1000000))throw Error('1–40个0至100万整数');return a.map(Number)}
+function solve(a){let n=a.length,dp=Array.from({length:n},()=>Array(n).fill(0)),choice=dp.map(row=>row.slice());for(let l=n-1;l>=0;l--)for(let r=l;r<n;r++){let x=a[l]-(l<r?dp[l+1][r]:0),y=a[r]-(l<r?dp[l][r-1]:0);dp[l][r]=Math.max(x,y);choice[l][r]=x>=y?'L':'R'}return {dp,choice,diff:dp[0][n-1]}}
+function play(a,s,user=[],interactive=false){let l=0,r=a.length-1,p1=0,p2=0,moves=[],turn=0,k=0;while(l<=r){if(interactive&&turn===0&&k===user.length)break;let side=turn===0&&interactive?user[k++]:s.choice[l][r];let i=side==='L'?l++:r--;if(turn===0)p1+=a[i];else p2+=a[i];moves.push({turn:turn+1,side,i,v:a[i],p1,p2});turn^=1}return {p1,p2,moves,l,r,done:l>r,turn}}
+if(typeof module!=='undefined')module.exports={parse,solve,play}

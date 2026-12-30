@@ -1,0 +1,2 @@
+# Debye 松弛的时间域与频域
+MIT [Debye relation](https://academy.cba.mit.edu/classes/input_devices/meas.pdf#page=12) 频域损耗峰和储能；KIT [dielectric measurements/modelling](https://publikationen.bibliothek.kit.edu/1000048518/3801947#page=47) 极化机制简化；UPC [Debye model integration](https://upcommons.upc.edu/server/api/core/bitstreams/ac7fbb65-ed35-473a-bd17-84ff306106b9/content#page=99) 时域积分到复介电常数。单分量 Δε=6 或双分量各3，ε∞=2，τ₁=1、τ₂=.2–3，ω=.2–10。每周期 N=16,64,256。零初值，整数周期等待≥12τmax。采用中点常值激励指数积分，在最后周期对 cos、sin 投影；有限截断和离散输入都有误差。独立连续卷积闭式或积分对照，限定54组，不代表真实材料或测试仪器。

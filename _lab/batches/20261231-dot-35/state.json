@@ -1,12 +1,14 @@
 {
   "batch_id": "20261231-dot-35",
-  "status": "planned_not_accepted",
+  "status": "source_checkpoint_not_accepted",
   "base_commit": "52fb829ba1afe2d5746852231d009615c93d6720",
   "projects": [
     {
       "id": "P545",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p545-debye-time-frequency",
+      "entry_sha256": "261cd025914c7416d3d23671f504ba1105bd39d9574d937e40a1e01ce1b14778"
     },
     {
       "id": "P546",
@@ -25,8 +27,10 @@
     },
     {
       "id": "P549",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p549-island-regions",
+      "entry_sha256": "61da7c600ded2211840ce30afbd1554727e867eca45b81b49dd56f5059c51633"
     },
     {
       "id": "P550",
@@ -35,8 +39,10 @@
     },
     {
       "id": "P551",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p551-jump-flood",
+      "entry_sha256": "beb8918f4b017466dac4b59417ed25bb7f32683b47c6abdd160a3fccb909cbf5"
     },
     {
       "id": "P552",
@@ -55,8 +61,10 @@
     },
     {
       "id": "P555",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p555-size-containment",
+      "entry_sha256": "ff9e820b77fdd0cf64e2e11c7d975ba51f458bc2fa949aa3f98edaca4de6abf8"
     },
     {
       "id": "P556",
@@ -65,13 +73,17 @@
     },
     {
       "id": "P557",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p557-bin-packing",
+      "entry_sha256": "9cf63ff8342b8f7180006b9048bcd677fff1d38dfe9f504ab20580bc20454f97"
     },
     {
       "id": "P558",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p558-coin-row-game",
+      "entry_sha256": "a0c353396b75bfbc98dca4b58361b02f7422ef011bfecb43ca21d61677ab7c88"
     },
     {
       "id": "P559",

@@ -1,0 +1,1 @@
+const J=require('./core');let a=[];for(let n of [16,32,48,64])for(let seed of [7,13,99])for(let type of ['ring','islands','sparse']){let mask=J.mask(n,seed,type);for(let extra of [0,1])a.push({n,seed,type,extra,mask,...J.compare(n,mask,extra)})}console.log(JSON.stringify(a));

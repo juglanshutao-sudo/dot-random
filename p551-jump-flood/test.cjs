@@ -1,0 +1,1 @@
+const J=require('./core'),A=require('node:assert/strict');let m=J.mask(32,7,'islands'),r=J.compare(32,m,0);A.equal(r.exact.length,1024);A.ok(r.exact.some(v=>v<0)&&r.exact.some(v=>v>0));A.ok(r.approx.every((v,i)=>Math.abs(v)+1e-12>=Math.abs(r.exact[i])));A.ok(J.compare(32,m,1).max<=r.max+1e-12);console.log('PASS signed distance and extra pass');

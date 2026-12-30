@@ -1,0 +1,24 @@
+{
+  "id": "P558",
+  "batch_id": "20261231-dot-35",
+  "title": "两端夺币",
+  "summary": "区间动态规划最优两端取币博弈与独立minimax核验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p558-coin-row-game",
+  "references": [
+    "https://people.computing.clemson.edu/~bcdean/dp_practice/",
+    "https://web.eecs.utk.edu/~leparker/Courses/CS581-spring14/Lectures/6-Jan-28-Dyn-Pgmg-LCS.pdf",
+    "https://ics.uci.edu/~goodrich/teach/cs161/notes/dynamic"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
