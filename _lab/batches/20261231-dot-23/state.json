@@ -12,8 +12,10 @@
     {
       "id": "P354",
       "concept": "偏振片光强",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p354-malus-chain",
+      "entry_sha256": "5f613365c6a712acda2c5c653e1e2e6136e14aee95e702ac7ad40330b7b7f396"
     },
     {
       "id": "P355",
@@ -42,8 +44,10 @@
     {
       "id": "P359",
       "concept": "线段裁剪实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p359-line-clipping",
+      "entry_sha256": "36458fe5ba9ebfb546c5ac752295c7ca34cd28448d93e6428f50026120477402"
     },
     {
       "id": "P360",
@@ -54,8 +58,10 @@
     {
       "id": "P361",
       "concept": "CSS逻辑方向",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p361-logical-axes",
+      "entry_sha256": "30b89f663c57d857dedc725221c4a11f715b609e01f127d5274ee3bd519d7a9f"
     },
     {
       "id": "P362",
@@ -78,8 +84,10 @@
     {
       "id": "P365",
       "concept": "CSR矩阵向量实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p365-csr-matvec",
+      "entry_sha256": "1e0adc7ad01cdd182c40dbce486a35845b000c3e5639fb5261876aaf93300af7"
     },
     {
       "id": "P366",
