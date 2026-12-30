@@ -1,0 +1,39 @@
+✔ 功率因数1 (6.161478ms)
+✔ 临界负读数 (2.68467ms)
+✔ 容性互换 (0.863867ms)
+✖ 纯无功 (5.763297ms)
+✔ 功率校验 (0.78697ms)
+✔ 非法 (0.86901ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1200.181394
+
+✖ failing tests:
+
+test at test.cjs:5:1
+✖ 纯无功 (5.763297ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + -100
+  - -99.99999999999999
+  
+      at TestContext.<anonymous> ([project]/p387-two-wattmeters/test.cjs:5:55)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: -100,
+    expected: -99.99999999999999,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

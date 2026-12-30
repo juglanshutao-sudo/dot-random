@@ -1,0 +1,2 @@
+# 重标道路（P399）
+双击 index.html。1–32有向图整数权重±100万，允许自环、拒重复边。Johnson虚拟源h=0，Bellman-Ford迭代，检测任何负环则拒整个APSP；非负重标，逐源Dijkstra线性扫描最小未访问点而非堆，恢复原权距离与实际路径。500随机图独立Floyd oracle含负环/不连通，重标非负、路径权重检验。需求/参考：CMU https://www.cs.cmu.edu/afs/cs/academic/class/15451-s04/www/Lectures/shortestPaths.pdf；Cambridge https://www.cst.cam.ac.uk/teaching/1415/Algorithms/apsp.pdf；Toronto https://www.cs.toronto.edu/~vassos/c73-notes/Notes.pdf。V0Floyd oracle先红；V1Johnson；V2势函数/边/路径与矩阵；V3锁内双宽浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

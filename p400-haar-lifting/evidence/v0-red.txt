@@ -1,0 +1,30 @@
+[project]/p400-haar-lifting/test.cjs:3
+t('negative odd exact, huge and invalid',()=>{a.deepEqual(m.forward([0n,-1n],1).output,[-1n,-1n]);a.deepEqual(m.inverse([-1n,-1n],1).output,[0n,-1n]);let a0=[10n**29n,-10n**29n+1n];a.deepEqual(m.inverse(m.forward(a0,1).output,1).output,a0);a.throws(()=>m.forward([1n,2n,3n],1));a.throws(()=>m.forward([1n],1));a.throws(()=>m.parse('1,,2'))});
+                                                                                                                                                                       ^^^^^^
+
+SyntaxError: Unary operator used immediately before exponentiation expression. Parenthesis must be used to disambiguate operator precedence
+    at wrapSafe (node:internal/modules/cjs/loader:1873:18)
+    at Module._compile (node:internal/modules/cjs/loader:1915:20)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.24.0
+✖ test.cjs (392.832237ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 450.013671
+
+✖ failing tests:
+
+test at test.cjs:1:1
+✖ test.cjs (392.832237ms)
+  'test failed'
