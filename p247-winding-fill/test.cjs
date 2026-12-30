@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core');
+t('known same vs opposite orientation and boundary',()=>{let sq=[[2,2],[16,2],[16,16],[2,16]],inner=[[5,5],[13,5],[13,13],[5,13]];let q=m.classify([sq,inner],[9,9]);a.equal(q.even,false);a.equal(q.nonzero,true);a.equal(Math.abs(q.winding),2);q=m.classify([sq,inner.slice().reverse()],[9,9]);a.equal(q.even,false);a.equal(q.nonzero,false);a.ok(m.classify([sq],[2,3]).boundary)})
+t('all sample classifications match independent vertical ray oracle',()=>{let r=m.experiment();a.equal(r.length,12);for(let v of r){a.equal(v.points.length,1681);a.equal(v.mismatch,0);a.equal(v.points.filter(x=>x[2]===1).length,v.boundary)}a.ok(r.some(x=>x.different>0));a.ok(r.some(x=>x.different===0))})

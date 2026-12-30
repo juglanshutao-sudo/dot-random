@@ -23,7 +23,9 @@
       "id": "P243",
       "topic": "单相无功补偿",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p243-reactive-balance",
+      "entry_sha256": "43852244483c814afa3881eab3e4c2c4daea706eb70fd36f4d7f263d414c1d4a"
     },
     {
       "id": "P244",
@@ -43,13 +45,17 @@
       "id": "P246",
       "topic": "三属性模3配组",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p246-triplet-vault",
+      "entry_sha256": "e26ce9beaa83a502772f38dfb107766788558f14df7a3d19313933e20f772c7b"
     },
     {
       "id": "P247",
       "topic": "多边形填充规则",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p247-winding-fill",
+      "entry_sha256": "6b1911c3cc8cfd2972a439f1107320ddb88c4e155a2a40fddb56375dbe26282a"
     },
     {
       "id": "P248",
@@ -69,7 +75,9 @@
       "id": "P250",
       "topic": "UTC weekly RRULE",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p250-weekly-recur",
+      "entry_sha256": "172dc75b1d066de758a556d2f6463b4560a7091afcd1e64536738eea2d5570c5"
     },
     {
       "id": "P251",
@@ -103,13 +111,17 @@
       "id": "P255",
       "topic": "Aho-Corasick",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p255-aho-corasick",
+      "entry_sha256": "d780019e91a257228298114b4234f6dd70a96dc9402fedabf960acf37816db08"
     },
     {
       "id": "P256",
       "topic": "区间树查询",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p256-interval-index",
+      "entry_sha256": "9135d2eca01d8364f81f6aa69ba1c521ec43038ab5133b2b66619b62ebeddf6d"
     }
   ]
 }

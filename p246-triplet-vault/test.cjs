@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core');
+t('all 2925 distinct triples match direct rule',()=>{let cards=Array.from({length:27},(_,i)=>i);let count=0;for(let i=0;i<27;i++)for(let j=i+1;j<27;j++)for(let k=j+1;k<27;k++){let ids=[i,j,k],v=ids.map(m.attrs),ok=[0,1,2].every(l=>[1,3].includes(new Set(v.map(a=>a[l])).size));a.equal(m.valid(ids),ok);if(ok)count++}a.equal(count,117);a.equal(m.valid([1,1,1]),false)})
+t('four deterministic boards have exact complete partition',()=>{for(let i=0;i<4;i++){let p=m.level(i),s=m.partition(p);a.ok(s);a.equal(s.flat().length,p.length);a.equal(new Set(s.flat()).size,p.length);a.ok(s.every(m.valid));a.deepEqual(p,m.level(i))}})
+t('no triples and empty success distinct',()=>{a.deepEqual(m.groups([0,1,3]),[]);a.equal(m.partition([0,1,3]),null);a.deepEqual(m.partition([]),[])})

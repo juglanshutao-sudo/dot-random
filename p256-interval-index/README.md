@@ -1,0 +1,3 @@
+# 区间索引窗（P256）
+双击 index.html。1–160（或空）整数区间，绝对端点≤100万；闭允许点区间与端点接触，半开要求正长且接触不相交。重复保留独立ID。按左端排序中位数静态BST，子树max增强，用左端及max剪枝列出全部匹配；不做区间合并。不承诺动态更新或所有查询次线性，最坏O(n)。400组独立交集oracle×两模式及树max递归验证。需求/参考：Stanford区间树 https://graphics.stanford.edu/courses/cs161-18-winter/LectureSlides/18cs161-02-21_v2.pdf；Princeton IntervalST https://algs4.cs.princeton.edu/93intersection/IntervalST.java.html；MIT增强结构课程 https://mitocw.ups.edu.ec/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/video-lectures/lecture-11-augmenting-data-structures-dynamic-order-statistics-interval-trees/。
+V0 独立交集与max检验先红；V1模型；V2真实剪枝过程和树结构表；V3双宽离线Chromium。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。
