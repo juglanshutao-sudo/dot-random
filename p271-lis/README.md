@@ -1,0 +1,2 @@
+# 递增长链（P271）
+双击 index.html。严格递增、非连续；0–256个整数绝对值≤100万，等值替换尾索引不会增加长度。二分O(n log n)，记录前驱和固定长度trace每步，最终重建索引和值。空数组0，全降1，多解返回一个确定LIS。独立O(n²)DP验证全部0–8长度三元数组9841组，并核验索引严格增和值严格增。需求/参考：Illinois算法讲义 https://courses.grainger.illinois.edu/CS473/fa2023/lec/notes/06_dprog_II.pdf；Yale算法DP与重建 https://www.cs.yale.edu/homes/aspnes/classes/223/notes.html；STACS研究实际子序列 https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2018.44。V0 DP oracle先红；V1模型；V2选中元素与真实前驱更新；V3双宽浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

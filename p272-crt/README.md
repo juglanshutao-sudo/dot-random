@@ -1,0 +1,2 @@
+# 同余合流（P272）
+双击 index.html。广义CRT，1–20个余数与正模数，每个至多100位十进制；精确BigInt，允许负余数和模1，不接受科学计数法。逐式检查gcd整除差并用Bezout系数合并，最小非负解及lcm周期，逐式最终余数核对。4900组小模数与负余数独立穷举，100位大模数及冲突、规范化验证。公开需求/参考：CMU数学教材 https://www.math.cmu.edu/~cnewstea/teaching/old/teaching/15-151-N17/infdesc.pdf；UC Irvine数论 https://www.math.uci.edu/~ndonalds/math180a/notes-full.pdf；NPTEL数论讲座 https://archive.nptel.ac.in/content/storage2/courses/111103020/module2_lec4.pdf。V0 穷举oracle先红；V1 BigInt模型；V2 逐式真合并/验算；V3双宽真实浏览器及100位数不横溢。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

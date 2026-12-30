@@ -1,0 +1,2 @@
+# 断点断桥（P270）
+双击 index.html。1–40无向简单图，拒自环和重复边，任意多分量及孤立节点可输入。Tarjan DFS low-link的桥与割点条件，逐节点真实disc/low/parent。五节点全部1024图，独立删边删点后重算连通分量oracle。需求/参考：Princeton网络单点故障课程 https://algs4.cs.princeton.edu/41graph/index.php；Saarland课程练习 https://www-tcs.cs.uni-saarland.de/media/lectures/W1617/L-AlgorithmsandDataStructures18%28BlockCourse%29/Ex19and20_H51JRgf.pdf；Swiss Olympiad https://soi.ch/wiki/bridges-articulationpoints/。V0 删除oracle先红；V1模型；V2 DFS值及桥列表；V3双宽真实浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

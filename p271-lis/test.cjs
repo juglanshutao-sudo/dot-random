@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./model');
+t('all ternary arrays length ≤ 8 DP oracle',()=>{for(let n=0;n<=8;n++)for(let k=0;k<3**n;k++){let x=Array.from({length:n},(_,i)=>Math.floor(k/3**i)%3-1),z=m.solve(x),dp=x.map(()=>1);for(let i=0;i<n;i++)for(let j=0;j<i;j++)if(x[j]<x[i])dp[i]=Math.max(dp[i],dp[j]+1);a.equal(z.indices.length,Math.max(0,...dp));a.ok(z.indices.every((v,i)=>i===0||v>z.indices[i-1]&&x[v]>x[z.indices[i-1]]));a.deepEqual(z.values,z.indices.map(i=>x[i]))}});
+t('bounds and duplicates',()=>{a.deepEqual(m.solve([]).values,[]);a.equal(m.solve([3,2,1]).values.length,1);a.equal(m.solve([1,1,1]).values.length,1);a.throws(()=>m.solve([Infinity]));a.throws(()=>m.parse('1,,2'))});

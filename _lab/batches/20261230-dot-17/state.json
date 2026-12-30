@@ -15,13 +15,17 @@
       "id": "P258",
       "topic": "绝热端肋片",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p258-insulated-fin",
+      "entry_sha256": "dcc11aaf6b99b213a3243ea6737792d8e2cf187f8ddf8fd5f7c2bba582e1691b"
     },
     {
       "id": "P259",
       "topic": "耦合电感同名端",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p259-coupled-coils",
+      "entry_sha256": "c4a4a41d9ca3a9eedf3c211cc72562d515caa87b179ecfa95abeba4616534596"
     },
     {
       "id": "P260",
@@ -41,7 +45,9 @@
       "id": "P262",
       "topic": "符号密码反馈",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p262-symbol-vault",
+      "entry_sha256": "849835a229076692a853ee9f909accfb3d66eaad31de9c86af371ed8ebad5aa6"
     },
     {
       "id": "P263",
@@ -67,7 +73,9 @@
       "id": "P266",
       "topic": "ULID编解码",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p266-ulid",
+      "entry_sha256": "ea537bdd35f9f834249b8c28ce1afc1aab7092d5a8ca0af39e176338ab4f3516"
     },
     {
       "id": "P267",
@@ -93,19 +101,25 @@
       "id": "P270",
       "topic": "桥与割点",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p270-bridge-cut",
+      "entry_sha256": "e3562e3da14ae282e1a1165790dff92f6c1fae85cfbcb8ec55a07d82de2c0b74"
     },
     {
       "id": "P271",
       "topic": "最长递增子序列",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p271-lis",
+      "entry_sha256": "9eeb76fb7ff866a702cd5b235400ceb451aa445c748edc00995d8e2d74ea3570"
     },
     {
       "id": "P272",
       "topic": "广义中国剩余定理",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p272-crt",
+      "entry_sha256": "ea2a67fb247b39f81f2867181ce4195b26ef5cee7a1db5a972a2fb8ae10357fc"
     }
   ]
 }
