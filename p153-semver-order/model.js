@@ -1,0 +1,7 @@
+(function(r,f){if(typeof module==='object')module.exports=f();else r.M=f()})(globalThis,()=>{
+function parse(s){if(typeof s!=='string'||s.length>1000)throw Error('单版本最多1000字符');let m=s.match(/^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?(?:\+([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?$/);if(!m||m[0]!==s)throw Error('不是严格 SemVer 2.0.0');let pre=m[4]?m[4].split('.'):[],build=m[5]?m[5].split('.'):[];if(pre.some(x=>/^0\d+$/.test(x)))throw Error('数字预发布标识符禁止前导零');return{raw:s,core:m.slice(1,4),pre,build}}
+const lex=(a,b)=>a===b?0:a<b?-1:1,num=(a,b)=>a.length===b.length?lex(a,b):a.length<b.length?-1:1;
+function compare(a,b){for(let i=0;i<3;i++){let c=num(a.core[i],b.core[i]);if(c)return c}if(!a.pre.length||!b.pre.length)return a.pre.length===b.pre.length?0:a.pre.length?-1:1;for(let i=0;i<Math.min(a.pre.length,b.pre.length);i++){let x=a.pre[i],y=b.pre[i],xn=/^\d+$/.test(x),yn=/^\d+$/.test(y),c=xn&&yn?num(x,y):xn!==yn?xn?-1:1:lex(x,y);if(c)return c}return lex(a.pre.length,b.pre.length)}
+function sort(s){if(typeof s!=='string'||s.length>100000)throw Error('列表最多100000字符');let lines=s.split(/\r?\n/);let rows=[];for(let [i,line] of lines.entries()){if(!line.trim())continue;try{rows.push({...parse(line.trim()),line:i+1})}catch(e){throw Error('第'+(i+1)+'行：'+e.message)}}if(!rows.length||rows.length>200)throw Error('需要1–200个版本');rows.sort((a,b)=>compare(a,b)||a.line-b.line);let rank=0;for(let [i,row] of rows.entries()){if(!i||compare(rows[i-1],row))rank++;row.rank=rank}return rows}
+return{parse,compare,sort}
+});

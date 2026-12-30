@@ -2,7 +2,7 @@
   "batch_id": "20261230-dot-10",
   "target": 16,
   "mode": "create_batch",
-  "status": "planned_not_accepted",
+  "status": "source_checkpoint_not_accepted",
   "baseline": "4c72e656bc2c7a19c8d68f8883f0357400c96b49",
   "runner": "Dot only",
   "projects": [
@@ -11,7 +11,9 @@
       "title": "数值微分误差",
       "author": "mechanics03",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p145-complex-step",
+      "entry_sha256": "44f51a16a63498ae9a7ac614f7a57e5334233b83bddc4d4a9971f32f988a911f"
     },
     {
       "id": "P146",
@@ -39,7 +41,9 @@
       "title": "Hitori逻辑谜题",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p149-hitori",
+      "entry_sha256": "8feacb7f64d706313b732b487f841bca789f911fd7ed154b3ea2c6d785c13a21"
     },
     {
       "id": "P150",
@@ -67,7 +71,9 @@
       "title": "SemVer版本优先级",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p153-semver-order",
+      "entry_sha256": "1d400b62152e243bc368d56b604f12f7230a0409fa6d27e37ae6f6b34a7f814d"
     },
     {
       "id": "P154",
@@ -95,7 +101,9 @@
       "title": "整数差分变长编码",
       "author": "systems03",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p157-varint",
+      "entry_sha256": "ebec1158f7ad09b288105c01be90b88bcdff237cf27050e6ed3bd90d44c14a9c"
     },
     {
       "id": "P158",
