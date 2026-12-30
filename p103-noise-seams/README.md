@@ -7,6 +7,6 @@
 - [NDLI Improved Noise bibliographic record](https://ndl.iitkgp.ac.in/re_document/acm_dl/12345678_acm/15267)：研究动机和索引。
 - [Perlin author's reference implementation](https://mrl.cs.nyu.edu/~perlin/noise/)：五次fade权重；仅参照权重数学，独立编写值格实验。
 ## 实际迭代
-V0 核心解析/差分与端点单测；V1 同网格三纹理；V2 原始固定实验 JSON、CSV、解析/数值剖面；V3 Chromium 逐项下载CSV对照、空及零种子、窄宽双截图。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+V0 核心解析/差分与端点单测；V1 同网格三纹理；V2 原始固定实验 JSON、CSV、解析/数值剖面；V3 Chromium 逐项下载CSV对照、空及零种子、窄宽双截图。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。
 
 V0.1.1 独审指出严格端点单测对二阶五次端点 -0 与 +0 区别；端点结果归一为正零，数值含义不变，保留失败日志并重跑Node和Chromium全量CSV。

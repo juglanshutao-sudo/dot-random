@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ centuries (4.530519ms)
+✔ inclusive and signed (2.055716ms)
+✔ same date closed (0.225458ms)
+✔ ordinal & offset boundaries (4.678268ms)
+✔ 400 year cycle (0.42147ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 546.87125
+
+$ python browser_test.py
+PASS endpoints, leap, offset, centuries, Python ordinal oracle, invalid, mobile/offline

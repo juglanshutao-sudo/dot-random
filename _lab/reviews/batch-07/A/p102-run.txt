@@ -1,0 +1,21 @@
+{"id":"P102","path":"p102-map-color","title":"边界调色员","summary":"四原创区域地图、邻接图、最少色穷举证明、冲突诊断与提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+ce1f097e7544f1e85da04315779ad2d423faa2625c91e1f656b0b6b3043fe4ed  index.html
+abe0cc9c9b363e34d36ed85915ae5089ffcd6b8eb8841de0ed65d54c85350704  core.js
+5e39cc38d7b83df27b474f38d7f63217cca8bb3460bd24df78af6387b82bf37e  ui.js
+✔ all region shapes connected; exact chromatic numbers (24.591493ms)
+✔ K4 map all six pairs (0.316736ms)
+✔ corner alone not neighboring; partial conflict (2.632535ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 666.681571
+4 regions 4 adjacencies, min colors 2 valid colorings 2
+3 regions 3 adjacencies, min colors 3 valid colorings 6
+4 regions 6 adjacencies, min colors 4 valid colorings 24
+9 regions 17 adjacencies, min colors 4 valid colorings 624
+320 real minimum-color palettes, four maps solved, conflicts/dead-end/undo/reset, no error/network/overflow
+1440 real minimum-color palettes, four maps solved, conflicts/dead-end/undo/reset, no error/network/overflow

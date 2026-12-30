@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ one point, depth scaling (11.102359ms)
+✔ horizontal vanishing points lie on horizon, edge collinearity (6.620986ms)
+✔ near clipping rejection and visibility above/below (0.421549ms)
+✔ orbit shows box side faces (3.322077ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 492.426681
+
+$ python browser_test.py
+PASS one/two/three vanishing directions, horizon independence, hidden edges, extrema, mobile offline

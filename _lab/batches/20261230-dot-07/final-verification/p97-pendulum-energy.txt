@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ explicit vs semi-implicit first step (10.155716ms)
+✔ all methods shared final t (10.350486ms)
+✔ all zero initial energy stationary (5.897149ms)
+✔ small angle RK4 approximately analytic within short horizon (8.810976ms)
+✔ RK4 energy and semi bounded versus Euler drift (9.351667ms)
+✔ invalid inputs (0.815254ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 468.52522
+
+$ python browser_test.py
+PASS offline methods, small angle, cursor, CSV, zero-energy, blank invalidate, 390px

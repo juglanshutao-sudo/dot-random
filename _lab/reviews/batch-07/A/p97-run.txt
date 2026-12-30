@@ -1,0 +1,22 @@
+{"id":"P97","batch_id":"20261230-dot-07","path":"p97-pendulum-energy","title":"摆钟守恒实验","summary":"非线性无阻尼单摆三种数值积分与同长时能量误差探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+892036cb5a78fbe45828416a391c6be5cb2f5a2fc546f97a0a274fbac80193f9  index.html
+aede9e8678ebf84fcb6448b20de8240dd0cbeba05eab464d1954e5c82304933c  model.js
+f7f3041ac2a3ae63c4324ce47339a9408ffb3c8447f6c1c1b4ab80178979e0e3  app.js
+c6b2a8246d4fd9dd57cf66c9fd1229c411bc34898b0ddeebd3dcca575e75f480  evidence/experiment.csv
+✔ explicit vs semi-implicit first step (6.485504ms)
+✔ all methods shared final t (1.533629ms)
+✔ all zero initial energy stationary (2.092607ms)
+✔ small angle RK4 approximately analytic within short horizon (7.35459ms)
+✔ RK4 energy and semi bounded versus Euler drift (15.938184ms)
+✔ invalid inputs (0.703956ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 429.021467
+27 archived method trajectories + 21 extra boundary trajectories; independent Butcher matrix, kick-drift, energy/step/local recurrence and archive verified, max global normalized error 1.5076117980606217e-11
+320 zero energy, shortened final step and all exported energies, max steps, blank invalid, no errors/network/overflow
+1440 zero energy, shortened final step and all exported energies, max steps, blank invalid, no errors/network/overflow

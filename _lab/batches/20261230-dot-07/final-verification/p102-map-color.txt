@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all region shapes connected; exact chromatic numbers (3.927163ms)
+✔ K4 map all six pairs (0.603344ms)
+✔ corner alone not neighboring; partial conflict (0.413692ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 291.231868
+
+$ python browser_test.py
+PASS four optimal colorings, undo/conflict, mobile offline

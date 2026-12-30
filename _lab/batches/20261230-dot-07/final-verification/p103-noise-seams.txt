@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ analytic endpoint C0 C1 C2 (3.489632ms)
+✔ same lattice, value at every integer (1.330904ms)
+✔ seam exact and finite difference check (69.960259ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 599.892567
+
+$ python browser_test.py
+PASS 2592 raw rows and every parsed CSV value, seam UI, mobile offline

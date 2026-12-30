@@ -1,1 +1,32 @@
-{"id":"P112","title":"旋转书架","summary":"AVL插入删除与真实原子旋转前后局部子树可视化","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p112-avl","review":"independent_pending","references":["https://courses.grainger.illinois.edu/cs225/fa2022/labs/avl/","https://courses.csail.mit.edu/6.006/spring11/rec/rec04.pdf","https://web.eecs.utk.edu/~jplank/plank/classes/cs202/Notes/AVL-Trees/index.html"]}
+{
+  "id": "P112",
+  "title": "旋转书架",
+  "summary": "AVL插入删除与真实原子旋转前后局部子树可视化",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p112-avl",
+  "references": [
+    "https://courses.grainger.illinois.edu/cs225/fa2022/labs/avl/",
+    "https://courses.csail.mit.edu/6.006/spring11/rec/rec04.pdf",
+    "https://web.eecs.utk.edu/~jplank/plank/classes/cs202/Notes/AVL-Trees/index.html"
+  ],
+  "batch_id": "20261230-dot-07",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "cd0bfa969e32f3ef0493df706e179d0e8bf09ddc0e6b85cf5d8238bed47e043a",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-07/B/P112.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

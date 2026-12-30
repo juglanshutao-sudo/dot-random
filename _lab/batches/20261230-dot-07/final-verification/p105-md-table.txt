@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ format preserves escapes and alignment (3.403518ms)
+✔ even slash before separator (0.231513ms)
+✔ TSV to literal Markdown (2.232352ms)
+✔ reject irregular/quoted/code tables (1.559286ms)
+✔ center and default retained (0.360658ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 287.48769
+
+$ python browser_test.py
+PASS align/escape/TSV/export/invalid/stale/mobile/offline

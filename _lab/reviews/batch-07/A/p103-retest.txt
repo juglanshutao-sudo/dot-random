@@ -1,0 +1,23 @@
+{"id":"P103","path":"p103-noise-seams","title":"噪声接缝实验室","summary":"同随机格值噪声线性、三次、五次权重的解析及差分接缝导数连续性2592行原始实验","version":"0.1.1","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+e6c93bd366a5fb62f83ccc3f8b915e6d0ed0150aa074236d6327acf579a5e288  index.html
+4d41fb891fbd08df6f48dfe8b2e2d2c3350df36c69587b42ee49a9e0a63e96a1  core.js
+21e47323867c601df91ea02c1587046f25624d1c5a918993dcd0ccbef94b081c  ui.js
+f10a7c18a2f9d8c48d0e2c2079cb9e1d31de398cd99460c73139902f09998e16  evidence/experiment.json
+b9d7b3910b8e5e33d87d0f0ac67852164a1e98cdcdeccbc535eaf9edd43264a8  evidence/experiment.csv
+✔ analytic endpoint C0 C1 C2 (16.945791ms)
+✔ same lattice, value at every integer (9.572483ms)
+✔ seam exact and finite difference check (275.264254ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1556.501971
+linear 864 max analytic 1.6231226362287998 0 max FD 1.623122636228741 1.887379141862766e-09
+cubic 864 max analytic 0 5.601526984130032 max FD 6.727502447484435e-06 5.601526984699845
+quintic 864 max analytic 0 0 max FD 3.4144283556775124e-05 0.0003115470104120277
+2592 archived + 192 extra corner-endpoint/seed/h rows independent polynomial differentiation and one-sided moment weights, archive CSV exact, max float diff 1.021405182655144e-08
+320 three actual Canvas textures, analytic endpoint continuity x/y, seed0/invalid labelled, CSV all2592, no errors/network/overflow
+1440 three actual Canvas textures, analytic endpoint continuity x/y, seed0/invalid labelled, CSV all2592, no errors/network/overflow

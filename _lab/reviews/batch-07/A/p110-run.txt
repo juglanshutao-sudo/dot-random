@@ -1,0 +1,22 @@
+{"id":"P110","title":"队首的代价","summary":"二叉最小堆和排序数组优先队列真实比较与元素写入实验","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p110-priority-queue","review":"independent_pending","references":["https://algs4.cs.princeton.edu/24pq/","https://www.cs.cornell.edu/courses/cs2110/2025fa/lectures/lec18/","https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/40d4851e550507ca14dc778b9b2266cc_MIT6_006S20_lec8.pdf"]}
+65b670b28a4567b126322c5adb19229c86bac79220620c2b5da6f20866228e42  index.html
+ee0a245e953ce68b6fcd02740519bf6d13545859c540ee84fa1fb9b9813b057a  model.js
+3a6a55aa866675f7c7e95f9f8444f934849025d498d54c8db2cfb7e6f8a50632  app.js
+8c735b6e62d45aef3ec1bf01fb0bce7df0b09e680d950de420eb55004dacbf52  evidence/experiment.json
+✔ equal priority FIFO and hand moves (16.69188ms)
+✔ 100 fixed workloads each against independent sort oracle (611.832804ms)
+✔ empty pop and invalid (44.635258ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1331.83376
+burst 40 [124162, 149344, 58177, 389254]
+mixed 40 [62782, 85760, 27381, 41011]
+ties 40 [60747, 80516, 28131, 62453]
+120 archived + 104 extra operation sequences; independent heapq stable tie oracle, instrumented comparisons and writes, per-step invariants
+320 stable priority order independently verified all DOM rows, actual step/reset, bounds blank/zero, no errors/network/overflow
+1440 stable priority order independently verified all DOM rows, actual step/reset, bounds blank/zero, no errors/network/overflow

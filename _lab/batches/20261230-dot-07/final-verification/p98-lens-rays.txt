@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ real image inverted (2.773545ms)
+✔ inside focal virtual image (0.234867ms)
+✔ diverging real object virtual smaller (0.249232ms)
+✔ exact focus has parallel rays and no finite image (0.173104ms)
+✔ two outgoing rays intersect at predicted signed image (0.442806ms)
+✔ invalid f=0 and invalid objects (0.741915ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 462.001218
+
+$ python browser_test.py
+PASS offline real/virtual/diverging/focus, near focus overflow viewport, invalid f, 390px

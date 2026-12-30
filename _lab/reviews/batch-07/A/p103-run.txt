@@ -1,0 +1,40 @@
+{"id":"P103","path":"p103-noise-seams","title":"噪声接缝实验室","summary":"同随机格值噪声线性、三次、五次权重的解析及差分接缝导数连续性2592行原始实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+f9d6651c569cb7f931c16b7e995a8ef7aa61dcb50b437d431f2a344828dd2c7d  index.html
+d34e66c2160fa0df9f405a7c70e6d67177a69349ef74dc7712d938de79b19859  core.js
+21e47323867c601df91ea02c1587046f25624d1c5a918993dcd0ccbef94b081c  ui.js
+f10a7c18a2f9d8c48d0e2c2079cb9e1d31de398cd99460c73139902f09998e16  evidence/experiment.json
+b9d7b3910b8e5e33d87d0f0ac67852164a1e98cdcdeccbc535eaf9edd43264a8  evidence/experiment.csv
+✖ analytic endpoint C0 C1 C2 (3.260065ms)
+✔ same lattice, value at every integer (0.82178ms)
+✔ seam exact and finite difference check (28.809783ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 2
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 657.404132
+
+✖ failing tests:
+
+test at test.cjs:2:1
+✖ analytic endpoint C0 C1 C2 (3.260065ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + -0
+  - 0
+  
+      at TestContext.<anonymous> (/tmp/tmp.NNr4clTZP1/project/test.cjs:2:238)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: -0,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

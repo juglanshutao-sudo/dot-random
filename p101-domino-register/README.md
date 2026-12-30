@@ -5,4 +5,4 @@
 - [Creighton puzzle teaching module](https://bluebox.creighton.edu/demo/modules/en-puzzles/pages/dominosa.php)：真实高校模块改编需求。
 - [Set Side B Dominosa tips](https://setsideb.com/introducing-simon-tathams-puzzles-tips-on-dominosa/)：格和骨牌类型是两个推理维度。
 ## 迭代
-V0 精确覆盖枚举、生成及Node测试；V1 数字格、库存；V2 添加/拆除、检查死路与撤销；V3 Chromium四关实际覆盖并核对库存、撤销及移动端。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。日志截图 evidence。
+V0 精确覆盖枚举、生成及Node测试；V1 数字格、库存；V2 添加/拆除、检查死路与撤销；V3 Chromium四关实际覆盖并核对库存、撤销及移动端。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。日志截图 evidence。

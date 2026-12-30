@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第七批 · 20261230-dot-07
+
+**16 个新项目独立评审通过；七批累计 112 个新项目，另有 1 个历史迁移作品。**
+
+[第七批账本](_lab/batches/20261230-dot-07/state.json) · [独立评审](_lab/reviews/batch-07/) · [最终回归](_lab/batches/20261230-dot-07/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P97 | [摆钟守恒实验](p97-pendulum-energy/index.html) | 探索研发 | 0.1.0 | 3 |
+| P98 | [光线会合图](p98-lens-rays/index.html) | 普通 | 0.1.0 | 1 |
+| P99 | [运放剪幅台](p99-opamp-rails/index.html) | 普通 | 0.1.0 | 1 |
+| P100 | [静水闸板图解](p100-gate-pressure/index.html) | 普通 | 0.1.1 | 1 |
+| P101 | [骨牌档案馆](p101-domino-register/index.html) | 普通 | 0.1.0 | 1 |
+| P102 | [边界调色员](p102-map-color/index.html) | 普通 | 0.1.0 | 1 |
+| P103 | [噪声接缝实验室](p103-noise-seams/index.html) | 探索研发 | 0.1.1 | 3 |
+| P104 | [视线图册](p104-perspective-atlas/index.html) | 普通 | 0.1.1 | 1 |
+| P105 | [表格排字台](p105-md-table/index.html) | 普通 | 0.1.1 | 1 |
+| P106 | [JSON 手术台](p106-json-patch/index.html) | 普通 | 0.1.0 | 1 |
+| P107 | [历日刻度](p107-date-span/index.html) | 普通 | 0.1.0 | 1 |
+| P108 | [矢量语义校验台](p108-svg-a11y/index.html) | 普通 | 0.1.1 | 1 |
+| P109 | [面积收敛仪](p109-quadrature/index.html) | 探索研发 | 0.1.0 | 3 |
+| P110 | [队首的代价](p110-priority-queue/index.html) | 探索研发 | 0.1.0 | 3 |
+| P111 | [森林压缩台](p111-union-forest/index.html) | 普通 | 0.1.0 | 1 |
+| P112 | [旋转书架](p112-avl/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、14 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第六批 · 20261230-dot-06
 
 **16 个新项目独立评审通过；六批累计 96 个新项目，另有 1 个历史迁移作品。**

@@ -1,0 +1,21 @@
+{"id":"P101","path":"p101-domino-register","title":"骨牌档案馆","summary":"骨牌无序库存精确覆盖、四关唯一解、撤销和死路提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+5ed2b15c3d39aa3d25b362d650665cfcdd4b3d2bd636c6c0a0899d59796389d0  index.html
+cd1d08bc29048f3a0131a9d519f41a567d2c50b112ebc5126018f7167b20412d  core.js
+b77dbe696d67d3795acdf4fdfa1b53a34ad1f91535160c060921db29da5bfe45  ui.js
+✔ each pair once and uniqueness (135.398678ms)
+✔ rectangular adjacency boundary (0.230945ms)
+✔ invalid pair rejected (6.671635ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 641.212763
+4 3 unique tiling 6 first wrong pair dead end 11
+4 3 unique tiling 6 first wrong pair dead end 11
+5 4 unique tiling 10 first wrong pair dead end 21
+5 4 unique tiling 10 first wrong pair dead end 21
+320 dead end/undo, four actual complete tilings and inventory, reset, no errors/network/overflow
+1440 dead end/undo, four actual complete tilings and inventory, reset, no errors/network/overflow

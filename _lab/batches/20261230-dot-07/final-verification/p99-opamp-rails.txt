@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ inverting linear gain and KCL (12.567542ms)
+✔ inverting saturation breaks virtual short (5.204039ms)
+✔ noninverting positive gain and saturated feedback divider (6.375867ms)
+✔ rail boundary exact and asymmetric limits (4.557358ms)
+✔ zero amplitude and period sampling (4.413723ms)
+✔ invalid ranges (1.62099ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 534.333861
+
+$ python browser_test.py
+PASS offline feedback modes, rail clipping, linear, zero amplitude, invalidation, 390px

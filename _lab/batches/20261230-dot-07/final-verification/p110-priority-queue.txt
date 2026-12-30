@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ equal priority FIFO and hand moves (3.005631ms)
+✔ 100 fixed workloads each against independent sort oracle (120.78093ms)
+✔ empty pop and invalid (0.896204ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 434.473919
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,1 +1,36 @@
-{"id":"P109","title":"面积收敛仪","summary":"复合梯形与Simpson真实误差、解析对照及有限光滑收敛反例","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p109-quadrature","review":"independent_pending","references":["https://persson.berkeley.edu/math128a/lecture_notes/math128a_lecture_notes_chapter_4.html","https://ocw.mit.edu/ans7870/textbooks/Strang/Edited/Calculus_Study_Guide/5.pdf","https://www.cmor-faculty.rice.edu/~caam553/repo/public_html/caam453.pdf"]}
+{
+  "id": "P109",
+  "title": "面积收敛仪",
+  "summary": "复合梯形与Simpson真实误差、解析对照及有限光滑收敛反例",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": false,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p109-quadrature",
+  "references": [
+    "https://persson.berkeley.edu/math128a/lecture_notes/math128a_lecture_notes_chapter_4.html",
+    "https://ocw.mit.edu/ans7870/textbooks/Strang/Edited/Calculus_Study_Guide/5.pdf",
+    "https://www.cmor-faculty.rice.edu/~caam553/repo/public_html/caam453.pdf"
+  ],
+  "batch_id": "20261230-dot-07",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "32a016a85e8d056023534bdf062913cb362a053166423f16ab78f7217a7f1b23",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-07/A/P109.md",
+    "_lab/reviews/batch-07/B/P109.md",
+    "_lab/reviews/batch-07/root/P109.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,1 +1,27 @@
-{"id":"P107","batch_id":"20261230-dot-07","path":"p107-date-span","title":"历日刻度","summary":"前推公历日数区间端点、闰年/闰日及整数日期偏移","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P107",
+  "batch_id": "20261230-dot-07",
+  "path": "p107-date-span",
+  "title": "历日刻度",
+  "summary": "前推公历日数区间端点、闰年/闰日及整数日期偏移",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "ff9529649c379d57b7cc2ebe07e8bc8fbbb27157b7c9215879b11d3db290d357",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-07/B/P107.md"
+  ]
+}

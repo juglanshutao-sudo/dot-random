@@ -1,0 +1,25 @@
+{"id":"P109","title":"面积收敛仪","summary":"复合梯形与Simpson真实误差、解析对照及有限光滑收敛反例","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p109-quadrature","review":"independent_pending","references":["https://persson.berkeley.edu/math128a/lecture_notes/math128a_lecture_notes_chapter_4.html","https://ocw.mit.edu/ans7870/textbooks/Strang/Edited/Calculus_Study_Guide/5.pdf","https://www.cmor-faculty.rice.edu/~caam553/repo/public_html/caam453.pdf"]}
+32a016a85e8d056023534bdf062913cb362a053166423f16ab78f7217a7f1b23  index.html
+bbb699096f12925ebeb41f774c654dbbe7263ce77b9b7377214f603321e5faca  model.js
+fe45d098e2423332705b8aecea45b8fdbd7c14b6d805afa1ee5102425e8a7a4f  app.js
+c64be519c53178e0b049547bfde82145c81c50e7378adbf087bc7faee87698c1  evidence/experiment.json
+✔ hand trapezoid and Simpson x² (6.279361ms)
+✔ analytic convergence and nonsmooth order (0.53966ms)
+✔ independent panel summation (5.755541ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 605.47245
+square trap observed order 1.9999999999980318 simpson observed order None
+quartic trap observed order 1.9999735830623266 simpson observed order 4.0000000050385545
+exp trap observed order 1.9999955973467805 simpson observed order 3.9999983109348145
+sin trap observed order 2.0000434555035667 simpson observed order 4.000310152465408
+cusp trap observed order 1.9889926992039855 simpson observed order 2.499730373429396
+kink trap observed order 1.9999999999955715 simpson observed order None
+54 archived+ 48 extra independent SciPy measured quadrature, analytic integral checked via adaptive integration; max absolute error 3.3306690738754696e-15
+320 hand x² values, exact-order no divide by zero, max grid, invalid odd/empty/oversize, no error/network/overflow
+1440 hand x² values, exact-order no divide by zero, max grid, invalid odd/empty/oversize, no error/network/overflow

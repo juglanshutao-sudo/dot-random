@@ -1,133 +1,390 @@
 {
   "batch_id": "20261230-dot-07",
-  "status": "14_source_checkpoints_not_accepted",
-  "baseline": "d05ca26b9e8a6b51c7bce6b76d9d01cff05e292c",
+  "mode": "create_batch",
   "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "d05ca26b9e8a6b51c7bce6b76d9d01cff05e292c",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P97",
-      "candidate": "非线性单摆积分能量实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p97-pendulum-energy",
-      "entry_sha256": "892036cb5a78fbe45828416a391c6be5cb2f5a2fc546f97a0a274fbac80193f9"
+      "author": "mechanics03",
+      "title": "摆钟守恒实验",
+      "summary": "非线性无阻尼单摆三种数值积分与同长时能量误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "892036cb5a78fbe45828416a391c6be5cb2f5a2fc546f97a0a274fbac80193f9",
+      "entry_blob_sha": "915510bd024d01cd3553dd233c8380806c256cd8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/A/P97.md",
+        "_lab/reviews/batch-07/B/P97.md",
+        "_lab/reviews/batch-07/root/P97.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P98",
-      "candidate": "薄透镜成像光线追迹",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p98-lens-rays",
-      "entry_sha256": "5b8218559af44f1527835dae8c75a90c359615d58301980e9f18359d35f7ef14"
+      "author": "mechanics03",
+      "title": "光线会合图",
+      "summary": "理想薄透镜近轴主光线、虚实成像和焦点退化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "5b8218559af44f1527835dae8c75a90c359615d58301980e9f18359d35f7ef14",
+      "entry_blob_sha": "de28cda516d206f40ee2cd5a02e9db5e39bb7502",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/visual03/P98.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P99",
-      "candidate": "理想运放增益与饱和",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p99-opamp-rails",
-      "entry_sha256": "eb340ed5953a4dbf2df33f392319c93bfb39ad753d80d45e11f298788f27e5f6"
+      "author": "mechanics03",
+      "title": "运放剪幅台",
+      "summary": "理想反相同相运放闭环增益、轨限幅及饱和节点虚短失效",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "eb340ed5953a4dbf2df33f392319c93bfb39ad753d80d45e11f298788f27e5f6",
+      "entry_blob_sha": "1ca7a07a8d5eec5fbc29d2c6b9fcebbcaafd9f28",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/visual03/P99.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P100",
-      "candidate": "静水压力中心图解",
+      "path": "p100-gate-pressure",
+      "author": "mechanics03",
+      "title": "静水闸板图解",
+      "summary": "倾斜矩形板全浸/分浸、静水压力积分与压力中心",
+      "version": "0.1.1",
       "exploration": false,
-      "status": "planned"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "75f5b7d9720c37d8c785f3ef4b9b62e63f2820eb65acb54fc454187b6ed61ca1",
+      "entry_blob_sha": "aca8ba0ccee21527c6285112de7e032e87f3122f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/utility03/P100.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-07/utility03/P100-v0.1.0.md"
+      ]
     },
     {
       "id": "P101",
-      "candidate": "多米诺铺格谜题",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p101-domino-register",
-      "entry_sha256": "5ed2b15c3d39aa3d25b362d650665cfcdd4b3d2bd636c6c0a0899d59796389d0"
+      "author": "visual03",
+      "title": "骨牌档案馆",
+      "summary": "骨牌无序库存精确覆盖、四关唯一解、撤销和死路提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "5ed2b15c3d39aa3d25b362d650665cfcdd4b3d2bd636c6c0a0899d59796389d0",
+      "entry_blob_sha": "77c5c7ec6d08549d5e51d6fe39b752895769905e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/A/P101.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P102",
-      "candidate": "地图着色谜题",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p102-map-color",
-      "entry_sha256": "ce1f097e7544f1e85da04315779ad2d423faa2625c91e1f656b0b6b3043fe4ed"
+      "author": "visual03",
+      "title": "边界调色员",
+      "summary": "四原创区域地图、邻接图、最少色穷举证明、冲突诊断与提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ce1f097e7544f1e85da04315779ad2d423faa2625c91e1f656b0b6b3043fe4ed",
+      "entry_blob_sha": "9178c22c394c6426b9c19decf61220a7e73a2fa7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/A/P102.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P103",
-      "candidate": "纹理噪声接缝导数实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p103-noise-seams",
-      "entry_sha256": "e6c93bd366a5fb62f83ccc3f8b915e6d0ed0150aa074236d6327acf579a5e288"
+      "author": "visual03",
+      "title": "噪声接缝实验室",
+      "summary": "同随机格值噪声线性、三次、五次权重的解析及差分接缝导数连续性2592行原始实验",
+      "version": "0.1.1",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e6c93bd366a5fb62f83ccc3f8b915e6d0ed0150aa074236d6327acf579a5e288",
+      "entry_blob_sha": "c3e8affe64de131adcf350afd57ad2dc96f9cdfb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/A/P103.md",
+        "_lab/reviews/batch-07/B/P103.md",
+        "_lab/reviews/batch-07/root/P103.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-07/B/P103-pre-revision.md"
+      ]
     },
     {
       "id": "P104",
-      "candidate": "透视投影互动图册",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p104-perspective-atlas",
-      "entry_sha256": "41a7751d885d9b38ed374b10e841027445ce40c19645cc2f20965274a84471aa"
+      "author": "visual03",
+      "title": "视线图册",
+      "summary": "中心透视盒型图、相机视点地平线及三轴消失点、顶视示意",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "41a7751d885d9b38ed374b10e841027445ce40c19645cc2f20965274a84471aa",
+      "entry_blob_sha": "e1df23b34706d6639d12f4d80e415f190b5ea1d0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/A/P104.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P105",
-      "candidate": "Markdown表格整形",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p105-md-table",
-      "entry_sha256": "c3f68f6123963b1146537f10910c90d51355f800ddf577e50620a51557bb644e"
+      "author": "utility03",
+      "title": "表格排字台",
+      "summary": "独立Markdown表格对齐整形、转义及TSV转Markdown",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "c3f68f6123963b1146537f10910c90d51355f800ddf577e50620a51557bb644e",
+      "entry_blob_sha": "ab471f6d79b32df3ba3b812df9cc681300171538",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/B/P105.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-07/B/P105-before-fix.md"
+      ]
     },
     {
       "id": "P106",
-      "candidate": "JSON Pointer/Patch沙盒",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p106-json-patch",
-      "entry_sha256": "ee90380eda7dc9b8cc89eca800671306780be883ffe4857fbd42289ad70ad3b5"
+      "author": "utility03",
+      "title": "JSON 手术台",
+      "summary": "有限JSON Pointer/Patch严格解析和原子预演沙盒",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ee90380eda7dc9b8cc89eca800671306780be883ffe4857fbd42289ad70ad3b5",
+      "entry_blob_sha": "7332f5093ca44c87af5cd49307a9012b4d43b1c1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/B/P106.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P107",
-      "candidate": "公历日期间隔",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p107-date-span",
-      "entry_sha256": "ff9529649c379d57b7cc2ebe07e8bc8fbbb27157b7c9215879b11d3db290d357"
+      "author": "utility03",
+      "title": "历日刻度",
+      "summary": "前推公历日数区间端点、闰年/闰日及整数日期偏移",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ff9529649c379d57b7cc2ebe07e8bc8fbbb27157b7c9215879b11d3db290d357",
+      "entry_blob_sha": "e455afbbcff4010fdedfcf06bc93d397a5030898",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/B/P107.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P108",
-      "candidate": "SVG静态无障碍核验",
+      "path": "p108-svg-a11y",
+      "author": "utility03",
+      "title": "矢量语义校验台",
+      "summary": "不渲染输入SVG的有限静态名称、描述、role与ID引用审查",
+      "version": "0.1.1",
       "exploration": false,
-      "status": "planned"
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e5dbb3792736d35108b1da7ff8646dabd40cbc9e92329049d0ca6f5c955398ea",
+      "entry_blob_sha": "e4c00229d4e9dc9788ba7640f4b75cd6d01370cf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/B/P108.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-07/B/P108-before-fix.md"
+      ]
     },
     {
       "id": "P109",
-      "candidate": "数值求积误差实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p109-quadrature",
-      "entry_sha256": "32a016a85e8d056023534bdf062913cb362a053166423f16ab78f7217a7f1b23"
+      "author": "systems03",
+      "title": "面积收敛仪",
+      "summary": "复合梯形与Simpson真实误差、解析对照及有限光滑收敛反例",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "32a016a85e8d056023534bdf062913cb362a053166423f16ab78f7217a7f1b23",
+      "entry_blob_sha": "ec72caac742d6caf150102b91812b5ecc7149059",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/A/P109.md",
+        "_lab/reviews/batch-07/B/P109.md",
+        "_lab/reviews/batch-07/root/P109.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P110",
-      "candidate": "优先队列操作量实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p110-priority-queue",
-      "entry_sha256": "65b670b28a4567b126322c5adb19229c86bac79220620c2b5da6f20866228e42"
+      "author": "systems03",
+      "title": "队首的代价",
+      "summary": "二叉最小堆和排序数组优先队列真实比较与元素写入实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "65b670b28a4567b126322c5adb19229c86bac79220620c2b5da6f20866228e42",
+      "entry_blob_sha": "54f9a72691a99f0f1861ec09891f39f5e953961b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/A/P110.md",
+        "_lab/reviews/batch-07/B/P110.md",
+        "_lab/reviews/batch-07/root/P110.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P111",
-      "candidate": "并查集图解",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p111-union-forest",
-      "entry_sha256": "3b65974e5ffe76b41bcadb3eb00058a3b2ca3a775a80970a2e1ebff87e9dfc28"
+      "author": "systems03",
+      "title": "森林压缩台",
+      "summary": "并查集真实父指针、按规模合并与路径压缩结构观察",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3b65974e5ffe76b41bcadb3eb00058a3b2ca3a775a80970a2e1ebff87e9dfc28",
+      "entry_blob_sha": "a4be59b8cf467b8148c4a9909e3561a52bb304d0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/B/P111.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P112",
-      "candidate": "AVL旋转图解",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p112-avl",
-      "entry_sha256": "cd0bfa969e32f3ef0493df706e179d0e8bf09ddc0e6b85cf5d8238bed47e043a"
+      "author": "systems03",
+      "title": "旋转书架",
+      "summary": "AVL插入删除与真实原子旋转前后局部子树可视化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "cd0bfa969e32f3ef0493df706e179d0e8bf09ddc0e6b85cf5d8238bed47e043a",
+      "entry_blob_sha": "2d64c060ac6c4a8f96bc8ef31bcda5a35cdcdcfd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-07/B/P112.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 14,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

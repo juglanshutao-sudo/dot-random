@@ -5,4 +5,4 @@
 - [Texas A&M Map Coloring](https://see-math.math.tamu.edu/SEE-ProgDescAct/articles/MapColoring/MapColoring.html)：真实教学活动，通常让学生动手涂色。
 - [Map solver by kleemans](https://www.kleemans.ch/four-color-theorem-map-solver)：边缘邻接、回溯与最优区别。
 ## 迭代
-V0 连接与邻接、穷举和单测；V1 地图及色板；V2 冲突、死路、提示及撤销；V3 真实浏览器四关完成、冲突、窄屏和离线。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。日志截图 evidence。
+V0 连接与邻接、穷举和单测；V1 地图及色板；V2 冲突、死路、提示及撤销；V3 真实浏览器四关完成、冲突、窄屏和离线。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。日志截图 evidence。

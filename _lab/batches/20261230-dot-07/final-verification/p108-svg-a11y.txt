@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ valid simple names and descriptions (15.764073ms)
+✔ duplicate and dangling references (9.508661ms)
+✔ unsafe content inert (0.330322ms)
+✔ malformed XML subset rejected (0.40173ms)
+✔ XML entity decode and role missing label (0.252099ms)
+✔ mixed URL references not masked by initial local (0.612136ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 753.996911
+
+$ python browser_test.py
+PASS name/reference/duplicates/JSON/inert script and external href/doctype rejection/mobile/offline

@@ -1,0 +1,19 @@
+{"id":"P104","path":"p104-perspective-atlas","title":"视线图册","summary":"中心透视盒型图、相机视点地平线及三轴消失点、顶视示意","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+41a7751d885d9b38ed374b10e841027445ce40c19645cc2f20965274a84471aa  index.html
+0df514b227ea1266c09fb394d5bde398a7578205bbd60c09ac6aa6b2c8982304  core.js
+7666ddf2f50b76f41410e68b91c23e4dd948cbd396f762780ebd1abb89a2c149  ui.js
+✔ one point, depth scaling (46.891936ms)
+✔ horizontal vanishing points lie on horizon, edge collinearity (39.329099ms)
+✔ near clipping rejection and visibility above/below (9.151771ms)
+✔ orbit shows box side faces (21.948619ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1846.882499
+432 camera parameter corner configurations: independently composed rotations, all 8 projections, axis VP/edge collinearity/face culling/horizon matched; max pixel error 2.2737367544323206e-13
+320 one/two/three VPs, two directional guides, horizon vs eye-height/pitch, hidden/guide toggle/extreme bounds, no errors/network/overflow
+1440 one/two/three VPs, two directional guides, horizon vs eye-height/pitch, hidden/guide toggle/extreme bounds, no errors/network/overflow

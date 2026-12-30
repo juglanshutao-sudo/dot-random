@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p100-gate-pressure/browser_test.py", line 9, in <module>
+    pg.goto((r/'index.html').as_uri());assert abs(float(pg.locator('#stats b').first.inner_text())-88.29)<1e-6;assert pg.locator('#pressure path').first.get_attribute('fill')=='none'
+                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

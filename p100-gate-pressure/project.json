@@ -1,0 +1,31 @@
+{
+  "id": "P100",
+  "batch_id": "20261230-dot-07",
+  "path": "p100-gate-pressure",
+  "title": "静水闸板图解",
+  "summary": "倾斜矩形板全浸/分浸、静水压力积分与压力中心",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "75f5b7d9720c37d8c785f3ef4b9b62e63f2820eb65acb54fc454187b6ed61ca1",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-07/utility03/P100.md"
+  ]
+}

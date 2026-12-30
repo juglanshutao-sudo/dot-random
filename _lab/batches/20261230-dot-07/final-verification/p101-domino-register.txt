@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ each pair once and uniqueness (208.438351ms)
+✔ rectangular adjacency boundary (2.394613ms)
+✔ invalid pair rejected (2.655307ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 822.584385
+
+$ python browser_test.py
+PASS four unique inventory-cover solutions, undo, mobile offline

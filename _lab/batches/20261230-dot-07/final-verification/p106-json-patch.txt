@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ pointer escapes and own keys (13.583572ms)
+✔ array add insert, append, remove replace (4.980239ms)
+✔ atomic test and missing path (1.730366ms)
+✔ root and prototype data safe (0.334754ms)
+✔ strict parse and unsupported operation (0.319562ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 519.395751
+
+$ python browser_test.py
+PASS escaped pointer, patch, atomic failure, export, unsupported, mobile/offline

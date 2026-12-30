@@ -1,1 +1,30 @@
-{"id":"P103","path":"p103-noise-seams","title":"噪声接缝实验室","summary":"同随机格值噪声线性、三次、五次权重的解析及差分接缝导数连续性2592行原始实验","version":"0.1.1","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P103",
+  "path": "p103-noise-seams",
+  "title": "噪声接缝实验室",
+  "summary": "同随机格值噪声线性、三次、五次权重的解析及差分接缝导数连续性2592行原始实验",
+  "version": "0.1.1",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-07",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "e6c93bd366a5fb62f83ccc3f8b915e6d0ed0150aa074236d6327acf579a5e288",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-07/A/P103.md",
+    "_lab/reviews/batch-07/B/P103.md",
+    "_lab/reviews/batch-07/root/P103.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

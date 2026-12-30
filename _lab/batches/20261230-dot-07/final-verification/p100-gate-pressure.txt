@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ vertical surface at free surface (3.185951ms)
+✔ full submerged trapezoid (0.252928ms)
+✔ partial submerged triangular load (0.121937ms)
+✔ horizontal and dry cases (1.991486ms)
+✔ inclined numerical quadrature independent (36.545675ms)
+✔ invalid parameters (2.339418ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 482.13763
+
+$ python browser_test.py
+PASS offline vertical/partial/horizontal/dry, angle, invalidation, 390px

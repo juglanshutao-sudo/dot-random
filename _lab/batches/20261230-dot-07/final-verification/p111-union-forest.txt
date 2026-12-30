@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ chain path compression actual pointers (133.520232ms)
+✔ size merge, root size and independent connectivity oracle (182.210795ms)
+✔ invalid and deterministic ties (2.775635ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1161.260869
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

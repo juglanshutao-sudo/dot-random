@@ -1,0 +1,27 @@
+{
+  "id": "P108",
+  "batch_id": "20261230-dot-07",
+  "path": "p108-svg-a11y",
+  "title": "矢量语义校验台",
+  "summary": "不渲染输入SVG的有限静态名称、描述、role与ID引用审查",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "e5dbb3792736d35108b1da7ff8646dabd40cbc9e92329049d0ca6f5c955398ea",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-07/B/P108.md"
+  ]
+}
