@@ -1,0 +1,28 @@
+{"id":"P158","title":"流式榜单","summary":"有界最小堆Top-k与完整稳定排序真实比较计数和反例","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p158-top-k","review":"independent_pending","references":["https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/5-pqueue-pqclient/","https://web.engr.oregonstate.edu/~huanlian/algorithms_course/1-datastructures/heap_apps.html","https://algs4.cs.princeton.edu/24pq/"]}
+5a5035e34b5dd001ffdf6b6b97ab99f6b9b5105d6ec96fc1d2ee7d5ade62682b  index.html
+7396d839266d578885ebde8df7b1093dfc4fefd96dc9fededcac93b59b24ed1b  model.js
+6055d7aff8cbdabd22d8a5a4c3eb0a98d87f3da78e9ddbd7f534991f1046abcd  app.js
+cc04267b06427d5f36b0d0657ec429324ac5b0ced4fdd46d1c81f36fa498d413  evidence/experiment.json
+✔ stable tie and k=0 / k>N (9.429472ms)
+✔ 100 fixed streams independent stable rank oracle at varied k (290.142635ms)
+✔ count example and invalid (2.186433ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1073.623961
+uniform 5 11742 77187
+uniform 50 35277 77187
+uniform 500 95238 77187
+ascending 5 44785 47593
+ascending 50 99410 47593
+ascending 500 57572 47593
+ties 5 10616 72645
+ties 50 26334 72645
+ties 500 103566 72645
+180 archived +105 extra streams; Python stable order/heapq oracle and indexed comparison metrics exact
+320 10000 ties all5000 actual DOM stable ranking, k>N/0, invalid clear, no network/errors/overflow
+1440 10000 ties all5000 actual DOM stable ranking, k>N/0, invalid clear, no network/errors/overflow

@@ -1,154 +1,386 @@
 {
   "batch_id": "20261230-dot-10",
-  "target": 16,
   "mode": "create_batch",
-  "status": "source_checkpoint_not_accepted",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "4c72e656bc2c7a19c8d68f8883f0357400c96b49",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P145",
-      "title": "数值微分误差",
-      "author": "mechanics03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p145-complex-step",
-      "entry_sha256": "44f51a16a63498ae9a7ac614f7a57e5334233b83bddc4d4a9971f32f988a911f"
+      "author": "mechanics03",
+      "title": "微分舍入实验",
+      "summary": "实差分与真正复步微分270组固定步长实验、消减和解析边界",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "44f51a16a63498ae9a7ac614f7a57e5334233b83bddc4d4a9971f32f988a911f",
+      "entry_blob_sha": "071a6ba291b32f4e4973f3486784d271034e34bc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/A/P145.md",
+        "_lab/reviews/batch-10/B/P145.md",
+        "_lab/reviews/batch-10/root/P145.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P146",
-      "title": "简支梁剪力弯矩",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p146-beam-diagram",
-      "entry_sha256": "e3b469ea5ed3b1e0247cddd963d6a6f87947ffbb4a3adbb337e72eeb368d0066"
+      "author": "mechanics03",
+      "title": "简支梁剖面图",
+      "summary": "简支梁集中/分段均布载荷解析反力、剪力跳跃和弯矩极值",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e3b469ea5ed3b1e0247cddd963d6a6f87947ffbb4a3adbb337e72eeb368d0066",
+      "entry_blob_sha": "004707bad97d6687f7364f004b5201a835c73fb4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/visual03/P146.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P147",
-      "title": "理想变压器相量",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p147-transformer-phasor",
-      "entry_sha256": "284ab00afbf4951db4387d985513d4ed2c91a7a4c84b45e3f2cbf9f4f1b08b11"
+      "author": "mechanics03",
+      "title": "变压相量台",
+      "summary": "理想变压器同名端、交流相量与复阻抗反射和复功率验算",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "284ab00afbf4951db4387d985513d4ed2c91a7a4c84b45e3f2cbf9f4f1b08b11",
+      "entry_blob_sha": "fbdb422819ccb8b5247ab9c702dde26aade51b29",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/visual03/P147.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-10/visual03/P147-v0.1.0.md"
+      ]
     },
     {
       "id": "P148",
-      "title": "理想液压活塞",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p148-pascal-pistons",
-      "entry_sha256": "009a3e00ebaaa8860a31adaf8811831c3b1dbaf9284021c9f85a624f8515c8a0"
+      "author": "mechanics03",
+      "title": "液压等积图",
+      "summary": "理想双活塞帕斯卡压力增量、力面积比及排量功守恒",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "009a3e00ebaaa8860a31adaf8811831c3b1dbaf9284021c9f85a624f8515c8a0",
+      "entry_blob_sha": "074180a64b811097383068da90223327f5234616",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/utility03/P148.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P149",
-      "title": "Hitori逻辑谜题",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p149-hitori",
-      "entry_sha256": "8feacb7f64d706313b732b487f841bca789f911fd7ed154b3ea2c6d785c13a21"
+      "author": "visual03",
+      "title": "独数墨阵",
+      "summary": "四原创唯一Hitori数字去重复遮黑、白格连通和冲突提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "8feacb7f64d706313b732b487f841bca789f911fd7ed154b3ea2c6d785c13a21",
+      "entry_blob_sha": "6fb72d46e18da54d6b80de11d7044234e943b00d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/A/P149.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P150",
-      "title": "Tents & Trees逻辑谜题",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p150-tents-camp",
-      "entry_sha256": "bd91e01ba922da187ccea2a43abc4693ab15a16ca8e49417495d17f335c99a29"
+      "author": "visual03",
+      "title": "林地扎营记",
+      "summary": "四原创唯一帐篷营地，树帐一一匹配、八邻分离、行列约束与提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "bd91e01ba922da187ccea2a43abc4693ab15a16ca8e49417495d17f335c99a29",
+      "entry_blob_sha": "90d5eeeb6482446380426c3c893cedf4f30354ac",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/A/P150.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P151",
-      "title": "栅格多边形扫描线",
-      "author": "visual03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p151-polygon-raster",
-      "entry_sha256": "553d3507699d812f926d3d5c2c71e8d5cc07f367f4c3ddd4819767e459840790"
+      "author": "visual03",
+      "title": "像素填充观察站",
+      "summary": "凸凹简单多边形半开像素中心奇偶射线与扫描线48组逐像素/计数对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "553d3507699d812f926d3d5c2c71e8d5cc07f367f4c3ddd4819767e459840790",
+      "entry_blob_sha": "6c001bdc0075502ab48eb6b5eff5892423d48cc4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/A/P151.md",
+        "_lab/reviews/batch-10/B/P151.md",
+        "_lab/reviews/batch-10/root/P151.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P152",
-      "title": "四叉树图像马赛克",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p152-quadtree-mosaic",
-      "entry_sha256": "67b94ee7ee8dded930c682cfa2613d9ae39ebfa5da5c86c2787b4d88f879756d"
+      "author": "visual03",
+      "title": "方块分色铺",
+      "summary": "64×64本地图像四叉树方差细分、手动合并/撤销、区域统计与SVG镶嵌导出",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "67b94ee7ee8dded930c682cfa2613d9ae39ebfa5da5c86c2787b4d88f879756d",
+      "entry_blob_sha": "4490afd02d718ebadafed1923c46fb135cc0f753",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/A/P152.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-10/A/P152-v0.1.0.md"
+      ]
     },
     {
       "id": "P153",
-      "title": "SemVer版本优先级",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p153-semver-order",
-      "entry_sha256": "1d400b62152e243bc368d56b604f12f7230a0409fa6d27e37ae6f6b34a7f814d"
+      "author": "utility03",
+      "title": "版本阶梯",
+      "summary": "严格SemVer 2.0.0优先级比较、稳定排序与任意长数字精度",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "1d400b62152e243bc368d56b604f12f7230a0409fa6d27e37ae6f6b34a7f814d",
+      "entry_blob_sha": "3caccaafa2ab2728d72d0bf97e2a9e022f48850b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/B/P153.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P154",
-      "title": "CSS选择器特异性",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p154-specificity",
-      "entry_sha256": "ff0858316bd26e5b9db4febec33ed88d4ab27d42b18a64e4a8ffa1d07cad9b35"
+      "author": "utility03",
+      "title": "选择器三栏秤",
+      "summary": "有限CSS specificity三元组与:is/:where/:not/:has参数规则",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ff0858316bd26e5b9db4febec33ed88d4ab27d42b18a64e4a8ffa1d07cad9b35",
+      "entry_blob_sha": "957eca148ee379c5453360feb50041b0b034dafb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/B/P154.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P155",
-      "title": "换行与空白审计",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p155-eol-audit",
-      "entry_sha256": "f74c567811873fa94c11976e49962bd8b34fffe50d1a78660fe367865f9960ac"
+      "author": "utility03",
+      "title": "行尾字节尺",
+      "summary": "UTF8原始CRLF/LF/CR、末尾空白和BOM审计，仅换行替换副本",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f74c567811873fa94c11976e49962bd8b34fffe50d1a78660fe367865f9960ac",
+      "entry_blob_sha": "5d96e271f618d00340fff9dfda6c448b446bbbae",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/B/P155.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P156",
-      "title": "LaTeX配对检查",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p156-tex-pairs",
-      "entry_sha256": "7d853c7370a2168fcc1afc26ae804b48945114d80308c578b7af1e41d936a391"
+      "author": "utility03",
+      "title": "公式配对仪",
+      "summary": "LaTeX数学源码有限括号、left/right、环境嵌套静态检查",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "7d853c7370a2168fcc1afc26ae804b48945114d80308c578b7af1e41d936a391",
+      "entry_blob_sha": "795bb31f110638746260f62e6a7f914922fa64a6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/B/P156.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P157",
-      "title": "整数差分变长编码",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p157-varint",
-      "entry_sha256": "ebec1158f7ad09b288105c01be90b88bcdff237cf27050e6ed3bd90d44c14a9c"
+      "author": "systems03",
+      "title": "整数折叠仓",
+      "summary": "原始和差分ZigZag varint真实字节量、int32解码及反例",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ebec1158f7ad09b288105c01be90b88bcdff237cf27050e6ed3bd90d44c14a9c",
+      "entry_blob_sha": "30cdeb6b3140a07dbcb7cad83f3c836ff26c5881",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/A/P157.md",
+        "_lab/reviews/batch-10/B/P157.md",
+        "_lab/reviews/batch-10/root/P157.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P158",
-      "title": "流式Top-k",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p158-top-k",
-      "entry_sha256": "5a5035e34b5dd001ffdf6b6b97ab99f6b9b5105d6ec96fc1d2ee7d5ade62682b"
+      "author": "systems03",
+      "title": "流式榜单",
+      "summary": "有界最小堆Top-k与完整稳定排序真实比较计数和反例",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5a5035e34b5dd001ffdf6b6b97ab99f6b9b5105d6ec96fc1d2ee7d5ade62682b",
+      "entry_blob_sha": "9658d4dfe54ab508063a740bb0e3860ceccc152d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/A/P158.md",
+        "_lab/reviews/batch-10/B/P158.md",
+        "_lab/reviews/batch-10/root/P158.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P159",
-      "title": "后缀数组",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p159-suffix-array",
-      "entry_sha256": "e40f039e3e0acf872b7efe96d771cd63d4a46ea4a95ebfe36671d368db9d0c89"
+      "author": "systems03",
+      "title": "后缀折页索引",
+      "summary": "后缀数组真实二分匹配区间、重叠与Unicode码点",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e40f039e3e0acf872b7efe96d771cd63d4a46ea4a95ebfe36671d368db9d0c89",
+      "entry_blob_sha": "784094855624979abae7fe18907bd4107bbb5b67",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/B/P159.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P160",
-      "title": "Floyd-Warshall",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p160-floyd",
-      "entry_sha256": "d9f4af1ded1519fbeda7d6b07d16504f69c2e8834c32109b63f69e94b9b122e8"
+      "author": "systems03",
+      "title": "距离矩阵折叠",
+      "summary": "Floyd-Warshall全源距离逐阶段、路径重建和可达负环诊断",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d9f4af1ded1519fbeda7d6b07d16504f69c2e8834c32109b63f69e94b9b122e8",
+      "entry_blob_sha": "f07cf56901c3630d45043e62cb1233d14b7d5293",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-10/B/P160.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 15,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

@@ -1,0 +1,46 @@
+{"id":"P145","batch_id":"20261230-dot-10","path":"p145-complex-step","title":"微分舍入实验","summary":"实差分与真正复步微分270组固定步长实验、消减和解析边界","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+44f51a16a63498ae9a7ac614f7a57e5334233b83bddc4d4a9971f32f988a911f  index.html
+896f10b420e2917372d0feae3cb44d36cf626737e2df3b0f5893502904534262  model.js
+569f1d049ce94d6a68f6a56b417923c87d5c8ba27fedc9382c233da572338572  app.js
+303ae71ab6b488d8dfc7f6dd5198528c797addf7705a4c2278f78bf947c412dd  evidence/experiment.csv
+✔ genuine complex sine and exponent (1.062265ms)
+✔ complex polynomial multiplication (1.23241ms)
+✔ analytic complex derivative tiny step (4.525844ms)
+✔ order ratios before cancellation (4.568997ms)
+✔ zero derivative handled absolute metric (0.374782ms)
+✔ invalid and nonanalytic choice rejected (1.496828ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 299.054917
+sin -1.2 best errors 4.3610515199077327e-10 2.4329982473147993e-12 0
+sin 0.3 best errors 1.4298600081730228e-09 1.4325651775948245e-11 0
+sin 1.7 best errors 3.6633062694413354e-09 4.2971182168116684e-13 0
+sin -3.0 best errors 5.837409000619687e-09 1.0126011140698665e-11 0
+sin 0.0 best errors 0 0 0
+sin 3.0 best errors 5.264821245631879e-09 1.0126011140698665e-11 0
+sin 0.816496580927726 best errors 2.748729910351244e-09 1.2030265672535734e-11 0
+sin 1.5707963267948966 best errors 6.123233995736766e-17 6.123233995736766e-17 0
+exp -1.2 best errors 2.1018867757405246e-09 6.3408167605416565e-12 0
+exp 0.3 best errors 5.063076624622909e-09 2.1744828160308316e-11 0
+exp 1.7 best errors 3.694193573267057e-08 1.269393479219616e-10 0
+exp -3.0 best errors 1.497427667973561e-10 1.1781686737322161e-12 0
+exp 0.0 best errors 6.07747097092215e-09 1.2102319146833906e-11 0
+exp 3.0 best errors 1.3384944708150215e-07 4.431299771567865e-10 0
+exp 0.816496580927726 best errors 8.229679160365322e-09 1.4028778139163478e-11 0
+exp 1.5707963267948966 best errors 3.1172787906541544e-08 8.65432170371605e-11 0
+poly -1.2 best errors 3.0086943603180316e-08 1.1112266662394177e-10 0
+poly 0.3 best errors 1.2290381601332001e-08 2.241717922402131e-11 0
+poly 1.7 best errors 1.8971222814911926e-08 9.743050810584464e-11 0
+poly -3.0 best errors 6.311893230304122e-08 2.970033108340431e-10 0
+poly 0.0 best errors 5.3510973430093145e-11 2.000177801164682e-12 0
+poly 3.0 best errors 6.311893230304122e-08 2.970033108340431e-10 0
+poly 0.816496580927726 best errors 2.220446049250313e-16 2.220446049250313e-16 2.163149366939414e-18
+poly 1.5707963267948966 best errors 6.097525151460559e-09 1.467297394697198e-10 0
+270 archived + 450 extra rows, independent 90-digit analytic and complex evaluations; real floating rounding bound, max complex estimate abs 7.105427357601002e-15
+320 actual h=1e-30 collapse vs x0, all3 exports independent cmath, slider/graph, blank/out-of-range, no network/errors/overflow
+1440 actual h=1e-30 collapse vs x0, all3 exports independent cmath, slider/graph, blank/out-of-range, no network/errors/overflow

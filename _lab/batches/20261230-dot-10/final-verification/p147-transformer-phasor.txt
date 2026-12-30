@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ turn ratio and impedance reflection (6.109191ms)
+✔ complex power balance and inductive sign (0.306798ms)
+✔ capacitive load and pure reactive (2.623342ms)
+✔ open ideal and zero supply (0.573453ms)
+✔ step-up (1.020455ms)
+✔ invalid short, turns or bounds (0.523572ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 380.941602
+
+$ python browser_test.py
+PASS offline step-up/down, capacitive, open/zero, invalidation, 390px

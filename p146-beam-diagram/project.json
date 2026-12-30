@@ -1,1 +1,31 @@
-{"id":"P146","batch_id":"20261230-dot-10","path":"p146-beam-diagram","title":"简支梁剖面图","summary":"简支梁集中/分段均布载荷解析反力、剪力跳跃和弯矩极值","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P146",
+  "batch_id": "20261230-dot-10",
+  "path": "p146-beam-diagram",
+  "title": "简支梁剖面图",
+  "summary": "简支梁集中/分段均布载荷解析反力、剪力跳跃和弯矩极值",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "e3b469ea5ed3b1e0247cddd963d6a6f87947ffbb4a3adbb337e72eeb368d0066",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/visual03/P146.md"
+  ]
+}

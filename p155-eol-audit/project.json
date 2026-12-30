@@ -1,1 +1,27 @@
-{"id":"P155","batch_id":"20261230-dot-10","path":"p155-eol-audit","title":"行尾字节尺","summary":"UTF8原始CRLF/LF/CR、末尾空白和BOM审计，仅换行替换副本","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P155",
+  "batch_id": "20261230-dot-10",
+  "path": "p155-eol-audit",
+  "title": "行尾字节尺",
+  "summary": "UTF8原始CRLF/LF/CR、末尾空白和BOM审计，仅换行替换副本",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "f74c567811873fa94c11976e49962bd8b34fffe50d1a78660fe367865f9960ac",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/B/P155.md"
+  ]
+}

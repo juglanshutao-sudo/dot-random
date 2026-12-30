@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ central point load reactions and jump (6.472672ms)
+✔ uniform full length load (3.382616ms)
+✔ mixed distributed and point loads (2.172446ms)
+✔ endpoint loads exactly balanced locally (0.399168ms)
+✔ upward forces reverse bending (0.396362ms)
+✔ invalid geometry (0.930481ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 463.638782
+
+$ python browser_test.py
+PASS offline mixed/point/UDL, jump, endpoint, add/remove, invalidation, 390px

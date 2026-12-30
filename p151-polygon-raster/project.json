@@ -1,1 +1,30 @@
-{"id":"P151","path":"p151-polygon-raster","title":"像素填充观察站","summary":"凸凹简单多边形半开像素中心奇偶射线与扫描线48组逐像素/计数对照","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P151",
+  "path": "p151-polygon-raster",
+  "title": "像素填充观察站",
+  "summary": "凸凹简单多边形半开像素中心奇偶射线与扫描线48组逐像素/计数对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-10",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "553d3507699d812f926d3d5c2c71e8d5cc07f367f4c3ddd4819767e459840790",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/A/P151.md",
+    "_lab/reviews/batch-10/B/P151.md",
+    "_lab/reviews/batch-10/root/P151.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

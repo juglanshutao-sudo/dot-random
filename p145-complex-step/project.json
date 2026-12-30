@@ -1,1 +1,37 @@
-{"id":"P145","batch_id":"20261230-dot-10","path":"p145-complex-step","title":"微分舍入实验","summary":"实差分与真正复步微分270组固定步长实验、消减和解析边界","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+{
+  "id": "P145",
+  "batch_id": "20261230-dot-10",
+  "path": "p145-complex-step",
+  "title": "微分舍入实验",
+  "summary": "实差分与真正复步微分270组固定步长实验、消减和解析边界",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv",
+    "evidence/experiment.txt"
+  ],
+  "entry_sha256": "44f51a16a63498ae9a7ac614f7a57e5334233b83bddc4d4a9971f32f988a911f",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/A/P145.md",
+    "_lab/reviews/batch-10/B/P145.md",
+    "_lab/reviews/batch-10/root/P145.md"
+  ]
+}

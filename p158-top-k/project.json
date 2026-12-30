@@ -1,1 +1,36 @@
-{"id":"P158","title":"流式榜单","summary":"有界最小堆Top-k与完整稳定排序真实比较计数和反例","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p158-top-k","review":"independent_pending","references":["https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/5-pqueue-pqclient/","https://web.engr.oregonstate.edu/~huanlian/algorithms_course/1-datastructures/heap_apps.html","https://algs4.cs.princeton.edu/24pq/"]}
+{
+  "id": "P158",
+  "title": "流式榜单",
+  "summary": "有界最小堆Top-k与完整稳定排序真实比较计数和反例",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p158-top-k",
+  "references": [
+    "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/5-pqueue-pqclient/",
+    "https://web.engr.oregonstate.edu/~huanlian/algorithms_course/1-datastructures/heap_apps.html",
+    "https://algs4.cs.princeton.edu/24pq/"
+  ],
+  "batch_id": "20261230-dot-10",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "5a5035e34b5dd001ffdf6b6b97ab99f6b9b5105d6ec96fc1d2ee7d5ade62682b",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/A/P158.md",
+    "_lab/reviews/batch-10/B/P158.md",
+    "_lab/reviews/batch-10/root/P158.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

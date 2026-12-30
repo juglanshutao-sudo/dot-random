@@ -1,1 +1,26 @@
-{"id":"P152","path":"p152-quadtree-mosaic","title":"方块分色铺","summary":"64×64本地图像四叉树方差细分、手动合并/撤销、区域统计与SVG镶嵌导出","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P152",
+  "path": "p152-quadtree-mosaic",
+  "title": "方块分色铺",
+  "summary": "64×64本地图像四叉树方差细分、手动合并/撤销、区域统计与SVG镶嵌导出",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-10",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "67b94ee7ee8dded930c682cfa2613d9ae39ebfa5da5c86c2787b4d88f879756d",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/A/P152.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

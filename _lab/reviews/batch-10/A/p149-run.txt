@@ -1,0 +1,21 @@
+{"id":"P149","path":"p149-hitori","title":"独数墨阵","summary":"四原创唯一Hitori数字去重复遮黑、白格连通和冲突提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+8feacb7f64d706313b732b487f841bca789f911fd7ed154b3ea2c6d785c13a21  index.html
+9216257599a93617e4028aceb5e7dba80bf9c0fa7b1ce23cb7da4216f0173adf  core.js
+f33e1fc7fdd0cc21dcab188ecdf7a6cea6c08a38e1143de0f1789a7814f6ae76  ui.js
+✔ all four originals unique (45.199449ms)
+✔ duplicate and adjacent black rejection (0.18444ms)
+✔ partial solve and forced contradiction (3.003581ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 262.518344
+4 row options [8, 1, 5, 4] non-adjacent row-col feasible 12 unique connected solution black 4
+4 row options [5, 5, 5, 1] non-adjacent row-col feasible 2 unique connected solution black 5
+5 row options [1, 13, 3, 7, 4] non-adjacent row-col feasible 4 unique connected solution black 8
+5 row options [8, 3, 7, 7, 4] non-adjacent row-col feasible 48 unique connected solution black 7
+320 four actual puzzles, wrong white/no solution, hint paints black, complete/undo/reset, no errors/network/overflow
+1440 four actual puzzles, wrong white/no solution, hint paints black, complete/undo/reset, no errors/network/overflow

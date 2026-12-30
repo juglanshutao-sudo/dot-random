@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all four originals unique (71.896411ms)
+✔ duplicate and adjacent black rejection (0.495125ms)
+✔ partial solve and forced contradiction (8.260028ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 504.126445
+
+$ python browser_test.py
+PASS four unique Hitori levels, touching black rejection, undo, offline mobile

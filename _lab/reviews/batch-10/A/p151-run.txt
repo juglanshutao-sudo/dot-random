@@ -1,0 +1,21 @@
+{"id":"P151","path":"p151-polygon-raster","title":"像素填充观察站","summary":"凸凹简单多边形半开像素中心奇偶射线与扫描线48组逐像素/计数对照","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+553d3507699d812f926d3d5c2c71e8d5cc07f367f4c3ddd4819767e459840790  index.html
+8e32595e8ffe7ded1ec705da4d1aacb440f46d528cabc1bcbe576d2d7badde1c  core.js
+3c77fcaff714a577f2ae7efcb1237e5c896276099102ad7dafb37e0884bba89d  ui.js
+b9b0336c5aadbae2c9261ac672bf54eba8703543ae9cbe55e33483f10d0d4970  evidence/experiment.json
+442621bc58a0b836f8b9631a15f08d7556f0085b7d9e534d89b043041d516cfe  evidence/experiment.csv
+✔ half-open exact pixel centers on sides, vertex and horizontal edges (35.278818ms)
+✔ all fixed results exact and actual edge count (33.579951ms)
+✔ clipping negative or outside grid spans (0.40153ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 483.690059
+48 archived +7 extra integer boundary/negative/winding, all pixel-center masks and counts exact, CSV vertices exact.
+pixel comparisons 61440 ray/scan visits 389120 9728
+320 actual 3 mask Canvas pairs identical, valid0/invalid retained labelled, benchmark real CSV exact vertices/counts, no error/network/overflow
+1440 actual 3 mask Canvas pairs identical, valid0/invalid retained labelled, benchmark real CSV exact vertices/counts, no error/network/overflow

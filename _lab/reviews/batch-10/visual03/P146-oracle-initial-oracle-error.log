@@ -1,0 +1,7 @@
+6 [('point', 3, 3, 12)] [6.0, 6.0, 18.0, 0.0] [6.0, 6.0, 18.0, 0.0]
+x 0 [0.0, 6.0, 0.0] [6.0, 6.0, 0.0]
+Traceback (most recent call last):
+  File "[review]/visual03/p146_oracle.py", line 55, in <module>
+    assert all(math.isclose(a,b,rel_tol=8e-6,abs_tol=1e-8) for a,b in zip(v,expect))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

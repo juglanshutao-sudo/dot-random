@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ paired left/right invisible and differing delim valid (14.990796ms)
+✔ comments and escape (1.682834ms)
+✔ unclosed/mismatched structural (0.480656ms)
+✔ literal interval advisory, not structural error (0.138827ms)
+✔ verbatim and alignment cross checks (0.230293ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 409.140745
+
+$ python browser_test.py
+PASS sized/brace/env/math, comments, mismatch, alignment boundary, input stop, JSON, mobile/offline

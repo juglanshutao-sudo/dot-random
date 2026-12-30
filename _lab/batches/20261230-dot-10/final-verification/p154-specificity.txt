@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ basic count (5.618085ms)
+✔ max of functional argument (1.878149ms)
+✔ has relative and nesting (0.664598ms)
+✔ reject unsupported grammar (1.476184ms)
+✔ tuple not decimal and universal (0.328648ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 603.699666
+
+$ python browser_test.py
+PASS specificity tuples, :where/:is, error list, desktop/mobile and offline

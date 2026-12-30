@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ genuine complex sine and exponent (4.395332ms)
+✔ complex polynomial multiplication (1.467842ms)
+✔ analytic complex derivative tiny step (5.408681ms)
+✔ order ratios before cancellation (0.641193ms)
+✔ zero derivative handled absolute metric (5.294384ms)
+✔ invalid and nonanalytic choice rejected (1.955867ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 454.144275
+
+$ python browser_test.py
+PASS offline 3 curves, tiny step collapse, real complex detail, CSV, functions, blank invalidate, 390px

@@ -1,1 +1,27 @@
-{"id":"P153","batch_id":"20261230-dot-10","path":"p153-semver-order","title":"版本阶梯","summary":"严格SemVer 2.0.0优先级比较、稳定排序与任意长数字精度","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P153",
+  "batch_id": "20261230-dot-10",
+  "path": "p153-semver-order",
+  "title": "版本阶梯",
+  "summary": "严格SemVer 2.0.0优先级比较、稳定排序与任意长数字精度",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "1d400b62152e243bc368d56b604f12f7230a0409fa6d27e37ae6f6b34a7f814d",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/B/P153.md"
+  ]
+}

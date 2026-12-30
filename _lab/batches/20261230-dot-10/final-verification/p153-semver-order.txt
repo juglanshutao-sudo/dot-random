@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ spec canonical order (3.361911ms)
+✔ arbitrary long numeric compare (2.909929ms)
+✔ build ignored stable tie (0.425986ms)
+✔ strict rules (0.528702ms)
+✔ ASCII and numeric before nonnumeric (0.224851ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 234.411519
+
+$ python browser_test.py
+PASS long numeric, pre-release, stable build ties, invalid/stale, export, mobile/offline

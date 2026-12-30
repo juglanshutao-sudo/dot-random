@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ half-open exact pixel centers on sides, vertex and horizontal edges (13.403638ms)
+✔ all fixed results exact and actual edge count (43.260056ms)
+✔ clipping negative or outside grid spans (0.588289ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 293.217062
+
+$ python browser_test.py
+PASS 48 raw polygons and every CSV value, UI concave, zero seed, mobile offline

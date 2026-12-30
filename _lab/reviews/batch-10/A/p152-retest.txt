@@ -1,0 +1,18 @@
+{"id":"P152","path":"p152-quadtree-mosaic","title":"方块分色铺","summary":"64×64本地图像四叉树方差细分、手动合并/撤销、区域统计与SVG镶嵌导出","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+67b94ee7ee8dded930c682cfa2613d9ae39ebfa5da5c86c2787b4d88f879756d  index.html
+3c54998efdd6512811f14b9d20e9f5a8e52f64b5e70593808bd12709c6fdcf33  core.js
+a162c6dd41fa40c1eddfe850a974412d38e52fa1d1831e473430530760b96cb1  ui.js
+✔ uniform stays one leaf and exact color (5.861681ms)
+✔ split/merge coverage and global rounded reconstruction MSE (13.627037ms)
+✔ full-depth zero MSE and SVG geometry (25.68009ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 487.314745
+60 quadtree configs; independent source pixels, regional mean/variance and recursive threshold, exact leaf coverage/colors, reconstruction MSE
+320 actual auto/manual split+merge/undo, local synthetic PNG, exact 4 leaf SVG pixels/area/MSE0, invalid threshold retains, no errors/network/overflow
+1440 actual auto/manual split+merge/undo, local synthetic PNG, exact 4 leaf SVG pixels/area/MSE0, invalid threshold retains, no errors/network/overflow

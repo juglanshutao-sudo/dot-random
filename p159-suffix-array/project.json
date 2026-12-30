@@ -1,1 +1,32 @@
-{"id":"P159","title":"后缀折页索引","summary":"后缀数组真实二分匹配区间、重叠与Unicode码点","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p159-suffix-array","review":"independent_pending","references":["https://algs4.cs.princeton.edu/63suffix/","https://www.cs.cmu.edu/~15451-f18/lectures/lec24-sufftree.pdf","https://www.cs.yale.edu/homes/aspnes/pinewiki/SuffixArrays.html"]}
+{
+  "id": "P159",
+  "title": "后缀折页索引",
+  "summary": "后缀数组真实二分匹配区间、重叠与Unicode码点",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p159-suffix-array",
+  "references": [
+    "https://algs4.cs.princeton.edu/63suffix/",
+    "https://www.cs.cmu.edu/~15451-f18/lectures/lec24-sufftree.pdf",
+    "https://www.cs.yale.edu/homes/aspnes/pinewiki/SuffixArrays.html"
+  ],
+  "batch_id": "20261230-dot-10",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "e40f039e3e0acf872b7efe96d771cd63d4a46ea4a95ebfe36671d368db9d0c89",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/B/P159.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

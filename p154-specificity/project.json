@@ -1,1 +1,27 @@
-{"id":"P154","batch_id":"20261230-dot-10","path":"p154-specificity","title":"选择器三栏秤","summary":"有限CSS specificity三元组与:is/:where/:not/:has参数规则","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P154",
+  "batch_id": "20261230-dot-10",
+  "path": "p154-specificity",
+  "title": "选择器三栏秤",
+  "summary": "有限CSS specificity三元组与:is/:where/:not/:has参数规则",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "ff0858316bd26e5b9db4febec33ed88d4ab27d42b18a64e4a8ffa1d07cad9b35",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/B/P154.md"
+  ]
+}

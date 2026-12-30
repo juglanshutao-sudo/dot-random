@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ mixed and trailing whitespace (7.084597ms)
+✔ preserve BOM and nonterminator bytes (0.636555ms)
+✔ empty and EOF line not phantom (0.427279ms)
+✔ CRLF and CR conversion no add newline (0.277365ms)
+✔ strict encoding and binary controls (3.33075ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 352.975723
+
+$ python browser_test.py
+PASS original bytes/BOM/trailing audit, binary download exact, invalid UTF8/stale, mobile/offline

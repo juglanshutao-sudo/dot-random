@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ area ratio force and inverse travel (2.308497ms)
+✔ volume and work conservation (1.529652ms)
+✔ reverse area makes larger movement weaker force (0.822169ms)
+✔ equal pistons identity (0.193862ms)
+✔ zero travel and zero force independent (0.319951ms)
+✔ invalid inputs (2.500324ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 637.198158
+
+$ python browser_test.py
+PASS offline piston ratio, motion progress, reverse areas, zero force, invalidation, 390px

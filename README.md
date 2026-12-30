@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十批 · 20261230-dot-10
+
+**16 个新项目独立评审通过；十批累计 160 个新项目，另有 1 个历史迁移作品。**
+
+[第十批账本](_lab/batches/20261230-dot-10/state.json) · [独立评审](_lab/reviews/batch-10/) · [最终回归](_lab/batches/20261230-dot-10/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P145 | [微分舍入实验](p145-complex-step/index.html) | 探索研发 | 0.1.0 | 3 |
+| P146 | [简支梁剖面图](p146-beam-diagram/index.html) | 普通 | 0.1.0 | 1 |
+| P147 | [变压相量台](p147-transformer-phasor/index.html) | 普通 | 0.1.1 | 1 |
+| P148 | [液压等积图](p148-pascal-pistons/index.html) | 普通 | 0.1.0 | 1 |
+| P149 | [独数墨阵](p149-hitori/index.html) | 普通 | 0.1.0 | 1 |
+| P150 | [林地扎营记](p150-tents-camp/index.html) | 普通 | 0.1.0 | 1 |
+| P151 | [像素填充观察站](p151-polygon-raster/index.html) | 探索研发 | 0.1.0 | 3 |
+| P152 | [方块分色铺](p152-quadtree-mosaic/index.html) | 普通 | 0.1.1 | 1 |
+| P153 | [版本阶梯](p153-semver-order/index.html) | 普通 | 0.1.0 | 1 |
+| P154 | [选择器三栏秤](p154-specificity/index.html) | 普通 | 0.1.0 | 1 |
+| P155 | [行尾字节尺](p155-eol-audit/index.html) | 普通 | 0.1.0 | 1 |
+| P156 | [公式配对仪](p156-tex-pairs/index.html) | 普通 | 0.1.0 | 1 |
+| P157 | [整数折叠仓](p157-varint/index.html) | 探索研发 | 0.1.0 | 3 |
+| P158 | [流式榜单](p158-top-k/index.html) | 探索研发 | 0.1.0 | 3 |
+| P159 | [后缀折页索引](p159-suffix-array/index.html) | 普通 | 0.1.0 | 1 |
+| P160 | [距离矩阵折叠](p160-floyd/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、15 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第九批 · 20261230-dot-09
 
 **16 个新项目独立评审通过；九批累计 144 个新项目，另有 1 个历史迁移作品。**

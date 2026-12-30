@@ -1,1 +1,32 @@
-{"id":"P160","title":"距离矩阵折叠","summary":"Floyd-Warshall全源距离逐阶段、路径重建和可达负环诊断","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p160-floyd","review":"independent_pending","references":["https://courses.physics.illinois.edu/cs225/fa2019/assets/lectures/handouts/cs225fa19-41-FloydWarshall-handout.pdf","https://algs4.cs.princeton.edu/44sp/FloydWarshall.java.html","https://www.cs.cornell.edu/courses/cs2112/2019fa/lectures/"]}
+{
+  "id": "P160",
+  "title": "距离矩阵折叠",
+  "summary": "Floyd-Warshall全源距离逐阶段、路径重建和可达负环诊断",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p160-floyd",
+  "references": [
+    "https://courses.physics.illinois.edu/cs225/fa2019/assets/lectures/handouts/cs225fa19-41-FloydWarshall-handout.pdf",
+    "https://algs4.cs.princeton.edu/44sp/FloydWarshall.java.html",
+    "https://www.cs.cornell.edu/courses/cs2112/2019fa/lectures/"
+  ],
+  "batch_id": "20261230-dot-10",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "d9f4af1ded1519fbeda7d6b07d16504f69c2e8834c32109b63f69e94b9b122e8",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/B/P160.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,1 +1,31 @@
-{"id":"P147","batch_id":"20261230-dot-10","path":"p147-transformer-phasor","title":"变压相量台","summary":"理想变压器同名端、交流相量与复阻抗反射和复功率验算","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P147",
+  "batch_id": "20261230-dot-10",
+  "path": "p147-transformer-phasor",
+  "title": "变压相量台",
+  "summary": "理想变压器同名端、交流相量与复阻抗反射和复功率验算",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "284ab00afbf4951db4387d985513d4ed2c91a7a4c84b45e3f2cbf9f4f1b08b11",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-10/visual03/P147.md"
+  ]
+}
