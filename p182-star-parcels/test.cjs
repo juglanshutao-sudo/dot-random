@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('four original unique levels with connected regions',()=>{for(let i=0;i<4;i++){let p=m.level(i),s=m.solve(p);a.equal(s.length,1);a.equal(m.check(p,s[0]).done,true);a.equal(new Set(p.regions).size,p.n);for(let k=0;k<p.n;k++){let cs=p.regions.map((v,i)=>v===k?i:-1).filter(i=>i>=0),q=[cs[0]],seen=new Set(q);for(let i of q)for(let j of m.neighbors(p.n,i))if(p.regions[j]===k&&!seen.has(j)){seen.add(j);q.push(j)}a.equal(seen.size,cs.length)}}})
+t('violations and excluded cells',()=>{let p=m.level(0),s=m.solve(p)[0];a.equal(m.check(p,[0,1]).valid,false);a.equal(m.check(p,[0,p.n+1]).valid,false);a.equal(m.solve(p,[],[s[0]]).length,0)})

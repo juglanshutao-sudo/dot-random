@@ -1,0 +1,10 @@
+(function(g){function validate(...v){if(v.some(x=>!Number.isInteger(x)||x< -12||x>12))throw Error('坐标须为−12…12整数')}
+function dda(x,y,X,Y){validate(x,y,X,Y);let dx=X-x,dy=Y-y,n=Math.max(Math.abs(dx),Math.abs(dy));if(!n)return [[x,y]];let a=[],sx=dx/n,sy=dy/n;for(let i=0;i<=n;i++){a.push([Math.round(x)||0,Math.round(y)||0]);x+=sx;y+=sy}return a}
+function bres(x,y,X,Y){validate(x,y,X,Y);let dx=Math.abs(X-x),dy=-Math.abs(Y-y),sx=x<X?1:-1,sy=y<Y?1:-1,e=dx+dy,a=[];while(1){a.push([x,y]);if(x===X&&y===Y)return a;let t=2*e;if(t>=dy){e+=dy;x+=sx}if(t<=dx){e+=dx;y+=sy}}}
+function diff(a,b){let x=new Set(a.map(String)),y=new Set(b.map(String));return [...x].filter(v=>!y.has(v)).length+[...y].filter(v=>!x.has(v)).length}
+function nearest(x,y,X,Y){if(x===X&&y===Y)return [[[x,y]]];let dx=X-x,dy=Y-y,axis=Math.abs(dx)>=Math.abs(dy)?0:1,n=Math.max(Math.abs(dx),Math.abs(dy)),start=axis?y:x,end=axis?Y:X;let a=[];for(let i=0;i<=n;i++){let v=start+Math.sign(end-start)*i,best=Infinity,opts=[];for(let u=-12;u<=12;u++){let [cx,cy]=axis?[u,v]:[v,u],error=Math.abs(dx*(cy-y)-dy*(cx-x));if(error<best){best=error;opts=[[cx,cy]]}else if(error===best)opts.push([cx,cy])}a.push(opts)}return a}
+function measure(x,y,X,Y,full=false){let d=dda(x,y,X,Y),b=bres(x,y,X,Y),dr=dda(X,Y,x,y),br=bres(X,Y,x,y),q=nearest(x,y,X,Y);let r={x,y,X,Y,count:d.length,diff:diff(d,b),revD:diff(d,dr),revB:diff(b,br),ties:q.filter(a=>a.length>1).length,badD:d.filter((v,i)=>!q[i].some(a=>String(a)===String(v))).length,badB:b.filter((v,i)=>!q[i].some(a=>String(a)===String(v))).length};return full?{...r,d,b,dr,br,nearest:q}:r}
+function experiment(full=false){let a=[];for(let x=0;x<=8;x++)for(let y=0;y<=8;y++)for(let X=0;X<=8;X++)for(let Y=0;Y<=8;Y++)a.push(measure(x,y,X,Y,full));return a}
+function summary(a){return Object.fromEntries(['diff','revD','revB','ties','badD','badB'].map(k=>[k,a.filter(v=>v[k]>0).length]))}
+function csv(a){let keys=Object.keys(a[0]);return keys.join(',')+'\n'+a.map(r=>keys.map(k=>r[k]).join(',')).join('\n')}
+let api={dda,bres,diff,nearest,measure,experiment,summary,csv};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)

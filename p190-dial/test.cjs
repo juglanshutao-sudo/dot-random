@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('zero edge, unreachable, stale improvement',()=>{let e=[[0,1,5],[0,2,0],[2,1,1],[1,3,0]];for(let f of [M.heap,M.dial]){let r=f(5,e,0);a.deepEqual(r.dist,[0,1,0,1,Infinity]);a.equal(r.finalized.length,4);a.ok(r.stats.stale>=1)}});
+test('120 generated graphs independent Bellman Ford',()=>{for(let seed=0;seed<120;seed++){let n=3+seed%12,e=M.generate(n,seed,seed%2?'dense':'sparse',seed%3?8:0),s=seed%n,d=Array(n).fill(Infinity);d[s]=0;for(let k=1;k<n;k++)for(let [i,j,w] of e)d[j]=Math.min(d[j],d[i]+w);for(let f of [M.heap,M.dial])a.deepEqual(f(n,e,s).dist,d)}});
+test('invalid weight and empty graph',()=>{a.throws(()=>M.dial(2,[[0,1,-1]],0));a.throws(()=>M.heap(2,[[0,1,65]],0));a.throws(()=>M.dial(2,[[0,2,1]],0));a.deepEqual(M.dial(1,[],0).dist,[0])});

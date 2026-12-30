@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('all routes preserve endpoints, length and 8-connectivity',()=>{for(let x=-8;x<=8;x++)for(let y=-8;y<=8;y++)for(let fn of [m.dda,m.bres]){let p=fn(0,0,x,y);a.deepEqual(p[0],[0,0]);a.deepEqual(p.at(-1),[x,y]);a.equal(p.length,Math.max(Math.abs(x),Math.abs(y))+1);a.equal(new Set(p.map(String)).size,p.length);for(let i=1;i<p.length;i++)a.equal(Math.max(...p[i].map((v,j)=>Math.abs(v-p[i-1][j]))),1)}})
+t('exact nearest center tie accepted, opposite direction sets may differ',()=>{let r=m.measure(0,0,2,1);a.equal(r.ties,1);a.equal(r.badB,0);a.equal(r.badD,0);a.ok(r.revB>0);a.equal(m.measure(4,4,4,4).ties,0)})
+t('all 81x81 cases explicit',()=>{let r=m.experiment();a.equal(r.length,6561);a.equal(r.filter(x=>x.badB).length,0);a.ok(r.some(x=>x.diff>0));a.ok(r.some(x=>!x.diff))})

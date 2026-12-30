@@ -1,0 +1,5 @@
+(function(g){
+function valid(f){if(!Array.isArray(f)||f.length<1||f.length>64||f.some(x=>!Number.isInteger(x)||x<0||x>=f.length))throw Error('函数图需1–64节点，每个后继必须有效')}
+function parse(s){if(typeof s!=='string'||!s.trim())throw Error('请输入后继数组');let f=s.split(',').map(x=>{if(!/^\d+$/.test(x.trim()))throw Error('后继必须为整数');return Number(x)});valid(f);return f}
+function solve(f,start){valid(f);if(!Number.isInteger(start)||start<0||start>=f.length)throw Error('起点无效');let t=start,h=start,trace=[{phase:'start',tortoise:t,hare:h}],calls=0,step=x=>{calls++;return f[x]},round=0;do{t=step(t);h=step(step(h));trace.push({phase:'meet',tortoise:t,hare:h,round:++round})}while(t!==h);t=start;let mu=0;trace.push({phase:'reset',tortoise:t,hare:h,mu});while(t!==h){t=step(t);h=step(h);mu++;trace.push({phase:'entry',tortoise:t,hare:h,mu})}let entry=t,lambda=1;h=step(t);trace.push({phase:'length',tortoise:t,hare:h,lambda});while(t!==h){h=step(h);lambda++;trace.push({phase:'length',tortoise:t,hare:h,lambda})}return{mu,lambda,entry,calls,trace}}
+const api={parse,solve};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

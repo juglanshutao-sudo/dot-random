@@ -1,0 +1,2 @@
+(function(g){function solve(v,r,rf){if(!Array.isArray(v)||!Array.isArray(r)||v.length!==3||r.length!==3||!v.every(x=>Number.isFinite(x)&&Math.abs(x)<=100)||![...r,rf].every(x=>Number.isFinite(x)&&x>=.1&&x<=1000))throw Error('输入电压 −100–100 V，电阻 0.1–1000 kΩ');let gains=r.map(x=>-rf/x),currents=v.map((x,i)=>x/r[i]),parts=v.map((x,i)=>gains[i]*x),out=parts.reduce((a,b)=>a+b,0);return {gains,currents,parts,out,feedback:out/rf,residual:currents.reduce((a,b)=>a+b,0)+out/rf}}
+let api={solve};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

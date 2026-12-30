@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p178-spring-branches/browser_test.py", line 10, in <module>
+    pg.locator('#k1').fill('17');assert '待重算' in pg.locator('#status').inner_text();assert pg.locator('#result tr').count()==0
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

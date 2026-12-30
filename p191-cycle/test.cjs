@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('known tail+cycle/self loop',()=>{let r=M.solve([1,2,3,4,2],0);a.equal(r.mu,2);a.equal(r.lambda,3);a.equal(r.entry,2);let x=M.solve([0],0);a.equal(x.mu,0);a.equal(x.lambda,1)});
+test('300 random functional graphs independent first occurrence oracle',()=>{for(let seed=0;seed<300;seed++){let s=seed,n=1+seed%32,f=Array.from({length:n},()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return(s>>>8)%n}),start=seed%n,seen=new Map,i=start,t=0;while(!seen.has(i)){seen.set(i,t++);i=f[i]}let r=M.solve(f,start);a.equal(r.mu,seen.get(i));a.equal(r.lambda,t-seen.get(i));a.equal(r.entry,i);a.ok(r.trace.length<=4*n+2);a.equal(r.trace.at(-1).hare,r.entry)}});
+test('invalid graph',()=>{a.throws(()=>M.solve([],0));a.throws(()=>M.solve([1],0));a.throws(()=>M.solve([0],-1));a.throws(()=>M.parse('1,,0'));a.deepEqual(M.parse('1,0'),[1,0])});
