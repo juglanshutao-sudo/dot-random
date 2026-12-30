@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('overlap and Unicode',()=>{for(let f of [M.naive,M.kmp]){a.deepEqual(f('aaaa','aa').positions,[0,1,2]);a.deepEqual(f('🐦a🐦a','🐦a').positions,[0,2]);a.deepEqual(f('a','abc').positions,[]);a.throws(()=>f('a',''))}});
+test('independent slice oracle 150 seeds',()=>{for(let s=0;s<150;s++){let [t,p]=M.generate(s,['random','repeat','mixed'][s%3],60,8),x=Array.from(t),y=Array.from(p),oracle=x.flatMap((_,i)=>x.slice(i,i+y.length).join('')===p?[i]:[]);a.deepEqual(M.kmp(t,p).positions,oracle);a.deepEqual(M.naive(t,p).positions,oracle)}});
+test('hand counts',()=>{let k=M.kmp('aaaa','aa');a.equal(k.search,4);a.equal(k.pre,1);a.equal(M.naive('aaaa','aa').search,6);a.deepEqual(M.kmp('abc','ababaca').prefix,[0,0,1,2,3,0,1]);});

@@ -1,6 +1,6 @@
 {
   "batch_id": "20261230-dot-06",
-  "status": "development_in_progress_not_accepted",
+  "status": "4_source_checkpoints_not_accepted",
   "baseline": "a60a112f7be5eac0e022ae7f2f2596f2f56547cb",
   "target": 16,
   "runner": "Dot only",
@@ -9,7 +9,9 @@
       "id": "P81",
       "candidate": "显式热扩散稳定性实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p81-heat-step",
+      "entry_sha256": "2171a65cc41e2a2d8c7d5bd731a8864a4fa6bfffaad062c150e5f867d6f6030c"
     },
     {
       "id": "P82",
@@ -33,7 +35,9 @@
       "id": "P85",
       "candidate": "六边格逻辑谜题",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p85-hex-pairs",
+      "entry_sha256": "32d1ac180df543a47576b707b55d7232c1607c9c0f6fd4cb329162dd38907e97"
     },
     {
       "id": "P86",
@@ -57,7 +61,9 @@
       "id": "P89",
       "candidate": "ICS日历校验",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p89-ics-audit",
+      "entry_sha256": "24038914d22a4a7db514fa445d4c31f715ba18ffc0e8fcac519593caaa5d7573"
     },
     {
       "id": "P90",
@@ -81,7 +87,9 @@
       "id": "P93",
       "candidate": "KMP搜索实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p93-prefix-lab",
+      "entry_sha256": "8621adf0278838ae67bb59d20f128601b510caa94e64f98692309ff6f9cbf1e8"
     },
     {
       "id": "P94",

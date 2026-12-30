@@ -1,0 +1,7 @@
+function grid(R){let a=[];for(let r=-R;r<=R;r++)for(let q=-R;q<=R;q++)if(Math.max(Math.abs(q),Math.abs(r),Math.abs(q+r))<=R&&(q||r))a.push({q,r});return a}
+function near(a,b){let q=a.q-b.q,r=a.r-b.r;return Math.max(Math.abs(q),Math.abs(r),Math.abs(q+r))===1}
+function enumerate(cells,limit=2,pairs=[]){let used=new Set(pairs.flat()),solutions=[];if(used.size!==pairs.length*2||pairs.some(([i,j])=>!cells[i]||!cells[j]||!near(cells[i],cells[j])||cells[i].v+cells[j].v!==5))return [];
+function dfs(path){if(solutions.length>=limit)return;let best=-1,opts=[];for(let i=0;i<cells.length;i++)if(!used.has(i)){let s=cells.flatMap((v,j)=>!used.has(j)&&near(cells[i],v)&&(cells[i].v===undefined||cells[i].v+v.v===5)?[j]:[]);if(best<0||s.length<opts.length){best=i;opts=s}if(!opts.length)return}if(best<0){solutions.push(path.slice());return}used.add(best);for(let j of opts){used.add(j);dfs([...path,[best,j]]);used.delete(j)}used.delete(best)}dfs(pairs);return solutions}
+function generate(R,seed){let a=grid(R),matching=enumerate(a,1)[0],s=seed;for(let trial=0;trial<20000;trial++){let b=a.map(v=>({...v}));for(let [i,j] of matching){s=(Math.imul(s,1664525)+1013904223)>>>0;let v=(s>>>16)%4+1;b[i].v=v;b[j].v=5-v}if(enumerate(b).length===1)return {cells:b,trial}}throw Error('cannot generate')}
+const levels=[[1,9],[2,17],[2,106],[3,242]];
+if(typeof module!=='undefined')module.exports={grid,near,enumerate,generate,levels}

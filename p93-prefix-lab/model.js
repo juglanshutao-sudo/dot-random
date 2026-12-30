@@ -1,0 +1,7 @@
+(function(g){
+function validate(t,p){if(typeof t!=='string'||typeof p!=='string')throw Error('必须是字符串');let x=[...t],y=[...p];if(x.length>20000||y.length<1||y.length>500)throw Error('文本≤20000字符，模式1–500字符');return[x,y]}
+function naive(t,p){let [x,y]=validate(t,p),positions=[],search=0;for(let i=0;i<=x.length-y.length;i++){let j=0;while(j<y.length){search++;if(x[i+j]!==y[j])break;j++}if(j===y.length)positions.push(i)}return{positions,search,pre:0}}
+function kmp(t,p){let [x,y]=validate(t,p),prefix=Array(y.length).fill(0),pre=0,search=0,positions=[],j=0;for(let i=1;i<y.length;i++){while(true){pre++;if(y[i]===y[j]){j++;break}if(!j)break;j=prefix[j-1]}prefix[i]=j}j=0;for(let i=0;i<x.length;i++){while(true){search++;if(x[i]===y[j]){j++;break}if(!j)break;j=prefix[j-1]}if(j===y.length){positions.push(i-y.length+1);j=prefix[j-1]}}return{positions,search,pre,prefix}}
+function generate(seed,type,n,m){if(!Number.isInteger(seed)||seed<0||seed>4294967295||!Number.isInteger(n)||n<1||n>20000||!Number.isInteger(m)||m<1||m>500||!['random','repeat','mixed'].includes(type))throw Error('参数非法');let a=seed>>>0,r=()=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return a/4294967296},s=(n,alphabet)=>Array.from({length:n},()=>alphabet[Math.floor(r()*alphabet.length)]).join('');return type==='repeat'?['a'.repeat(n),'a'.repeat(m-1)+'b']:type==='mixed'?[s(n,'aaab'),'a'.repeat(m-1)+(seed%2?'a':'b')]:[s(n,'abcd'),s(m,'abcd')]}
+const api={naive,kmp,generate};if(typeof module!=='undefined')module.exports=api;else g.Model=api
+})(globalThis)

@@ -1,0 +1,38 @@
+✔ one FTCS sine step and boundary (3.645151ms)
+✔ same final T and shortened last step (1.328338ms)
+✔ finite-grid vs universal limit (41.776635ms)
+✔ converges to analytic sine, stable (5.19836ms)
+✔ unstable mode growth and sign (19.837792ms)
+✔ validation (3.734186ms)
+✖ RMSE near worst permitted instability remains finite (35.490747ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 412.8094
+
+✖ failing tests:
+
+test at test.cjs:9:1
+✖ RMSE near worst permitted instability remains finite (35.490747ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    a.ok(d.frames.every(f=>Number.isFinite(f.rmse)))
+  
+      at TestContext.<anonymous> ([project]/p81-heat-step/test.cjs:9:103)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
