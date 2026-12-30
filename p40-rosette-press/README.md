@@ -12,3 +12,5 @@
 - [W3C SVG2](https://www.w3.org/TR/SVG/single-page.html) 元素、变换和图案规范。
 ## 复现
 python build.py；node --test test.cjs；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+
+V4 / 0.1.1：独立评审指出旧撤销只撤轮廓及色板，遗漏重复数。撤销快照现包含完整设计、重复数、选中顶点；增加 D7 2×2→撤销→1×1 的真实 UI 复验。

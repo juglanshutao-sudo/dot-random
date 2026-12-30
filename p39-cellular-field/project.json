@@ -1,1 +1,30 @@
-{"id":"P39","path":"p39-cellular-field","title":"生命场标本","summary":"固定种子配对三规则、192次真实实验，寻找 HighLife 密度不低于 Life 假设的反例","version":"0.1.1","exploration":true,"demand_evidence":false,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P39",
+  "path": "p39-cellular-field",
+  "title": "生命场标本",
+  "summary": "固定种子配对三规则、192次真实实验，寻找 HighLife 密度不低于 Life 假设的反例",
+  "version": "0.1.1",
+  "exploration": true,
+  "demand_evidence": false,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-03",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "7a158b0c0182d3bd45fc4bef8614a3c9a2789c6ac1cbc2f86e404b9fa33a35b8",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/A/P39.md",
+    "_lab/reviews/batch-03/B/P39.md",
+    "_lab/reviews/batch-03/root/P39.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

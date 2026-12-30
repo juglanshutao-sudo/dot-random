@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ clue block length (4.176201ms)
+✔ all five authored unique (38.680229ms)
+✔ detect ambiguous and contradictions (0.39782ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 379.81179
+
+$ python browser_test.py
+PASS all 5 levels fully complete by UI hints; undo, mark modes, desktop and mobile viewport

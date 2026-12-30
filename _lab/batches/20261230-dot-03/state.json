@@ -2,165 +2,391 @@
   "batch_id": "20261230-dot-03",
   "mode": "create_batch",
   "target": 16,
-  "status": "in_progress_not_reviewed",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "29153be7b75824d54fdfc16ce31eaa237167888e",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P33",
-      "title": "阻尼振子数值实验",
-      "author": "mechanics03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p33-damped-oscillator",
-      "entry_sha256": "de3ede930c6f40f71ca755314f4ede5f8b5cd38180e83d7fd55064d0f2783356"
+      "author": "mechanics03",
+      "title": "阻尼振子试验舱",
+      "summary": "三类线性阻尼解析解与三种固定步长数值法、误差/机械能对照、75次实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "de3ede930c6f40f71ca755314f4ede5f8b5cd38180e83d7fd55064d0f2783356",
+      "entry_blob_sha": "d2152be750610008b2d4c642704d80f331242c0b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/A/P33.md",
+        "_lab/reviews/batch-03/B/P33.md",
+        "_lab/reviews/batch-03/root/P33.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P34",
-      "title": "平面桁架解算",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p34-truss-joint",
-      "entry_sha256": "305e2dfff66bb1926f77e5b202fc027563307e8c6867394678fff4901b0c2f22"
+      "author": "mechanics03",
+      "title": "桁架结点会算台",
+      "summary": "平面二力杆静定候选方阵、结点力图与整体力矩校验、近奇异诊断",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "305e2dfff66bb1926f77e5b202fc027563307e8c6867394678fff4901b0c2f22",
+      "entry_blob_sha": "b15791b12bbe8423612c37459db417a081fb7bb5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/visual03/P34.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P35",
-      "title": "稳态热阻网络",
+      "path": "p35-thermal-paths",
       "author": "mechanics03",
+      "title": "热流双通道",
+      "summary": "等温界面并联导热与公共对流热阻，面积/热流份额、全A基线与稳态守恒",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "fde9626341ceb59d757012e6bdeab93665f968b95ff55a2ccf909c7fe6b3b6fe",
+      "entry_blob_sha": "52150b5d075148c6aeda3655023c501271b60523",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/systems03/P35.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P36",
-      "title": "直流节点电压解算",
+      "path": "p36-dc-nodal",
       "author": "mechanics03",
+      "title": "直流节点验算台",
+      "summary": "R/I/V 网表修正节点法，浮接与近奇异诊断，KCL、源功率和超节点等价校验",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f3cae4dca05bf5a44642a1b6908087d24e0b50c306a0f7091f11783fc29b98c2",
+      "entry_blob_sha": "2e7e40511b4abf65dae47c01600d6ad8cbe67d18",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/systems03/P36.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P37",
-      "title": "数织逻辑游戏",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p37-nonogram",
-      "entry_sha256": "c7b9c78f3f00c3d0c300c6c26c7164211668e632e683ebb599cc6d18a0a43189"
+      "author": "visual03",
+      "title": "格影档案",
+      "summary": "五张独立唯一解数织关卡，候选剪枝验证、冲突诊断、触控涂格和提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c7b9c78f3f00c3d0c300c6c26c7164211668e632e683ebb599cc6d18a0a43189",
+      "entry_blob_sha": "ead7e1db28a7a0ae9aa2a9e25d164bf1733edbef",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A",
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/A/P37.md",
+        "_lab/reviews/batch-03/utility03/P37.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P38",
-      "title": "重力翻转网格谜题",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p38-tilt-vault",
-      "entry_sha256": "e736212a6fb5184e47404cb075c35a4fdc9e3dca5ea1ca5be1540936152a9bcf"
+      "author": "visual03",
+      "title": "偏航穹室",
+      "summary": "翻转重力滑到墙边、沿轨迹收集双信标并在出口精确停下的六关解谜",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e736212a6fb5184e47404cb075c35a4fdc9e3dca5ea1ca5be1540936152a9bcf",
+      "entry_blob_sha": "f5ae6266155f6d7d236630e4386814ec09c061c3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A",
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/A/P38.md",
+        "_lab/reviews/batch-03/utility03/P38.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P39",
-      "title": "元胞自动机实验",
-      "author": "visual03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p39-cellular-field",
-      "entry_sha256": "7a158b0c0182d3bd45fc4bef8614a3c9a2789c6ac1cbc2f86e404b9fa33a35b8"
+      "author": "visual03",
+      "title": "生命场标本",
+      "summary": "固定种子配对三规则、192次真实实验，寻找 HighLife 密度不低于 Life 假设的反例",
+      "version": "0.1.1",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "7a158b0c0182d3bd45fc4bef8614a3c9a2789c6ac1cbc2f86e404b9fa33a35b8",
+      "entry_blob_sha": "ab6e82108556679637d14f64930dac80b022b032",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/A/P39.md",
+        "_lab/reviews/batch-03/B/P39.md",
+        "_lab/reviews/batch-03/root/P39.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P40",
-      "title": "几何对称印花",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p40-rosette-press",
-      "entry_sha256": "c8128893939acda2f33db5f29032273f4f35f836e0d2308b872c013b48197143"
+      "author": "visual03",
+      "title": "花押印局",
+      "summary": "可编辑角半径多边形，循环与二面体对称拓印、重复排版、独立矢量SVG",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "7e6ad4ad2ffa6cccc39e7e352c86d017f0bcad9c669183ab6be9a5bdb2076891",
+      "entry_blob_sha": "54046bf57d2d194b105eb4186832d10385d69cb7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/utility03/P40.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-03/utility03/P40-v0.1.0.md"
+      ]
     },
     {
       "id": "P41",
-      "title": "文件命名预演",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p41-rename-preview",
-      "entry_sha256": "edf01a5b57662a6c8e34407b0e53a52ec02ccdd5c0532f9d080a15336739d615"
+      "author": "utility03",
+      "title": "命名推演台",
+      "summary": "可撤销文字规则链、大小写与目标冲突检查、不可执行 JSON 预演",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "edf01a5b57662a6c8e34407b0e53a52ec02ccdd5c0532f9d080a15336739d615",
+      "entry_blob_sha": "6bbecc6536a2780546ee2229a4d10fef4c92a394",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/B/P41.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P42",
-      "title": "字幕时间轴校验",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p42-srt-clock",
-      "entry_sha256": "60dbd282daa971f86689d5fd9f5dcc30f5394fe68a029f14d683b7cf9883ae97"
+      "author": "utility03",
+      "title": "字幕时间尺",
+      "summary": "SRT 时间轴校验、整数毫秒全局偏移与 UTF-8 原样内容导出",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "60dbd282daa971f86689d5fd9f5dcc30f5394fe68a029f14d683b7cf9883ae97",
+      "entry_blob_sha": "25c5880f701885e6e43334e1a1adbf618c6ae032",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/B/P42.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P43",
-      "title": "Markdown链接脚注审计",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p43-markdown-audit",
-      "entry_sha256": "f1981d939ee9f3770880a261fa2ba2320226f9b7393398716d729ee291c9f94c"
+      "author": "utility03",
+      "title": "引文照镜",
+      "summary": "Markdown 显式引用、脚注、简单标题锚点和可选路径名单静态核对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "f1981d939ee9f3770880a261fa2ba2320226f9b7393398716d729ee291c9f94c",
+      "entry_blob_sha": "4a5672d1765e074cc53a7b24428da1005977fee6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/B/P43.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P44",
-      "title": "时区会议窗口",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p44-time-window",
-      "entry_sha256": "74c879a510133f7ff098ed1d02754435c84b389bd43d20063f0ef48d8eef35b0"
+      "author": "utility03",
+      "title": "昼夜交集",
+      "summary": "按真实 UTC 分钟与 IANA 当地日常时段求交集，包含 DST 及跨日显示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "74c879a510133f7ff098ed1d02754435c84b389bd43d20063f0ef48d8eef35b0",
+      "entry_blob_sha": "d691caf68aa261596a5995505da9e7d84a45425c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/B/P44.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P45",
-      "title": "最大流算法实验",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p45-flow-benches",
-      "entry_sha256": "0ec2ea2f183bf79755a9b42f126e724e53210082c71a16751c8bbbc1797974cb"
+      "author": "systems03",
+      "title": "流线测站",
+      "summary": "EK 与 Dinic 的有向最大流对照、残量割和守恒验算",
+      "version": "0.1.1",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "0ec2ea2f183bf79755a9b42f126e724e53210082c71a16751c8bbbc1797974cb",
+      "entry_blob_sha": "24936ed47e2e12782dbd1cf4a7294461be026ddd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/A/P45.md",
+        "_lab/reviews/batch-03/B/P45.md",
+        "_lab/reviews/batch-03/root/P45.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P46",
-      "title": "Bloom过滤器实验",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p46-bloom-lab",
-      "entry_sha256": "a95a43812a6b23db5970f7c8b50de7e87fd28a7336c85f4cf8a13db516626310"
+      "author": "systems03",
+      "title": "布隆概率窗",
+      "summary": "Bloom filter 位图查询、96 组概率与实测误报对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a95a43812a6b23db5970f7c8b50de7e87fd28a7336c85f4cf8a13db516626310",
+      "entry_blob_sha": "e8342acd0c50ff7454dcae8812caa4bd60695f18",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/A/P46.md",
+        "_lab/reviews/batch-03/B/P46.md",
+        "_lab/reviews/batch-03/root/P46.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P47",
-      "title": "B+树索引",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p47-index-pages",
-      "entry_sha256": "14e009b047f3a6d24439edb3664ffaf089c67832b385f984b078ddd823962c2c"
+      "author": "systems03",
+      "title": "索引页工坊",
+      "summary": "真实 B+ 树插入分裂、点查与叶链范围扫描",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "14e009b047f3a6d24439edb3664ffaf089c67832b385f984b078ddd823962c2c",
+      "entry_blob_sha": "4e76551a4508a1d51123e77444bcfee1c8f35645",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/B/P47.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P48",
-      "title": "0/1背包对照实验",
+      "path": "p48-pack-value",
       "author": "systems03",
+      "title": "负重价值实验台",
+      "summary": "0/1 背包 DP 与密度贪心 180 组对照、可行回溯与反例",
+      "version": "0.1.0",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d6a0f1e778c0b07f622baffed3d17c2edd5ebe63dd2defc8b03f6a383cb56c96",
+      "entry_blob_sha": "baf824f2207a6d943c56e1a43df439aca08b5be4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-03/A/P48.md",
+        "_lab/reviews/batch-03/B/P48.md",
+        "_lab/reviews/batch-03/root/P48.md"
+      ],
+      "historical_review_reports": []
     }
   ],
-  "accepted": 0,
-  "checkpoint_note": "保存14个真实作者源码/实测快照；各项目可能待修复和独立终验，未验收不计主线成品。"
+  "review_count": 28,
+  "exploration_count": 5,
+  "demand_count": 14,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched all current independent reviews"
 }

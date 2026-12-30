@@ -1,6 +1,6 @@
 from pathlib import Path
 import json, html
-root=Path(__file__).resolve().parent.parent
+root=Path(__file__).resolve().parents[2]
 states=[]
 for p in sorted((root/'_lab/batches').glob('*/state.json')):
     st=json.loads(p.read_text(encoding='utf8'))

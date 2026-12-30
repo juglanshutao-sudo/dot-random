@@ -4,7 +4,7 @@ node:internal/modules/cjs/loader:1580
 
 Error: Cannot find module './model.js'
 Require stack:
-- /workspace/shared/dot-random-batch-03/p34-truss-joint/test.cjs
+- [project]/p34-truss-joint/test.cjs
     at Module._resolveFilename (node:internal/modules/cjs/loader:1576:15)
     at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)
@@ -13,10 +13,10 @@ Require stack:
     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
     at Module.require (node:internal/modules/cjs/loader:1686:12)
     at require (node:internal/modules/helpers:157:16)
-    at Object.<anonymous> (/workspace/shared/dot-random-batch-03/p34-truss-joint/test.cjs:1:67)
+    at Object.<anonymous> ([project]/p34-truss-joint/test.cjs:1:67)
     at Module._compile (node:internal/modules/cjs/loader:1941:14) {
   code: 'MODULE_NOT_FOUND',
-  requireStack: [ '/workspace/shared/dot-random-batch-03/p34-truss-joint/test.cjs' ]
+  requireStack: [ '[project]/p34-truss-joint/test.cjs' ]
 }
 
 Node.js v24.24.0

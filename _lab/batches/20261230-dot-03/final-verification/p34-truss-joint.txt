@@ -1,0 +1,17 @@
+$ node --test test.cjs
+✔ symmetric triangle analytical forces (4.45944ms)
+✔ collinear and near collinear geometry rejected/diagnosed (3.692705ms)
+✔ bars count and geometry validate (0.518015ms)
+✔ horizontal point load balances (0.665405ms)
+✔ parser refuses omissions and nonfinite (2.986631ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 386.790713
+
+$ python browser_test.py
+PASS triangle values + full matrix + node FBD + CSV + singular geometry + Warren preview + input invalidation + 390px + offline

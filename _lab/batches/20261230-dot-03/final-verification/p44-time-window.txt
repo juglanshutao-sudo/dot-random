@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ daily wrap, minute boundaries (2.0692ms)
+✔ Tokyo and London winter overlap (32.041651ms)
+✔ US DST spring skip (8.584064ms)
+✔ US DST fall repeat (19.402608ms)
+✔ half-hour zone and midnight window (22.560135ms)
+✔ invalid values not silently accepted (5.170493ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 371.293763
+
+$ python browser_test.py
+P44 Chromium: UTC overlap, minimum duration, stale result clearing, DST fall duplicate hour, JSON export and narrow viewport PASS

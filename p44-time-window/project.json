@@ -1,1 +1,26 @@
-{"id":"P44","title":"昼夜交集","summary":"按真实 UTC 分钟与 IANA 当地日常时段求交集，包含 DST 及跨日显示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"实用与创作"}
+{
+  "id": "P44",
+  "title": "昼夜交集",
+  "summary": "按真实 UTC 分钟与 IANA 当地日常时段求交集，包含 DST 及跨日显示",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "batch_id": "20261230-dot-03",
+  "path": "p44-time-window",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "74c879a510133f7ff098ed1d02754435c84b389bd43d20063f0ef48d8eef35b0",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/B/P44.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,17 @@
+$ node --test test.cjs
+✔ same materials: 1.2 K/W and 10 W (1.182173ms)
+✔ parallel path conductance and distinct heat share (0.316446ms)
+✔ zero area branch is open not zero resistance (0.205867ms)
+✔ reverse heat flow and equal temperature (0.153116ms)
+✔ reject invalid inputs including blank and zero physical parameters (0.531789ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 178.100127
+
+$ python browser_test.py
+PASS bridge share + uniform + CSV + zero-area + reverse heat + zero gradient + invalid input + 390px + offline

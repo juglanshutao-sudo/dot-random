@@ -1,1 +1,33 @@
-{"id":"P47","title":"索引页工坊","summary":"真实 B+ 树插入分裂、点查与叶链范围扫描","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","category":"algorithm-visualizer","entry":"index.html","author":"Dot / systems03","path":"p47-index-pages","review":"independent_pending","references":["https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-index-design-guide?view=azuresqldb-current","https://www.postgresql.org/docs/14/btree-implementation.html","https://www.sqlite.org/fileformat2.html"]}
+{
+  "id": "P47",
+  "title": "索引页工坊",
+  "summary": "真实 B+ 树插入分裂、点查与叶链范围扫描",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "category": "algorithm-visualizer",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p47-index-pages",
+  "references": [
+    "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-index-design-guide?view=azuresqldb-current",
+    "https://www.postgresql.org/docs/14/btree-implementation.html",
+    "https://www.sqlite.org/fileformat2.html"
+  ],
+  "batch_id": "20261230-dot-03",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "14e009b047f3a6d24439edb3664ffaf089c67832b385f984b078ddd823962c2c",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/B/P47.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

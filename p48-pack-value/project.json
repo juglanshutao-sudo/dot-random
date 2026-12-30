@@ -1,0 +1,37 @@
+{
+  "id": "P48",
+  "title": "负重价值实验台",
+  "summary": "0/1 背包 DP 与密度贪心 180 组对照、可行回溯与反例",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "category": "algorithm-exploration",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p48-pack-value",
+  "references": [
+    "https://developers.google.com/optimization/pack/knapsack",
+    "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/e88f4499b351ab82ebf07c4de2859272_MIT6_006S20_r18.pdf",
+    "https://introcs.cs.princeton.edu/java/23recursion/Knapsack.java.html"
+  ],
+  "batch_id": "20261230-dot-03",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "d6a0f1e778c0b07f622baffed3d17c2edd5ebe63dd2defc8b03f6a383cb56c96",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/A/P48.md",
+    "_lab/reviews/batch-03/B/P48.md",
+    "_lab/reviews/batch-03/root/P48.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ Life blinker oscillator period 2, toroidal wrap (2.23712ms)
+✔ zero/full seed densities (0.590625ms)
+✔ 192 actual cases and witness; paired identical initial counts (2014.940456ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2329.163981
+
+$ python browser_test.py
+PASS 192-row browser CSV agrees with Node data, witness, step, reset and mobile layout

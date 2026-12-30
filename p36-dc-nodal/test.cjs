@@ -1,0 +1,10 @@
+const test=require('node:test'),a=require('node:assert/strict'),M=require('./model.js');
+const near=(x,y,t=1e-8)=>a.ok(Math.abs(x-y)<t,`${x} vs ${y}`);
+const solve=s=>M.solve(M.parse(s));
+test('divider with ideal voltage source and exact KCL/power',()=>{let r=solve('VS,V,in,0,12\nR1,R,in,out,2000\nR2,R,out,0,4000');near(r.voltages.in,12);near(r.voltages.out,8);near(r.branches[0].i,-.002);near(r.branches[1].power,.008);near(r.totalPower,0);near(r.maxResidual,0)});
+test('floating voltage source supernode equivalent',()=>{let r=solve('V1,V,A,B,3\nR1,R,A,0,2\nR2,R,B,0,1');near(r.voltages.A,2);near(r.voltages.B,-1);near(r.branches[0].i,-1);near(r.totalPower,0)});
+test('current source + resistor, power convention and signed terminal',()=>{let r=solve('I1,I,0,A,2\nR1,R,A,0,4');near(r.voltages.A,8);near(r.branches[0].v,-8);near(r.branches[0].power,-16);near(r.branches[1].power,16);near(r.maxResidual,0)});
+test('negative current, parallel resistors',()=>{let r=solve('I1,I,0,A,-3\nR1,R,A,0,4\nR2,R,A,0,2');near(r.voltages.A,-4);near(r.branches[1].i,-1);near(r.branches[2].i,-2)});
+test('floating node, no reference, voltage constraints fail',()=>{a.throws(()=>solve('I1,I,0,A,1'),/浮接/);a.throws(()=>solve('R1,R,A,B,1'),/参考地/);a.throws(()=>solve('V1,V,A,0,2\nV2,V,A,0,3'),/奇异/);a.throws(()=>solve('V1,V,A,0,2\nV2,V,A,0,2'),/奇异/)});
+test('malformed rows, duplicate ids, no shorting same node and invalid R',()=>{for(let s of ['R1,R,A,0,','R1,R,A,0,0','R1,R,A,0,NaN','R1,R,A,0,4\nR1,I,0,A,1','R1,R,A,A,4','R1,X,A,0,4'])a.throws(()=>solve(s))});
+test('valid zero ideal voltage ties two nodes',()=>{let r=solve('I1,I,0,A,1\nV1,V,A,B,0\nR1,R,B,0,2');near(r.voltages.A,2);near(r.voltages.B,2);near(r.branches[1].i,1);near(r.totalPower,0)});

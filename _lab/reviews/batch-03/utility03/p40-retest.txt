@@ -1,0 +1,15 @@
+7e6ad4ad2ffa6cccc39e7e352c86d017f0bcad9c669183ab6be9a5bdb2076891  index.html
+{"id":"P40","path":"p40-rosette-press","title":"花押印局","summary":"可编辑角半径多边形，循环与二面体对称拓印、重复排版、独立矢量SVG","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+✔ cyclic and dihedral counts and valid angle projection (10.904813ms)
+✔ exports repeat tiles with no images or external references (0.718971ms)
+✔ invalid project rejects non-finite values, colors, repeat (0.688909ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 275.054737
+PASS point add/undo/coordinate/drag, D7 and C7 2x2, SVG parse, responsive viewport
+P40 independent browser: D3 4x4 (96 polygons), C3 4x4 (48), 60deg endpoint coordinate, XML transforms, last tile translation, blank rejection, min vertex and mobile/no network PASS

@@ -2,7 +2,7 @@
 本地打开 index.html。m 32–16384，k 1–16，n 0–4000，查询 1–20000，种子无符号32位；实际用 Uint8Array 每位占一字节，理论空间按 packed bits 计算。固定 in/seed/i 与 out/seed/i 保证样本集合不交叠；非密码散列，无真实身份/安全场景承诺。辅助 Set 只用于教学验证真实性、不属于结构。插入不支持删除，重复插入不增计数。
 
 ## 参考与公开需求
-2026-12-30 原文核实：[Redis Bloom filter](https://redis.io/docs/latest/develop/data-types/probabilistic/bloom-filter/)：以低内存进行概率式成员检查；[BF.RESERVE](https://redis.io/docs/latest/commands/BF.RESERVE/)：工程 API 明确需要容量与误报率选型；[Redis probabilistic data structures](https://redis.io/docs/latest/stack/bloom/)：减少昂贵的磁盘/网络查询是实际需求，不是客户委托。本实验非 Redis 的实现，散列及统计方法不同。
+2026-12-30 原文核实：[Redis Bloom filter](https://redis.io/docs/latest/develop/data-types/probabilistic/bloom-filter/)：以低内存进行概率式成员检查；[BF.RESERVE](https://redis.io/docs/latest/commands/BF.RESERVE/)：工程 API 明确需要容量与误报率选型；[Redis probabilistic data structures](https://redis.io/docs/latest/develop/data-types/probabilistic/)：减少昂贵的磁盘/网络查询是实际需求，不是客户委托。本实验非 Redis 的实现，散列及统计方法不同。
 
 ## V0–V3
 V0 先写测试记录缺实现失败（evidence/v0-red.txt）；V1 实现 filter、真实成员对照、理论公式、确定性实验（3/3，evidence/v1-test.txt）；V2 实际位图与单项查询/插入、无效输入清除陈旧结果、真实位数和教学内存区别；V3 固定实验分组条形图、原始记录导出、桌面与窄屏入口回归（browser_test.py）。

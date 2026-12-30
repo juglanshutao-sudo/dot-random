@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ time roundtrip (1.606757ms)
+✔ parse warning overlap (0.639169ms)
+✔ exact offset keeps non-time bytes and line endings (0.40736ms)
+✔ reject malformed, negative, fractional, overflow (0.396245ms)
+✔ duplicate and nested overlaps (0.287548ms)
+✔ numeric duplicate with leading zero, text preserved (0.520065ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 189.770597
+
+$ python browser_test.py
+P42 Chrome: parse and overlap, reject clipping, imported CRLF/BOM preserved in actual download, narrow screen PASS

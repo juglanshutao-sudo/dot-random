@@ -1,0 +1,15 @@
+✔ divider with ideal voltage source and exact KCL/power (15.130419ms)
+✔ floating voltage source supernode equivalent (0.868012ms)
+✔ current source + resistor, power convention and signed terminal (0.716124ms)
+✔ negative current, parallel resistors (1.83856ms)
+✔ floating node, no reference, voltage constraints fail (2.000318ms)
+✔ malformed rows, duplicate ids, no shorting same node and invalid R (0.466323ms)
+✔ valid zero ideal voltage ties two nodes (0.365774ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 468.704577

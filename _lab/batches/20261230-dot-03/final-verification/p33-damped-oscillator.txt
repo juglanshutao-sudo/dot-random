@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ undamped exact oscillator (2.827789ms)
+✔ critical damped exact x and velocity (0.299998ms)
+✔ overdamped obeys initial conditions (0.324686ms)
+✔ three integrators and shortened final step use same grid (1.309743ms)
+✔ undamped energy growth Euler and RK4 lower error (2.546939ms)
+✔ input rejects blank, nonfinite, impossible and too many steps (0.524411ms)
+✔ rest gives zero energy and null ratio (1.009063ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 242.401148
+
+$ python browser_test.py
+PASS offline + inputs + preset + plot toggle + cursor + CSV + grid + 390px + no page errors

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all maps solved with beacons (8.050524ms)
+✔ slide only stops at boundaries, hits both beacons in route (0.360225ms)
+✔ fixed seeds deterministic (2.475163ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 386.259392
+
+$ python browser_test.py
+PASS six levels all solved by real direction buttons, undo, hint, mobile overflow

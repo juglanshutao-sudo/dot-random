@@ -1,1 +1,26 @@
-{"id":"P41","title":"命名推演台","summary":"可撤销文字规则链、大小写与目标冲突检查、不可执行 JSON 预演","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"实用与创作"}
+{
+  "id": "P41",
+  "title": "命名推演台",
+  "summary": "可撤销文字规则链、大小写与目标冲突检查、不可执行 JSON 预演",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "batch_id": "20261230-dot-03",
+  "path": "p41-rename-preview",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "edf01a5b57662a6c8e34407b0e53a52ec02ccdd5c0532f9d080a15336739d615",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/B/P41.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

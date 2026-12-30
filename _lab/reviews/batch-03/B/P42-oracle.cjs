@@ -1,0 +1,7 @@
+const a=require('node:assert/strict'),S=require(process.cwd()+'/model.js');
+let duplicate='1\n00:00:00,000 --> 00:00:01,000\na\n\n01\n00:00:02,000 --> 00:00:03,000\nb';a(S.parse(duplicate).issues.some(x=>x.message.includes('序号重复')));a(S.shift(duplicate,0)===duplicate);
+let b='\uFEFF1\r\n00:00:01,000 \t--> \t00:00:02,000 \t\r\n你好！\r\n\r\n2\r\n00:00:03,000 --> 00:00:04,000\r\nHello\r\n';let want='\uFEFF1\r\n00:00:00,001 \t--> \t00:00:01,001 \t\r\n你好！\r\n\r\n2\r\n00:00:02,001 --> 00:00:03,001\r\nHello\r\n';a.equal(S.shift(b,-999),want);a.equal(S.shift(want,999),b);a.throws(()=>S.shift(b,-1001));a.throws(()=>S.shift(b,1.5));
+a.throws(()=>S.shift('1\n99:59:59,998 --> 99:59:59,999\nlast',1));a.equal(S.shift('1\n99:59:59,998 --> 99:59:59,999\nlast',-1),'1\n99:59:59,997 --> 99:59:59,998\nlast');
+let nest='1\n00:00:00,010 --> 00:00:10,000\na\n\n2\n00:00:01,000 --> 00:00:02,000\nb\n\n3\n00:00:01,500 --> 00:00:02,500\nc';a.equal(S.parse(nest).issues.filter(x=>x.message.includes('重叠')).length,2);a(S.shift(nest,1).includes('00:00:10,001'));
+for(const bad of ['','1\n00:00:60,000 --> 00:01:01,000\nfoo','1\n00:00:01,000 --> 00:00:00,000\nfoo','0\n00:00:00,001 --> 00:00:00,002\nfoo'])a.throws(()=>S.shift(bad,1));
+console.log('P42 independent duplicate numeric 1/01 + unchanged bytes, BOM/CRLF/whitespace exact roundtrip, negative/fractional/upper bound, nested overlaps, malformed blocks passed');

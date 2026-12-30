@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ forward refs, missing explicit, known shortcut (16.700468ms)
+✔ footnote orphan and missing (5.915295ms)
+✔ fences, indented, inline and escaped code syntax ignored (3.349104ms)
+✔ duplicate definitions and anchor suffixes (3.188619ms)
+✔ inventory intentionally only supplied (1.792179ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 488.43529
+
+$ python browser_test.py
+P43 Chromium: missing/unused/reference paths, clear inventory, JSON export, valid source, 390px layout PASS

@@ -1,1 +1,28 @@
-{"id":"P38","path":"p38-tilt-vault","title":"偏航穹室","summary":"翻转重力滑到墙边、沿轨迹收集双信标并在出口精确停下的六关解谜","version":"0.1.0","exploration":false,"demand_evidence":false,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P38",
+  "path": "p38-tilt-vault",
+  "title": "偏航穹室",
+  "summary": "翻转重力滑到墙边、沿轨迹收集双信标并在出口精确停下的六关解谜",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": false,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-03",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "e736212a6fb5184e47404cb075c35a4fdc9e3dca5ea1ca5be1540936152a9bcf",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/A/P38.md",
+    "_lab/reviews/batch-03/utility03/P38.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ divider with ideal voltage source and exact KCL/power (1.959506ms)
+✔ floating voltage source supernode equivalent (0.52632ms)
+✔ current source + resistor, power convention and signed terminal (0.306437ms)
+✔ negative current, parallel resistors (0.370828ms)
+✔ floating node, no reference, voltage constraints fail (0.730477ms)
+✔ malformed rows, duplicate ids, no shorting same node and invalid R (0.39425ms)
+✔ valid zero ideal voltage ties two nodes (0.197704ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 192.155072
+
+$ python browser_test.py
+PASS divider + supernode voltage + node KCL + CSV + floating reference + contradictory sources + stale state + 390px + offline

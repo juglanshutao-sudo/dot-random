@@ -3,6 +3,35 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三批 · 20261230-dot-03
+
+**16 个新项目独立评审通过；三批累计 48 个新项目，另有 1 个历史迁移作品。**
+
+[第三批账本](_lab/batches/20261230-dot-03/state.json) · [独立评审](_lab/reviews/batch-03/) · [最终回归](_lab/batches/20261230-dot-03/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P33 | [阻尼振子试验舱](p33-damped-oscillator/index.html) | 探索研发 | 0.1.0 | 3 |
+| P34 | [桁架结点会算台](p34-truss-joint/index.html) | 普通 | 0.1.0 | 1 |
+| P35 | [热流双通道](p35-thermal-paths/index.html) | 普通 | 0.1.0 | 1 |
+| P36 | [直流节点验算台](p36-dc-nodal/index.html) | 普通 | 0.1.0 | 1 |
+| P37 | [格影档案](p37-nonogram/index.html) | 普通 | 0.1.0 | 2 |
+| P38 | [偏航穹室](p38-tilt-vault/index.html) | 普通 | 0.1.0 | 2 |
+| P39 | [生命场标本](p39-cellular-field/index.html) | 探索研发 | 0.1.1 | 3 |
+| P40 | [花押印局](p40-rosette-press/index.html) | 普通 | 0.1.1 | 1 |
+| P41 | [命名推演台](p41-rename-preview/index.html) | 普通 | 0.1.0 | 1 |
+| P42 | [字幕时间尺](p42-srt-clock/index.html) | 普通 | 0.1.1 | 1 |
+| P43 | [引文照镜](p43-markdown-audit/index.html) | 普通 | 0.1.0 | 1 |
+| P44 | [昼夜交集](p44-time-window/index.html) | 普通 | 0.1.0 | 1 |
+| P45 | [流线测站](p45-flow-benches/index.html) | 探索研发 | 0.1.1 | 3 |
+| P46 | [布隆概率窗](p46-bloom-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P47 | [索引页工坊](p47-index-pages/index.html) | 普通 | 0.1.0 | 1 |
+| P48 | [负重价值实验台](p48-pack-value/index.html) | 探索研发 | 0.1.0 | 3 |
+
+- 5 个真实探索项目、14 个有公开实际需求的项目；28 次当前入口独立评审，全部 16/16 最终回归通过。
+- 修复陈旧结果、无效种子、字幕数字序号重复和矢量撤销问题，评审与实验报告保留。
+- 公开资料仅作为实际需求证据，不表示用户访谈、现场认证或客户委托。
+
 ## 第二批 · 20261230-dot-02
 
 **16 个全新项目独立评审通过；两批累计 32 个新项目，另有 1 个历史迁移作品。**

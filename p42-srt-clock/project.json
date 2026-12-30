@@ -1,1 +1,26 @@
-{"id":"P42","title":"字幕时间尺","summary":"SRT 时间轴校验、整数毫秒全局偏移与 UTF-8 原样内容导出","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"实用与创作"}
+{
+  "id": "P42",
+  "title": "字幕时间尺",
+  "summary": "SRT 时间轴校验、整数毫秒全局偏移与 UTF-8 原样内容导出",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "batch_id": "20261230-dot-03",
+  "path": "p42-srt-clock",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "60dbd282daa971f86689d5fd9f5dcc30f5394fe68a029f14d683b7cf9883ae97",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/B/P42.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,17 @@
+$ node --test test.cjs
+✔ simple and antiparallel edges, certificate (34.963891ms)
+✔ disconnected and zero (3.07504ms)
+✔ 100 random small graphs versus exhaustive minimum cut (48.921663ms)
+✔ invalid values fail reject, never implicitly parse empty (4.490557ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 588.42291
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

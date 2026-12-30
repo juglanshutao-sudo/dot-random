@@ -1,1 +1,37 @@
-{"id":"P46","title":"布隆概率窗","summary":"Bloom filter 位图查询、96 组概率与实测误报对照","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","category":"algorithm-exploration","entry":"index.html","author":"Dot / systems03","path":"p46-bloom-lab","review":"independent_pending","references":["https://redis.io/docs/latest/develop/data-types/probabilistic/bloom-filter/","https://redis.io/docs/latest/commands/BF.RESERVE/","https://redis.io/docs/latest/stack/bloom/"]}
+{
+  "id": "P46",
+  "title": "布隆概率窗",
+  "summary": "Bloom filter 位图查询、96 组概率与实测误报对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "category": "algorithm-exploration",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p46-bloom-lab",
+  "references": [
+    "https://redis.io/docs/latest/develop/data-types/probabilistic/bloom-filter/",
+    "https://redis.io/docs/latest/commands/BF.RESERVE/",
+    "https://redis.io/docs/latest/develop/data-types/probabilistic/"
+  ],
+  "batch_id": "20261230-dot-03",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "a95a43812a6b23db5970f7c8b50de7e87fd28a7336c85f4cf8a13db516626310",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/A/P46.md",
+    "_lab/reviews/batch-03/B/P46.md",
+    "_lab/reviews/batch-03/root/P46.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

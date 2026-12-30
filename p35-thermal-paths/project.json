@@ -1,0 +1,31 @@
+{
+  "id": "P35",
+  "batch_id": "20261230-dot-03",
+  "path": "p35-thermal-paths",
+  "title": "热流双通道",
+  "summary": "等温界面并联导热与公共对流热阻，面积/热流份额、全A基线与稳态守恒",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "fde9626341ceb59d757012e6bdeab93665f968b95ff55a2ccf909c7fe6b3b6fe",
+  "reviewers": [
+    "systems03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/systems03/P35.md"
+  ]
+}

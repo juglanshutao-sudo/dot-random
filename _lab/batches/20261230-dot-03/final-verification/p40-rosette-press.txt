@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ cyclic and dihedral counts and valid angle projection (7.825388ms)
+✔ exports repeat tiles with no images or external references (3.403185ms)
+✔ invalid project rejects non-finite values, colors, repeat (3.635172ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 533.867341
+
+$ python browser_test.py
+PASS point add/undo/coordinate/drag, D7 and C7 2x2, SVG parse, responsive viewport

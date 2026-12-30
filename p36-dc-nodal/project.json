@@ -1,0 +1,31 @@
+{
+  "id": "P36",
+  "batch_id": "20261230-dot-03",
+  "path": "p36-dc-nodal",
+  "title": "直流节点验算台",
+  "summary": "R/I/V 网表修正节点法，浮接与近奇异诊断，KCL、源功率和超节点等价校验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "f3cae4dca05bf5a44642a1b6908087d24e0b50c306a0f7091f11783fc29b98c2",
+  "reviewers": [
+    "systems03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-03/systems03/P36.md"
+  ]
+}

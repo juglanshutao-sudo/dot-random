@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ stem and suffix (2.013969ms)
+✔ fixed literal replacement and number (0.37588ms)
+✔ target and source collisions (0.941631ms)
+✔ Windows names, slash, trailing (0.192865ms)
+✔ occupied old name and case-only warning (0.46763ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 179.065024
+
+$ python browser_test.py
+P41 browser: literal rename, undo, collision model, JSON download, 390px layout PASS
