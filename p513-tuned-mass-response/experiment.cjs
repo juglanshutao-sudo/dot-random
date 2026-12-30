@@ -1,0 +1,1 @@
+const fs=require('fs'),M=require('./model'),data=M.experiment(),summary=M.summary(data);fs.writeFileSync('evidence/experiment.json',JSON.stringify({data,summary}));fs.writeFileSync('evidence/summary.csv','z,mu,f,d,peak,peakR,base,at1,maxRes\n'+data.map(r=>[r.z,r.mu,r.f,r.d,r.peak,r.peakR,r.base,r.at1,r.maxRes].join(',')).join('\n')+'\n');console.log(summary)

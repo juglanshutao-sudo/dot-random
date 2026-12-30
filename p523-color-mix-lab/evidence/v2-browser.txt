@@ -1,0 +1,6 @@
+srgb in-gamut samples 120 excluded outside 0 max abs level error 1 mean channel-max error 0.0667
+srgb-linear in-gamut samples 120 excluded outside 0 max abs level error 1 mean channel-max error 0.0333
+oklab in-gamut samples 108 excluded outside 12 max abs level error 0 mean channel-max error 0.0
+srgb-linear vs srgb actual in-gamut average max channel difference 24.85 max 73 nonzero 72 n 120
+oklab vs srgb actual in-gamut average max channel difference 10.8519 max 96 nonzero 60 n 108
+120 actual native color-mix input conditions / 360 center pixels, in-gamut independent XYZ comparison, visible UI pixel check and stale/no overflow PASS
