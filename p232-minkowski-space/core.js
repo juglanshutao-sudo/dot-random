@@ -1,0 +1,8 @@
+(function(g){const cross=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]),plus=(a,b)=>[a[0]+b[0],a[1]+b[1]];
+function hull(p){if(!Array.isArray(p)||p.some(a=>!Array.isArray(a)||a.length!==2||a.some(x=>!Number.isInteger(x)||Math.abs(x)>100)))throw Error('仅有界整数坐标');let s=[...new Map(p.map(a=>[String(a),a])).values()].sort((a,b)=>a[0]-b[0]||a[1]-b[1]);function half(s){let h=[];for(let a of s){while(h.length>1&&cross(h.at(-2),h.at(-1),a)<=0)h.pop();h.push(a)}return h.slice(0,-1)}let v=half(s).concat(half(s.slice().reverse()));if(v.length<3)throw Error('退化凸包');return v}
+function sums(A,B){return A.flatMap(a=>B.map(b=>plus(a,b)))}function sum(A,B){return hull(sums(hull(A),hull(B)))}function obstacle(A,B){return sum(A,B.map(([x,y])=>[-x,-y]))}
+function contains(P,t){return P.every((a,i)=>cross(a,P[(i+1)%P.length],t)>=0)}
+function overlap(A,B,t){let a=hull(A),b=hull(B).map(x=>plus(x,t));for(let P of [a,b])for(let i=0;i<P.length;i++){let u=P[i],v=P[(i+1)%P.length],nx=v[1]-u[1],ny=u[0]-v[0],proj=p=>p.map(q=>nx*q[0]+ny*q[1]),r=proj(a),s=proj(b);if(Math.max(...r)<Math.min(...s)||Math.max(...s)<Math.min(...r))return false}return true}
+function area2(p){return Math.abs(p.reduce((s,a,i)=>{let b=p[(i+1)%p.length];return s+a[0]*b[1]-a[1]*b[0]},0))}
+const shapes=[{name:'矩形',p:[[-5,-3],[5,-3],[5,3],[-5,3]]},{name:'三角形',p:[[-3,-3],[5,-2],[1,5]]},{name:'五边形',p:[[-4,-2],[1,-5],[5,-1],[4,4],[-3,5]]},{name:'菱形',p:[[-6,0],[0,-3],[6,0],[0,3]]},{name:'六边形',p:[[-4,-2],[0,-5],[4,-2],[4,2],[0,5],[-4,2]]}];
+let api={hull,sums,sum,obstacle,contains,overlap,area2,shapes};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)

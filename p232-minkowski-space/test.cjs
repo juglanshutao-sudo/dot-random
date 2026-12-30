@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core');
+t('rectangle Minkowski exact vertices and commutative',()=>{let P=[[0,0],[3,0],[3,2],[0,2]],Q=[[0,0],[2,0],[2,1],[0,1]];a.deepEqual(m.sum(P,Q),[[0,0],[5,0],[5,3],[0,3]]);a.deepEqual(m.sum(P,Q),m.sum(Q,P))})
+t('all shape pairs and 2D integer translation grid C-space equals independent SAT',()=>{for(let A of m.shapes)for(let B of m.shapes){let c=m.obstacle(A.p,B.p);for(let x=-15;x<=15;x++)for(let y=-15;y<=15;y++){let t=[x,y];a.equal(m.contains(c,t),m.overlap(A.p,B.p,t),[A.name,B.name,t].join());}a.ok(c.length<=A.p.length+B.p.length)}})
+t('closed contact, disjoint, degenerate rejected',()=>{let p=[[0,0],[2,0],[2,2],[0,2]];a.ok(m.overlap(p,p,[2,0]));a.equal(m.overlap(p,p,[3,0]),false);a.throws(()=>m.hull([[0,0],[1,1],[2,2]]))})

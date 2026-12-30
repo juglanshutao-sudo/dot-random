@@ -1,0 +1,1 @@
+const fs=require('fs'),N=require('./model.js');let r=N.experiment();fs.writeFileSync('evidence/experiment.json',JSON.stringify(r));console.log(JSON.stringify({pairs:r.rows.length,records:r.rows.length*2,unique:r.summary,collisionGroups:r.groups,canonicalOnly:r.rows.filter(x=>!x.rel.exact&&x.rel.NFC).length,compatOnly:r.rows.filter(x=>!x.rel.NFC&&x.rel.NFKC).length}))

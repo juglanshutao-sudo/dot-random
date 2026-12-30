@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core');
+t('30 actual configurations, matched budgets and certified adaptive leaves',()=>{let r=m.experiment();a.equal(r.length,30);for(let c of r){a.equal(c.fixed.length,c.adaptive.length);a.ok(c.maxAdaptive<=c.eps+1e-9);a.equal(c.capped,0);a.equal(c.samples.length,2049);a.ok(c.adaptive.every((x,i)=>i===0||x.t>c.adaptive[i-1].t))}})
+t('zero chord and collinear reversal not incorrectly flat',()=>{a.equal(m.adaptive([[0,0],[0,0],[0,0],[0,0]],1).points.length,2);a.ok(m.adaptive([[50,50],[0,100],[100,100],[50,50]],1).points.length>2);a.ok(m.adaptive([[40,50],[100,50],[0,50],[60,50]],1).points.length>2);a.throws(()=>m.adaptive([[0,0],[1,2],[3,4],[5,6]],0))})

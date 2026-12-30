@@ -31,7 +31,9 @@
       "id": "P228",
       "topic": "层流圆管压降",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p228-laminar-pipe",
+      "entry_sha256": "9068a8e4737ff31201bb6a455456c957cf56b3d0845b4d649a8af8a05254d83c"
     },
     {
       "id": "P229",
@@ -53,13 +55,17 @@
       "id": "P231",
       "topic": "Bezier自适应展平",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p231-bezier-flatten",
+      "entry_sha256": "6f0074230a725d9288bc83d133706998f6bc01c39be87098b6a6a8ad4476bdbf"
     },
     {
       "id": "P232",
       "topic": "Minkowski和",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p232-minkowski-space",
+      "entry_sha256": "c48e9a1c64d279a58bdf17ca215c20c61fe740c2a7e34f18443eeaa026c5a497"
     },
     {
       "id": "P233",
@@ -81,7 +87,9 @@
       "id": "P235",
       "topic": "Unicode规范等价实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p235-normalization",
+      "entry_sha256": "16fcb233f25554e64d8c883bb0de911a06a2e89cb27580766ef4eff5faeab4ed"
     },
     {
       "id": "P236",
