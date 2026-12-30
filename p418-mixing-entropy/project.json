@@ -10,8 +10,8 @@
   "gallery_category": "工程与研究",
   "entry": "index.html",
   "readme": "README.md",
-  "status": "author_verified_review_pending",
-  "review_status": "pending",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
   "tests_passed": 6,
   "screenshots": [
     "evidence/desktop.png",
@@ -20,5 +20,12 @@
   "evidence": [
     "evidence/unit-tests.txt",
     "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "9c3d7c733ce25b3a62b03001e6b5543b38e36d1ab7a79489ca414b50ac32d725",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/visual03/P418.md"
   ]
 }

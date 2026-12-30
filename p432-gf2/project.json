@@ -1,1 +1,32 @@
-{"id": "P432", "batch_id": "20261231-dot-27", "title": "二元线性方程台", "summary": "GF(2)增广矩阵行消元，特解、自由变量、矛盾证书。", "version": "0.1.0", "exploration": false, "demand_evidence": true, "gallery_category": "算法与系统", "entry": "index.html", "author": "Dot / systems03", "path": "p432-gf2", "review": "independent_pending", "references": ["https://people.ac.upc.edu/enricm/Pubs/pdp2015_slides.pdf", "https://nessan.github.io/gf2/md_docs_2pages_2BitGauss.html", "https://github.com/mitmath/1806"]}
+{
+  "id": "P432",
+  "batch_id": "20261231-dot-27",
+  "title": "二元线性方程台",
+  "summary": "GF(2)增广矩阵行消元，特解、自由变量、矛盾证书。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p432-gf2",
+  "references": [
+    "https://people.ac.upc.edu/enricm/Pubs/pdp2015_slides.pdf",
+    "https://nessan.github.io/gf2/md_docs_2pages_2BitGauss.html",
+    "https://github.com/mitmath/1806"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "8c10ac2348b9080e10af41c9963797b8bdb2785fbc122dd3b4d916ddfc9e2e46",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/B/P432.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

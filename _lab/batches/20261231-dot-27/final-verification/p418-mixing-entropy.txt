@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 等摩尔 (114.588293ms)
+✔ 相同气体 (1.223558ms)
+✔ 单组分 (0.213621ms)
+✔ 极端比例 (0.513276ms)
+✔ 对称 (0.191192ms)
+✔ 非法 (0.948465ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1900.584731
+
+$ python browser_test.py
+PASS offline 1440/320 same species, extreme fraction, zero total, stale clear

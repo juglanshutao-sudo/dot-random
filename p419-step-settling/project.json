@@ -10,8 +10,8 @@
   "gallery_category": "工程与研究",
   "entry": "index.html",
   "readme": "README.md",
-  "status": "author_verified_review_pending",
-  "review_status": "pending",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
   "tests_passed": 8,
   "screenshots": [
     "evidence/desktop.png",
@@ -23,5 +23,12 @@
     "evidence/v011-red.txt",
     "evidence/v011-near-boundaries.json",
     "evidence/v011-independent-math.txt"
+  ],
+  "entry_sha256": "9671a295b4d21f795616d6eac8806d90914cc2cad074f14bc82215c05e0cbfe5",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/visual03/P419.md"
   ]
 }

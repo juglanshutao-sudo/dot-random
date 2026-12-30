@@ -1,1 +1,32 @@
-{"id": "P431", "batch_id": "20261231-dot-27", "title": "括号字典序", "summary": "Catalan平衡括号串精确排名与反排名。", "version": "0.1.0", "exploration": false, "demand_evidence": true, "gallery_category": "算法与系统", "entry": "index.html", "author": "Dot / systems03", "path": "p431-catalan", "review": "independent_pending", "references": ["https://mathcircle.berkeley.edu/sites/default/files/BMC6/pdf0607/catalan.pdf", "https://doc.sagemath.org/html/en/reference/combinat/sage/combinat/dyck_word.html", "https://www.maths.usyd.edu.au/u/don/papers/Choo_Taylor.pdf"]}
+{
+  "id": "P431",
+  "batch_id": "20261231-dot-27",
+  "title": "括号字典序",
+  "summary": "Catalan平衡括号串精确排名与反排名。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p431-catalan",
+  "references": [
+    "https://mathcircle.berkeley.edu/sites/default/files/BMC6/pdf0607/catalan.pdf",
+    "https://doc.sagemath.org/html/en/reference/combinat/sage/combinat/dyck_word.html",
+    "https://www.maths.usyd.edu.au/u/don/papers/Choo_Taylor.pdf"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "bca3b6ab0c670582506517895769b125af5b26d345aa3c65a727b72c32d723d2",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/B/P431.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

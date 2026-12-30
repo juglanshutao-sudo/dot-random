@@ -1,0 +1,20 @@
+$ node --test test.cjs
+✔ 初值与无阻尼 (80.17155ms)
+✔ 临界误差 (12.131731ms)
+✔ 欠阻尼峰值 (63.982334ms)
+✔ 持久带 (673.044361ms)
+✔ 临界邻近 (6.792648ms)
+✔ 非法 (4.586334ms)
+✔ 近极值规范十进制分支 (20.163101ms)
+✔ 近临界峰时和下溢 (7.097051ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1757.640911
+
+$ python browser_test.py
+PASS offline 1440/320 undamped, near critical, low damping, invalid and stale clear

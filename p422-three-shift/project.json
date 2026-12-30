@@ -1,1 +1,26 @@
-{"id":"P422","batch_id":"20261231-dot-27","path":"p422-three-shift","title":"三石移阵","summary":"双人三子先放后移，明确沿线合法走步、三连胜、重复和局及撤销","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P422",
+  "batch_id": "20261231-dot-27",
+  "path": "p422-three-shift",
+  "title": "三石移阵",
+  "summary": "双人三子先放后移，明确沿线合法走步、三连胜、重复和局及撤销",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "892f732eeef1a6db5f478cd840ef2b15dc2d97aa2425f9d694a01dab189daacd",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/A/P422.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

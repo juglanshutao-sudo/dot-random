@@ -1,0 +1,4 @@
+c29675c4a1f3aa23dd7fd6e4d6a99ad594c60e04b906788856909d47e39b70ce  index.html
+PASS 327 independently high precision Bezier inverse progress and overshoots, near nonregular x-control plateau, max absolute delta 7.857532750898955e-06
+80 native animation comparison samples; invalid and dual width PASS
+{"sha256": "c29675c4a1f3aa23dd7fd6e4d6a99ad594c60e04b906788856909d47e39b70ce", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 0, "text": "DOT RANDOM / P428\n缓动反演台\n输入进度 → 参数反解 → 输出进度\nx1y1x2y2进度\n\ncubic-bezier(0.25, 0.1, 0.25, 1)\n\n0\n1\n1\n0\n\n进度 0.500 · 二分 0.802403"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 0, "text": "DOT RANDOM / P428\n缓动反演台\n输入进度 → 参数反解 → 输出进度\nx1y1x2y2进度\n\ncubic-bezier(0.25, 0.1, 0.25, 1)\n\n0\n1\n1\n0\n\n进度 0.500 · 二分 0.802403"}, "errors": [], "external_requests": []}]}

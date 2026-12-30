@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 轴线上解析 (65.913364ms)
+✔ 四极方向 (26.336426ms)
+✔ 远场四极更准样例 (17.504267ms)
+✔ 近域细化 (9.717063ms)
+✔ 远场有限 (17.677609ms)
+✔ 非法 (8.33991ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 863.41073
+
+$ python browser_test.py
+PASS offline 1440/320 near ring, far 4096, invalid and stale clear

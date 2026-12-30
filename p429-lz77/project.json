@@ -1,1 +1,36 @@
-{"id": "P429", "batch_id": "20261231-dot-27", "title": "延后一字节", "summary": "LZ77最长匹配与延迟匹配真实字节编码探索", "version": "0.1.0", "exploration": true, "demand_evidence": true, "gallery_category": "算法与系统", "entry": "index.html", "author": "Dot / systems03", "path": "p429-lz77", "review": "independent_pending", "references": ["https://www.rfc-editor.org/rfc/rfc1951.html", "https://github.com/madler/zlib/blob/develop/doc/algorithm.txt", "https://www.research-collection.ethz.ch/server/api/core/bitstreams/7cbda433-a0fc-4aad-ac52-41cf8dd65a0e/content"]}
+{
+  "id": "P429",
+  "batch_id": "20261231-dot-27",
+  "title": "延后一字节",
+  "summary": "LZ77最长匹配与延迟匹配真实字节编码探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p429-lz77",
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc1951.html",
+    "https://github.com/madler/zlib/blob/develop/doc/algorithm.txt",
+    "https://www.research-collection.ethz.ch/server/api/core/bitstreams/7cbda433-a0fc-4aad-ac52-41cf8dd65a0e/content"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "2aeff71fa160c99132649ac69aeab3fe0ebf25aba2465284b1e02176e0da7ec5",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/A/P429.md",
+    "_lab/reviews/batch-27/B/P429.md",
+    "_lab/reviews/batch-27/root/P429.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

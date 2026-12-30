@@ -1,1 +1,27 @@
-{"id":"P426","batch_id":"20261231-dot-27","path":"p426-join-corner","title":"尖角裁切台","summary":"SVG miter、bevel、round 原生尖角及限制对照","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P426",
+  "batch_id": "20261231-dot-27",
+  "path": "p426-join-corner",
+  "title": "尖角裁切台",
+  "summary": "SVG miter、bevel、round 原生尖角及限制对照",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "910b282247e682386134f8a07733aae56a168046ab34401d189aae0268647823",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/B/P426.md"
+  ]
+}

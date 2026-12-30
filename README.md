@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十七批 · 20261231-dot-27
+
+**16 个新项目独立评审通过；二十七批累计 432 个新项目，另有 1 个历史迁移作品。**
+
+[第二十七批账本](_lab/batches/20261231-dot-27/state.json) · [独立评审](_lab/reviews/batch-27/) · [最终回归](_lab/batches/20261231-dot-27/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P417 | [圆环电势多极误差](p417-ring-multipoles/index.html) | 探索研发 | 0.1.0 | 3 |
+| P418 | [理想气体混合熵](p418-mixing-entropy/index.html) | 普通 | 0.1.0 | 1 |
+| P419 | [二阶阶跃安定带](p419-step-settling/index.html) | 普通 | 0.1.1 | 1 |
+| P420 | [双层梁自由热曲率](p420-bilayer-curvature/index.html) | 普通 | 0.1.0 | 1 |
+| P421 | [隔室藏影](p421-room-shadows/index.html) | 普通 | 0.1.0 | 1 |
+| P422 | [三石移阵](p422-three-shift/index.html) | 普通 | 0.1.0 | 1 |
+| P423 | [交叉线秩序实验](p423-layer-crossing/index.html) | 探索研发 | 0.1.0 | 3 |
+| P424 | [球面映镜](p424-stereo-sphere/index.html) | 普通 | 0.1.0 | 1 |
+| P425 | [分栏断点观察站](p425-column-fragments/index.html) | 普通 | 0.1.0 | 1 |
+| P426 | [尖角裁切台](p426-join-corner/index.html) | 普通 | 0.1.0 | 1 |
+| P427 | [标签排序实验室](p427-sort-dial/index.html) | 探索研发 | 0.1.0 | 3 |
+| P428 | [缓动反演台](p428-ease-curve/index.html) | 普通 | 0.1.0 | 1 |
+| P429 | [延后一字节](p429-lz77/index.html) | 探索研发 | 0.1.0 | 3 |
+| P430 | [区间最小值之树](p430-cartesian/index.html) | 普通 | 0.1.0 | 1 |
+| P431 | [括号字典序](p431-catalan/index.html) | 普通 | 0.1.0 | 1 |
+| P432 | [二元线性方程台](p432-gf2/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十六批 · 20261231-dot-26
 
 **16 个新项目独立评审通过；二十六批累计 416 个新项目，另有 1 个历史迁移作品。**

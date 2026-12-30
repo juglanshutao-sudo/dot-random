@@ -1,1 +1,32 @@
-{"id": "P430", "batch_id": "20261231-dot-27", "title": "区间最小值之树", "summary": "单调栈构建稳定Cartesian树，用共同祖先解闭区间最小值。", "version": "0.1.0", "exploration": false, "demand_evidence": true, "gallery_category": "算法与系统", "entry": "index.html", "author": "Dot / systems03", "path": "p430-cartesian", "review": "independent_pending", "references": ["https://courses.csail.mit.edu/6.851/spring07/erik/L16.pdf", "https://contest.cs.cmu.edu/295/s20/tutorials/lca.mark", "https://courses.grainger.illinois.edu/cs598tmc/fa2023/notes/lec08_25_23.pdf"]}
+{
+  "id": "P430",
+  "batch_id": "20261231-dot-27",
+  "title": "区间最小值之树",
+  "summary": "单调栈构建稳定Cartesian树，用共同祖先解闭区间最小值。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p430-cartesian",
+  "references": [
+    "https://courses.csail.mit.edu/6.851/spring07/erik/L16.pdf",
+    "https://contest.cs.cmu.edu/295/s20/tutorials/lca.mark",
+    "https://courses.grainger.illinois.edu/cs598tmc/fa2023/notes/lec08_25_23.pdf"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "4c47d9e47dd835a46bc828484e927c3b7b66b9db7d6321323de279134b2ff0d0",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-27/B/P430.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+5 unit tests passed
+✔ model.test.cjs (1115.326371ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1156.057771
+
+$ python browser_test.py
+PASS native chromium {'version': '143.0.7499.0'} 288 rows; both viewport UI, long, stale

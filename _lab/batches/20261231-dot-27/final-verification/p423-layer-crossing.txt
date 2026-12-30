@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ crossings exclude shared endpoints (2.883145ms)
+✔ all actual permutations valid (700.331944ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2704.911777
+
+$ python browser_test.py
+1440 18 selections, CSV equality, no overflow/errors
+320 18 selections, CSV equality, no overflow/errors

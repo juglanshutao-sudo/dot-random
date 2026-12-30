@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all four unique (1351.112519ms)
+✔ constraints (0.272881ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2142.306222
+
+$ python browser_test.py
+1440 four solved via UI, undo/reset/hint passed
+320 four solved via UI, undo/reset/hint passed
