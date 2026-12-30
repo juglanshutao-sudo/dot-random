@@ -1,0 +1,2 @@
+# 区间缩码（P368）
+双击 index.html。合成A/B/C有限符号长度0–128，权重1–1000整数。初始半开[0,1)，每符号累计概率细分；精确BigInt整数分子和共同分母，最终中点有理数。解码输入代码整数分子/分母（各≤500位）、长度、同一模型，按交叉相乘比较左闭右开。空输入有效，代码须0≤num<den。未构造二进制位流，不声称实际压缩率。全0–6长度三元串1093个独立区间位置积和公式及往返核对，边界与128长。需求/参考：UCI压缩综述 https://ics.uci.edu/~dhirschb/pubs/DC-Sec3.html；Stanford EE477 https://web.stanford.edu/class/ee477/lectures2011/lecture4.pdf；Kansas论文 https://www.ittc.ku.edu/~jsv/Papers/HoV94.arithmetic_coding.pdf。V0独立有理oracle先红；V1精确编码解码；V2逐步区间表；V3双宽真实浏览器脚本含128长分数。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

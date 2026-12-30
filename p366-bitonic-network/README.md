@@ -1,0 +1,2 @@
+# 双调排序线（P366）
+双击 index.html。长度1–64的2幂整数（绝对值≤100万），Batcher bitonic固定比较器网络，每阶段全体互斥成对比较，升降有方向。展示完整网络和真实阶段值，不保证稳定，不测时间。所有n=1/2/4/8/16的0-1序列65814组独立排序oracle及阶段线覆盖，额外有符号重复值重放。参考/需求：NIST https://xlinux.nist.gov/dads/HTML/bitonicSort.html；CLRS课程教材 https://mcube.lab.nycu.edu.tw/~cfung/docs/books/cormen2001algorithms.pdf；Lang双调排序 https://www.hwlang.de/algorithmen/sortieren/bitonic/bitonicen.htm。V0排序oracle先红；V1完整网络；V2实际线图及每阶段；V3双宽真实浏览器最大64。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

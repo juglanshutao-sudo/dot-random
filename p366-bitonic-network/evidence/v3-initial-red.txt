@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p366-bitonic-network/browser_test.py", line 8, in <module>
+    assert '比较 24 次；阶段 6' in pg.locator('#result').inner_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,2 @@
+# 布谷搬家（P367）
+双击 index.html。两个长度2–32的合成数字哈希表，确定h1=k mod N，h2=floor(k/N) mod N，键0–999999，最多128键，有限搬移尝试1–128轮。失败整次回滚，已插入不丢失；可由周期或尝试不足造成，不代表不存在布局。重复跳过，不自动重哈希，非安全用途。300组随机输入检验成功集合/无重复/正确桶/成员查询、明确碰撞回滚。需求/参考：原论文 https://www.sciencedirect.com/science/article/pii/S0196677403001925；MIT数据结构课 https://courses.csail.mit.edu/6.851/fall17/scribe/lec10.pdf；Stanford搬移周期与重哈希课程 https://web.stanford.edu/class/archive/cs/cs166/cs166.1216/lectures/07/Slides07.pdf。V0成员oracle先红；V1双表回滚；V2实际搬移表；V3双宽真实浏览器脚本。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

@@ -1,0 +1,3 @@
+const Model=(()=>{function at(z,p){let t=p/z.f,u=p-Math.floor(p),input,ac;if(z.mode==='sine'){input=z.A*(u===0||u===.5?0:Math.sin(2*Math.PI*u));ac=z.A*Math.sin(Math.PI*u)**2/(Math.PI*z.f)}else{input=z.A*(u<.5?1:-1);ac=z.A*Math.min(u,1-u)/z.f}input+=z.dc;let area=ac+z.dc*t,out=z.v0-area/z.tau;return {t,p,input,area,out,slope:-input/z.tau||0}}
+function solve(R,C,A,f,dc,v0,mode,p){if(![R,C,A,f,dc,v0,p].every(Number.isFinite)||[R,C].some(x=>x<.01||x>1e6)||A<0||A>100||f<.01||f>1e6||Math.abs(dc)>100||Math.abs(v0)>100||!['sine','square'].includes(mode)||p<0||p>4)throw Error('R/kΩ,C/nF=.01–1e6；A=0–100V，f=.01–1e6Hz；DC与初值±100V；周期位置0–4');let z={R,C,A,f,dc,v0,mode,tau:R*C*1e-6};return {...z,...at(z,p)}}
+return {solve,at}})();if(typeof module!=='undefined')module.exports=Model;

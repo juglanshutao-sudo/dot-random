@@ -6,8 +6,10 @@
     {
       "id": "P353",
       "concept": "有限直导线磁场数值积分",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p353-wire-quadrature",
+      "entry_sha256": "ee3003cfda5cb760622ecd69352e88175019ae7c09b3854bb06afd7a783c6807"
     },
     {
       "id": "P354",
@@ -20,26 +22,34 @@
     {
       "id": "P355",
       "concept": "理想积分器时域",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p355-opamp-integral",
+      "entry_sha256": "e1724e7ab81265ad008884d52a0a64320bd9d6e32bef649c4d0c2268293ff6e2"
     },
     {
       "id": "P356",
       "concept": "旋转盘径向滑块",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p356-slot-acceleration",
+      "entry_sha256": "b839206b0c04ab8a21a1bd564d00fc1a9b79bc55b29672bef85bb0051eea0a4d"
     },
     {
       "id": "P357",
       "concept": "水箱逻辑谜题",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p357-water-rooms",
+      "entry_sha256": "10965ae3fa346bbfdc281635acf5b6414ff11b1f507a708ba1111624bc1e4b72"
     },
     {
       "id": "P358",
       "concept": "Isolation走棋",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p358-isolation-grid",
+      "entry_sha256": "f12145e8986b486d61ec44195f442ca92900d879a1c500383d3495b6004f713d"
     },
     {
       "id": "P359",
@@ -52,8 +62,10 @@
     {
       "id": "P360",
       "concept": "莫比乌斯变换",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p360-mobius-atlas",
+      "entry_sha256": "7d17a6bd52b438ee7ae1b1e62bbc38c4dfe5d16536d28bf21e102d903d6afbd5"
     },
     {
       "id": "P361",
@@ -66,20 +78,26 @@
     {
       "id": "P362",
       "concept": "JSON Schema子集",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p362-schema-limited",
+      "entry_sha256": "ab59224ee3f9e9c2e79b52dfe167fe6fb1db83d99ae772e8e7f63afd4645a22b"
     },
     {
       "id": "P363",
       "concept": "UTF8分片解码实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p363-utf8-stream",
+      "entry_sha256": "d090f47acc770dc2737a08a428457ae7f4fd6816e7f4ed6ccf71a1781a8b3855"
     },
     {
       "id": "P364",
       "concept": "温度仿射换算",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p364-temperature-affine",
+      "entry_sha256": "c80e626f9ac5da48a86047e06806177bc9241b5474410d55d5992dbd0607a2f4"
     },
     {
       "id": "P365",
@@ -92,20 +110,26 @@
     {
       "id": "P366",
       "concept": "Bitonic排序网",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p366-bitonic-network",
+      "entry_sha256": "11cdf6ca1a58e8e2c14e27cc00669ec85e7dce17248e774acc1a29a4ece9c7c2"
     },
     {
       "id": "P367",
       "concept": "Cuckoo双哈希",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p367-cuckoo-table",
+      "entry_sha256": "4d29fb5625f7a98fb21f6c430c6638fc8e15b4300ac9116bbe5d707ac424370c"
     },
     {
       "id": "P368",
       "concept": "精确算术编码",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p368-arithmetic-interval",
+      "entry_sha256": "b5b0c0153f77cadfeb777ddb26fa90f2c0c5ad00e5ed2fa79373326b5cef92b0"
     }
   ]
 }
