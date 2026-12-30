@@ -1,1 +1,27 @@
-{"id":"P234","batch_id":"20261230-dot-15","path":"p234-svg-dashes","title":"虚线节拍尺","summary":"SVG stroke-dasharray与负偏移、弧长度和DOM命中对照","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P234",
+  "batch_id": "20261230-dot-15",
+  "path": "p234-svg-dashes",
+  "title": "虚线节拍尺",
+  "summary": "SVG stroke-dasharray与负偏移、弧长度和DOM命中对照",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "a0e3bb1641a4c2ed3122734daa37e56677d428e5fd69e80523f948dd7b4afd37",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/B/P234.md"
+  ]
+}

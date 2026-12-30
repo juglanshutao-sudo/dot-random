@@ -1,0 +1,8 @@
+1440 checked 20 integration/centroid cases, boundary, stale, offline
+320 checked 20 integration/centroid cases, boundary, stale, offline
+DEFECTS [(1440, [0.6, 1, 100, 0.1], 'mode', 'partial', 'full'), (1440, [0.6, 1, 100, -0.1], 'mode', 'partial', 'full'), (1440, [0.3, 1, 100, 0.05], 'mode', 'partial', 'full'), (320, [0.6, 1, 100, 0.1], 'mode', 'partial', 'full'), (320, [0.6, 1, 100, -0.1], 'mode', 'partial', 'full'), (320, [0.3, 1, 100, 0.05], 'mode', 'partial', 'full')]
+Traceback (most recent call last):
+  File "[review]/visual03/review_p226.py", line 41, in <module>
+    print('DEFECTS',defects);assert not defects
+                                    ^^^^^^^^^^^
+AssertionError

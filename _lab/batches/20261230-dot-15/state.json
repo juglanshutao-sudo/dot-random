@@ -1,135 +1,387 @@
 {
   "batch_id": "20261230-dot-15",
-  "base_commit": "cc829be349e1571fa8c87d984783d8d692804851",
-  "status": "developing",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "cc829be349e1571fa8c87d984783d8d692804851",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P225",
-      "topic": "Logistic ODE 积分实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p225-logistic-step",
-      "entry_sha256": "7630e67023b09620bfbad8a44357ed0fc9107b30849abf8489a0195c9a81a45f"
+      "author": "mechanics03",
+      "title": "增长步长实验",
+      "summary": "Logistic解析真解与Euler/Heun/RK4实际收敛和发散探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7630e67023b09620bfbad8a44357ed0fc9107b30849abf8489a0195c9a81a45f",
+      "entry_blob_sha": "8e18b30c6b5cae12effd6241848d6485da99c545",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/A/P225.md",
+        "_lab/reviews/batch-15/B/P225.md",
+        "_lab/reviews/batch-15/root/P225.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P226",
-      "topic": "偏心基础压力",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p226-middle-third",
-      "entry_sha256": "64b2343177ab92edd079d29a59d1e813c5cf752636c4f1d84cd062a11c4a9bc2"
+      "author": "mechanics03",
+      "title": "基底压力三分线",
+      "summary": "理想矩形单向偏心竖载、中间三分之一和压力积分校验",
+      "version": "0.1.2",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "64b2343177ab92edd079d29a59d1e813c5cf752636c4f1d84cd062a11c4a9bc2",
+      "entry_blob_sha": "27c4f7d4f42d531a5ec95c625b3403f8cdc6eee6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/visual03/P226.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-15/visual03/P226-v0.1.0.md",
+        "_lab/reviews/batch-15/visual03/P226-v0.1.1.md"
+      ]
     },
     {
       "id": "P227",
-      "topic": "带负载电容分压",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p227-capacitive-divider",
-      "entry_sha256": "c167775d08c36b8141e9971eb7c41f060b1360aad97597db7c5ad12ebaf65cc2"
+      "author": "mechanics03",
+      "title": "电容分压负载镜",
+      "summary": "双电容交流分压含并联电阻负载的复响应与节点校验",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c167775d08c36b8141e9971eb7c41f060b1360aad97597db7c5ad12ebaf65cc2",
+      "entry_blob_sha": "5da7ed8b1dc180a7aca34fd0f1902405f210b19b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/visual03/P227.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-15/visual03/P227-v0.1.0.md"
+      ]
     },
     {
       "id": "P228",
-      "topic": "层流圆管压降",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p228-laminar-pipe",
-      "entry_sha256": "9068a8e4737ff31201bb6a455456c957cf56b3d0845b4d649a8af8a05254d83c"
+      "author": "mechanics03",
+      "title": "层流压降谱",
+      "summary": "理想圆管Hagen–Poiseuille双向流量压降、Re与模型适用性",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "9068a8e4737ff31201bb6a455456c957cf56b3d0845b4d649a8af8a05254d83c",
+      "entry_blob_sha": "ea1c1f7822ed85b0761844b1044aaefc2aa5ba94",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/utility03/P228.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P229",
-      "topic": "摩天楼可见性谜题",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p229-skyline-logic",
-      "entry_sha256": "e549edffbe410e2304b779f710e19f352ae0cca3e82b35902347f25fabb8c6bf"
+      "author": "visual03",
+      "title": "天际线逻辑局",
+      "summary": "四原创唯一Skyscrapers行列四向楼高可见性谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e549edffbe410e2304b779f710e19f352ae0cca3e82b35902347f25fabb8c6bf",
+      "entry_blob_sha": "ae72b9df51694a2c6b75fe48832304742bd032c0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/A/P229.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P230",
-      "topic": "Flood-it染色汇流",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p230-color-flood",
-      "entry_sha256": "31004a63215cb1fbe2924da6977564a23ae31252f3e77e987dc21691b73e808f"
+      "author": "visual03",
+      "title": "色域汇流",
+      "summary": "四原创Flood-it小局BFS最少染色步数与提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "31004a63215cb1fbe2924da6977564a23ae31252f3e77e987dc21691b73e808f",
+      "entry_blob_sha": "1f2132c176e024ce3d7bba0c318285aa76d252c2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/A/P230.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P231",
-      "topic": "Bezier自适应展平",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p231-bezier-flatten",
-      "entry_sha256": "6f0074230a725d9288bc83d133706998f6bc01c39be87098b6a6a8ad4476bdbf"
+      "author": "visual03",
+      "title": "弧线折痕实验",
+      "summary": "30配置Bezier自适应有限弦误差vs同段数固定参数等分独立高密实证",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "6f0074230a725d9288bc83d133706998f6bc01c39be87098b6a6a8ad4476bdbf",
+      "entry_blob_sha": "0af3de7d74eb608d255867a2278fa2a988de582a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/A/P231.md",
+        "_lab/reviews/batch-15/B/P231.md",
+        "_lab/reviews/batch-15/root/P231.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P232",
-      "topic": "Minkowski和",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p232-minkowski-space",
-      "entry_sha256": "c48e9a1c64d279a58bdf17ca215c20c61fe740c2a7e34f18443eeaa026c5a497"
+      "author": "visual03",
+      "title": "构型边界图册",
+      "summary": "凸形Minkowski和、平移构型障碍与SAT几何验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c48e9a1c64d279a58bdf17ca215c20c61fe740c2a7e34f18443eeaa026c5a497",
+      "entry_blob_sha": "818ff0e2908c0417128cff3627cb2c3f890b59df",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/A/P232.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P233",
-      "topic": "IANA时区墙钟",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p233-wall-clock",
-      "entry_sha256": "9a0ae18fdbeab719a049299176094ac00c8ea720c56857d6f41731d1201399f7"
+      "author": "utility03",
+      "title": "墙钟时间分岔器",
+      "summary": "固定IANA时区分钟墙钟到UTC候选、DST空洞与重复诊断",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "9a0ae18fdbeab719a049299176094ac00c8ea720c56857d6f41731d1201399f7",
+      "entry_blob_sha": "0be784c76c1a50457ef86e867f9b8abfcefc144d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/B/P233.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P234",
-      "topic": "SVG虚线节奏",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p234-svg-dashes",
-      "entry_sha256": "a0e3bb1641a4c2ed3122734daa37e56677d428e5fd69e80523f948dd7b4afd37"
+      "author": "utility03",
+      "title": "虚线节拍尺",
+      "summary": "SVG stroke-dasharray与负偏移、弧长度和DOM命中对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a0e3bb1641a4c2ed3122734daa37e56677d428e5fd69e80523f948dd7b4afd37",
+      "entry_blob_sha": "e93b9cfc4b9c8c98425ad27b481d49de49f27a73",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/B/P234.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P235",
-      "topic": "Unicode规范等价实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p235-normalization",
-      "entry_sha256": "16fcb233f25554e64d8c883bb0de911a06a2e89cb27580766ef4eff5faeab4ed"
+      "author": "utility03",
+      "title": "同字不同码实验室",
+      "summary": "Unicode规范等价查找/去重与UTF8字节严格相等真实84对实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "16fcb233f25554e64d8c883bb0de911a06a2e89cb27580766ef4eff5faeab4ed",
+      "entry_blob_sha": "4650ecc14eb53ff99235b7ea3efc941b8e0f075e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/A/P235.md",
+        "_lab/reviews/batch-15/B/P235.md",
+        "_lab/reviews/batch-15/root/P235.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P236",
-      "topic": "HTML字符引用",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p236-character-reference",
-      "entry_sha256": "80834d0ffee53c479ad720388228f28b61e340c09620f73c4a7358b5735bbb87"
+      "author": "utility03",
+      "title": "字符引用翻译台",
+      "summary": "有限HTML文本引用编解码、数字码点诊断与安全DOMParser对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "80834d0ffee53c479ad720388228f28b61e340c09620f73c4a7358b5735bbb87",
+      "entry_blob_sha": "f059faed76e5e32f66fce9076569a98d03b87f1b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/B/P236.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P237",
-      "topic": "排序稳定性实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p237-sort-stability",
-      "entry_sha256": "ada59c699f07fe6d4ad27b67f3f7af3aa9d69f5f9faa898130d2569ad09b4778"
+      "author": "systems03",
+      "title": "同键先后",
+      "summary": "稳定归并与原地快排真实键序、次数和退化案例",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ada59c699f07fe6d4ad27b67f3f7af3aa9d69f5f9faa898130d2569ad09b4778",
+      "entry_blob_sha": "8706b399d3ae9a416517aaed4782f7146a8f7722",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/A/P237.md",
+        "_lab/reviews/batch-15/B/P237.md",
+        "_lab/reviews/batch-15/root/P237.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P238",
-      "topic": "Bellman-Ford",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p238-bellman",
-      "entry_sha256": "a163cfaf4ab5baf218fcc8e0259db2b5a405c7911c187abe748f4556495c7b56"
+      "author": "systems03",
+      "title": "负边之后",
+      "summary": "Bellman–Ford单源负边、负环传播与不可达区分",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a163cfaf4ab5baf218fcc8e0259db2b5a405c7911c187abe748f4556495c7b56",
+      "entry_blob_sha": "4ceaf02e3363d353e728dd67dfa1d0163cc17f66",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/B/P238.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P239",
-      "topic": "CYK语法识别",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p239-cyk",
-      "entry_sha256": "56a3b95b874f0e6aeb0a8fd6d167a885509a387f3dfb4242dd9e4eb6538e531f"
+      "author": "systems03",
+      "title": "语法三角",
+      "summary": "CYK严格CNF文法字符串识别与上三角DP",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "56a3b95b874f0e6aeb0a8fd6d167a885509a387f3dfb4242dd9e4eb6538e531f",
+      "entry_blob_sha": "d7b3599c5a8f4eae2553959b00fc37089a0610ba",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/B/P239.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P240",
-      "topic": "Euler通路",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p240-euler-trail",
-      "entry_sha256": "40cc914312b222244e25e3f554546f9c13cab904e92736362f48cb842a8b46a4"
+      "author": "systems03",
+      "title": "每边一次",
+      "summary": "无向多重图欧拉通路与回路的实际边ID构造",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "40cc914312b222244e25e3f554546f9c13cab904e92736362f48cb842a8b46a4",
+      "entry_blob_sha": "128b3aef13457a90c3b2dde396192947ef2c8054",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-15/B/P240.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

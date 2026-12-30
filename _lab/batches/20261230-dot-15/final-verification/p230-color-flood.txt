@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ flood only origin component, growth through connected target (4.743191ms)
+✔ four original level shortest plans replay and exact first hint (417.521793ms)
+✔ trivial and simple board minima (3.212373ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1129.528643
+
+$ python browser_test.py
+1440 PASS four optimal Flood-it routes, actual hint undo source component offline
+320 PASS four optimal Flood-it routes, actual hint undo source component offline

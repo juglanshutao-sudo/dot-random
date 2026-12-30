@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十五批 · 20261230-dot-15
+
+**16 个新项目独立评审通过；十五批累计 240 个新项目，另有 1 个历史迁移作品。**
+
+[第十五批账本](_lab/batches/20261230-dot-15/state.json) · [独立评审](_lab/reviews/batch-15/) · [最终回归](_lab/batches/20261230-dot-15/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P225 | [增长步长实验](p225-logistic-step/index.html) | 探索研发 | 0.1.0 | 3 |
+| P226 | [基底压力三分线](p226-middle-third/index.html) | 普通 | 0.1.2 | 1 |
+| P227 | [电容分压负载镜](p227-capacitive-divider/index.html) | 普通 | 0.1.1 | 1 |
+| P228 | [层流压降谱](p228-laminar-pipe/index.html) | 普通 | 0.1.0 | 1 |
+| P229 | [天际线逻辑局](p229-skyline-logic/index.html) | 普通 | 0.1.0 | 1 |
+| P230 | [色域汇流](p230-color-flood/index.html) | 普通 | 0.1.0 | 1 |
+| P231 | [弧线折痕实验](p231-bezier-flatten/index.html) | 探索研发 | 0.1.0 | 3 |
+| P232 | [构型边界图册](p232-minkowski-space/index.html) | 普通 | 0.1.0 | 1 |
+| P233 | [墙钟时间分岔器](p233-wall-clock/index.html) | 普通 | 0.1.0 | 1 |
+| P234 | [虚线节拍尺](p234-svg-dashes/index.html) | 普通 | 0.1.0 | 1 |
+| P235 | [同字不同码实验室](p235-normalization/index.html) | 探索研发 | 0.1.0 | 3 |
+| P236 | [字符引用翻译台](p236-character-reference/index.html) | 普通 | 0.1.0 | 1 |
+| P237 | [同键先后](p237-sort-stability/index.html) | 探索研发 | 0.1.0 | 3 |
+| P238 | [负边之后](p238-bellman/index.html) | 普通 | 0.1.0 | 1 |
+| P239 | [语法三角](p239-cyk/index.html) | 普通 | 0.1.0 | 1 |
+| P240 | [每边一次](p240-euler-trail/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十四批 · 20261230-dot-14
 
 **16 个新项目独立评审通过；十四批累计 224 个新项目，另有 1 个历史迁移作品。**

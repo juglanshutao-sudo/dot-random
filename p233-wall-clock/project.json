@@ -1,1 +1,27 @@
-{"id":"P233","batch_id":"20261230-dot-15","path":"p233-wall-clock","title":"墙钟时间分岔器","summary":"固定IANA时区分钟墙钟到UTC候选、DST空洞与重复诊断","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P233",
+  "batch_id": "20261230-dot-15",
+  "path": "p233-wall-clock",
+  "title": "墙钟时间分岔器",
+  "summary": "固定IANA时区分钟墙钟到UTC候选、DST空洞与重复诊断",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "9a0ae18fdbeab719a049299176094ac00c8ea720c56857d6f41731d1201399f7",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/B/P233.md"
+  ]
+}

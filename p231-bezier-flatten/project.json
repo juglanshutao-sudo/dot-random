@@ -1,1 +1,30 @@
-{"id":"P231","path":"p231-bezier-flatten","title":"弧线折痕实验","summary":"30配置Bezier自适应有限弦误差vs同段数固定参数等分独立高密实证","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P231",
+  "path": "p231-bezier-flatten",
+  "title": "弧线折痕实验",
+  "summary": "30配置Bezier自适应有限弦误差vs同段数固定参数等分独立高密实证",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-15",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "6f0074230a725d9288bc83d133706998f6bc01c39be87098b6a6a8ad4476bdbf",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/A/P231.md",
+    "_lab/reviews/batch-15/B/P231.md",
+    "_lab/reviews/batch-15/root/P231.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

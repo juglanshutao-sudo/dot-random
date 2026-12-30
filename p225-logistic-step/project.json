@@ -1,1 +1,38 @@
-{"id":"P225","batch_id":"20261230-dot-15","path":"p225-logistic-step","title":"增长步长实验","summary":"Logistic解析真解与Euler/Heun/RK4实际收敛和发散探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.json.gz","evidence/experiment-json.sha256"]}
+{
+  "id": "P225",
+  "batch_id": "20261230-dot-15",
+  "path": "p225-logistic-step",
+  "title": "增长步长实验",
+  "summary": "Logistic解析真解与Euler/Heun/RK4实际收敛和发散探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv",
+    "evidence/experiment.json.gz",
+    "evidence/experiment-json.sha256"
+  ],
+  "entry_sha256": "7630e67023b09620bfbad8a44357ed0fc9107b30849abf8489a0195c9a81a45f",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/A/P225.md",
+    "_lab/reviews/batch-15/B/P225.md",
+    "_lab/reviews/batch-15/root/P225.md"
+  ]
+}

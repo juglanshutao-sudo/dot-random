@@ -1,0 +1,21 @@
+$ node --test test.cjs
+PASS DC loaded
+PASS corner
+PASS high
+PASS KCL complex
+PASS amplitude
+PASS invalid
+PASS positive subnormal frequency
+7 passed
+✔ test.cjs (826.080907ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 843.317025
+
+$ python browser_test.py
+PASS offline 1440/320 loaded DC, stale clear, invalid, reset

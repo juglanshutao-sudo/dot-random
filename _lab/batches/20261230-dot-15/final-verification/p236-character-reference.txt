@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ named (1.492052ms)
+✔ numeric (0.331429ms)
+✔ invalid numbers (0.289606ms)
+✔ encode one pass (0.260619ms)
+✔ strict grammar (0.434245ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 188.343796
+
+$ python browser_test.py
+PASS named/numeric replacement/C1, encode, no HTML insertion, strict, long input dual width, offline

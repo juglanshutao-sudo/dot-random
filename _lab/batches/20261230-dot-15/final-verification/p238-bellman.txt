@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ Floyd oracle 500 graphs (104.68878ms)
+✔ unreachable cycle and boundary (10.828398ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 531.062619
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

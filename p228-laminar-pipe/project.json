@@ -1,1 +1,31 @@
-{"id":"P228","batch_id":"20261230-dot-15","path":"p228-laminar-pipe","title":"层流压降谱","summary":"理想圆管Hagen–Poiseuille双向流量压降、Re与模型适用性","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P228",
+  "batch_id": "20261230-dot-15",
+  "path": "p228-laminar-pipe",
+  "title": "层流压降谱",
+  "summary": "理想圆管Hagen–Poiseuille双向流量压降、Re与模型适用性",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "9068a8e4737ff31201bb6a455456c957cf56b3d0845b4d649a8af8a05254d83c",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/utility03/P228.md"
+  ]
+}

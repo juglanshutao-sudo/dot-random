@@ -1,0 +1,21 @@
+$ node --test test.cjs
+PASS central
+PASS middle third boundary
+PASS triangle
+PASS mirror
+PASS edge impossible
+PASS bounds
+PASS decimal boundary
+7 passed
+✔ test.cjs (1049.845946ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1098.489589
+
+$ python browser_test.py
+PASS offline 1440/320 full, partial, edge, stale clear, invalid, reset

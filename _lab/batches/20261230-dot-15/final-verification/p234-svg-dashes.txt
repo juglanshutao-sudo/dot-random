@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ even (3.038764ms)
+✔ odd duplicates (0.504515ms)
+✔ offset (0.199834ms)
+✔ solid and zero (0.150398ms)
+✔ invalid (0.343619ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 388.879377
+
+$ python browser_test.py
+PASS actual SVG length/centerline stroke, odd/negative/solid, invalid, offline 1440/320

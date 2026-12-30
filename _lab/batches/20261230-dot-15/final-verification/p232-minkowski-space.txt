@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ rectangle Minkowski exact vertices and commutative (6.344652ms)
+✔ all shape pairs and 2D integer translation grid C-space equals independent SAT (850.350677ms)
+✔ closed contact, disjoint, degenerate rejected (2.470801ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1344.19673
+
+$ python browser_test.py
+1440 PASS exact rectangle touching, disjoint, shape modes, SVG parsed, offline
+320 PASS exact rectangle touching, disjoint, shape modes, SVG parsed, offline

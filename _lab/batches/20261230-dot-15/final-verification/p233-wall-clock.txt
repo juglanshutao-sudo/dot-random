@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ gap (150.836571ms)
+✔ repeat (113.442021ms)
+✔ halfhour (124.158454ms)
+✔ cross and UTC (243.789028ms)
+✔ invalid (4.234351ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1178.524145
+
+$ python browser_test.py
+PASS gap, fold, half-hour repeat, date-cross, UTC, invalid, offline 1440/320

@@ -1,1 +1,31 @@
-{"id":"P235","batch_id":"20261230-dot-15","path":"p235-normalization","title":"同字不同码实验室","summary":"Unicode规范等价查找/去重与UTF8字节严格相等真实84对实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P235",
+  "batch_id": "20261230-dot-15",
+  "path": "p235-normalization",
+  "title": "同字不同码实验室",
+  "summary": "Unicode规范等价查找/去重与UTF8字节严格相等真实84对实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "16fcb233f25554e64d8c883bb0de911a06a2e89cb27580766ef4eff5faeab4ed",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/A/P235.md",
+    "_lab/reviews/batch-15/B/P235.md",
+    "_lab/reviews/batch-15/root/P235.md"
+  ]
+}

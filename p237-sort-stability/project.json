@@ -1,1 +1,36 @@
-{"id":"P237","title":"同键先后","summary":"稳定归并与原地快排真实键序、次数和退化案例","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p237-sort-stability","review":"independent_pending","references":["https://www.cs.princeton.edu/courses/archive/spring26/cos226/lectures/23Quicksort.pdf","https://courses.cis.cornell.edu/courses/cs2110/2026sp/lectures/lec07/","https://www.khoury.northeastern.edu/home/vip/teach/Algorithms/3_sortingA/lecture_notes/sortingA_gpt_0926.pdf"]}
+{
+  "id": "P237",
+  "title": "同键先后",
+  "summary": "稳定归并与原地快排真实键序、次数和退化案例",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p237-sort-stability",
+  "references": [
+    "https://www.cs.princeton.edu/courses/archive/spring26/cos226/lectures/23Quicksort.pdf",
+    "https://courses.cis.cornell.edu/courses/cs2110/2026sp/lectures/lec07/",
+    "https://www.khoury.northeastern.edu/home/vip/teach/Algorithms/3_sortingA/lecture_notes/sortingA_gpt_0926.pdf"
+  ],
+  "batch_id": "20261230-dot-15",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "ada59c699f07fe6d4ad27b67f3f7af3aa9d69f5f9faa898130d2569ad09b4778",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/A/P237.md",
+    "_lab/reviews/batch-15/B/P237.md",
+    "_lab/reviews/batch-15/root/P237.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

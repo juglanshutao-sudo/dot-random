@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ 30 actual configurations, matched budgets and certified adaptive leaves (430.00167ms)
+✔ zero chord and collinear reversal not incorrectly flat (3.930317ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 993.773946
+
+$ python browser_test.py
+1440 PASS degenerate/curved samples, exact stats export, actual geometry
+320 PASS degenerate/curved samples, exact stats export, actual geometry

@@ -1,1 +1,32 @@
-{"id":"P239","title":"语法三角","summary":"CYK严格CNF文法字符串识别与上三角DP","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p239-cyk","review":"independent_pending","references":["https://www.scranton.edu/faculty/mccloskey/courses/cmps260/cyk_alg.html","https://opencourse.inf.ed.ac.uk/sites/default/files/2025-01/iads_23_cyk_parsing_2025.pdf","https://opendsa.cs.vt.edu/ODSA/StandaloneModules/20231208145515/html/CYKParsing.html"]}
+{
+  "id": "P239",
+  "title": "语法三角",
+  "summary": "CYK严格CNF文法字符串识别与上三角DP",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p239-cyk",
+  "references": [
+    "https://www.scranton.edu/faculty/mccloskey/courses/cmps260/cyk_alg.html",
+    "https://opencourse.inf.ed.ac.uk/sites/default/files/2025-01/iads_23_cyk_parsing_2025.pdf",
+    "https://opendsa.cs.vt.edu/ODSA/StandaloneModules/20231208145515/html/CYKParsing.html"
+  ],
+  "batch_id": "20261230-dot-15",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "56a3b95b874f0e6aeb0a8fd6d167a885509a387f3dfb4242dd9e4eb6538e531f",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/B/P239.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

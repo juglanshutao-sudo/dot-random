@@ -1,1 +1,31 @@
-{"id": "P227", "batch_id": "20261230-dot-15", "path": "p227-capacitive-divider", "title": "电容分压负载镜", "summary": "双电容交流分压含并联电阻负载的复响应与节点校验", "version": "0.1.1", "exploration": false, "demand_evidence": true, "gallery_category": "工程与研究", "entry": "index.html", "readme": "README.md", "status": "author_verified_review_pending", "review_status": "pending", "tests_passed": 7, "screenshots": ["evidence/desktop.png", "evidence/mobile.png"], "evidence": ["evidence/unit-tests.txt", "evidence/browser-tests.txt"]}
+{
+  "id": "P227",
+  "batch_id": "20261230-dot-15",
+  "path": "p227-capacitive-divider",
+  "title": "电容分压负载镜",
+  "summary": "双电容交流分压含并联电阻负载的复响应与节点校验",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "c167775d08c36b8141e9971eb7c41f060b1360aad97597db7c5ad12ebaf65cc2",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-15/visual03/P227.md"
+  ]
+}

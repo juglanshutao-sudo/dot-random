@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ canonical (10.578326ms)
+✔ compat not canonical (0.255489ms)
+✔ canonical mark reorder (0.245414ms)
+✔ case and spaces preserved (0.215246ms)
+✔ wellformed and bounds (14.652447ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1561.04126
+
+$ python browser_test.py
+PASS canonical and compatibility search separation, full dataset, export identical, long match list both widths, offline
