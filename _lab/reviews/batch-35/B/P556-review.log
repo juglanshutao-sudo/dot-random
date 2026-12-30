@@ -1,0 +1,10 @@
+d6ca200d86d8766a42e107631772c1b0396bf94044c3e3c8466e3b7f1da8462d  index.html
+PASS 24 archived native geometry relative to measured auto thickness, left/both gutter and overflow
+visible reference 1440 custom 14
+visible reference 1440 native 15
+1440 PASS 12 native geometry comparisons across styles/short+long content, independent auto reference and actual scroll | zero page errors/external requests/whole-page overflow
+visible reference 320 custom 14
+visible reference 320 native 15
+320 PASS 12 native geometry comparisons across styles/short+long content, independent auto reference and actual scroll | zero page errors/external requests/whole-page overflow
+default headless diagnostic auto/stable/both [0, 15, 30] 当前参考 auto 长内容留槽 0 px；auto未占宽，但stable预留 15px；当前引擎/运行参数的行为不符合简单overlay分类 · 内容实际溢出
+320 PASS diagnostic default hidden-scrollbar launch; actual values retained | zero page errors/external requests/whole-page overflow

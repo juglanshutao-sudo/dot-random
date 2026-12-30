@@ -1,0 +1,15 @@
+$ node --test test.cjs
+420 independent Floyd distance matrices and component eccentricities, path witness, disconnected + two-sweep counterexample PASS
+✔ test.cjs (557.119723ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 574.573237
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 4631 steps 446 mandatory continuations [ 0, 48, 70, 2 ]
+✔ test.cjs (431.279318ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 450.621418
+
+$ python browser_test.py
+PASS 1440 2 terminal replays/mandatory chain/undo/reset {'1': 25, '2': 19, '3': 86}
+PASS 320 2 terminal replays/mandatory chain/undo/reset {'1': 25, '2': 19, '3': 86}

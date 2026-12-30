@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS signed distance and extra pass
+✔ test.cjs (205.355038ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 216.970907
+
+$ python browser_test.py
+PASS 1440 12 configs/stale/invalid/CSV/no overflow
+PASS 320 12 configs/stale/invalid/CSV/no overflow

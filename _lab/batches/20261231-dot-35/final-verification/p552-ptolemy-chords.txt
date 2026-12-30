@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS independent chord formulas plus off-circle inequality 989 angle sets
+✔ test.cjs (333.225005ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 352.820366
+
+$ python browser_test.py
+PASS 1440 square/off-circle/stale/invalid/three angles/no overflow
+PASS 320 square/off-circle/stale/invalid/three angles/no overflow

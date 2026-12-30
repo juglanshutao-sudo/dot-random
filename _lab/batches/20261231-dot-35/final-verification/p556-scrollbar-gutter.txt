@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ gutter model (1.036006ms)
+✔ invalid (0.360562ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 197.233299
+
+$ python browser_test.py
+24 actual native scrollbar gutter geometries, scroll operation and real dual viewport PASS
