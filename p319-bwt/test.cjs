@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./model');
+t('all binary strings up to length 10, rotations oracle',()=>{for(let n=0;n<=10;n++)for(let k=0;k<2**n;k++){let x=Array.from({length:n},(_,i)=>k>>i&1?'a':'b').join(''),z=m.encode(x),s=x+'$',rot=Array.from({length:s.length},(_,i)=>s.slice(i)+s.slice(0,i)).sort();a.equal(z.bwt,rot.map(x=>x.at(-1)).join(''));a.equal(m.decode(z.bwt).text,x)}});
+t('boundary and invalid sentinel chains',()=>{a.equal(m.encode('banana').bwt,'annb$aa');a.equal(m.decode('annb$aa').text,'banana');a.equal(m.decode('$').text,'');a.equal(m.decode(m.encode('  A0 Z ').bwt).text,'  A0 Z ');for(let x of ['','$$','a','a$!','a$b'])a.throws(()=>m.decode(x));a.throws(()=>m.encode('a$b'));a.throws(()=>m.encode('猫'))});

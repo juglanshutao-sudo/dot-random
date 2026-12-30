@@ -1,0 +1,3 @@
+(function(g){function at(tau,x){let re,im,delay;if(x<=1){let d=1+x*x;re=(1-x*x)/d;im=-2*x/d;delay=2*tau/d}else{let y=1/x,d=1+y*y;re=(y*y-1)/d;im=-2*y/d;delay=2*tau*y*y/d}return {x,re,im,mag:Math.hypot(re,im),phase:-2*Math.atan(x)*180/Math.PI,delay}}
+function solve(R,C,f){let lim=(x,a,b)=>Number.isFinite(x)&&x>=a&&x<=b;if(!lim(R,.001,1e6)||!lim(C,.001,1e6)||!lim(f,0,1e9))throw Error('R=0.001–10⁶ kΩ，C=0.001–10⁶ nF，频率0–10⁹ Hz');let tau=R*C*1e-6,fc=1/(2*Math.PI*tau),x=f/fc;return {R,C,f,tau,fc,...at(tau,x)}}
+let api={solve,at};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

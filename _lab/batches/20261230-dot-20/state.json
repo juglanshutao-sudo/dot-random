@@ -20,8 +20,10 @@
     {
       "id": "P307",
       "concept": "First order RC all-pass",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p307-allpass-delay",
+      "entry_sha256": "2a9abc92d43cd41b0271e90b3c1eab412fc2fc142b45ff3fe7defcc6f7de06b2"
     },
     {
       "id": "P308",
@@ -32,8 +34,10 @@
     {
       "id": "P309",
       "concept": "Tetravex",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p309-edge-mosaic",
+      "entry_sha256": "a17c0be2877e6870bd9b097e22a90cc072f2daca6b8de646c469286fb4728d6e"
     },
     {
       "id": "P310",
@@ -50,8 +54,10 @@
     {
       "id": "P312",
       "concept": "Poincaré disk geodesic",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p312-disk-geodesic",
+      "entry_sha256": "a268a23cbfb2f279f83204ab3ec870b5a875500e3d22a483b25ca58cf6dad846"
     },
     {
       "id": "P313",
@@ -72,8 +78,10 @@
     {
       "id": "P315",
       "concept": "Hash join vs sort merge experiment",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p315-join-study",
+      "entry_sha256": "059d42098f9910c71f3d4b02643b9abb03eb31f020d3d19acb6354d7d23a84cc"
     },
     {
       "id": "P316",
@@ -100,14 +108,18 @@
     {
       "id": "P319",
       "concept": "Burrows Wheeler transform",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p319-bwt",
+      "entry_sha256": "740c5a6d75ac34e909b564715b8baf3eec95cdc9541fa9e60ce7f92f34d45ef7"
     },
     {
       "id": "P320",
       "concept": "Discounted MDP value iteration",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p320-grid-mdp",
+      "entry_sha256": "19561574054fc0e91713e3c92c9c0a2167bdb765994738e49e6cd3a60b06444b"
     }
   ]
 }

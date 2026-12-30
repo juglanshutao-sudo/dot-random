@@ -1,0 +1,4 @@
+const M=(()=>{function solve(P,Q){for(let p of [P,Q])if(p.length!==2||p.some(v=>!Number.isInteger(v)||Math.abs(v)>95)||p[0]**2+p[1]**2>=10000)throw Error('坐标必须在单位圆内部（百分之一整数格）');if(P[0]===Q[0]&&P[1]===Q[1])throw Error('两点重合，测地线不唯一');let [a,b]=P.map(x=>x/100),[c,d]=Q.map(x=>x/100),det=P[0]*Q[1]-P[1]*Q[0],u=1-a*c-b*d,v=b*c-a*d,den=u*u+v*v,rx=((c-a)*u+(d-b)*v)/den,ry=((d-b)*u-(c-a)*v)/den,rho=Math.hypot(rx,ry),nx=rx/rho,ny=ry/rho;
+// inverse (w+p)/(1+conj(p)*w)
+function point(t){let x=t*nx,y=t*ny,U=1+a*x+b*y,V=a*y-b*x,D=U*U+V*V;return [((x+a)*U+(y+b)*V)/D,((y+b)*U-(x+a)*V)/D]}
+let out={type:det?'circle':'diameter',rho,point,distance:2*Math.atanh(rho)};if(det){let U=(1+a*a+b*b)/2,V=(1+c*c+d*d)/2,D=det/10000,C=[(U*d-b*V)/D,(a*V-U*c)/D];out.center=C;out.radius=Math.sqrt(C[0]**2+C[1]**2-1)}return out}return {solve};})();if(typeof module!=='undefined')module.exports=M;
