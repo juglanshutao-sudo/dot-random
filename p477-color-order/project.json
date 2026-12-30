@@ -1,0 +1,24 @@
+{
+  "id": "P477",
+  "batch_id": "20261231-dot-30",
+  "title": "颜色先后实验台",
+  "summary": "固定度序与DSATUR启发式着色、精确最优对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p477-color-order",
+  "references": [
+    "https://live.ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/mit6_1200j_s24_lec11.pdf",
+    "https://dblp.org/rec/journals/cacm/Brelaz79.html",
+    "https://jgrapht.org/javadoc/org.jgrapht.core/org/jgrapht/alg/color/SaturationDegreeColoring.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

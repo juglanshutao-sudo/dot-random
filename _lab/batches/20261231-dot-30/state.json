@@ -2,7 +2,7 @@
   "batch_id": "20261231-dot-30",
   "mode": "create_batch",
   "target": 16,
-  "status": "planned_not_accepted",
+  "status": "source_checkpoint_not_accepted",
   "baseline": "709d5a0fdf89f3b5d0fc046ff52616954c66c28c",
   "runner": "Dot only",
   "projects": [
@@ -10,7 +10,9 @@
       "id": "P465",
       "title": "Fourier 与 Fejér 矩形波实验",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p465-fourier-fejer",
+      "entry_sha256": "4b7922321d4a651a5b905ce12ea5ded86f9a7811c64f374572c89e5f532a1656"
     },
     {
       "id": "P466",
@@ -46,7 +48,9 @@
       "id": "P471",
       "title": "凸多边形交集采样实验",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p471-convex-overlap",
+      "entry_sha256": "955b5a2ebde99119dac9ca8e40850852af8da4d5b691cdeab16c5d392cd848cb"
     },
     {
       "id": "P472",
@@ -70,7 +74,9 @@
       "id": "P475",
       "title": "TextEncoder encodeInto 缓冲实验",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p475-utf8-buffer-lab",
+      "entry_sha256": "b544b2dbaac614c04278e790fb11257d78d68e0b4f0da31a220b7dbc9bb69be9"
     },
     {
       "id": "P476",
@@ -82,7 +88,9 @@
       "id": "P477",
       "title": "图着色贪心策略实验",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p477-color-order",
+      "entry_sha256": "6fabc0b6614cc0407433bfadc68f1e5af0d65e99c7ec3d1c849d8635d9035ec7"
     },
     {
       "id": "P478",

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[project]/p475-utf8-buffer-lab/browser_test.py", line 10, in <module>
+    for r in rows:verify(r)
+                  ^^^^^^^^^
+  File "[project]/p475-utf8-buffer-lab/oracle.py", line 20, in verify
+    a=units(r['text']);s,n=scalar(a);full=list(s.encode());assert r['whole']==full and r['replaced']==n and r['decoded']==s and r['units']==len(a)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

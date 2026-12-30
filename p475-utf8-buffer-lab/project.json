@@ -1,0 +1,18 @@
+{
+  "id": "P475",
+  "batch_id": "20261231-dot-30",
+  "path": "p475-utf8-buffer-lab",
+  "title": "字节缓冲断点实验",
+  "summary": "原生TextEncoder encodeInto小缓冲/回退/UTF16切片精确对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "b544b2dbaac614c04278e790fb11257d78d68e0b4f0da31a220b7dbc9bb69be9",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

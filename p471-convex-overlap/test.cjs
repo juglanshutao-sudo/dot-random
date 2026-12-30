@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('rect analytic, winding, contact',()=>{let A=m.rect(.1,.1,.6,.6),B=m.rect(.4,.3,.8,.9);a.ok(Math.abs(m.area(m.clip(A,B))-.06)<1e-12);a.ok(Math.abs(m.area(m.clip(A.slice().reverse(),B.slice().reverse()))-.06)<1e-12);a.equal(m.area(m.clip(A,m.rect(.6,.2,.9,.8))),0);a.equal(m.area(m.clip(A,m.rect(.7,.7,.9,.9))),0)})
+t('symmetry and area bound for actual cases',()=>{for(let {A,B} of m.cases){let x=m.area(m.clip(A,B));a.ok(Math.abs(x-m.area(m.clip(B,A)))<1e-12);a.ok(x>=0&&x<=Math.min(m.area(A),m.area(B))+1e-12);for(let n of [16,32,64,128]){let r=m.raster(A,B,n);a.ok(r.count>=0&&r.count<=n*n);a.equal(r.area,r.count/(n*n))}}})
+t('degenerate center sample on shared line has nonzero count',()=>{let c=m.cases.find(x=>x.id==='edge-center');a.equal(m.area(m.clip(c.A,c.B)),0);a.ok(m.raster(c.A,c.B,16).area>0)})

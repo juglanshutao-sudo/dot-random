@@ -1,0 +1,16 @@
+const Model=(()=>{
+const capacities=[0,1,2,3,4,5,8,16];
+const cases=[
+{label:'空串',text:''},{label:'ASCII',text:'ABC xyz'},{label:'双字节',text:'éöλ'},{label:'三字节',text:'汉雪山'},{label:'四字节',text:'🌿🧭'},{label:'ASCII与astral',text:'A🌿B🧭C'},{label:'组合符',text:'e\u0301a\u0308'},{label:'预组合',text:'éä'},{label:'零宽连接',text:'👩\u200d🔧'},{label:'变体选择符',text:'☀\ufe0f'},{label:'开头BOM',text:'\ufeffBOM'},{label:'孤立高代理',text:'\ud800A'},{label:'孤立低代理',text:'B\udc00'},{label:'连续高代理',text:'\ud800\ud801X'},{label:'低高颠倒',text:'\udc00\ud800'},{label:'有效配对',text:'\ud83d\ude80'},{label:'混合非法/有效',text:'\ud800🌿\udc00界'},{label:'CRLF和NUL',text:'a\r\nb\u0000c'},{label:'多语言',text:'雪🌿e\u0301λ'},{label:'真实替换字符',text:'\ufffd\ud800\ufffd'}];
+const enc=new TextEncoder(),dec=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true});
+function validate(s,n){if(typeof s!=='string'||s.length>1024||!Number.isInteger(n)||n<0||n>64)throw Error('输入必须为≤1024 UTF16代码单元的JSON字符串；容量0–64整数')}
+function scalarize(s){let count=0,value='';for(let p=0;p<s.length;p++){let a=s.charCodeAt(p);if(a>=0xd800&&a<=0xdbff){let b=s.charCodeAt(p+1);if(b>=0xdc00&&b<=0xdfff){value+=s[p]+s[++p];continue}value+='�';count++}else if(a>=0xdc00&&a<=0xdfff){value+='�';count++}else value+=s[p]}return{value,count}}
+function same(a,b){return a.length===b.length&&a.every((x,i)=>x===b[i])}
+function runInto(s,n,adaptive){validate(s,n);let p=0,bytes=[],trace=[],fallbacks=0,blocked=false;
+function call(cap,fallback){let dst=new Uint8Array(cap);dst.fill(0xa5);let {read,written}=enc.encodeInto(s.slice(p),dst);let payload=Array.from(dst.slice(0,written)),tail=Array.from(dst.slice(written));trace.push({offset:p,capacity:cap,read,written,spare:cap-written,remaining:s.length-p-read,fallback,bytes:payload,tail});if(tail.some(b=>b!==0xa5)||written>cap||read<0)throw Error('原生缓冲边界异常');bytes.push(...payload);p+=read;return read}
+while(p<s.length){let r=call(n,false);if(r===0){if(!adaptive){blocked=true;break}fallbacks++;r=call(4,true);if(r===0)throw Error('4字节临时缓冲区仍不能前进')}if(trace.length>2*s.length)throw Error('循环保护')}
+return{bytes,trace,read:p,complete:p===s.length,blocked,fallbacks,decoded:dec.decode(Uint8Array.from(bytes))}}
+function runNaive(s,n){validate(s,n);let p=0,bytes=[],trace=[];while(n&&p<s.length){let chunk=s.slice(p,p+n),a=Array.from(enc.encode(chunk));trace.push({offset:p,read:chunk.length,written:a.length,bytes:a});bytes.push(...a);p+=chunk.length}return{bytes,trace,read:p,complete:p===s.length,blocked:p<s.length,decoded:dec.decode(Uint8Array.from(bytes))}}
+function compare(s,n){validate(s,n);let scalar=scalarize(s),whole=Array.from(enc.encode(s)),decoded=dec.decode(Uint8Array.from(whole)),fixed=runInto(s,n,false),adaptive=runInto(s,n,true),naive=runNaive(s,n);if(decoded!==scalar.value)throw Error('USVString预期与原生不符');for(let r of [fixed,adaptive,naive]){r.exact=r.complete&&same(r.bytes,whole);r.prefix=same(r.bytes,whole.slice(0,r.bytes.length))}return{text:s,capacity:n,units:s.length,replaced:scalar.count,whole,decoded,fixed,adaptive,naive}}
+function corpus(){return cases.flatMap(c=>capacities.map(n=>({label:c.label,...compare(c.text,n)})))}
+return{cases,capacities,validate,scalarize,runInto,runNaive,compare,corpus}})();if(typeof module!=='undefined')module.exports=Model

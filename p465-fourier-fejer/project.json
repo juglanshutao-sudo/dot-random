@@ -1,0 +1,27 @@
+{
+  "id": "P465",
+  "batch_id": "20261231-dot-30",
+  "path": "p465-fourier-fejer",
+  "title": "矩形波双重构实验",
+  "summary": "周期矩形波 Fourier 部分和与 Fejér 均值的跳跃误差和超调定量比较",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 789,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.json",
+    "evidence/summary.csv",
+    "evidence/oracle-tests.txt"
+  ]
+}
