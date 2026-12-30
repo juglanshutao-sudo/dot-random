@@ -1,13 +1,15 @@
 {
   "batch_id": "20261230-dot-18",
-  "status": "in_progress",
+  "status": "in_progress_not_accepted",
   "base_commit": "384a6da7c09ea65539f4d7297f20b00d3a65f539",
   "projects": [
     {
       "id": "P273",
       "concept": "Gaussian elimination pivot experiment",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p273-pivot-choice",
+      "entry_sha256": "2f38095bbf988f9635d0cb50988693998928d820f0f8b0b53f594874c4dd879d"
     },
     {
       "id": "P274",
@@ -42,8 +44,10 @@
     {
       "id": "P279",
       "concept": "Marching squares saddle experiment",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p279-saddle-decider",
+      "entry_sha256": "250133e2c46d5f7256e32c1dca7b21cbf88adc4e1488c484bc090c1d11aea372"
     },
     {
       "id": "P280",
@@ -54,8 +58,10 @@
     {
       "id": "P281",
       "concept": "CSS border-radius overlap",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p281-radius-scale",
+      "entry_sha256": "93833f07014ec66cd95ed5c6edbef160bf951bf3b17b5121ac8457c9615af2c5"
     },
     {
       "id": "P282",
@@ -78,8 +84,10 @@
     {
       "id": "P285",
       "concept": "Streaming variance experiment",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p285-stream-variance",
+      "entry_sha256": "5241e0c06ad05535cd366fac28488db3e395cc5efcd4b8d29e4f5e1f7635dbc3"
     },
     {
       "id": "P286",

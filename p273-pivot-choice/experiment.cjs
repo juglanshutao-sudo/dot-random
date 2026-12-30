@@ -1,0 +1,3 @@
+const fs=require('fs'),{run}=require('./model.js'),raw=[],rows=[];
+for(let n of [2,4,8,12])for(let [kind,epses,seeds] of [['tiny',[0,1e-4,1e-8,1e-12,1e-16,1e-20],[1,123]],['hilbert',[0],[0]],['random',[0],[1,123,42,9001]]])for(let e of epses)for(let seed of seeds)for(let method of ['none','partial']){let r=run(n,kind,e,seed,method);raw.push(r);rows.push([n,kind,e,seed,method,r.status,r.swaps,r.growth,r.residual,r.error])}
+fs.writeFileSync('evidence/experiment.json',JSON.stringify(raw));fs.writeFileSync('evidence/experiment.csv','n,kind,eps,seed,method,status,swaps,growth,residual,error\n'+rows.map(r=>r.join(',')).join('\n')+'\n');console.log(raw.length,Object.fromEntries(['success','zero-pivot','nonfinite'].map(k=>[k,raw.filter(r=>r.status===k).length])))

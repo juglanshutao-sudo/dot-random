@@ -1,0 +1,26 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>鞍点分岔</title><style>
+*{box-sizing:border-box}body{margin:0;background:#11242d;color:#eee9d7;font:16px/1.5 system-ui}main{max-width:1100px;margin:auto;padding:16px}header{border-bottom:3px solid #ca9863}h1{font-size:clamp(34px,6vw,64px);margin:0}small{letter-spacing:.1em;color:#dca86f}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.panel{padding:14px;min-width:0;background:#203b44;border-radius:8px;margin-top:12px}svg{width:100%;max-height:430px;background:#172d34}button,select,input{font:inherit;padding:6px;color:#172d34;max-width:100%;min-width:0}label{display:block}#stats{overflow-wrap:anywhere} @media(max-width:680px){.layout{grid-template-columns:1fr}}</style><main><header><small>DOT RANDOM / P279 · BILINEAR LEVEL SET</small><h1>鞍点分岔</h1><p>相同四角正负号，双线性插值的零等值线可能拓扑不同。</p></header><div class=panel><label>实验样本 <select id=sample></select></label><button id=download>下载实验 CSV</button><p id=stats></p><p id=state></p></div><div class=layout><section class=panel><h2>固定配对</h2><svg id=fixed viewBox="0 0 300 300"></svg></section><section class=panel><h2>渐近判别器</h2><svg id=decider viewBox="0 0 300 300"></svg></section></div><section class=panel><p>图用直线表示跨边拓扑（非真实曲线），橙色圆点为鞍点。角点顺序：左上、右上、右下、左下。零值角不在实验范围；Q=0的交叉单列，不强行选配对。精确整数判别 Q=AC−BD；独立真值使用交点处纵向斜率符号检查是否同一双曲线分支。</p></section></main><script>const M=(()=>{
+// NW,NE,SE,SW. A joins top-right and bottom-left; B joins top-left and right-bottom.
+// For bilinear F, denominator slope at a zero never changes sign along one branch,
+// unless degeneracy (two intersecting lines). Compare signs at each boundary crossing.
+function evaluate(v){if(v.length!==4||v.some(x=>!Number.isInteger(x)||!x||Math.abs(x)>1000)||v.some((x,i)=>Math.sign(x)===Math.sign(v[(i+1)%4])))throw Error('四角必须为交替非零整数 ±1000');
+let [a,b,c,d]=v,Q=a*c-b*d,E=a-b+c-d;
+let cross=[[a/(a-b),0],[1,b/(b-c)],[d/(d-c),1],[0,a/(a-d)]];
+let decider=Q===0?'cross':Q>0?'A':'B';
+// Independent branch sign test: at each crossing sign of dF/dy, except when
+// vertical branch has dF/dy=0. Use exact integer numerator not floats.
+let den=[(d-a)*(a-b)+E*a,c-b,(d-a)*(d-c)+E*d,d-a];
+let signs=[Math.sign(den[0])*Math.sign(a-b),Math.sign(den[1]),Math.sign(den[2])*Math.sign(d-c),Math.sign(den[3])];
+let truth=den[0]===0||den[2]===0?'cross':signs[0]===signs[1]?'A':'B';
+return {v,Q,cross,fixed:'A',decider,truth,saddle:[(a-d)/E,(a-b)/E],saddleValue:Q/E,oracleSigns:signs};}
+function data(){let out=[];for(let seed of [17,83,109]){let s=seed;const rand=()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return 1+(s>>>16)%50};for(let i=0;i<50;i++){let sign=i%2?1:-1;out.push({seed,i,...evaluate([sign*rand(),-sign*rand(),sign*rand(),-sign*rand()])})}out.push({seed,i:50,...evaluate([2,-3,6,-4])},{seed,i:51,...evaluate([-2,3,-6,4])})}return out}
+return {evaluate,data};})();if(typeof module!=='undefined')module.exports=M;
+</script><script>const rows=M.data(), $=s=>document.querySelector(s);
+$('#sample').innerHTML=rows.map((r,i)=>'<option value="'+i+'">#'+(i+1)+' · '+r.seed+'/'+r.i+'</option>').join('');
+$('#stats').textContent='156 单元 · 固定配对匹配 '+rows.filter(r=>r.fixed===r.truth).length+' · 渐近配对匹配 '+rows.filter(r=>r.decider===r.truth).length+' · 精确交叉 '+rows.filter(r=>r.truth==='cross').length;
+function render(id,r,type){let coord=([x,y])=>[38+224*x,38+224*y], line=(p,q)=>'<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="#eac17a" stroke-width="4"/>';
+let pts=r.cross.map(coord),S=coord(r.saddle),corners=[[38,38],[262,38],[262,262],[38,262]];
+$(id).innerHTML='<rect x="38" y="38" width="224" height="224" fill="none" stroke="#79969d" stroke-width="2"/>'+corners.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="7" fill="'+(r.v[i]>0?'#65d6b5':'#f0836e')+'"/><text x="'+x+'" y="'+(y<100?23:285)+'" text-anchor="middle" font-size="13" fill="#fff">'+r.v[i]+'</text>').join('')+(type==='cross'?pts.map(p=>line(p,S)).join(''):type==='A'?line(pts[0],pts[1])+line(pts[2],pts[3]):line(pts[0],pts[3])+line(pts[1],pts[2]))+pts.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="#fff"/>').join('')+'<circle cx="'+S[0]+'" cy="'+S[1]+'" r="4" fill="#e58e45"/>'}
+function update(){let r=rows[+$('#sample').value];$('#state').textContent='Q='+r.Q+'；真值 '+r.truth+'；固定 '+(r.fixed===r.truth?'正确':'错误')+'；判别 '+r.decider;render('#fixed',r,r.fixed);render('#decider',r,r.decider)}
+$('#sample').onchange=update;const csv=()=>['seed,i,a,b,c,d,Q,fixed,decider,truth',...rows.map(r=>[r.seed,r.i,...r.v,r.Q,r.fixed,r.decider,r.truth].join(','))].join('\n')+'\n';$('#download').onclick=()=>{let u=URL.createObjectURL(new Blob([csv()],{type:'text/csv'})),a=document.createElement('a');a.href=u;a.download='saddle.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};update();
+</script>
