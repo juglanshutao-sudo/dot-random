@@ -1,0 +1,5 @@
+# 裁切坐标双镜 P505 v0.1.0
+打开 index.html，无网络。设计SVG遮罩、响应式图形和图标时 clipPathUnits 两类坐标选择不同会让裁切窗在元素缩放/换位后得到不同结果。本工具对两不同目标直接呈现真实裁切，并明确对象边界映射与固定用户坐标，而不以手动画裁切替代。
+已核实：[CSS Masking Level 1 候选推荐草案 clipPath element](https://www.w3.org/TR/css-masking-1/#clip-path-element)；[SVG2 Object Bounding Box Units](https://www.w3.org/TR/SVG2/coords.html#ObjectBoundingBoxUnits)；[MDN clipPathUnits](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/clipPathUnits)；[MDN clipPath](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/clipPath)。范围：固定两轴对齐实心rect bbox A(40,30,140,100)、B(80,50,220,130)，同viewBox340×220、无目标变换/描边；x/y0–90%、宽高10–100整数%，允许裁切窗越过边缘。objectBoundingBox用各目标的归一化矩形，userSpaceOnUse固定窗按A映射且B原样引用，交集为参考可见几何；UI实际原生clipPath显示，理论坐标/面积非DOM直接可见像素读取。灰和橙虚线不参与裁切颜色采样。仅此非零几何矩形、单clip rect；非复杂路径、mask透明度、变换或跨引擎保证。
+V0 先写映射和交集边界Node测试缺模型失败；V1实现限定公式与输入验证并通过；V2实际Chromium双宽各3×3×3×3=81输入、共162次×4真实SVG，原生序列化SVG绘制至340×220 canvas后，扫描纯填色RGB边界，独立Python矩形交集校核648裁切区域（交集空必须无纯色；可见宽高>4px时容差3px避免抗锯齿/虚线），另测UI超出/空交集、非法输入清旧和双宽截图；V3读取81保存记录独立重建324真实区域边界。作者测试不是独立评审。
+复现：node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

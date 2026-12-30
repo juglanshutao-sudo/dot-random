@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),M=require('./model.js'),test=require('node:test');
+test('relative and user units on distinct boxes',()=>{let r=M.geometry(M.config('25','20','50','50'));assert.deepEqual(r[0].visible,{x:75,y:50,w:70,h:50});assert.deepEqual(r[1].visible,{x:135,y:76,w:110,h:65});assert.deepEqual(r[2].visible,r[0].visible);assert.deepEqual(r[3].visible,{x:80,y:50,w:65,h:50});r=M.geometry(M.config('0','0','10','10'));assert.equal(r[3].visible,null)});
+test('boundary and invalid',()=>{assert.deepEqual(M.geometry(M.config('90','90','100','100'))[0].visible,{x:166,y:120,w:14,h:10});for(let a of [['91','0','50','50'],['0','0','0','50'],['0','0','50','101'],['0.5','0','50','50']])assert.throws(()=>M.config(...a))});

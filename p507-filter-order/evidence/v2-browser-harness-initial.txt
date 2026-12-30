@@ -1,0 +1,6 @@
+Filtered native pixels: 3136 stage max 1 final max 127 stage >2 0 final >2 260
+Traceback (most recent call last):
+  File "[project]/p507-filter-order/browser_test.py", line 26, in <module>
+    assert all(min(v['stageError'],v['finalError'])<=2 for v in errs), 'Some native pixels disagree with both models beyond 2 levels'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'list' object is not callable

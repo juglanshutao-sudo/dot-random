@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),M=require('./model.js'),test=require('node:test');
+test('ordered and stage clipping',()=>{assert.equal(M.channel(240,2,.5,'BC',true),191);assert.equal(M.channel(240,2,.5,'BC',false),255);assert.equal(M.channel(64,.5,2,'CB',true),0);assert.equal(M.channel(64,.5,2,'BC',true),0);assert.notEqual(M.channel(100,.5,.5,'BC',true),M.channel(100,.5,.5,'CB',true));assert.deepEqual(M.predict([0,128,255],M.config('100','100'),'BC',true),[0,128,255])});
+test('domain',()=>{for(let a of [['-1','100'],['301','100'],['1.5','100'],['100',''],['100','101.2']])assert.throws(()=>M.config(...a));assert.equal(M.colors.length,16);assert.equal(M.factors.length,7)});

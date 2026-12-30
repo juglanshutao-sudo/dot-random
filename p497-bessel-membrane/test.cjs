@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'),M=require('./model');let count=0;function c(a,b,eps=1e-10){assert.ok(Math.abs(a-b)<eps);count++}function ok(v){assert.ok(v);count++}
+c(M.J(0,0),1);c(M.J(1,0),0);c(M.solve(0,1).root,2.404825557695773);c(M.solve(1,1).root,3.8317059702075125);
+let a=M.sweep();ok(a.length===36);for(let r of a){ok(r.root>0&&r.root>=r.bracket[0]&&r.root<=r.bracket[1]);ok(r.res<1e-12);ok(r.nodes.length===r.n-1);ok(r.nodes.every((v,i)=>v>0&&v<1&&(i===0||v>r.nodes[i-1])));for(let t of r.nodes)ok(Math.abs(M.J(r.m,r.root*t))<1e-11);for(let v of r.conv)if(v.x!==null){ok(v.x>=r.bracket[0]&&v.x<=r.bracket[1]);ok(Math.abs(M.J(r.m,v.x,v.N))<1e-10)}c(r.conv.at(-1).x,r.root);if(r.n>1)ok(r.root>M.solve(r.m,r.n-1).root)}
+for(let v of [[-1,1],[6,1],[1,0],[1,7],[1.5,1]]){assert.throws(()=>M.solve(...v));count++}console.log('PASS',count,'assertions: order and radial nodes, root residual, bracket, quadrature convergence, exact low roots and guards')
