@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS manufactured eigensystem
+PASS CG converges
+PASS SD vs CG
+PASS cap
+PASS exact initial
+PASS invalid
+6 passed
+✔ test.cjs (742.658756ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 826.647252
+
+$ python browser_test.py
+PASS offline 1440/320 convergence traces, cap, zero iteration, stale clear, labels, reset

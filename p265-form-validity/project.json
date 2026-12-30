@@ -1,1 +1,27 @@
-{"id":"P265","batch_id":"20261230-dot-17","path":"p265-form-validity","title":"表单校验观察台","summary":"HTML原生ValidityState有限安全字段和pattern约束观察","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P265",
+  "batch_id": "20261230-dot-17",
+  "path": "p265-form-validity",
+  "title": "表单校验观察台",
+  "summary": "HTML原生ValidityState有限安全字段和pattern约束观察",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "158ee7efbde555d62ec8b616e8a858facea7c831cdfca219278e5d51e8b3c722",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-17/B/P265.md"
+  ]
+}

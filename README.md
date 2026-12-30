@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十七批 · 20261230-dot-17
+
+**16 个新项目独立评审通过；十七批累计 272 个新项目，另有 1 个历史迁移作品。**
+
+[第十七批账本](_lab/batches/20261230-dot-17/state.json) · [独立评审](_lab/reviews/batch-17/) · [最终回归](_lab/batches/20261230-dot-17/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P257 | [共轭方向实验](p257-spd-directions/index.html) | 探索研发 | 0.1.0 | 3 |
+| P258 | [绝热端直肋谱](p258-insulated-fin/index.html) | 普通 | 0.1.0 | 1 |
+| P259 | [同名端能量镜](p259-coupled-coils/index.html) | 普通 | 0.1.1 | 1 |
+| P260 | [明渠比能双根](p260-specific-energy/index.html) | 普通 | 0.1.1 | 1 |
+| P261 | [两色经纬](p261-dual-threads/index.html) | 普通 | 0.1.0 | 1 |
+| P262 | [符文暗锁](p262-symbol-vault/index.html) | 普通 | 0.1.0 | 1 |
+| P263 | [凸包步数实验台](p263-hull-comparison/index.html) | 探索研发 | 0.1.0 | 3 |
+| P264 | [星环步距图册](p264-star-polygons/index.html) | 普通 | 0.1.0 | 1 |
+| P265 | [表单校验观察台](p265-form-validity/index.html) | 普通 | 0.1.0 | 1 |
+| P266 | [时戳标识拆装台](p266-ulid/index.html) | 普通 | 0.1.0 | 1 |
+| P267 | [浮点求和对照室](p267-float-summation/index.html) | 探索研发 | 0.1.0 | 3 |
+| P268 | [语言协商预演台](p268-language-negotiation/index.html) | 普通 | 0.1.0 | 1 |
+| P269 | [概率的长跑](p269-markov-averages/index.html) | 探索研发 | 0.1.0 | 3 |
+| P270 | [断点断桥](p270-bridge-cut/index.html) | 普通 | 0.1.0 | 1 |
+| P271 | [递增长链](p271-lis/index.html) | 普通 | 0.1.0 | 1 |
+| P272 | [同余合流](p272-crt/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十六批 · 20261230-dot-16
 
 **16 个新项目独立评审通过；十六批累计 256 个新项目，另有 1 个历史迁移作品。**

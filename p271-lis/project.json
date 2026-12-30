@@ -1,1 +1,32 @@
-{"id":"P271","title":"递增长链","summary":"严格LIS二分尾值与前驱真实重建","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p271-lis","review":"independent_pending","references":["https://courses.grainger.illinois.edu/CS473/fa2023/lec/notes/06_dprog_II.pdf","https://www.cs.yale.edu/homes/aspnes/classes/223/notes.html","https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2018.44"]}
+{
+  "id": "P271",
+  "title": "递增长链",
+  "summary": "严格LIS二分尾值与前驱真实重建",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p271-lis",
+  "references": [
+    "https://courses.grainger.illinois.edu/CS473/fa2023/lec/notes/06_dprog_II.pdf",
+    "https://www.cs.yale.edu/homes/aspnes/classes/223/notes.html",
+    "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2018.44"
+  ],
+  "batch_id": "20261230-dot-17",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "9eeb76fb7ff866a702cd5b235400ceb451aa445c748edc00995d8e2d74ea3570",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-17/B/P271.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

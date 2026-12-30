@@ -1,1 +1,27 @@
-{"id":"P266","batch_id":"20261230-dot-17","path":"p266-ulid","title":"时戳标识拆装台","summary":"ULID精确128位时间戳/尾部编解码及规范字典序","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P266",
+  "batch_id": "20261230-dot-17",
+  "path": "p266-ulid",
+  "title": "时戳标识拆装台",
+  "summary": "ULID精确128位时间戳/尾部编解码及规范字典序",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "ea537bdd35f9f834249b8c28ce1afc1aab7092d5a8ca0af39e176338ab4f3516",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-17/B/P266.md"
+  ]
+}

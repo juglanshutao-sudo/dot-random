@@ -1,135 +1,384 @@
 {
   "batch_id": "20261230-dot-17",
-  "base_commit": "b5c559430a564ce65dc43655c821e9922fad91e8",
-  "status": "developing",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "b5c559430a564ce65dc43655c821e9922fad91e8",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P257",
-      "topic": "CG最速下降SPD",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p257-spd-directions",
-      "entry_sha256": "814ece03c41d037dc0e856994d742e87fb1cef68827d43a1b0304f26c7a41b15"
+      "author": "mechanics03",
+      "title": "共轭方向实验",
+      "summary": "制造SPD系统共轭梯度与最速下降真实残差、误差及谱条件探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "814ece03c41d037dc0e856994d742e87fb1cef68827d43a1b0304f26c7a41b15",
+      "entry_blob_sha": "221a186702dad2943396a20765fd4a2ed4a1b303",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/A/P257.md",
+        "_lab/reviews/batch-17/B/P257.md",
+        "_lab/reviews/batch-17/root/P257.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P258",
-      "topic": "绝热端肋片",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p258-insulated-fin",
-      "entry_sha256": "dcc11aaf6b99b213a3243ea6737792d8e2cf187f8ddf8fd5f7c2bba582e1691b"
+      "author": "mechanics03",
+      "title": "绝热端直肋谱",
+      "summary": "一维矩形恒截面绝热端直肋温度、效率与散热量稳定计算",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "dcc11aaf6b99b213a3243ea6737792d8e2cf187f8ddf8fd5f7c2bba582e1691b",
+      "entry_blob_sha": "9308947938927391cd9b372401db73a775a78e3c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/visual03/P258.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P259",
-      "topic": "耦合电感同名端",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p259-coupled-coils",
-      "entry_sha256": "ec204c9ba1f5f5d2d1fd279b0db746ab0c5bc67c51578023dbb2b2ad60e7e029"
+      "author": "mechanics03",
+      "title": "同名端能量镜",
+      "summary": "理想耦合电感串联助磁反磁及正半定储能条件",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ec204c9ba1f5f5d2d1fd279b0db746ab0c5bc67c51578023dbb2b2ad60e7e029",
+      "entry_blob_sha": "856b2f73b89b1df84ab441b7d869aaa2da37d756",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/visual03/P259.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-17/visual03/P259-v0.1.0.md"
+      ]
     },
     {
       "id": "P260",
-      "topic": "明渠临界水深",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p260-specific-energy",
-      "entry_sha256": "8da8d97870cb034ac90ba8824d7f6772750046248dac6e6a85ea4767839afd2c"
+      "author": "mechanics03",
+      "title": "明渠比能双根",
+      "summary": "矩形明渠临界水深、比能双根、Froude与无根条件",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "8da8d97870cb034ac90ba8824d7f6772750046248dac6e6a85ea4767839afd2c",
+      "entry_blob_sha": "77deca062097d40cc47a4586add6c9648bcb3518",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/utility03/P260.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P261",
-      "topic": "阴阳双连通",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p261-dual-threads",
-      "entry_sha256": "8f8de71c764d100927db7712ef8f368b89a4b5337491003e227d4667ae804b65"
+      "author": "visual03",
+      "title": "两色经纬",
+      "summary": "四原创唯一YinYang黑白双连通禁2x2谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "8f8de71c764d100927db7712ef8f368b89a4b5337491003e227d4667ae804b65",
+      "entry_blob_sha": "d20f6927baaffbd3b1661f3079ba6a18f90e8c3d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/A/P261.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P262",
-      "topic": "符号密码反馈",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p262-symbol-vault",
-      "entry_sha256": "849835a229076692a853ee9f909accfb3d66eaad31de9c86af371ed8ebad5aa6"
+      "author": "visual03",
+      "title": "符文暗锁",
+      "summary": "原创多重集反馈符号密码推理和候选过滤提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "849835a229076692a853ee9f909accfb3d66eaad31de9c86af371ed8ebad5aa6",
+      "entry_blob_sha": "de56edfae6b410eeff0140ee53dda3516f316751",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/A/P262.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P263",
-      "topic": "凸包算法实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p263-hull-comparison",
-      "entry_sha256": "eb34e4d0318f8102c15d9783fb882dca4e2aa92a75ddf02850c9b92e4f9ffda2"
+      "author": "visual03",
+      "title": "凸包步数实验台",
+      "summary": "54固定点云单调链vsJarvis March独立支撑线真值与操作计数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "eb34e4d0318f8102c15d9783fb882dca4e2aa92a75ddf02850c9b92e4f9ffda2",
+      "entry_blob_sha": "cf593fad44de6b1c4cb6c11995392d5361b26ead",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/A/P263.md",
+        "_lab/reviews/batch-17/B/P263.md",
+        "_lab/reviews/batch-17/root/P263.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P264",
-      "topic": "Schläfli星形",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p264-star-polygons",
-      "entry_sha256": "72688e5fcbacc3856d4d76773909ed7eca0f7d1f5064ab837899bf87d1d74922"
+      "author": "visual03",
+      "title": "星环步距图册",
+      "summary": "Schläfli星形多边形模步距、gcd循环与部分SVG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "72688e5fcbacc3856d4d76773909ed7eca0f7d1f5064ab837899bf87d1d74922",
+      "entry_blob_sha": "f2970d3fc83217207a56d4a64188d3af383b15c5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/A/P264.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P265",
-      "topic": "原生表单约束",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p265-form-validity",
-      "entry_sha256": "158ee7efbde555d62ec8b616e8a858facea7c831cdfca219278e5d51e8b3c722"
+      "author": "utility03",
+      "title": "表单校验观察台",
+      "summary": "HTML原生ValidityState有限安全字段和pattern约束观察",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "158ee7efbde555d62ec8b616e8a858facea7c831cdfca219278e5d51e8b3c722",
+      "entry_blob_sha": "bd4548753fa7d7ecda80e6b42dba28ed0ed7ed47",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/B/P265.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P266",
-      "topic": "ULID编解码",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p266-ulid",
-      "entry_sha256": "ea537bdd35f9f834249b8c28ce1afc1aab7092d5a8ca0af39e176338ab4f3516"
+      "author": "utility03",
+      "title": "时戳标识拆装台",
+      "summary": "ULID精确128位时间戳/尾部编解码及规范字典序",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ea537bdd35f9f834249b8c28ce1afc1aab7092d5a8ca0af39e176338ab4f3516",
+      "entry_blob_sha": "fb5954854a7c8c2de53d7a813c753ca118288cdc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/B/P266.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P267",
-      "topic": "浮点求和实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p267-float-summation",
-      "entry_sha256": "8fd22a7bcffc26727fdebf93342be4faf9f3eb993b475294ae88e135b78dcf37"
+      "author": "utility03",
+      "title": "浮点求和对照室",
+      "summary": "Naive/Kahan/Pairwise真实180输入顺序组合与独立binary64有理真值",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "8fd22a7bcffc26727fdebf93342be4faf9f3eb993b475294ae88e135b78dcf37",
+      "entry_blob_sha": "8282edd82aee1a903018cb33cedea56cb987429e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/A/P267.md",
+        "_lab/reviews/batch-17/B/P267.md",
+        "_lab/reviews/batch-17/root/P267.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P268",
-      "topic": "Accept-Language",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p268-language-negotiation",
-      "entry_sha256": "f3e4f0ae36815d63c97b17c6ff41e58ca85240dc812fec86b464d2b7a2dc4972"
+      "author": "utility03",
+      "title": "语言协商预演台",
+      "summary": "离线Accept-Language限定q值和通配/基本语言过滤策略",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f3e4f0ae36815d63c97b17c6ff41e58ca85240dc812fec86b464d2b7a2dc4972",
+      "entry_blob_sha": "c384a51045473cffc2fe194f79f58bae42dd18f7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/B/P268.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P269",
-      "topic": "Markov链时间平均",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p269-markov-averages",
-      "entry_sha256": "99d5832c62b09fe24f674525a91394c9f7852b949152c977c6ebf0ae1831513b"
+      "author": "systems03",
+      "title": "概率的长跑",
+      "summary": "有限Markov链实际概率迭代与Cesàro平均误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "99d5832c62b09fe24f674525a91394c9f7852b949152c977c6ebf0ae1831513b",
+      "entry_blob_sha": "4889ad5a038940058863d30b845c21f95312faed",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/A/P269.md",
+        "_lab/reviews/batch-17/B/P269.md",
+        "_lab/reviews/batch-17/root/P269.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P270",
-      "topic": "桥与割点",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p270-bridge-cut",
-      "entry_sha256": "e3562e3da14ae282e1a1165790dff92f6c1fae85cfbcb8ec55a07d82de2c0b74"
+      "author": "systems03",
+      "title": "断点断桥",
+      "summary": "无向简单图Tarjan low-link实际桥与割点",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e3562e3da14ae282e1a1165790dff92f6c1fae85cfbcb8ec55a07d82de2c0b74",
+      "entry_blob_sha": "ae3c7f7211e52933fcc757218f07b63c49548622",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/B/P270.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P271",
-      "topic": "最长递增子序列",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p271-lis",
-      "entry_sha256": "9eeb76fb7ff866a702cd5b235400ceb451aa445c748edc00995d8e2d74ea3570"
+      "author": "systems03",
+      "title": "递增长链",
+      "summary": "严格LIS二分尾值与前驱真实重建",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "9eeb76fb7ff866a702cd5b235400ceb451aa445c748edc00995d8e2d74ea3570",
+      "entry_blob_sha": "d04d5192f71b00785ad8e9f21c469b1eeee5c388",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/B/P271.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P272",
-      "topic": "广义中国剩余定理",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p272-crt",
-      "entry_sha256": "ea2a67fb247b39f81f2867181ce4195b26ef5cee7a1db5a972a2fb8ae10357fc"
+      "author": "systems03",
+      "title": "同余合流",
+      "summary": "广义CRT非互素相容、BigInt规范最小解与周期",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ea2a67fb247b39f81f2867181ce4195b26ef5cee7a1db5a972a2fb8ae10357fc",
+      "entry_blob_sha": "a467c10ca5b4db4449d1aafe644a706edf6089eb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-17/B/P272.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

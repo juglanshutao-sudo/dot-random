@@ -1,1 +1,31 @@
-{"id":"P267","batch_id":"20261230-dot-17","path":"p267-float-summation","title":"浮点求和对照室","summary":"Naive/Kahan/Pairwise真实180输入顺序组合与独立binary64有理真值","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P267",
+  "batch_id": "20261230-dot-17",
+  "path": "p267-float-summation",
+  "title": "浮点求和对照室",
+  "summary": "Naive/Kahan/Pairwise真实180输入顺序组合与独立binary64有理真值",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "8fd22a7bcffc26727fdebf93342be4faf9f3eb993b475294ae88e135b78dcf37",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-17/A/P267.md",
+    "_lab/reviews/batch-17/B/P267.md",
+    "_lab/reviews/batch-17/root/P267.md"
+  ]
+}

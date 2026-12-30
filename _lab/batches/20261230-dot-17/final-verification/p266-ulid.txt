@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ zero (7.456956ms)
+✔ max (19.08318ms)
+✔ known (6.379194ms)
+✔ strict (3.858943ms)
+✔ sort (8.609679ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1494.984368
+
+$ python browser_test.py
+PASS canonical known/max/overflow, specified encode, sort, offline 1440/320

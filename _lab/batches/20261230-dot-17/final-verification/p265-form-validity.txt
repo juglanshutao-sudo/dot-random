@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ number (4.095756ms)
+✔ text preset (0.190223ms)
+✔ optional bounds (0.117777ms)
+✔ invalid configs (0.627671ms)
+✔ URL no action (0.19715ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 418.953086
+
+$ python browser_test.py
+PASS actual ValidityState required/type/pattern/range/step, no submit, long input both widths, offline

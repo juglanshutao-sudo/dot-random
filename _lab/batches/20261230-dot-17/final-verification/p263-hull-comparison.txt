@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ all 54 fixed cases supporting-edge oracle exact vertices (49.75802ms)
+✔ degenerate duplicate and collinear extreme-only (1.405315ms)
+✔ square edge collinear points excluded and all hull extrema (0.293792ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 738.180405
+
+$ python browser_test.py
+1440 PASS all 54 actual configurations raw counts/degenerate paths/CSV
+320 PASS all 54 actual configurations raw counts/degenerate paths/CSV

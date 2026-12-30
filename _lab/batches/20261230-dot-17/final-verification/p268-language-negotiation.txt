@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ specificity and exclusion (4.496798ms)
+✔ boundary (0.3507ms)
+✔ q tie policy (0.448195ms)
+✔ absent (1.091882ms)
+✔ invalid (0.745707ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 275.836318
+
+$ python browser_test.py
+PASS specific q=0 over generic, wildcard, absent, strict q, 250char tag dual widths, offline

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ counterexample (13.670243ms)
+✔ Kahan improves (0.529397ms)
+✔ decimal vs binary (7.64964ms)
+✔ count (0.660579ms)
+✔ invalid (0.647188ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1211.907874
+
+$ python browser_test.py
+PASS cancellation/Kahan counterexample, improvement, decimal vs binary, full JSON export, long rational both widths, offline

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ all n3..48 steps cycles components, every vertex and edge once (72.893043ms)
+✔ compound and regular examples, invalid diametric step (16.449105ms)
+✔ partial SVG exact line count, full polygons closure, export deterministic (10.50001ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1545.233586
+
+$ python browser_test.py
+1440 PASS cyclic edges/components and extreme labels, partial SVG, play/pause
+320 PASS cyclic edges/components and extreme labels, partial SVG, play/pause

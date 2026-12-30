@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all ternary arrays length ≤ 8 DP oracle (541.284345ms)
+✔ bounds and duplicates (2.676918ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3364.877035
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

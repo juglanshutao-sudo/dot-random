@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS temperature base
+PASS zero convection
+PASS equal temps
+PASS heat rate
+PASS large mL
+PASS invalid
+6 passed
+✔ test.cjs (662.148792ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 709.809469
+
+$ python browser_test.py
+PASS offline 1440/320 zero convection, extreme mL, SVG labels, stale clear, reset

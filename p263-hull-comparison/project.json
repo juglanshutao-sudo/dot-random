@@ -1,1 +1,30 @@
-{"id":"P263","path":"p263-hull-comparison","title":"凸包步数实验台","summary":"54固定点云单调链vsJarvis March独立支撑线真值与操作计数","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P263",
+  "path": "p263-hull-comparison",
+  "title": "凸包步数实验台",
+  "summary": "54固定点云单调链vsJarvis March独立支撑线真值与操作计数",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-17",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "eb34e4d0318f8102c15d9783fb882dca4e2aa92a75ddf02850c9b92e4f9ffda2",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-17/A/P263.md",
+    "_lab/reviews/batch-17/B/P263.md",
+    "_lab/reviews/batch-17/root/P263.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

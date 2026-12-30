@@ -1,0 +1,8 @@
+1440 checked 18 independent quadratic-energy cases, true PSD status, stale, offline
+320 checked 18 independent quadratic-energy cases, true PSD status, stale, offline
+DEFECTS [(1440, [0.01, 0.09, 0.03, 3, -1], 'PSD classification', True, False), (320, [0.01, 0.09, 0.03, 3, -1], 'PSD classification', True, False)]
+Traceback (most recent call last):
+  File "[review]/visual03/review_p259.py", line 34, in <module>
+    p.locator('#reset').click();assert p.evaluate('document.documentElement.scrollWidth<=innerWidth') and not err and all(i.startswith('file:') for i in req);p.screenshot(path=str(dst/f'P259-{width}.png'),full_page=True);print(width,'checked 18 independent quadratic-energy cases, true PSD status, stale, offline')
+                                             ^^^^^^^^^^^
+AssertionError

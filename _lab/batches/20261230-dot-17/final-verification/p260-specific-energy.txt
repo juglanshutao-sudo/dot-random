@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS critical
+PASS two
+PASS none
+PASS near critical
+PASS extreme
+PASS invalid
+6 passed
+✔ test.cjs (276.767437ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 298.489364
+
+$ python browser_test.py
+PASS offline 1440/320 double roots, critical/no root, extreme graph labels, stale clear, reset

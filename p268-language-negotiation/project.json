@@ -1,1 +1,27 @@
-{"id":"P268","batch_id":"20261230-dot-17","path":"p268-language-negotiation","title":"语言协商预演台","summary":"离线Accept-Language限定q值和通配/基本语言过滤策略","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P268",
+  "batch_id": "20261230-dot-17",
+  "path": "p268-language-negotiation",
+  "title": "语言协商预演台",
+  "summary": "离线Accept-Language限定q值和通配/基本语言过滤策略",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "f3e4f0ae36815d63c97b17c6ff41e58ca85240dc812fec86b464d2b7a2dc4972",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-17/B/P268.md"
+  ]
+}

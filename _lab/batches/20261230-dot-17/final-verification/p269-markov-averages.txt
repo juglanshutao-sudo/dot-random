@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ closed form every distribution and Cesaro average (52.25992ms)
+✔ periodic and reducible (1.950918ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 353.897895
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

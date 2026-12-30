@@ -1,1 +1,31 @@
-{"id": "P259", "batch_id": "20261230-dot-17", "path": "p259-coupled-coils", "title": "同名端能量镜", "summary": "理想耦合电感串联助磁反磁及正半定储能条件", "version": "0.1.1", "exploration": false, "demand_evidence": true, "gallery_category": "工程与研究", "entry": "index.html", "readme": "README.md", "status": "author_verified_review_pending", "review_status": "pending", "tests_passed": 7, "screenshots": ["evidence/desktop.png", "evidence/mobile.png"], "evidence": ["evidence/unit-tests.txt", "evidence/browser-tests.txt"]}
+{
+  "id": "P259",
+  "batch_id": "20261230-dot-17",
+  "path": "p259-coupled-coils",
+  "title": "同名端能量镜",
+  "summary": "理想耦合电感串联助磁反磁及正半定储能条件",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "ec204c9ba1f5f5d2d1fd279b0db746ab0c5bc67c51578023dbb2b2ad60e7e029",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-17/visual03/P259.md"
+  ]
+}
