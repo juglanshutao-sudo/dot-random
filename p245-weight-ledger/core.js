@@ -1,0 +1,8 @@
+(function(g){function sums(n,a){let rows=Array(n).fill(0),cols=Array(n).fill(0);a.forEach((v,i)=>{if(v===1){rows[i/n|0]+=i%n+1;cols[i%n]+=(i/n|0)+1}});return {rows,cols}}
+function opts(n,target,partial){let out=[];for(let mask=0;mask<1<<n;mask++){let a=Array.from({length:n},(_,j)=>(mask>>j)&1);if(a.reduce((s,x,j)=>s+x*(j+1),0)===target&&a.every((x,j)=>partial[j]===-1||partial[j]===x))out.push(a)}return out}
+function candidates(p,a){let n=p.n;if(a.length!==n*n||a.some(v=>![-1,0,1].includes(v)))return null;return {rows:p.rows.map((x,i)=>opts(n,x,a.slice(i*n,(i+1)*n))),cols:p.cols.map((x,i)=>opts(n,x,Array.from({length:n},(_,j)=>a[j*n+i])))}}
+function check(p,a){let c=candidates(p,a),valid=c&&[...c.rows,...c.cols].every(v=>v.length);return {valid:!!valid,done:!!valid&&!a.includes(-1)}}
+function solve(p,a=Array(p.n*p.n).fill(-1)){let c=candidates(p,a),out=[];if(!c||[...c.rows,...c.cols].some(v=>!v.length))return out;function go(k,rs,cols){if(out.length>=2)return;if(k===p.n){out.push(rs.flat());return}for(let r of c.rows[k]){let next=cols.map((lst,i)=>lst.filter(x=>x[k]===r[i]));if(next.some(v=>!v.length))continue;go(k+1,[...rs,r],next);if(out.length>=2)return}}go(0,[],c.cols);return out}
+function rng(s){return ()=>((s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296)}
+function level(i){let n=[4,5,5,6][i],r=rng(24500+i);for(let t=0;t<3000;t++){let a=Array.from({length:n*n},()=>r()<.48?1:0),p={n,...sums(n,a)};if(solve(p).length===1)return p}throw Error('generation failed')}
+let api={sums,opts,candidates,check,solve,level};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)

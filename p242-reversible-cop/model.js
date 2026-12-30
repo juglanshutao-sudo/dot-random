@@ -1,0 +1,2 @@
+(function(g){function solve(Tc,Th,W){let lim=(x,a,b)=>Number.isFinite(x)&&x>=a&&x<=b;if(!lim(Tc,1,2000)||!lim(Th,1,2000)||Th-Tc<1e-6||!lim(W,0,1e6))throw Error('Tc,Th=1–2000 K，Th−Tc≥10⁻⁶K；输入功0–10⁶ kJ/周期');let dt=Th-Tc,copR=Tc/dt,copHP=Th/dt,Qc=W*copR,Qh=W+Qc;return {Tc,Th,W,dt,copR,copHP,Qc,Qh,entropyC:Qc/Tc,entropyH:Qh/Th}}
+let api={solve};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

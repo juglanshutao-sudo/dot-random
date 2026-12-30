@@ -1,0 +1,3 @@
+# 权重抽签台（P253）
+双击 index.html。静态离散有放回抽样，区别蓄水池。Alias 整数缩放n*w及总权重阈值保证质量守恒；CDF累积二分查找第一个大于随机整数的桶。权重1–128项非负整数≤100万，总权重正；零权重不出样。理想均匀独立随机整数下两者概率精确；固定混合32位PRNG+拒绝采样不保证独立。每样本阈值比较/成功请求随机整数次数，排除建表、拒绝内部开销及其他操作，不是耗时。144组合/288000样本原始结果、权重、counts、表及次数见 evidence/experiment.json.gz，gzip -dc 后 SHA256见experiment.sha256，node experiment.cjs复现。真实需求与资料：Princeton概率系统实验室 https://lips.cs.princeton.edu/the-alias-method-efficient-sampling-with-many-discrete-outcomes/；Physically Based Rendering https://pbr-book.org/4ed/Sampling_Algorithms/The_Alias_Method；统计计算论文 https://link.springer.com/article/10.1007/s00180-021-01159-3。
+V0 精确质量重建和CDF边界oracle先红；V1模型与实验；V2概率和频率实表；V3双宽离线浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。
