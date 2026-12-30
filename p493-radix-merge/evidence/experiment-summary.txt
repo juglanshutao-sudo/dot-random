@@ -1,0 +1,32 @@
+{
+  "total": 72,
+  "results": {
+    "16": {
+      "cases": 24,
+      "radixReads": 3072,
+      "radixWrites": 1536,
+      "bucketIterations": 24576,
+      "mergeReads": 2470,
+      "mergeWrites": 1536,
+      "mergeComparisons": 934
+    },
+    "128": {
+      "cases": 24,
+      "radixReads": 24576,
+      "radixWrites": 12288,
+      "bucketIterations": 24576,
+      "mergeReads": 35650,
+      "mergeWrites": 21504,
+      "mergeComparisons": 14146
+    },
+    "512": {
+      "cases": 24,
+      "radixReads": 98304,
+      "radixWrites": 49152,
+      "bucketIterations": 24576,
+      "mergeReads": 185119,
+      "mergeWrites": 110592,
+      "mergeComparisons": 74527
+    }
+  }
+}

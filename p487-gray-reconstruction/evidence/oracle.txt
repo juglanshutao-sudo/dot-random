@@ -1,0 +1,10 @@
+cubic MAE lower/equal/higher 9 2 7
+global cubic overrun cases 6 local 10
+counterexample ramp 5 3.6769512010765346e-17 0.0034889904069312578
+counterexample ramp 9 3.715651195288864e-17 0.0009593037420830326
+counterexample ramp 17 3.8743663466499367e-17 0.0002529003002025648
+counterexample sharp 5 0.0666215885481083 0.07406052437988538
+counterexample sharp 9 0.03002101404120467 0.030128260700467892
+counterexample spot 5 0.026705764898751667 0.033207594158029485
+counterexample stripe 5 0.3252836437086312 0.3442023184820938
+PASS 18 configurations x 9216 points x 2 methods independent numpy matrix convolution and analytic truth

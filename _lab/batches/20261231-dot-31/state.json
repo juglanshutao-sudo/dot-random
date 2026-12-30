@@ -2,7 +2,7 @@
   "batch_id": "20261231-dot-31",
   "mode": "create_batch",
   "target": 16,
-  "status": "planned_not_accepted",
+  "status": "source_checkpoint_not_accepted",
   "baseline": "794c75736887852c5baafd5776ba15cf5446b87b",
   "runner": "Dot only",
   "projects": [
@@ -10,7 +10,9 @@
       "id": "P481",
       "title": "有限圆盘轴向电场",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p481-disk-field-limits",
+      "entry_sha256": "de03b13024600694d48c77ad5b2cfc162e0efddd275b1d73483857d397abbcf6"
     },
     {
       "id": "P482",
@@ -46,7 +48,9 @@
       "id": "P487",
       "title": "双线性与双三次重建",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p487-gray-reconstruction",
+      "entry_sha256": "022e35df2c811911a5236e311c6bd5ee02d9b3b6614debe902d881c882bd61da"
     },
     {
       "id": "P488",
@@ -70,7 +74,9 @@
       "id": "P491",
       "title": "CSS text-wrap 平衡实验",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p491-line-balance-lab",
+      "entry_sha256": "fc1c83aa0593f9976d0be0b17a85dd5c9c69477892de14ceed1221da6c7cb13d"
     },
     {
       "id": "P492",
@@ -82,7 +88,9 @@
       "id": "P493",
       "title": "LSD radix 与稳定归并",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p493-radix-merge",
+      "entry_sha256": "2136d2a33eda75eebb8e4b26aaf640da7bff83745773635ae6c8fd2a3655d7a3"
     },
     {
       "id": "P494",

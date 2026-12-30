@@ -1,0 +1,1 @@
+const fs=require('fs'),M=require('./model'),data=M.sweep(),summary=M.summary(data);fs.writeFileSync('evidence/experiment.json',JSON.stringify({data,summary},null,2));fs.writeFileSync('evidence/summary.csv','R_cm,z_cm,q,exact_norm,plane_relerr,point_relerr\n'+data.map(r=>[r.r,r.z,r.q,r.exact,r.ep,r.ec].join(',')).join('\n')+'\n');console.log(summary);

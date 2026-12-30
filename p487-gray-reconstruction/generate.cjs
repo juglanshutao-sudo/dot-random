@@ -1,0 +1,2 @@
+const fs=require('fs'),m=require('./core.js'),raw=[],csv=['field,n,method,mae,outside_unit,local_overshoot,max_unit_excess'];for(let id of Object.keys(m.names))for(let n of [5,9,17]){let x=m.evaluate(id,n);raw.push({id,n,samples:x.g,linear:x.linear,cubic:x.cubic});for(let k of ['linear','cubic']){let s=x[k];csv.push([id,n,k,s.mae,s.over,s.localOver,s.exc].join(','))}}
+fs.writeFileSync('evidence/raw.json',JSON.stringify(raw));fs.writeFileSync('evidence/metrics.csv',csv.join('\n')+'\n')

@@ -1,0 +1,24 @@
+{
+  "id": "P493",
+  "batch_id": "20261231-dot-31",
+  "title": "有符号字节排序",
+  "summary": "稳定32位有符号LSD与归并排序实际计数探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p493-radix-merge",
+  "references": [
+    "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-7-counting-sort-radix-sort-lower-bounds-for-sorting/",
+    "https://www.cs.princeton.edu/courses/archive/spr14/cos226/lectures/51StringSorts-2x2.pdf",
+    "https://www.cs.utexas.edu/~djimenez/utsa/cs3343/lecture10.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

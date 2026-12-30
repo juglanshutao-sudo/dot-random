@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),{run,make,parse}=require('./model.js');
+for(const a of [[],[0],[3,-1,3,0,-1],[-2147483648,2147483647,0,-1,2147483647,-2147483648],Array(32).fill(-2)]){
+ const r=run(a),ref=a.map((key,id)=>({key,id})).sort((a,b)=>a.key-b.key||a.id-b.id);assert.deepEqual(r.radix.records,ref);assert.deepEqual(r.merge.records,ref);assert.equal(r.radix.reads,a.length*8);assert.equal(r.radix.writes,a.length*4);assert.equal(r.radix.bucketIterations,1024);}
+let cases=0;for(const n of [1,2,3,17,128,512,2048])for(const m of ['uniform','sorted','reverse','duplicates'])for(let seed=1;seed<=8;seed++){const a=make(n,seed,m),r=run(a),ref=a.map((key,id)=>({key,id})).sort((a,b)=>a.key-b.key||a.id-b.id);assert.deepEqual(r.radix.records,ref);assert.deepEqual(r.merge.records,ref);assert.equal(r.merge.writes,n*Math.ceil(Math.log2(n)));cases++}
+assert.throws(()=>parse('2147483648'));assert.throws(()=>run([-2147483649]));assert.throws(()=>run(Array(2049).fill(0)));assert.deepEqual(parse('0,-3, 5'),[0,-3,5]);console.log('PASS',cases,'seeded stable signed 32-bit sorts & exact counted record/bucket operations');
