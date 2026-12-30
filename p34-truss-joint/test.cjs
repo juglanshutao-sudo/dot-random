@@ -1,0 +1,10 @@
+const test=require('node:test'),a=require('node:assert/strict'),M=require('./model.js');
+const n=(id,x,y,fx=0,fy=0,support='none')=>({id,x,y,fx,fy,support});
+const nodes=[n('A',0,0,0,0,'pin'),n('B',4,0,0,0,'roller-y'),n('C',2,3,0,-12)];
+const bars=[['A','B'],['A','C'],['B','C']];
+const near=(x,y,t=1e-8)=>a.ok(Math.abs(x-y)<t,`${x} vs ${y}`);
+test('symmetric triangle analytical forces',()=>{let r=M.solve(nodes,bars);near(r.members[0].f,4);near(r.members[1].f,-2*Math.sqrt(13));near(r.members[2].f,-2*Math.sqrt(13));near(r.reactions.find(x=>x.id==='A'&&x.axis==='y').f,6);near(r.reactions.find(x=>x.id==='B').f,6);near(r.maxResidual,0);near(r.momentResidual,0)});
+test('collinear and near collinear geometry rejected/diagnosed',()=>{a.throws(()=>M.solve([nodes[0],nodes[1],n('C',2,0,0,-12)],bars),/奇异/);a.throws(()=>M.solve([nodes[0],nodes[1],n('C',2,1e-12,0,-12)],bars),/奇异/)});
+test('bars count and geometry validate',()=>{a.throws(()=>M.solve(nodes,bars.slice(0,2)),/方阵/);a.throws(()=>M.solve(nodes,[...bars,['B','A']]),/重复/);a.throws(()=>M.solve(nodes,[['A','X'],...bars.slice(1)]),/不存在/);a.throws(()=>M.solve([nodes[0],nodes[0],nodes[2]],bars),/重复/)});
+test('horizontal point load balances',()=>{let r=M.solve([nodes[0],nodes[1],n('C',2,3,5,-12)],bars);near(r.reactions.find(x=>x.axis==='x').f,-5);near(r.reactions.find(x=>x.id==='B').f,9.75);near(r.momentResidual,0);near(r.maxResidual,0)});
+test('parser refuses omissions and nonfinite',()=>{const s='A,0,0,0,0,pin\nB,4,0,0,0,roller-y\nC,2,3,0,-12,none';a.equal(M.parseNodes(s).length,3);a.deepEqual(M.parseBars('A,B\nA,C\nB,C'),bars);a.throws(()=>M.parseNodes(s.replace('0,-12',' ,-12')),/缺失/);a.throws(()=>M.parseNodes(s.replace('0,-12','NaN,-12')),/数值/);a.throws(()=>M.parseBars('A,B,C'),/列/)});

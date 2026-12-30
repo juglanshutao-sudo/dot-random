@@ -1,0 +1,2 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),{puzzles,hints,clue,solve,mismatchLine}=require('./core.js')
+test('clue block length',()=>a.deepEqual(clue('11011101'),[2,3,1]));test('all five authored unique',()=>{for(let p of puzzles){const [r,c]=hints(p.bits),s=solve(r,c);a.equal(s.length,1);a.deepEqual(s[0].map(x=>x.join('')),p.bits)}});test('detect ambiguous and contradictions',()=>{a.equal(solve([[1],[1]],[[1],[1]]).length,2);a.equal(solve([[2],[2]],[[1],[1]]).length,0);a.ok(mismatchLine([1,0,1],[3]))});

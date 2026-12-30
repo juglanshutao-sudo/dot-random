@@ -1,0 +1,6 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),m=require('./model.js');
+test('forward refs, missing explicit, known shortcut',()=>{let r=m.audit('[text][SRC] and [src]. [missing][no]\n\n[src]: https://example.test');a.equal(r.issues.length,1);a.equal(r.issues[0].kind,'引用缺少定义');a.equal(r.links.length,2);a.equal(r.definitions,1)});
+test('footnote orphan and missing',()=>{let r=m.audit('hello[^x] [^y]\n\n[^x]: hi\n[^z]: unused');a.deepEqual(r.issues.map(x=>x.kind),['脚注缺少定义','脚注定义未使用'])});
+test('fences, indented, inline and escaped code syntax ignored',()=>{let r=m.audit('~~~md\n[bad][a]\n~~~\n    [bad][b]\n`[bad][c]`\n\\[bad][d]');a.equal(r.issues.length,0)});
+test('duplicate definitions and anchor suffixes',()=>{let r=m.audit('# Hello\n# Hello\n[second](#hello-1) [x](#bad)\n[a][r]\n[r]: https://a\n[R]: https://b');a(r.headings.includes('hello-1'));a(r.issues.some(x=>x.kind==='锚点未匹配'));a(r.issues.some(x=>x.kind==='引用重定义'));a.equal(r.issues.length,2)});
+test('inventory intentionally only supplied',()=>{let s='[okay](./fig/a.png) ![x](fig/missing.png) [ext](https://example.test)';a.equal(m.audit(s).issues.length,0);let r=m.audit(s,'fig/a.png');a.equal(r.issues.length,1);a.equal(r.issues[0].kind,'相对路径未列出')});

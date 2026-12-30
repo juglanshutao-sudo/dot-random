@@ -1,0 +1,12 @@
+const $=x=>document.getElementById(x);let result;
+function track(name,note,segs,all=false){let line=document.createElement('div'),label=document.createElement('div'),a=document.createElement('span'),b=document.createElement('span'),t=document.createElement('div');line.className='line'+(all?' all':'');label.className='name';a.textContent=name;b.textContent=note;label.append(a,b);t.className='track';for(const w of segs){let x=document.createElement('div');x.className='bar';x.style.left=(w.start/1440*100)+'%';x.style.width=(w.minutes/1440*100)+'%';x.title=w.minutes+' 分钟';t.append(x)}line.append(label,t);return line}
+function calc(){
+ try{if(!$('duration').value)throw Error('请输入会议时长');result=Zones.calculate($('date').value,$('people').value,Number($('duration').value));$('error').textContent='';$('total').textContent=result.totalMinutes;$('fits').textContent=result.fits;$('export').disabled=false;
+ $('tracks').replaceChildren(...result.avail.map(x=>track(x.name,x.zone+' '+x.begin+'–'+x.end,x.segments)),track('全部共同可用','UTC 重合',result.windows,true));
+ $('windows').replaceChildren(...result.windows.map(w=>{let card=document.createElement('div'),h=document.createElement('h3');card.className='card'+(w.fits?' pass':'');h.textContent=w.startUTC+' → '+w.endUTC+' · '+w.minutes+' 分钟'+(w.fits?' · 可用':' · 不足时长');card.append(h);for(const l of w.local){let x=document.createElement('div');x.className='local';x.textContent=l.name+' / '+l.start+' → '+l.end;card.append(x)}return card}));
+ if(!result.windows.length)$('windows').textContent='当天没有共同可用分钟。请扩大时段或另选 UTC 日期。';
+ }catch(e){result=null;$('error').textContent=e.message;$('total').textContent='—';$('fits').textContent='—';$('tracks').replaceChildren();$('windows').replaceChildren();$('export').disabled=true}
+}
+$('calc').onclick=calc;$('dst').onclick=()=>{$('date').value='2026-11-01';$('duration').value='90';$('people').value='纽约 | America/New_York | 01:00 | 02:00\n伦敦 | Europe/London | 00:00 | 23:59';calc()};
+for(const k of ['date','duration','people'])$(k).oninput=()=>{result=null;$('error').textContent='已修改条件，点击计算交集更新。';$('export').disabled=true;$('tracks').replaceChildren();$('windows').replaceChildren();$('total').textContent='—';$('fits').textContent='—'};
+$('export').onclick=()=>{if(!result)return;let u=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='meeting-windows.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};calc();

@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>昼夜交集</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5fa;color:#29354a;font:15px/1.55 system-ui,sans-serif}main{max-width:1260px;margin:auto;padding:24px clamp(10px,3vw,36px) 40px}header{border-top:5px solid #545db9;padding:16px 0 23px;display:flex;justify-content:space-between;align-items:end;gap:20px}.kicker{font-size:12px;color:#545db9;font-weight:800;letter-spacing:.25em}h1{font-size:clamp(42px,7vw,76px);letter-spacing:-.06em;line-height:1.05;margin:5px 0}p{margin:6px 0;color:#64748b}.badge{border:1px solid #b3b8dd;border-radius:20px;background:#f8f8fc;padding:8px 13px;font-size:13px;font-weight:780;color:#4852aa}section{background:#fff;border:1px solid #dce0f1;padding:18px;border-radius:12px;margin-bottom:14px}h2{margin:0 0 12px;font-size:20px}label{display:block;color:#59667c;font-size:13px;font-weight:700;margin:8px 0 4px}input,textarea,button{font:inherit}input,textarea{padding:9px;border-radius:6px;border:1px solid #c4c9e3;color:#29354a;background:#fcfcff;width:100%}textarea{resize:vertical;min-height:155px;font-family:ui-monospace,monospace}button{background:#545db9;color:#fff;font-weight:700;border:0;border-radius:7px;padding:10px 13px;cursor:pointer}button.secondary{background:#e9eafa;color:#4953a4}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #7c88eb;outline-offset:2px}.grid{display:grid;grid-template-columns:1fr 1.5fr;gap:14px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{min-width:0}.field{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stat{background:#eef0ff;border-radius:8px;padding:10px}.stat b{font-size:28px;color:#4a54b7;display:block}.axis{position:relative;height:20px;margin:18px 0 4px;font-size:10px;color:#7380a3}.axis span{position:absolute;transform:translateX(-50%)}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}.line{margin:10px 0}.name{display:flex;justify-content:space-between;font-size:12px;gap:12px;overflow-wrap:anywhere}.track{height:20px;position:relative;border-radius:5px;background:repeating-linear-gradient(90deg,#f3f4fa 0%,#f3f4fa calc(25% - 1px),#d0d5ea calc(25% - 1px),#d0d5ea 25%)}.bar{position:absolute;height:100%;background:#a7b1ed;border-radius:5px;min-width:1px}.all .bar{background:#4857ba}.all .name{font-weight:800;color:#4857ba}.card{border:1px solid #cfdaeb;border-radius:9px;padding:12px;margin:10px 0}.card.pass{border:1px solid #7b91e2;background:#f8faff}.card h3{font-size:16px;margin:0 0 6px;overflow-wrap:anywhere}.local{font:12px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}.scroll{max-height:320px;overflow:auto}.error{color:#ac3e35}.small{font-size:12px;color:#64748b}@media(max-width:760px){main{padding:12px 10px}.grid{display:block}header{display:block}section{padding:13px}textarea,input{font-size:16px}h1{font-size:45px}.badge{display:inline-block;margin-top:8px}.name{flex-wrap:wrap}}
+</style><main><header><div><span class="kicker">FAIRY / 044 · TIME ZONE INTERSECTION</span><h1>昼夜交集</h1><p>同一 UTC 日期内，对照各地日常可用时段，找到真正重合的会议窗口。</p></div><span class="badge">IANA 时区 · 本地计算</span></header>
+<div class="grid"><section><h2>01 · 会议条件</h2><div class="field"><div><label for="date">UTC 日期（0:00–24:00）</label><input id="date" type="date" value="2026-12-30" min="2000-01-01" max="2099-12-31"></div><div><label for="duration">最短分钟</label><input id="duration" type="number" min="1" max="1440" value="30"></div></div><label for="people">姓名 | IANA 时区 | 本地开始 | 本地结束（2–12人）</label><textarea id="people">广州 | Asia/Shanghai | 09:00 | 20:00
+伦敦 | Europe/London | 09:00 | 17:00
+东京 | Asia/Tokyo | 09:00 | 19:00</textarea><div class="row"><button id="calc">计算交集</button><button id="dst" class="secondary">载入 DST 示例</button></div><p id="error" role="alert" class="error"></p><p class="small">时段按当地每日循环；结束早于开始代表跨午夜。日期并非每个参与者的本地日期，输出会显示跨日。</p></section>
+<section><h2>02 · UTC 日内可用条带</h2><div class="stats"><div class="stat">重叠总分钟<b id="total">—</b></div><div class="stat">满足最短时长窗口<b id="fits">—</b></div></div><div class="axis" aria-hidden="true"><span style="left:0%">00:00</span><span style="left:25%">06:00</span><span style="left:50%">12:00</span><span style="left:75%">18:00</span><span style="left:100%">24:00</span></div><div id="tracks"></div></section></div><section><div class="row" style="justify-content:space-between"><h2>03 · 重合窗口与本地日期</h2><button id="export" class="secondary">导出 JSON 窗口</button></div><div id="windows" class="scroll"></div></section><footer class="small">浏览器提供的 IANA 数据决定 DST 与实际时差；分钟粒度、2000–2099、无实时日历、假期或个人日期限定。结束时间不含端点。DST 跳时/回拨按真实 UTC 分钟逐一判断。</footer></main><script>'use strict';
+const Zones=(()=>{
+ const minute=60000;
+ const hhmm=s=>{if(!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(s))throw Error('时间必须使用 HH:MM（00:00–23:59）');let [h,m]=s.split(':').map(Number);return h*60+m};
+ const utcDate=s=>{if(!/^(20\d\d)-(0[1-9]|1[0-2])-([0-2]\d|3[01])$/.test(s))throw Error('日期需在 2000–2099，有效 YYYY-MM-DD');let t=Date.parse(s+'T00:00:00Z');if(!Number.isFinite(t)||new Date(t).toISOString().slice(0,10)!==s)throw Error('日期不存在');return t};
+ const formatter=(zone,full=false)=>new Intl.DateTimeFormat('en-GB',{timeZone:zone,calendar:'gregory',numberingSystem:'latn',hourCycle:'h23',hour:'2-digit',minute:'2-digit',...(full?{year:'numeric',month:'2-digit',day:'2-digit',timeZoneName:'shortOffset'}:{})});
+ function parse(text){
+  const rows=text.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+  if(rows.length<2||rows.length>12)throw Error('请输入 2–12 位参与者');
+  const seen=new Set();
+  return rows.map((s,i)=>{let [name,zone,begin,end,...rest]=s.split('|').map(v=>v.trim());
+   if(rest.length||!name||!zone||!begin||!end)throw Error('第 '+(i+1)+' 行：姓名 | IANA 地区 | 起始 | 结束');
+   if(seen.has(name))throw Error('姓名需唯一：'+name);seen.add(name);
+   if(/^[+-]/.test(zone))throw Error('使用 IANA 地区名，不能使用固定数字偏移：'+zone);
+   let f;try{f=formatter(zone)}catch(e){throw Error('未知时区：'+zone)}
+   let a=hhmm(begin),b=hhmm(end);if(a===b)throw Error(name+' 起止相同有歧义，请改用不同时间');
+   return {name,zone,a,b,begin,end,f};
+  })
+ }
+ const inWindow=(v,a,b)=>a<b?v>=a&&v<b:v>=a||v<b;
+ const utc=t=>new Date(t).toISOString().slice(0,16).replace('T',' ')+'Z';
+ function parts(fmt,t){const o={};for(const x of fmt.formatToParts(t))o[x.type]=x.value;return o}
+ const local=(zone,t)=>{const o=parts(formatter(zone,true),t);return o.year+'-'+o.month+'-'+o.day+' '+o.hour+':'+o.minute+' '+o.timeZoneName};
+ function segments(flags){let result=[],s=-1;for(let i=0;i<=flags.length;i++){if(i<flags.length&&flags[i]){if(s<0)s=i}else if(s>=0){result.push({start:s,end:i,minutes:i-s});s=-1}}return result}
+ function calculate(date,text,duration){
+   const base=utcDate(date),people=parse(text);if(!Number.isInteger(duration)||duration<1||duration>1440)throw Error('会议时长须为 1–1440 的整数分钟');
+   let all=Array(1440).fill(true);const avail=people.map(person=>{const flags=Array.from({length:1440},(_,i)=>{const o=parts(person.f,base+i*minute);return inWindow(Number(o.hour)*60+Number(o.minute),person.a,person.b)});for(let i=0;i<1440;i++)all[i]=all[i]&&flags[i];return {name:person.name,zone:person.zone,begin:person.begin,end:person.end,segments:segments(flags)}});
+   const windows=segments(all).map(x=>({...x,startUTC:utc(base+x.start*minute),endUTC:utc(base+x.end*minute),fits:x.minutes>=duration,
+      local:avail.map(p=>({name:p.name,zone:p.zone,start:local(p.zone,base+x.start*minute),end:local(p.zone,base+x.end*minute)}))}));
+   return {date,duration,avail,windows,totalMinutes:windows.reduce((s,w)=>s+w.minutes,0),fits:windows.filter(w=>w.fits).length};
+ }
+ return {hhmm,utcDate,parse,segments,calculate,local,inWindow};
+})();
+if(typeof module!=='undefined')module.exports=Zones;
+</script><script>const $=x=>document.getElementById(x);let result;
+function track(name,note,segs,all=false){let line=document.createElement('div'),label=document.createElement('div'),a=document.createElement('span'),b=document.createElement('span'),t=document.createElement('div');line.className='line'+(all?' all':'');label.className='name';a.textContent=name;b.textContent=note;label.append(a,b);t.className='track';for(const w of segs){let x=document.createElement('div');x.className='bar';x.style.left=(w.start/1440*100)+'%';x.style.width=(w.minutes/1440*100)+'%';x.title=w.minutes+' 分钟';t.append(x)}line.append(label,t);return line}
+function calc(){
+ try{if(!$('duration').value)throw Error('请输入会议时长');result=Zones.calculate($('date').value,$('people').value,Number($('duration').value));$('error').textContent='';$('total').textContent=result.totalMinutes;$('fits').textContent=result.fits;$('export').disabled=false;
+ $('tracks').replaceChildren(...result.avail.map(x=>track(x.name,x.zone+' '+x.begin+'–'+x.end,x.segments)),track('全部共同可用','UTC 重合',result.windows,true));
+ $('windows').replaceChildren(...result.windows.map(w=>{let card=document.createElement('div'),h=document.createElement('h3');card.className='card'+(w.fits?' pass':'');h.textContent=w.startUTC+' → '+w.endUTC+' · '+w.minutes+' 分钟'+(w.fits?' · 可用':' · 不足时长');card.append(h);for(const l of w.local){let x=document.createElement('div');x.className='local';x.textContent=l.name+' / '+l.start+' → '+l.end;card.append(x)}return card}));
+ if(!result.windows.length)$('windows').textContent='当天没有共同可用分钟。请扩大时段或另选 UTC 日期。';
+ }catch(e){result=null;$('error').textContent=e.message;$('total').textContent='—';$('fits').textContent='—';$('tracks').replaceChildren();$('windows').replaceChildren();$('export').disabled=true}
+}
+$('calc').onclick=calc;$('dst').onclick=()=>{$('date').value='2026-11-01';$('duration').value='90';$('people').value='纽约 | America/New_York | 01:00 | 02:00\n伦敦 | Europe/London | 00:00 | 23:59';calc()};
+for(const k of ['date','duration','people'])$(k).oninput=()=>{result=null;$('error').textContent='已修改条件，点击计算交集更新。';$('export').disabled=true;$('tracks').replaceChildren();$('windows').replaceChildren();$('total').textContent='—';$('fits').textContent='—'};
+$('export').onclick=()=>{if(!result)return;let u=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='meeting-windows.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};calc();
+</script></html>

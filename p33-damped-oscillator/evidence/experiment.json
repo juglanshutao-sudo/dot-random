@@ -1,0 +1,42 @@
+{
+  "groups": 25,
+  "methodRuns": 75,
+  "rk4StrictBest": 25,
+  "eulerEnergyGrowth": 12,
+  "undampedRows": [
+    {
+      "z": 0,
+      "h": 0.2,
+      "method": "euler",
+      "steps": 50,
+      "rms": 11.346356328135876,
+      "max": 39.83642937087224,
+      "rises": 50,
+      "finalRatio": 1670.703803603369,
+      "finalError": 39.83642937087224
+    },
+    {
+      "z": 0,
+      "h": 0.2,
+      "method": "semi",
+      "steps": 50,
+      "rms": 0.19311103309691832,
+      "max": 0.3232620643020661,
+      "rises": 24,
+      "finalRatio": 0.96676492304588,
+      "finalError": 0.3232620643020661
+    },
+    {
+      "z": 0,
+      "h": 0.2,
+      "method": "rk4",
+      "steps": 50,
+      "rms": 0.0016876667645520198,
+      "max": 0.003746105908791375,
+      "rises": 0,
+      "finalRatio": 0.9972162485786122,
+      "finalError": 0.0030982231871948818
+    }
+  ],
+  "hypothesis": "RK4 RMS 小于两种 Euler 至少 20/25 个网格；显式 Euler 无阻尼时能量增长（h=0.2）。不符合即报告反例。"
+}

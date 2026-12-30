@@ -1,0 +1,11 @@
+const test=require('node:test'), a=require('node:assert/strict');
+const M=require('./model.js');
+const near=(x,y,t=1e-9)=>a.ok(Math.abs(x-y)<t,`${x} vs ${y}`);
+const p={w:2,z:0,x0:1,v0:0,T:2,h:.1};
+test('undamped exact oscillator',()=>{let r=M.exact(p,Math.PI/4);near(r.x,0);near(r.v,-2);near(M.energy(p,r),2)});
+test('critical damped exact x and velocity',()=>{let r=M.exact({...p,z:1},1);near(r.x,3*Math.exp(-2));near(r.v,-4*Math.exp(-2))});
+test('overdamped obeys initial conditions',()=>{let r=M.exact({...p,z:2,v0:-.3},0);near(r.x,1);near(r.v,-.3)});
+test('three integrators and shortened final step use same grid',()=>{let r=M.simulate({...p,T:.24,h:.1});near(r.rows.at(-1).t,.24);a.equal(r.rows.length,4);near(r.rows[1].euler.x,1);near(r.rows[1].euler.v,-.4);near(r.rows[1].semi.x,.96);a.ok(r.metrics.rk4.rms<r.metrics.euler.rms)});
+test('undamped energy growth Euler and RK4 lower error',()=>{let r=M.simulate({...p,T:10,h:.2});a.ok(r.metrics.euler.finalRatio>100);a.ok(r.metrics.rk4.rms<.01);a.ok(r.metrics.euler.rises===50);near(r.rows[0].exact.E,2)});
+test('input rejects blank, nonfinite, impossible and too many steps',()=>{for(const bad of [{h:''},{x0:NaN},{T:0},{z:-1},{w:0},{h:.0001}])a.throws(()=>M.simulate({...p,...bad}))});
+test('rest gives zero energy and null ratio',()=>{let r=M.simulate({...p,x0:0,v0:0});a.equal(r.metrics.rk4.finalRatio,null);a.equal(r.metrics.rk4.rms,0)});

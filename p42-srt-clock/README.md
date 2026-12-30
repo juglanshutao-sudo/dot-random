@@ -13,3 +13,5 @@ V2：时间条视图、文本预览、文件输入与真实导出；browser_test
 V3：实测并检查移动端、精确导出字节。
 范围：严格 HH:MM:SS,mmm 两位小时、箭头前后需空白，空白行分段；不支持非 UTF-8、坐标扩展、正文空行；不判定语义、阅读速度、媒体时长和真实音画同步。重叠仅提示。
 复现：node build.cjs；node --test model.test.cjs；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+
+独立初评发现前导零序号 1 与 01 未识别为重复。v0.1.1 改按合法正整数等值检查，新增回归；不改写原序号字符串。

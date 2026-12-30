@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),c=require('./core')
+test('Life blinker oscillator period 2, toroidal wrap',()=>{let g=new Uint8Array(25);g[4]=g[0]=g[1]=1;let n=c.step(g,5,c.RULES[0]);a.deepEqual([...n].flatMap((x,i)=>x?[i]:[]),[0,5,20]);a.deepEqual(c.step(n,5,c.RULES[0]),g)});
+test('zero/full seed densities',()=>{a.equal(c.pop(c.initial(24,0,0)),0);a.equal(c.pop(c.initial(24,0,1)),576)});
+test('192 actual cases and witness; paired identical initial counts',()=>{let r=c.experiment(),d=c.compare(r);a.equal(r.length,192);a.deepEqual(d,{pairs:64,higher:42,lower:22,equal:0,witness:{seed:103,p:0.15,life:70,high:37,delta:-33}});for(let x of r){a.ok(x.final>=0&&x.final<=576);a.equal(r.filter(y=>y.p===x.p&&y.seed===x.seed&&y.initial===x.initial).length,3)}a.deepEqual(c.experiment(),r)});

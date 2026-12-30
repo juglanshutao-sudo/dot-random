@@ -1,0 +1,15 @@
+✔ undamped exact oscillator (4.895463ms)
+✔ critical damped exact x and velocity (0.270738ms)
+✔ overdamped obeys initial conditions (0.38321ms)
+✔ three integrators and shortened final step use same grid (1.088273ms)
+✔ undamped energy growth Euler and RK4 lower error (4.900329ms)
+✔ input rejects blank, nonfinite, impossible and too many steps (0.891508ms)
+✔ rest gives zero energy and null ratio (0.904498ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 471.417936

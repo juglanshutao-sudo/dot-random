@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),c=require('./core')
+test('cyclic and dihedral counts and valid angle projection',()=>{for(let n=3;n<=16;n++){a.equal(c.transforms(n,false).length,n);a.equal(c.transforms(n,true).length,2*n);let p=c.project([[1,1]],n,true)[0];a.ok(Math.abs(Math.atan2(p[1],p[0])-Math.PI/n)<1e-6)}})
+test('exports repeat tiles with no images or external references',()=>{let o=c.PRESETS[0],s=c.makeSVG(o,3);a.equal((s.match(/class="tile"/g)||[]).length,9);a.equal((s.match(/<polygon/g)||[]).length,9*16);a.ok(!s.includes('<image'));a.ok(s.includes('viewBox="0 0 720 720"'))})
+test('invalid project rejects non-finite values, colors, repeat',()=>{let o=structuredClone(c.PRESETS[0]);o.points[0][0]=Infinity;a.throws(()=>c.makeSVG(o));o=structuredClone(c.PRESETS[1]);o.palette[0]='<script>';a.throws(()=>c.makeSVG(o));a.throws(()=>c.makeSVG(c.PRESETS[0],5))})

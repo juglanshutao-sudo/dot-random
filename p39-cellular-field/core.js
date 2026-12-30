@@ -1,0 +1,10 @@
+const RULES=[{name:'Life',birth:[3],survive:[2,3]},{name:'HighLife',birth:[3,6],survive:[2,3]},{name:'Seeds',birth:[2],survive:[]}],N=24,DENS=[.15,.3,.45,.6],STEPS=60,SEEDS=Array.from({length:16},(_,i)=>i+101);
+function rand(seed){let x=seed>>>0;return ()=>((x=(Math.imul(x,1664525)+1013904223)>>>0)/4294967296)}
+function initial(n,seed,p){let u=rand(seed);return Uint8Array.from({length:n*n},()=>+(u()<p))}
+function step(g,n,rule){let a=new Uint8Array(n*n);for(let r=0;r<n;r++)for(let c=0;c<n;c++){let count=0;for(let y=-1;y<=1;y++)for(let x=-1;x<=1;x++)if(x||y)count+=g[((r+y+n)%n)*n+(c+x+n)%n];let i=r*n+c;a[i]=+(g[i]?rule.survive:rule.birth).includes(count)}return a}
+function pop(g){return g.reduce((a,b)=>a+b,0)}
+function simulate(rule,seed,p,n=N,t=STEPS){let g=initial(n,seed,p),history=[pop(g)],extinct=history[0]===0?0:null;for(let i=1;i<=t;i++){g=step(g,n,rule);history.push(pop(g));if(extinct===null&&history[i]===0)extinct=i}return {rule:rule.name,seed,p,n,t,initial:history[0],final:history[t],extinct,history}}
+function experiment(){let out=[];for(let p of DENS)for(let seed of SEEDS)for(let rule of RULES){let {history,...r}=simulate(rule,seed,p);out.push(r)}return out}
+function summary(rows){return DENS.flatMap(p=>RULES.map(rule=>{let a=rows.filter(r=>r.p===p&&r.rule===rule.name),vals=a.map(x=>x.final/(x.n*x.n));return {p,rule:rule.name,n:a.length,mean:vals.reduce((x,y)=>x+y,0)/a.length,min:Math.min(...vals),max:Math.max(...vals),extinct:a.filter(x=>x.extinct!==null).length}}))}
+function compare(rows){let a=rows.filter(x=>x.rule==='Life');let d=a.map(x=>{let other=rows.find(y=>y.rule==='HighLife'&&y.p===x.p&&y.seed===x.seed);return {seed:x.seed,p:x.p,life:x.final,high:other.final,delta:other.final-x.final}});return {pairs:d.length,higher:d.filter(x=>x.delta>0).length,lower:d.filter(x=>x.delta<0).length,equal:d.filter(x=>!x.delta).length,witness:d.find(x=>x.delta<0)||null}}
+if(typeof module!=='undefined')module.exports={RULES,N,DENS,STEPS,SEEDS,rand,initial,step,pop,simulate,experiment,summary,compare};

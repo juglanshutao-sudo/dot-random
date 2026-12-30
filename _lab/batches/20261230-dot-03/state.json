@@ -11,16 +11,20 @@
       "title": "阻尼振子数值实验",
       "author": "mechanics03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p33-damped-oscillator",
+      "entry_sha256": "de3ede930c6f40f71ca755314f4ede5f8b5cd38180e83d7fd55064d0f2783356"
     },
     {
       "id": "P34",
       "title": "平面桁架解算",
       "author": "mechanics03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p34-truss-joint",
+      "entry_sha256": "305e2dfff66bb1926f77e5b202fc027563307e8c6867394678fff4901b0c2f22"
     },
     {
       "id": "P35",
@@ -43,32 +47,40 @@
       "title": "数织逻辑游戏",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p37-nonogram",
+      "entry_sha256": "c7b9c78f3f00c3d0c300c6c26c7164211668e632e683ebb599cc6d18a0a43189"
     },
     {
       "id": "P38",
       "title": "重力翻转网格谜题",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p38-tilt-vault",
+      "entry_sha256": "e736212a6fb5184e47404cb075c35a4fdc9e3dca5ea1ca5be1540936152a9bcf"
     },
     {
       "id": "P39",
       "title": "元胞自动机实验",
       "author": "visual03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p39-cellular-field",
+      "entry_sha256": "7a158b0c0182d3bd45fc4bef8614a3c9a2789c6ac1cbc2f86e404b9fa33a35b8"
     },
     {
       "id": "P40",
       "title": "几何对称印花",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p40-rosette-press",
+      "entry_sha256": "c8128893939acda2f33db5f29032273f4f35f836e0d2308b872c013b48197143"
     },
     {
       "id": "P41",
@@ -88,23 +100,27 @@
       "status": "source_checkpoint_not_accepted",
       "review_minimum": 1,
       "path": "p42-srt-clock",
-      "entry_sha256": "11da8a1b53106d3595d525edc30b4f1d80b602bc3f2805377de124e33b3e1fe3"
+      "entry_sha256": "60dbd282daa971f86689d5fd9f5dcc30f5394fe68a029f14d683b7cf9883ae97"
     },
     {
       "id": "P43",
       "title": "Markdown链接脚注审计",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p43-markdown-audit",
+      "entry_sha256": "f1981d939ee9f3770880a261fa2ba2320226f9b7393398716d729ee291c9f94c"
     },
     {
       "id": "P44",
       "title": "时区会议窗口",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p44-time-window",
+      "entry_sha256": "74c879a510133f7ff098ed1d02754435c84b389bd43d20063f0ef48d8eef35b0"
     },
     {
       "id": "P45",
@@ -131,8 +147,10 @@
       "title": "B+树索引",
       "author": "systems03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p47-index-pages",
+      "entry_sha256": "14e009b047f3a6d24439edb3664ffaf089c67832b385f984b078ddd823962c2c"
     },
     {
       "id": "P48",
@@ -144,5 +162,5 @@
     }
   ],
   "accepted": 0,
-  "checkpoint_note": "保存4个作者源码及实测快照；可能有复验待完成，未验收不计成品。"
+  "checkpoint_note": "保存14个真实作者源码/实测快照；各项目可能待修复和独立终验，未验收不计主线成品。"
 }

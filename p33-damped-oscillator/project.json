@@ -1,0 +1,26 @@
+{
+  "id": "P33",
+  "batch_id": "20261230-dot-03",
+  "path": "p33-damped-oscillator",
+  "title": "阻尼振子试验舱",
+  "summary": "三类线性阻尼解析解与三种固定步长数值法、误差/机械能对照、75次实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_verified_review_pending",
+  "review_status": "pending",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/grid.csv",
+    "evidence/experiment.json"
+  ]
+}

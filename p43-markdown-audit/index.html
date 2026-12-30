@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>引文照镜</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f0e5;color:#3c302b;font:15px/1.55 system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:24px clamp(10px,3vw,38px) 40px}.mast{border-top:5px solid #936345;margin-bottom:18px;padding:14px 0;display:flex;justify-content:space-between;align-items:end;gap:20px}.kicker{font-size:11px;letter-spacing:.28em;color:#966442;font-weight:800}h1{font-size:clamp(42px,7vw,76px);letter-spacing:-.05em;line-height:1.1;margin:8px 0}.sub{color:#846d5f;margin:0}.badge{border:1px solid #bc9c81;border-radius:99px;padding:8px 12px;font-size:13px;font-weight:700}h2{font-size:20px;margin:0 0 8px}section{border:1px solid #d8cbb6;background:#fffdfa;border-radius:12px;padding:16px;margin-bottom:14px}label{display:block;color:#846d5f;font-size:12px;font-weight:700;margin:8px 0 3px}textarea,input,button{font:inherit}textarea,input{background:#fff;border:1px solid #d3c2ab;border-radius:6px;color:#3c302b;padding:9px;width:100%}textarea{font-family:ui-monospace,monospace;resize:vertical;min-height:280px}#inventory{min-height:86px}button{border:0;background:#936345;color:white;font-weight:750;padding:9px 13px;border-radius:6px;cursor:pointer}button.secondary{background:#eee1d4;color:#76553e;border:1px solid #d3bba2}textarea:focus-visible,button:focus-visible{outline:3px solid #c88452;outline-offset:2px}.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:14px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.stat{background:#f6eee3;border-radius:8px;padding:10px}.stat b{display:block;color:#936345;font-size:26px}.issue{display:grid;grid-template-columns:50px minmax(0,1fr);gap:8px;padding:10px 4px;border-bottom:1px solid #e8ded1}.issue b{color:#a75831}.issue p{margin:2px 0;overflow-wrap:anywhere}.line{color:#8b775d;font-family:ui-monospace,monospace}.results{max-height:370px;overflow:auto}.row{display:flex;gap:8px;flex-wrap:wrap}.headings{display:flex;gap:6px;flex-wrap:wrap}.headings span{padding:4px 8px;background:#f2e6d8;border-radius:5px;overflow-wrap:anywhere}.meta{color:#846d5f;font-size:12px}.hint{color:#846d5f;font-size:13px}footer{color:#846d5f;font-size:12px}@media(max-width:720px){main{padding:12px 10px}.grid{display:block}.mast{display:block}section{padding:12px}h1{font-size:45px}.badge{display:inline-block;margin-top:8px}textarea{font-size:16px}}
+</style><main><header class="mast"><div><div class="kicker">FAIRY / 043 · DOCUMENT CHECK</div><h1>引文照镜</h1><p class="sub">找出 Markdown 的定义缺口、脚注遗留与可能的链接失配。</p></div><span class="badge">静态文本扫描，不访问链接</span></header>
+<div class="grid"><section><h2>01 · 原稿</h2><label for="source">粘贴 Markdown（本地分析，无网络）</label><textarea id="source"># 研究记录
+
+参见 [实验记录][experiment]。
+还有 [缺少定义][missing]。
+图表在 [图示](./assets/chart.svg)。
+这个结论需要脚注[^method]。
+跳转至 [附录](#附录)。
+
+## 附录
+
+[experiment]: https://example.test/exp
+[^method]: 原创示例，核对测量步骤。
+[^unused]: 尚未被引用。</textarea><label for="inventory">可选：相对于当前文档的真实路径名单（手工输入）</label><textarea id="inventory">assets/plot.svg</textarea><p class="hint">仅比较提供的路径，不判断网络 URL 是否存在，也不读取目录。</p></section>
+<section><h2>02 · 审计结果</h2><div class="stats"><div class="stat">已识别链接<b id="links">0</b></div><div class="stat">定义+脚注<b id="defs">0</b></div><div class="stat">需核对<b id="count">0</b></div></div><div id="results" class="results" role="status"></div><div class="row" style="margin-top:15px"><button id="export">导出审计 JSON</button><button class="secondary" id="clear">清空名单</button></div><h2 style="margin-top:20px">03 · 标题索引</h2><div id="headings" class="headings"></div><p class="meta">只处理 ATX 标题简化锚点（重复追加数字），不是完整 CommonMark 渲染器。</p></section></div><footer>支持常见单行引用定义、显式/折叠引用、已定义的快捷引用、单行脚注、简单内联链接，忽略常见代码块。嵌套、转义、HTML、自定义 slug、多行定义及跨文档锚点不做完整解析，结果仅用于人工校对。</footer></main><script>'use strict';
+const MD=(()=>{
+ const norm=s=>s.trim().replace(/\s+/g,' ').toLowerCase();
+ function visible(s){return s.replace(/\\./g,'  ').replace(/(`+)([^\n]*?)\1/g,m=>' '.repeat(m.length))}
+ function lines(text){let fence=null;return text.replace(/^\uFEFF/,'').split(/\r?\n/).map(raw=>{let m=/^ {0,3}(`{3,}|~{3,})(.*)$/.exec(raw);if(fence){if(m&&m[1][0]===fence[0]&&m[1].length>=fence.length&&!m[2].trim())fence=null;return ''}if(m){fence=m[1];return ''}if(/^( {4}|\t)/.test(raw))return '';return raw;})}
+ function audit(text,inventory=''){
+  let rows=lines(text),defs=new Map(),notes=new Map(),used=new Set(),usedNotes=new Set(),heads=new Set(),headCounts=new Map(),issues=[],references=[],links=[];
+  const emit=(line,kind,detail)=>issues.push({line,kind,detail});
+  const paths=inventory.split(/\r?\n/).map(s=>s.trim()).filter(Boolean),allowed=new Set(paths); // only supplied exact normalized paths
+  const pathNorm=s=>{const r=[];for(const part of s.split('/')){if(!part||part==='.')continue;if(part==='..'){if(r.length&&r.at(-1)!=='..')r.pop();else r.push(part)}else r.push(part)}return r.join('/')};
+  const inv=new Set(paths.map(pathNorm));let defLines=new Set();
+  rows.forEach((raw,i)=>{
+    if(!raw)return;
+    const m=/^ {0,3}\[([^\[\]]+)\]:\s*(.*)$/.exec(raw);
+    if(m){const foot=m[1].startsWith('^'),label=foot?m[1].slice(1):norm(m[1]),map=foot?notes:defs;let dest=foot?'':(/^<([^>]+)>|^(\S+)/.exec(m[2])||[]).slice(1).find(Boolean)||'';
+      if(!label)return;
+      defLines.add(i);if(map.has(label))emit(i+1,foot?'脚注重定义':'引用重定义',label+'；保留首个定义');else map.set(label,{line:i+1,dest});
+      if(!foot&&!dest)emit(i+1,'定义目标为空',label);return;
+    }
+    const h=/^ {0,3}#{1,6}\s+(.+?)\s*#*\s*$/.exec(raw);if(h){
+      let slug=h[1].toLowerCase().replace(/[^\p{L}\p{N}\p{M}_ \-]/gu,'').replace(/ /g,'-');let n=headCounts.get(slug)||0;while(heads.has(n?slug+'-'+n:slug))n++;headCounts.set(slug,n+1);heads.add(n?slug+'-'+n:slug)
+    }
+  });
+  function target(dest,line){links.push({line,dest});if(dest.startsWith('#')){
+      let name;try{name=decodeURIComponent(dest.slice(1))}catch(e){emit(line,'锚点无法解码',dest);return}
+      if(!heads.has(name))emit(line,'锚点未匹配',dest+'（简化 ATX 规则）');
+    }else if(!/^(?:[a-zA-Z][a-zA-Z0-9+.-]*:|\/\/|\/)/.test(dest)&&paths.length){
+      let path=dest.split(/[?#]/)[0];try{path=decodeURIComponent(path)}catch(e){emit(line,'路径无法解码',dest);return}
+      if(path&&!inv.has(pathNorm(path)))emit(line,'相对路径未列出',path+'（仅对比手工名单）');
+    }
+  }
+  rows.forEach((raw,i)=>{
+    if(defLines.has(i)||!raw)return;
+    let s=visible(raw), occupied=Array(s.length).fill(false);
+    const mask=m=>{for(let n=m.index;n<m.index+m[0].length;n++)occupied[n]=true};
+    let m; let direct=/!?\[([^\[\]]+)\]\((?:<([^<>]*)>|([^\s()]+))(?:\s+["'][^"']*["'])?\)/g;
+    while(m=direct.exec(s)){mask(m);target(m[2]??m[3]??'',i+1)}
+    const explicit=/!?\[([^\[\]]+)\]\[([^\[\]]*)\]/g;
+    while(m=explicit.exec(s)){if(occupied.slice(m.index,m.index+m[0].length).some(Boolean))continue;mask(m);let label=norm(m[2]||m[1]);references.push({line:i+1,label});if(!defs.has(label))emit(i+1,'引用缺少定义',label);else{used.add(label);target(defs.get(label).dest,i+1)}}
+    const foot=/\[\^([^\[\]]+)\]/g;
+    while(m=foot.exec(s)){if(occupied.slice(m.index,m.index+m[0].length).some(Boolean))continue;mask(m);let label=m[1];usedNotes.add(label);if(!notes.has(label))emit(i+1,'脚注缺少定义',label)}
+    const shortcut=/!?\[([^\[\]]+)\]/g;
+    while(m=shortcut.exec(s)){if(occupied.slice(m.index,m.index+m[0].length).some(Boolean))continue;
+      let label=norm(m[1]);if(defs.has(label)){used.add(label);target(defs.get(label).dest,i+1)}}
+  });
+  for(const [k,x] of defs)if(!used.has(k))emit(x.line,'引用定义未使用',k);
+  for(const [k,x] of notes)if(!usedNotes.has(k))emit(x.line,'脚注定义未使用',k);
+  issues.sort((a,b)=>a.line-b.line||a.kind.localeCompare(b.kind));
+  return {issues,links,references,definitions:defs.size,footnotes:notes.size,headings:[...heads],inventory:inv.size}
+ }
+return {norm,lines,audit};
+})();
+if(typeof module!=='undefined')module.exports=MD;
+</script><script>const $=x=>document.getElementById(x);let result;
+function render(){
+ const src=$('source').value,inv=$('inventory').value;
+ if(src.length>500000||inv.length>200000){result=null;$('results').textContent='文本超过上限（正文 50 万字符，路径名单 20 万字符）。';$('export').disabled=true;for(const k of ['links','defs','count'])$(k).textContent='—';$('headings').replaceChildren();return}
+ result=MD.audit(src,inv);$('links').textContent=result.links.length;$('defs').textContent=result.definitions+result.footnotes;$('count').textContent=result.issues.length;$('export').disabled=false;
+ $('results').replaceChildren(...result.issues.map(x=>{let r=document.createElement('div'),l=document.createElement('span'),d=document.createElement('div'),b=document.createElement('b'),p=document.createElement('p');r.className='issue';l.className='line';l.textContent='L'+x.line;b.textContent=x.kind;p.textContent=x.detail;d.append(b,p);r.append(l,d);return r}));
+ if(!result.issues.length)$('results').textContent='扫描范围内未发现问题（仍需检查实际渲染）。';
+ $('headings').replaceChildren(...result.headings.map(h=>{let s=document.createElement('span');s.textContent='#'+h;return s}));
+}
+$('source').oninput=render;$('inventory').oninput=render;$('clear').onclick=()=>{$('inventory').value='';render()};$('export').onclick=()=>{if(!result)return;let url=URL.createObjectURL(new Blob([JSON.stringify({scope:'简化静态审计',...result},null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='markdown-audit.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};render();
+</script></html>
