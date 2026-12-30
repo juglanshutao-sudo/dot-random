@@ -1,0 +1,140 @@
+{
+  "batch_id": "20261230-dot-04",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "in_progress_not_reviewed",
+  "baseline": "a1a17e57d19805052c14828b19acda9fe9ef451e",
+  "runner": "Dot only",
+  "projects": [
+    {
+      "id": "P49",
+      "title": "传感器标定鲁棒拟合",
+      "author": "mechanics03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P50",
+      "title": "开口带轮传动几何",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P51",
+      "title": "串联RLC频率响应",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P52",
+      "title": "三相Y/Δ功率验算",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P53",
+      "title": "数字滑块拼图",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P54",
+      "title": "二进制逻辑谜题",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P55",
+      "title": "线迹简化实验",
+      "author": "visual03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P56",
+      "title": "贝塞尔曲线编辑器",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P57",
+      "title": "BOM数量对账",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P58",
+      "title": "SVG尺寸预演",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P59",
+      "title": "学分课程规划模拟",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P60",
+      "title": "屏幕物理尺寸PPI",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P61",
+      "title": "缓存置换实验",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P62",
+      "title": "无损压缩对照实验",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P63",
+      "title": "稳定匹配算法",
+      "author": "systems03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P64",
+      "title": "依赖图关键路径",
+      "author": "systems03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    }
+  ],
+  "accepted": 0,
+  "checkpoint_note": "在独立分支研发；未验收不计成品。"
+}
