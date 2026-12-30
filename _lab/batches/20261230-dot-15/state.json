@@ -15,13 +15,17 @@
       "id": "P226",
       "topic": "偏心基础压力",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p226-middle-third",
+      "entry_sha256": "ccefcbbdde704f0d256052751481b1b041498308d9cf958189a4a255dcf1d75d"
     },
     {
       "id": "P227",
       "topic": "带负载电容分压",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p227-capacitive-divider",
+      "entry_sha256": "34e6325579d192eb2ad8252563942066a23c36251f4c77cd8157e9e4c3586051"
     },
     {
       "id": "P228",
@@ -69,7 +73,9 @@
       "id": "P234",
       "topic": "SVG虚线节奏",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p234-svg-dashes",
+      "entry_sha256": "a0e3bb1641a4c2ed3122734daa37e56677d428e5fd69e80523f948dd7b4afd37"
     },
     {
       "id": "P235",
@@ -95,19 +101,25 @@
       "id": "P238",
       "topic": "Bellman-Ford",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p238-bellman",
+      "entry_sha256": "a163cfaf4ab5baf218fcc8e0259db2b5a405c7911c187abe748f4556495c7b56"
     },
     {
       "id": "P239",
       "topic": "CYK语法识别",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p239-cyk",
+      "entry_sha256": "56a3b95b874f0e6aeb0a8fd6d167a885509a387f3dfb4242dd9e4eb6538e531f"
     },
     {
       "id": "P240",
       "topic": "Euler通路",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p240-euler-trail",
+      "entry_sha256": "40cc914312b222244e25e3f554546f9c13cab904e92736362f48cb842a8b46a4"
     }
   ]
 }

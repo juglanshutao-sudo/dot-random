@@ -1,0 +1,3 @@
+# 负边之后（P238）
+双击 index.html。1–32节点、整数权重±100万，允许自环，不允许重复有向边。Bellman–Ford 按输入序原地松弛最多n−1轮，额外扫描仍可降低的节点作为负环影响源，传播下游节点。不可达与负无穷区分；仅有限路径回溯。独立500图Floyd可达负环判定、距离和路径和核验。需求/来源：Illinois算法课程 https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/negative-sssp.html；Cambridge负环练习 https://www.cst.cam.ac.uk/teaching/2223/Algorithm2/ticks/bf-cycle.html；MIT课程 https://mitocw.ups.edu.ec/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/lecture-17-bellman-ford/。
+V0 Floyd oracle和边界红；V1算法；V2真实每轮距离和最终路径；V3双宽Chromium实际操作。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。
