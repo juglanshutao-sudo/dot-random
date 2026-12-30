@@ -1,0 +1,24 @@
+{
+  "id": "P605",
+  "batch_id": "20261231-dot-38",
+  "title": "库存找零实验",
+  "summary": "有限库存找零贪心/有界DP及独立组合枚举探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p605-bounded-change",
+  "references": [
+    "https://people.sc.fsu.edu/~jburkardt/cpp_src/change_dynamic/change_dynamic.html",
+    "https://crypto.stanford.edu/~blynn/haskell/change.html",
+    "https://www3.cs.stonybrook.edu/~sbps/docs/sbps.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

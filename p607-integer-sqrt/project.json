@@ -1,0 +1,24 @@
+{
+  "id": "P607",
+  "batch_id": "20261231-dot-38",
+  "title": "整数根工坊",
+  "summary": "BigInt整数平方根逐二进制对恢复与牛顿、精确余数证书",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p607-integer-sqrt",
+  "references": [
+    "https://nuprl-web.cs.cornell.edu/MathLibrary/integer_sqrt/",
+    "https://www.akalin.com/computing-isqrt",
+    "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,5 @@
+# 浮动包围显影台 P602 v0.1.0
+ 真实需求：浮动元素高于普通文流时，父容器背景和边框可能不包围浮动；新BFC可避免浮出并改变后续兄弟布局。核实：[MDN BFC](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Block_formatting_context)；[MDN formatting contexts](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Formatting_contexts)；[MDN floats](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Floats)；[MDN display-inside](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/display-inside)。打开 index.html 离线。
+ 同一 native DOM，父普通display:block或flow-root，直接左/右浮动固定80宽、48/96/144高，普通流子块0/24/168高；父无padding/border/margin，普通块无文字绕排；后续普通兄弟与父相邻。原生父盒高、浮动相对位置/底部、兄弟相对y、超父底几何。正常父高H，新BFC父高max(F,H)。外层隔离实验避免互相影响；不使用clearfix伪造。输入变化实时测量，限定简单固定盒，不推广margin collapse/复杂外浮/排版；与其它物理浮体工具无重叠。
+ V0先写解析高度/边界Node测试缺模块失败；V1模型通过；V2两屏各36实际native状态（两浮向、3浮高、3普通高、2模式）；父高度/兄弟/浮出/水平位置精确符合，真实截图及无页面溢出；V3独立Python从72原始记录核对并量化normal超界及最大值，flow-root零超界。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

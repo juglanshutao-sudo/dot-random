@@ -1,0 +1,1 @@
+(function(g){function pred(f,h,root){if(![48,96,144].includes(f)||![0,24,168].includes(h)||typeof root!=='boolean')throw Error('domain');let p=root?Math.max(f,h):h;return[p,Math.max(0,f-p)]}let api={pred};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

@@ -1,0 +1,5 @@
+# 背景混合像素实验室 P603 v0.1.0（探索）
+ 真实需求：网页背景图、色彩覆盖与纹理处理常用 background-blend-mode；normal/multiply/screen 即使同一源颜色及alpha仍产生不同像素。核实：[MDN background-blend-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-blend-mode)；[MDN blend-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/blend-mode)；[MDN advanced styling effects](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Advanced_styling_effects)。打开 index.html 离线。
+ 8合成源RGB ×3alpha(.25,.5,1)×3不透明背景RGB×3原生模式×2宽=432真实色带中心像素。CSS硬边gradient源色/alpha、background-color；normal=S、multiply=SB/255、screen=S+B−SB/255；最终通道round(A×blend+(1−A)×B)。同一元素同原点临时切换真实 blend mode 截图54份色带并恢复，8点/份，全部原始RGB gzip+未压缩SHA，理论与实际RGB分别标注。网页显示真实原生色带，表格明确理论预测，原生截图测量单独保存，不假称在网页读取屏幕。定量结果见 evidence/v3-oracle.txt。
+ V0预先写合法域与已知multiply/screen/normal测试缺模块；V1模型通过；V2原生Chromium两宽实际432点，理论误差≤3，恢复原属性、控件更新及无页面溢出、双宽截图；V3独立Python Fraction有理数公式、解压原始RGB SHA、像素索引以及定量误差/模式差异复核。作者测试非独评。只针对有限sRGB输入/opaque backdrop/单gradient，不推广透明底色、多层、混合色域或人体审美；不同P523颜色插值/P587 mask透明遮罩。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

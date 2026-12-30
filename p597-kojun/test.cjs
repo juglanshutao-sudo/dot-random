@@ -1,0 +1,1 @@
+const G=require('./core'),A=require('node:assert/strict');for(let l of require('./levels.json')){let q=G.solve(l);A.equal(q.length,1);A.deepEqual(q[0],l.solution);A.ok(G.valid(l,q[0]));A.ok(!G.valid(l,l.c))}console.log('PASS four unique independent cell-search results');

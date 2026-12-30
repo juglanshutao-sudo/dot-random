@@ -1,0 +1,2 @@
+# 斜面静摩擦约束
+[UCLA friction](https://dbauer.physics.ucla.edu/5a/11-friction/) 所需静摩擦及倾斜外力；[Purdue friction lecture](https://engineering.purdue.edu/~aprakas/CE297/CE297-Ch8.pdf#page=2) 摩擦上限、临界；[OSU incline forces](https://boxsand.physics.oregonstate.edu/mechanics/forces-2/lecture-2-inclined-planes) 局部坐标与不脱离约束。区别已有滚动和皮带摩擦题。θ0–75°、α−90–90°、F/(mg)0–3、μ0–1；平面质点、忽略翻转、刚性单边接触，无动力学。由法向及切向平衡求假设所需支反力和摩擦，判可行性；容差1e−10。扫频状态带仅301点，非解析临界根；不做真实安全应用。

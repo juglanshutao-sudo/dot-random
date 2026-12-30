@@ -1,0 +1,1 @@
+(function(g){function x(w,a,safe){if(![80,140,220].includes(w)||!['center','end'].includes(a)||typeof safe!=='boolean')throw Error('domain');let free=140-w;return free<0&&safe?0:free/(a==='center'?2:1)}let api={x};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

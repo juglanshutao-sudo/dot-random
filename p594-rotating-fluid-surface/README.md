@@ -1,0 +1,2 @@
+# 旋转液体自由表面
+[MIT solid body rotation](https://weathertank.mit.edu/links/projects/solid-body-rotation-introduction/solid-body-rotation-theory) 抛物面推导；[Iowa rigid-body motion](https://stern.lab.uiowa.edu/sites/stern.lab.uiowa.edu/files/2025-02/Rigid_body_motion_09-14-2016.pdf#page=10) 明确体积守恒求液面；[Penn State rigid body fluid](https://www.me.psu.edu/cimbala/Learning/Fluid/Rigid_body/rigid_body.htm) 压力/有效重力。A=Ω²R²/(2gH)∈[0,12]，s∈[0,1]，H,R=.2–3归一化。无限高圆柱，无溢流，中心露底后截去负深度并重新求容积约束。独立湿区Simpson积分检查体积守恒及连续临界。非真实液体设备、无瞬态/表面张力。

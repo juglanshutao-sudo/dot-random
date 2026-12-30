@@ -1,0 +1,2 @@
+# 端点弱奇异求积
+[Montana singular integration](https://solar.physics.montana.edu/kankel/ph567/LectureNotes/02.0a.IntegratingSingularities.pdf) 指出开型求积虽可处理奇异端点但收敛速度受限；[Berkeley numerical integration](https://persson.berkeley.edu/math128a/lecture_notes/math128a_lecture_notes_chapter_4.html) 反常积分正则化；[GMU Numerical Recipes](https://cnl.gmu.edu/facility/NumericalRecipesinC.pdf#page=169) 平方根变量代换与开放中点法。区别P109光滑求积。本项仅(1+ax)/√x与(1+ax)ln x，a∈[0,3]，x∈(0,1]，p=2/4、N=16–4096五档。解析精确值，Kahan求和抑制浮点误差，直接与代换调用数相同。固定60组独立mpmath高精度求和核验。误差为零不声称无限阶，也不推广到所有奇异。

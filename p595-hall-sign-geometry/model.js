@@ -1,0 +1,1 @@
+const HALL=(()=>{function calc(q,I,B,n,w,t){if(![q,I,B,n,w,t].every(Number.isFinite)||![-1,1].includes(q)||Math.abs(I)>3||Math.abs(B)>3||n<.2||n>5||w<.2||w>3||t<.2||t>3)throw Error('输入超范围');let v=I/(n*q*w*t),E=v*B,V=-E*w,F=-q*v*B;return{q,I,B,n,w,t,v,E,V,F,electric:q*E}}return{calc}})();if(typeof module!=='undefined')module.exports=HALL;
