@@ -1,0 +1,3 @@
+const m=require('./core.js'),fs=require('fs'),crypto=require('crypto'),zlib=require('zlib');let raw=[],csv=['r,x0,delta,finite_lyapunov,zero_derivatives,first_separation_ge_0.01,period_candidate,tail_mean_separation'];
+for(let r of m.rs)for(let x0 of m.seeds){let s=m.run(r,x0,m.delta);raw.push(s);csv.push([r,x0,m.delta,s.lyap??'-Infinity',s.zeros,s.first??'',s.period??'',s.tailDiff].join(','))}
+let data=Buffer.from(JSON.stringify(raw));fs.writeFileSync('evidence/raw.json.gz',zlib.gzipSync(data,{level:9}));fs.writeFileSync('evidence/raw-sha256.txt',crypto.createHash('sha256').update(data).digest('hex')+'  raw.json (uncompressed)\n');fs.writeFileSync('evidence/metrics.csv',csv.join('\n')+'\n')
