@@ -1,0 +1,1 @@
+Independent B: wait author freeze, copy directory to /tmp, hash exact entry and manifest, independent oracle for each mathematical/algorithm finding and entire research record. Repeat actual authored interactions in Chromium and independent file:// offline 1280/390 zero-network/errors/overflow checks. Document precise boundaries and fixes; reviewer never changes project sources.

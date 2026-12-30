@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ one FTCS sine step and boundary (8.467137ms)
+✔ same final T and shortened last step (0.616811ms)
+✔ finite-grid vs universal limit (63.370261ms)
+✔ converges to analytic sine, stable (8.431539ms)
+✔ unstable mode growth and sign (32.395635ms)
+✔ validation (2.006723ms)
+✔ RMSE near worst permitted instability remains finite (15.134218ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 501.895014
+
+$ python browser_test.py
+PASS offline stable/unstable, time cursor exact initial, CSV, blank input, 390px

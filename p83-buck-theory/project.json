@@ -1,0 +1,31 @@
+{
+  "id": "P83",
+  "batch_id": "20261230-dot-06",
+  "path": "p83-buck-theory",
+  "title": "Buck 双态课堂",
+  "summary": "理想Buck占空比、伏秒平衡、电感纹波、临界导通与假设边界",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "685387b5a72a8a6334a5f0a198740e94d796cd57dc45d033afe494d3d8938019",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/visual03/P83.md"
+  ]
+}

@@ -1,0 +1,22 @@
+{"id":"P94","title":"近邻观测站","summary":"二维KD树和线性扫描真实邻居、平局处理及访问数对照","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p94-neighbor-lab","review":"independent_pending","references":["https://www.cs.princeton.edu/courses/archive/spring26/cos226/assignments/kdtree/specification.php","https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/kdtrees.pdf","https://web.stanford.edu/class/archive/cs/cs106l/cs106l.1162/handouts/assignment-3-kdtree.pdf"]}
+816f853b0031a2b674b56b4da414006c8e7c92cac856ec8890ccb8af1416a0b9  index.html
+ad939cb1d1b8295d08eef9dbc3fdc5f102521a26e185aa8814612a3cc2cbdb60  model.js
+472e2280f41e5286d4049bf9f3ddb83b4e006ac587293c1dd6f4f67a8c06a116  app.js
+58da77d5006d1c9146f7eda05be98a6d7f3d8f197574895c6179b5fabb3f7157  evidence/experiment.json
+✔ tie including duplicates chooses smallest id (1.277207ms)
+✔ 600 queries independent sort oracle (223.062413ms)
+✔ bad points and query (0.800749ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 409.075702
+uniform 240 2912 38400
+cluster 240 5945 38400
+line 240 8246 38400
+720 archived + 182 extra queries independently cKDTree and vector-distance tie oracle, exact point, distance and visit invariants
+320 1000 points, exact DOM nearest/tie, actual SVG pointer query, singleton, invalid clear, no overflow/errors/network
+1440 1000 points, exact DOM nearest/tie, actual SVG pointer query, singleton, invalid clear, no overflow/errors/network

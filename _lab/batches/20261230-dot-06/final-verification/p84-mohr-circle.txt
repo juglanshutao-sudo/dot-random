@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ classic 30-40-50 radius (1.46389ms)
+✔ rotation transform sign (0.370044ms)
+✔ principal plane and max shear (0.433649ms)
+✔ trace determinant and circle invariants (1.056849ms)
+✔ equal biaxial has undefined principal orientation but 3D shear (0.684851ms)
+✔ invalid input (0.472918ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 251.211047
+
+$ python browser_test.py
+PASS offline angle, principal, max shear, equal biaxial, pure shear, invalid/blank, 390px

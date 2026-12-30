@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ exact decimal sums (6.181754ms)
+✔ missing groups and values (0.311349ms)
+✔ reject numeric lexical and malformed rows (1.764943ms)
+✔ null distinct from apparent label and totals (0.361419ms)
+✔ all blank value remains no valid numbers (0.329392ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 392.577154
+
+$ python browser_test.py
+PASS exact totals via Python Decimal independent sum, missing policies, invalid/stale, mobile/offline

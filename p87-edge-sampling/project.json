@@ -1,1 +1,30 @@
-{"id":"P87","path":"p87-edge-sampling","title":"斜边显微镜","summary":"几何边缘覆盖率1/4/8级子像素采样，精确裁切与64×64高分辨独立参照，32组实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P87",
+  "path": "p87-edge-sampling",
+  "title": "斜边显微镜",
+  "summary": "几何边缘覆盖率1/4/8级子像素采样，精确裁切与64×64高分辨独立参照，32组实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-06",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "9f094aa5e01d3631650f75faae69ce8eea8eeb2fef986f64ea072998b1b223d8",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/A/P87.md",
+    "_lab/reviews/batch-06/B/P87.md",
+    "_lab/reviews/batch-06/root/P87.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

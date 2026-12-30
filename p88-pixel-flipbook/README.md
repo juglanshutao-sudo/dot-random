@@ -6,4 +6,4 @@
 - [Aseprite community animation importing](https://community.aseprite.org/t/importing-aseprite-animations/8204)：用户真实需求，精灵图与帧位置时长JSON。
 - [MDN requestAnimationFrame](https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame)：时间戳控制而非帧率计数。
 ## 迭代
-V0 状态/时间、直线、复制、原始图样及metadata单测；V1 透明画布和时间轴；V2 拖画、撤销、播放与PNG/JSON；V3 Chromium实际绘画、逐帧时长、循环、PNG像素/透明及JSON验证、双端截图。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。作者验证，待独审。
+V0 状态/时间、直线、复制、原始图样及metadata单测；V1 透明画布和时间轴；V2 拖画、撤销、播放与PNG/JSON；V3 Chromium实际绘画、逐帧时长、循环、PNG像素/透明及JSON验证、双端截图。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。作者验证，待独审。

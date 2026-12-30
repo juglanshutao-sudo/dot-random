@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ UTF8 and supplementary (3.254272ms)
+✔ UTF16 endian (0.877417ms)
+✔ invalid overlong/surrogate/out of range/truncated (0.527401ms)
+✔ UTF16 malformed and unpaired text (0.351111ms)
+✔ BOM literal and hex lexical checks (2.182275ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 583.758596
+
+$ python browser_test.py
+PASS exact UTF8, UTF16LE, roundtrip, binary download, invalid/stale, mobile/offline

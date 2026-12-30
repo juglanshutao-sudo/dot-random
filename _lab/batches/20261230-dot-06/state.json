@@ -1,133 +1,386 @@
 {
   "batch_id": "20261230-dot-06",
-  "status": "14_source_checkpoints_not_accepted",
-  "baseline": "a60a112f7be5eac0e022ae7f2f2596f2f56547cb",
+  "mode": "create_batch",
   "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "a60a112f7be5eac0e022ae7f2f2596f2f56547cb",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P81",
-      "candidate": "显式热扩散稳定性实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p81-heat-step",
-      "entry_sha256": "2171a65cc41e2a2d8c7d5bd731a8864a4fa6bfffaad062c150e5f867d6f6030c"
+      "author": "mechanics03",
+      "title": "热纹时间步实验",
+      "summary": "显式热扩散有限网格稳定性、解析模态及固定20轨迹误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2171a65cc41e2a2d8c7d5bd731a8864a4fa6bfffaad062c150e5f867d6f6030c",
+      "entry_blob_sha": "6cc7654be34b9a0a093502016e7ae389266c4d56",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/A/P81.md",
+        "_lab/reviews/batch-06/B/P81.md",
+        "_lab/reviews/batch-06/root/P81.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-06/B/P81-before-fix.md"
+      ]
     },
     {
       "id": "P82",
-      "candidate": "凸轮从动件几何",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p82-cam-motion",
-      "entry_sha256": "7dfae8d32dc4022423f1333009b681a8b8a9430a57a05448c6615df95a2f3ec4"
+      "author": "mechanics03",
+      "title": "凸轮笔尖图解",
+      "summary": "理想径向尖顶凸轮的升程休止回程、极坐标轮廓与SVA",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7dfae8d32dc4022423f1333009b681a8b8a9430a57a05448c6615df95a2f3ec4",
+      "entry_blob_sha": "72d2d8ec7a1308de704b37708a14cecbc5be14a6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/visual03/P82.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P83",
-      "candidate": "理想降压拓扑",
+      "path": "p83-buck-theory",
+      "author": "mechanics03",
+      "title": "Buck 双态课堂",
+      "summary": "理想Buck占空比、伏秒平衡、电感纹波、临界导通与假设边界",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "685387b5a72a8a6334a5f0a198740e94d796cd57dc45d033afe494d3d8938019",
+      "entry_blob_sha": "f5be27169f25e8e03804c6022dcbe94d15f4891a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/visual03/P83.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P84",
-      "candidate": "莫尔应力圆",
+      "path": "p84-mohr-circle",
+      "author": "mechanics03",
+      "title": "应力双角圆",
+      "summary": "平面应力莫尔圆与旋转单元联动、主应力及面内/三维切应力区分",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "b4df0e6efa7b1f142679b81ed863c9fa4f71667ad29509c1fb92edb19a4516f6",
+      "entry_blob_sha": "21ca1350145af396f66d5f6a71f753329f964f89",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/utility03/P84.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P85",
-      "candidate": "六边格逻辑谜题",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p85-hex-pairs",
-      "entry_sha256": "32d1ac180df543a47576b707b55d7232c1607c9c0f6fd4cb329162dd38907e97"
+      "author": "visual03",
+      "title": "蜂房密约",
+      "summary": "六边格数字互补完美匹配、四关唯一解验证与死路提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "32d1ac180df543a47576b707b55d7232c1607c9c0f6fd4cb329162dd38907e97",
+      "entry_blob_sha": "b949845f06fce8b09b942442c30b3427ecac9bda",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/A/P85.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P86",
-      "candidate": "彩色路径连接",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p86-color-connections",
-      "entry_sha256": "fb75e19ba31cf4c1f68f5c1ac2f8a70c79140d487207c16e28d775ff6b35641b"
+      "author": "visual03",
+      "title": "织线邮局",
+      "summary": "彩色编号满格路径配对、确定性原创四关和参考解提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "fb75e19ba31cf4c1f68f5c1ac2f8a70c79140d487207c16e28d775ff6b35641b",
+      "entry_blob_sha": "46255086de3368819a12c63938f982e585438325",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/A/P86.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P87",
-      "candidate": "几何边缘抗锯齿实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p87-edge-sampling",
-      "entry_sha256": "9f094aa5e01d3631650f75faae69ce8eea8eeb2fef986f64ea072998b1b223d8"
+      "author": "visual03",
+      "title": "斜边显微镜",
+      "summary": "几何边缘覆盖率1/4/8级子像素采样，精确裁切与64×64高分辨独立参照，32组实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "9f094aa5e01d3631650f75faae69ce8eea8eeb2fef986f64ea072998b1b223d8",
+      "entry_blob_sha": "69ab513f0fed9194fd5b91b080454968e7272b08",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/A/P87.md",
+        "_lab/reviews/batch-06/B/P87.md",
+        "_lab/reviews/batch-06/root/P87.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P88",
-      "candidate": "像素动画编辑器",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p88-pixel-flipbook",
-      "entry_sha256": "143af113928dcfc0e6ba5e3e9354c820e12fc450e53163117b51ce940bad8804"
+      "author": "visual03",
+      "title": "十六格放映室",
+      "summary": "16×16像素逐帧编辑、变时长循环播放、透明PNG精灵图及JSON时序",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "143af113928dcfc0e6ba5e3e9354c820e12fc450e53163117b51ce940bad8804",
+      "entry_blob_sha": "17862d50d7ebc8729912edd5ee3a9069d7006f55",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/A/P88.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P89",
-      "candidate": "ICS日历校验",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p89-ics-audit",
-      "entry_sha256": "24038914d22a4a7db514fa445d4c31f715ba18ffc0e8fcac519593caaa5d7573"
+      "author": "utility03",
+      "title": "日历验轨",
+      "summary": "本地ICS有限子集校验、UTC/全天事件区间和重叠轨迹",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "24038914d22a4a7db514fa445d4c31f715ba18ffc0e8fcac519593caaa5d7573",
+      "entry_blob_sha": "e9201fcc5d141d7aa79a3a8bc4ce27280aff8cfd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/B/P89.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-06/B/P89-before-fix.md"
+      ]
     },
     {
       "id": "P90",
-      "candidate": "字符编码字节检验",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p90-encoding-scope",
-      "entry_sha256": "73ca5d843fd0933845e720656911cec05e3554d83f23a13c28f784d3744ec96e"
+      "author": "utility03",
+      "title": "码元显微镜",
+      "summary": "严格 UTF8/UTF16 双端编解码、偏移、二进制与错误诊断",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "73ca5d843fd0933845e720656911cec05e3554d83f23a13c28f784d3744ec96e",
+      "entry_blob_sha": "af185f53fbf09d62f09a43a1a0bc7b856ba15eac",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/B/P90.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P91",
-      "candidate": "组合测试覆盖",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p91-pairwise-fixture",
-      "entry_sha256": "55e30b8146ce1887188989264ebe16b1f09d9a30cf1d2fcbfd652eaa0a996001"
+      "author": "utility03",
+      "title": "配对试验场",
+      "summary": "多因子有限值配对测试fixture生成与完整覆盖独立复核",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "55e30b8146ce1887188989264ebe16b1f09d9a30cf1d2fcbfd652eaa0a996001",
+      "entry_blob_sha": "72785ae71916e587e0f0e2407968437b55f3b08e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/B/P91.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P92",
-      "candidate": "交叉表聚合核对",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p92-pivot-reconcile",
-      "entry_sha256": "31324ca141acf3bef2736d81acbffa276fe3378b4e05cb0530c70cc64ec1c11e"
+      "author": "utility03",
+      "title": "交叉账格",
+      "summary": "三列TSV固定小数交叉聚合、缺失策略和原始行列总额核对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "31324ca141acf3bef2736d81acbffa276fe3378b4e05cb0530c70cc64ec1c11e",
+      "entry_blob_sha": "abb55240e010093ccad30bbece1d312d15b86cc2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/B/P92.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P93",
-      "candidate": "KMP搜索实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p93-prefix-lab",
-      "entry_sha256": "8621adf0278838ae67bb59d20f128601b510caa94e64f98692309ff6f9cbf1e8"
+      "author": "systems03",
+      "title": "前缀折返实验室",
+      "summary": "KMP与朴素字符串匹配的真实比较次数和重叠位置",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "8621adf0278838ae67bb59d20f128601b510caa94e64f98692309ff6f9cbf1e8",
+      "entry_blob_sha": "45e7b60340a1cca677f8ed412cab42ead02e65af",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/A/P93.md",
+        "_lab/reviews/batch-06/B/P93.md",
+        "_lab/reviews/batch-06/root/P93.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P94",
-      "candidate": "KD树近邻实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p94-neighbor-lab",
-      "entry_sha256": "816f853b0031a2b674b56b4da414006c8e7c92cac856ec8890ccb8af1416a0b9"
+      "author": "systems03",
+      "title": "近邻观测站",
+      "summary": "二维KD树和线性扫描真实邻居、平局处理及访问数对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "816f853b0031a2b674b56b4da414006c8e7c92cac856ec8890ccb8af1416a0b9",
+      "entry_blob_sha": "430de80d17fc8a9a25acf9d37602ef6935cac7a5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/A/P94.md",
+        "_lab/reviews/batch-06/B/P94.md",
+        "_lab/reviews/batch-06/root/P94.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P95",
-      "candidate": "一致性哈希环",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p95-hash-ring",
-      "entry_sha256": "dfb5187ebb973f5f7cdfcde539dcbb756e57b2f1b0c13fc849e67c915939b8b7"
+      "author": "systems03",
+      "title": "哈希环换站",
+      "summary": "一致性哈希虚拟环增删节点迁移对照与键映射",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "dfb5187ebb973f5f7cdfcde539dcbb756e57b2f1b0c13fc849e67c915939b8b7",
+      "entry_blob_sha": "8a3e561e15d6a71e5c6678130d0bc0f0e85448ea",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/B/P95.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P96",
-      "candidate": "SECDED纠错",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p96-secded",
-      "entry_sha256": "26c18f50d57b827f9af5364a1f8be428c5a8b09ca19571a5b5ca57b0da9d4aaf"
+      "author": "systems03",
+      "title": "八格纠错台",
+      "summary": "扩展Hamming(8,4)逐位注错、单错定位纠正及双错检测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "26c18f50d57b827f9af5364a1f8be428c5a8b09ca19571a5b5ca57b0da9d4aaf",
+      "entry_blob_sha": "77dafd40f14485ffe6d359c0622fee5b45048b62",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-06/B/P96.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 14,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

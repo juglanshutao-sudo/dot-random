@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ clockwise wrap & equality (1.283072ms)
+✔ add/remove monotonic and direct oracle (63.529966ms)
+✔ invalid and deterministic (2.02377ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 351.689716
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

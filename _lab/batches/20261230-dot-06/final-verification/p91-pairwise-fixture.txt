@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ 3 binary full pairwise (6.144245ms)
+✔ mixed cardinality independent count (1.760497ms)
+✔ missing pairs from partial input (0.208894ms)
+✔ deterministic / duplicate value invalid (3.185023ms)
+✔ fixture parsing and validation (5.945325ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 392.904359
+
+$ python browser_test.py
+PASS complete pairwise via Python set oracle, CSV, partial missing, invalid/stale, mobile/offline

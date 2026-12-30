@@ -7,4 +7,4 @@
 - [Khronos OpenGL Multisample](https://wikis.khronos.org/opengl/Multisample)：覆盖采样与存储/性能代价。
 - [Sub-pixel Anti-Aliasing via Triangle-Based Geometry Reconstruction](https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12476)：研究动机是边缘覆盖；本实验只研究几何覆盖而非重实现论文。
 ## 迭代
-V0 核心、面积守恒及独立扫描线测试 evidence/v0-test.txt。V1 四块像素显微对照。V2 固定实验 JSON、反例按钮、CSV；V3 Chromium 导出 CSV 全值与Node原始数据一致、空与零种子、双屏实测。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+V0 核心、面积守恒及独立扫描线测试 evidence/v0-test.txt。V1 四块像素显微对照。V2 固定实验 JSON、反例按钮、CSV；V3 Chromium 导出 CSV 全值与Node原始数据一致、空与零种子、双屏实测。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。

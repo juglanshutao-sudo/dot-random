@@ -1,1 +1,36 @@
-{"id":"P94","title":"近邻观测站","summary":"二维KD树和线性扫描真实邻居、平局处理及访问数对照","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p94-neighbor-lab","review":"independent_pending","references":["https://www.cs.princeton.edu/courses/archive/spring26/cos226/assignments/kdtree/specification.php","https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/kdtrees.pdf","https://web.stanford.edu/class/archive/cs/cs106l/cs106l.1162/handouts/assignment-3-kdtree.pdf"]}
+{
+  "id": "P94",
+  "title": "近邻观测站",
+  "summary": "二维KD树和线性扫描真实邻居、平局处理及访问数对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p94-neighbor-lab",
+  "references": [
+    "https://www.cs.princeton.edu/courses/archive/spring26/cos226/assignments/kdtree/specification.php",
+    "https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/kdtrees.pdf",
+    "https://web.stanford.edu/class/archive/cs/cs106l/cs106l.1162/handouts/assignment-3-kdtree.pdf"
+  ],
+  "batch_id": "20261230-dot-06",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "816f853b0031a2b674b56b4da414006c8e7c92cac856ec8890ccb8af1416a0b9",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/A/P94.md",
+    "_lab/reviews/batch-06/B/P94.md",
+    "_lab/reviews/batch-06/root/P94.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

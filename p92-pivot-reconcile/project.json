@@ -1,1 +1,27 @@
-{"id":"P92","batch_id":"20261230-dot-06","path":"p92-pivot-reconcile","title":"交叉账格","summary":"三列TSV固定小数交叉聚合、缺失策略和原始行列总额核对","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P92",
+  "batch_id": "20261230-dot-06",
+  "path": "p92-pivot-reconcile",
+  "title": "交叉账格",
+  "summary": "三列TSV固定小数交叉聚合、缺失策略和原始行列总额核对",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "31324ca141acf3bef2736d81acbffa276fe3378b4e05cb0530c70cc64ec1c11e",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/B/P92.md"
+  ]
+}

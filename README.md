@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第六批 · 20261230-dot-06
+
+**16 个新项目独立评审通过；六批累计 96 个新项目，另有 1 个历史迁移作品。**
+
+[第六批账本](_lab/batches/20261230-dot-06/state.json) · [独立评审](_lab/reviews/batch-06/) · [最终回归](_lab/batches/20261230-dot-06/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P81 | [热纹时间步实验](p81-heat-step/index.html) | 探索研发 | 0.1.0 | 3 |
+| P82 | [凸轮笔尖图解](p82-cam-motion/index.html) | 普通 | 0.1.0 | 1 |
+| P83 | [Buck 双态课堂](p83-buck-theory/index.html) | 普通 | 0.1.0 | 1 |
+| P84 | [应力双角圆](p84-mohr-circle/index.html) | 普通 | 0.1.0 | 1 |
+| P85 | [蜂房密约](p85-hex-pairs/index.html) | 普通 | 0.1.0 | 1 |
+| P86 | [织线邮局](p86-color-connections/index.html) | 普通 | 0.1.0 | 1 |
+| P87 | [斜边显微镜](p87-edge-sampling/index.html) | 探索研发 | 0.1.0 | 3 |
+| P88 | [十六格放映室](p88-pixel-flipbook/index.html) | 普通 | 0.1.0 | 1 |
+| P89 | [日历验轨](p89-ics-audit/index.html) | 普通 | 0.1.1 | 1 |
+| P90 | [码元显微镜](p90-encoding-scope/index.html) | 普通 | 0.1.0 | 1 |
+| P91 | [配对试验场](p91-pairwise-fixture/index.html) | 普通 | 0.1.0 | 1 |
+| P92 | [交叉账格](p92-pivot-reconcile/index.html) | 普通 | 0.1.0 | 1 |
+| P93 | [前缀折返实验室](p93-prefix-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P94 | [近邻观测站](p94-neighbor-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P95 | [哈希环换站](p95-hash-ring/index.html) | 普通 | 0.1.0 | 1 |
+| P96 | [八格纠错台](p96-secded/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、14 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第五批 · 20261230-dot-05
 
 **16 个新项目独立评审通过；五批累计 80 个新项目，另有 1 个历史迁移作品。**

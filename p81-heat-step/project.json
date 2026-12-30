@@ -1,1 +1,37 @@
-{"id":"P81","batch_id":"20261230-dot-06","path":"p81-heat-step","title":"热纹时间步实验","summary":"显式热扩散有限网格稳定性、解析模态及固定20轨迹误差探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":7,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+{
+  "id": "P81",
+  "batch_id": "20261230-dot-06",
+  "path": "p81-heat-step",
+  "title": "热纹时间步实验",
+  "summary": "显式热扩散有限网格稳定性、解析模态及固定20轨迹误差探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv",
+    "evidence/experiment.txt"
+  ],
+  "entry_sha256": "2171a65cc41e2a2d8c7d5bd731a8864a4fa6bfffaad062c150e5f867d6f6030c",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/A/P81.md",
+    "_lab/reviews/batch-06/B/P81.md",
+    "_lab/reviews/batch-06/root/P81.md"
+  ]
+}

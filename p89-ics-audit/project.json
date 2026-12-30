@@ -1,1 +1,27 @@
-{"id":"P89","batch_id":"20261230-dot-06","path":"p89-ics-audit","title":"日历验轨","summary":"本地ICS有限子集校验、UTC/全天事件区间和重叠轨迹","version":"0.1.1","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P89",
+  "batch_id": "20261230-dot-06",
+  "path": "p89-ics-audit",
+  "title": "日历验轨",
+  "summary": "本地ICS有限子集校验、UTC/全天事件区间和重叠轨迹",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "24038914d22a4a7db514fa445d4c31f715ba18ffc0e8fcac519593caaa5d7573",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/B/P89.md"
+  ]
+}

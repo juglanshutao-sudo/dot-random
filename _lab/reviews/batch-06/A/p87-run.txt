@@ -1,0 +1,21 @@
+{"id":"P87","path":"p87-edge-sampling","title":"斜边显微镜","summary":"几何边缘覆盖率1/4/8级子像素采样，精确裁切与64×64高分辨独立参照，32组实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+9f094aa5e01d3631650f75faae69ce8eea8eeb2fef986f64ea072998b1b223d8  index.html
+0252bb9328995fafbc940cd11a3063beeaaf1a2aee6ecf662558d073853efd29  core.js
+87052c36a82b539a540e094187df309d6b74f73a78614f61ddeffaa708060d79  ui.js
+d08868ba1817348466a9e0ca071a153b6a5b1c0e7a81643ab388e844eafb3584  evidence/experiment.json
+fd95492631c03848c1b0cf43d679f9d18e9d4ac504fae9ae6cb14a6916bfedfa  evidence/experiment.csv
+✔ analytic half pixel and reference (242.795077ms)
+✔ exact total polygon area conservation (399.429612ms)
+✔ deterministic full experiments (957.276983ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2592.554721
+32 seed/kind shapes, exact cell areas via intersection candidates (not clipping), vectorized 1/4/8/64 sample reference, all metrics and area conservation
+4v1 32 8v1 32 8v4 32 max64MAE 5.5661376558456543e-05
+320 binary and grayscale Canvas, seed0/blank, shape swap, benchmark CSV and counter gate, no overflow/errors/network
+1440 binary and grayscale Canvas, seed0/blank, shape swap, benchmark CSV and counter gate, no overflow/errors/network

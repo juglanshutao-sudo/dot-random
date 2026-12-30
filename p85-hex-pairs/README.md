@@ -5,4 +5,4 @@
 - [MIT Algebraic Combinatorics](https://mitocw.ups.edu.ec/courses/mathematics/18-312-algebraic-combinatorics-spring-2009/readings-and-lecture-notes/MIT18_312S09_Lecture32-36.pdf)：完美匹配与铺砖。
 - [MIT 18.433 homework solutions](https://math.mit.edu/~goemans/18433S09/ps1-sol.pdf)：公开实际练习需求，邻接铺砖转完美匹配；此工具是不同六边约束变体。
 ## 迭代
-V0 核心枚举、生成器与单测 evidence/v0-test.txt。V1 六边SVG与选择状态。V2 拆除、撤销、死路检测与提示。V3 Chromium逐关实操至完成、窄屏、截图。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+V0 核心枚举、生成器与单测 evidence/v0-test.txt。V1 六边SVG与选择状态。V2 拆除、撤销、死路检测与提示。V3 Chromium逐关实操至完成、窄屏、截图。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。

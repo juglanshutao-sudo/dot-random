@@ -1,0 +1,31 @@
+{
+  "id": "P84",
+  "batch_id": "20261230-dot-06",
+  "path": "p84-mohr-circle",
+  "title": "应力双角圆",
+  "summary": "平面应力莫尔圆与旋转单元联动、主应力及面内/三维切应力区分",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "b4df0e6efa7b1f142679b81ed863c9fa4f71667ad29509c1fb92edb19a4516f6",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/utility03/P84.md"
+  ]
+}

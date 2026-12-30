@@ -5,4 +5,4 @@
 - [Puzzler Numberlink guide](https://www.puzzler.com/puzzles-a-z/numberlink)：保证全部其他格利用且不穿线。
 - [MoMath Nikoli meetup](https://momath.org/wp-content/uploads/2021/08/Nikoli-Puzzle-Numberlink-for-MOVES-Puzzling-Meet-Up-on-August-8.pdf)：真实数学交流活动中的解谜练习，未使用原题。
 ## 实际迭代
-V0 生成器、完整覆盖及错误检验单测；V1 可触屏编号彩色格；V2 当前路径、截断、撤销/参考解；V3 真实 Chromium 四关双向完成、撤销与窄屏，日志截图 evidence/。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+V0 生成器、完整覆盖及错误检验单测；V1 可触屏编号彩色格；V2 当前路径、截断、撤销/参考解；V3 真实 Chromium 四关双向完成、撤销与窄屏，日志截图 evidence/。node --test test.cjs；python build.py；CHROME_BIN=<Chromium executable> python browser_test.py。

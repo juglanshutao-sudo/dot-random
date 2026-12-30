@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ cycle and stage points (12.255044ms)
+✔ cycloid velocity midpoint and zero accel (3.027133ms)
+✔ SHM derivative at middle and seam jump (4.818748ms)
+✔ finite difference checks derivatives (3.893377ms)
+✔ polar geometry follows rotation (0.534712ms)
+✔ invalid angle sum and parameters (0.66949ms)
+✔ 360 is periodic right-sided seam even for harmonic (1.299183ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 277.847818
+
+$ python browser_test.py
+PASS offline geometry slider, dwell/360°, motion laws, invalid sum, zero rpm, 390px

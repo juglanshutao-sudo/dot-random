@@ -1,0 +1,21 @@
+{"id":"P85","path":"p85-hex-pairs","title":"蜂房密约","summary":"六边格数字互补完美匹配、四关唯一解验证与死路提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+32d1ac180df543a47576b707b55d7232c1607c9c0f6fd4cb329162dd38907e97  index.html
+86760228a620681b620ff9a3b95969980abf132d0f7d97f5011020afe1085779  core.js
+962cc3f09009084f9bcf0476cb98d1a73d3b7a3c3396e8321170c72f0ea37d86  ui.js
+✔ axial cardinalities (1.626423ms)
+✔ unique complete original matching (40.885ms)
+✔ invalid fixed pairs rejected (2.441036ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 634.301833
+R 1 cells 6 unique match 3 wrong but local-valid edges 0 all force dead-end
+R 2 cells 18 unique match 9 wrong but local-valid edges 3 all force dead-end
+R 2 cells 18 unique match 9 wrong but local-valid edges 7 all force dead-end
+R 3 cells 36 unique match 18 wrong but local-valid edges 13 all force dead-end
+320 four real solutions, dead-end hint, undo/reset and SVG links, no errors/network/overflow
+1440 four real solutions, dead-end hint, undo/reset and SVG links, no errors/network/overflow

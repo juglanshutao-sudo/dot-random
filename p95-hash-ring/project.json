@@ -1,1 +1,32 @@
-{"id":"P95","title":"哈希环换站","summary":"一致性哈希虚拟环增删节点迁移对照与键映射","version":"0.1.0","exploration":false,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p95-hash-ring","review":"independent_pending","references":["https://people.csail.mit.edu/karger/Papers/web.pdf","https://people.csail.mit.edu/karger/Papers/chord.pdf","https://nginx.org/en/docs/http/ngx_http_upstream_module.html"]}
+{
+  "id": "P95",
+  "title": "哈希环换站",
+  "summary": "一致性哈希虚拟环增删节点迁移对照与键映射",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": false,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p95-hash-ring",
+  "references": [
+    "https://people.csail.mit.edu/karger/Papers/web.pdf",
+    "https://people.csail.mit.edu/karger/Papers/chord.pdf",
+    "https://nginx.org/en/docs/http/ngx_http_upstream_module.html"
+  ],
+  "batch_id": "20261230-dot-06",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "dfb5187ebb973f5f7cdfcde539dcbb756e57b2f1b0c13fc849e67c915939b8b7",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/B/P95.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,22 @@
+{"id":"P86","path":"p86-color-connections","title":"织线邮局","summary":"彩色编号满格路径配对、确定性原创四关和参考解提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+fb75e19ba31cf4c1f68f5c1ac2f8a70c79140d487207c16e28d775ff6b35641b  index.html
+decf8a637c801fc7046944a7c214daeb84f71659ec270f67de24525897650814  core.js
+bf79bb3b296ed8a617ded6045d5c63e55a24f69e0446ec5250eb2c5b86c39c2c  ui.js
+✔ all levels and 80 deterministic seeds cover exactly (910.962875ms)
+✔ reject gaps/cross/foreign endpoint (0.379916ms)
+✔ no wrap (8.337987ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1623.201143
+5 27 paths [4, 5, 3, 6, 7] covers 25
+5 121 paths [8, 7, 3, 7] covers 25
+6 325 paths [8, 3, 7, 8, 7, 3] covers 36
+7 829 paths [7, 9, 8, 7, 8, 6, 4] covers 49
+92 adversarial partial/complete/reversed paths matched independent rule expectations
+320 four full-cover games, reverse paths, hints, undo/clear/reset, no overflow/errors/network
+1440 four full-cover games, reverse paths, hints, undo/clear/reset, no overflow/errors/network

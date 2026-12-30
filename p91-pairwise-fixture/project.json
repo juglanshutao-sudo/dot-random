@@ -1,1 +1,27 @@
-{"id":"P91","batch_id":"20261230-dot-06","path":"p91-pairwise-fixture","title":"配对试验场","summary":"多因子有限值配对测试fixture生成与完整覆盖独立复核","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P91",
+  "batch_id": "20261230-dot-06",
+  "path": "p91-pairwise-fixture",
+  "title": "配对试验场",
+  "summary": "多因子有限值配对测试fixture生成与完整覆盖独立复核",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "55e30b8146ce1887188989264ebe16b1f09d9a30cf1d2fcbfd652eaa0a996001",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/B/P91.md"
+  ]
+}

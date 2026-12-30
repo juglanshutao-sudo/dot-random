@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ ideal CCM hand calculation (3.532799ms)
+✔ volt second balance and endpoints (0.344052ms)
+✔ BCM exact critical and disabled DCM (0.167808ms)
+✔ balance multiple duties (0.22699ms)
+✔ waveform square state (0.151381ms)
+✔ invalid parameters and out-of-range phase (2.758765ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 394.670447
+
+$ python browser_test.py
+PASS offline CCM/BCM/DCM, ON/OFF, stale invalidation, invalid D, 390px

@@ -1,1 +1,32 @@
-{"id":"P96","title":"八格纠错台","summary":"扩展Hamming(8,4)逐位注错、单错定位纠正及双错检测","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p96-secded","review":"independent_pending","references":["https://www.eecs.umich.edu/courses/eecs373.w05/lecture/hamming.html","https://users.math.msu.edu/users/halljo/classes/codenotes/intro.pdf","https://courses.cs.vt.edu/cs2506/Spring2019/hw/dl2/HammingCode.pdf"]}
+{
+  "id": "P96",
+  "title": "八格纠错台",
+  "summary": "扩展Hamming(8,4)逐位注错、单错定位纠正及双错检测",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p96-secded",
+  "references": [
+    "https://www.eecs.umich.edu/courses/eecs373.w05/lecture/hamming.html",
+    "https://users.math.msu.edu/users/halljo/classes/codenotes/intro.pdf",
+    "https://courses.cs.vt.edu/cs2506/Spring2019/hw/dl2/HammingCode.pdf"
+  ],
+  "batch_id": "20261230-dot-06",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "26c18f50d57b827f9af5364a1f8be428c5a8b09ca19571a5b5ca57b0da9d4aaf",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-06/B/P96.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
