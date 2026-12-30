@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('hand trapezoid and Simpson x²',()=>{let r=M.integrate('square',2);a.ok(Math.abs(r.trap-.375)<1e-14);a.ok(Math.abs(r.simpson-1/3)<1e-14);a.equal(r.calls,3);a.throws(()=>M.integrate('square',3));a.throws(()=>M.integrate('constructor',2))});
+test('analytic convergence and nonsmooth order',()=>{for(let key of ['exp','sin','quartic']){let r=M.integrate(key,32),s=M.integrate(key,64);a.ok(r.et/s.et>3.9&&r.et/s.et<4.1);a.ok(r.es/s.es>15&&r.es/s.es<17)}let r=M.integrate('cusp',32),s=M.integrate('cusp',64);a.ok(r.es/s.es>4&&r.es/s.es<8)});
+test('independent panel summation',()=>{for(let k of Object.keys(M.functions))for(let n of [2,6,16,64]){let f=M.functions[k].f,r=M.integrate(k,n),t=0,s=0;for(let i=0;i<n;i++)t+=(f(i/n)+f((i+1)/n))/(2*n);for(let i=0;i<n;i+=2)s+=(f(i/n)+4*f((i+1)/n)+f((i+2)/n))/(3*n);a.ok(Math.abs(r.trap-t)<1e-12);a.ok(Math.abs(r.simpson-s)<1e-12)}});

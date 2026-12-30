@@ -1,6 +1,6 @@
 {
   "batch_id": "20261230-dot-07",
-  "status": "development_in_progress_not_accepted",
+  "status": "5_source_checkpoints_not_accepted",
   "baseline": "d05ca26b9e8a6b51c7bce6b76d9d01cff05e292c",
   "target": 16,
   "runner": "Dot only",
@@ -9,7 +9,9 @@
       "id": "P97",
       "candidate": "非线性单摆积分能量实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p97-pendulum-energy",
+      "entry_sha256": "892036cb5a78fbe45828416a391c6be5cb2f5a2fc546f97a0a274fbac80193f9"
     },
     {
       "id": "P98",
@@ -33,13 +35,17 @@
       "id": "P101",
       "candidate": "多米诺铺格谜题",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p101-domino-register",
+      "entry_sha256": "5ed2b15c3d39aa3d25b362d650665cfcdd4b3d2bd636c6c0a0899d59796389d0"
     },
     {
       "id": "P102",
       "candidate": "地图着色谜题",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p102-map-color",
+      "entry_sha256": "ce1f097e7544f1e85da04315779ad2d423faa2625c91e1f656b0b6b3043fe4ed"
     },
     {
       "id": "P103",
@@ -57,7 +63,9 @@
       "id": "P105",
       "candidate": "Markdown表格整形",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p105-md-table",
+      "entry_sha256": "4d7cf6736e0d53f604fe5a475075f448d3bd7c17e03bb70392581326ea7921d7"
     },
     {
       "id": "P106",
@@ -81,7 +89,9 @@
       "id": "P109",
       "candidate": "数值求积误差实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p109-quadrature",
+      "entry_sha256": "32a016a85e8d056023534bdf062913cb362a053166423f16ab78f7217a7f1b23"
     },
     {
       "id": "P110",

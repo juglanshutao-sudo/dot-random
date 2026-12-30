@@ -1,0 +1,4 @@
+(function(g){
+const functions={square:{name:'x²',f:x=>x*x,exact:1/3},quartic:{name:'x⁴',f:x=>x**4,exact:1/5},exp:{name:'eˣ',f:Math.exp,exact:Math.expm1(1)},sin:{name:'sin(πx)',f:x=>Math.sin(Math.PI*x),exact:2/Math.PI},cusp:{name:'x^(3/2)（C¹非C²）',f:x=>x**1.5,exact:2/5},kink:{name:'|x−1/3|（折点）',f:x=>Math.abs(x-1/3),exact:5/18}};
+function integrate(k,n){if(!Object.hasOwn(functions,k)||!Number.isInteger(n)||n<2||n>4096||n%2)throw Error('函数有效且n必须为2–4096的偶数');let {f,exact}=functions[k],y=Array.from({length:n+1},(_,i)=>f(i/n)),trap=0,simpson=0;for(let i=0;i<=n;i++){trap+=y[i]*(i===0||i===n?.5:1);simpson+=y[i]*(i===0||i===n?1:i%2?4:2)}trap/=n;simpson/=3*n;return{n,exact,trap,simpson,et:Math.abs(trap-exact),es:Math.abs(simpson-exact),calls:y.length,y}}
+const api={functions,integrate};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)
