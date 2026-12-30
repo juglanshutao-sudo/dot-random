@@ -1,0 +1,3 @@
+# 同键先后（P237）
+双击 index.html。稳定归并 vs 不稳定原地Lomuto快排，真实键+原ID记录，比较/写入/交换计数。归并每次写入辅助槽及拷回槽均计，快排交换两个不同下标计两次写入，不计同位交换、初始拷贝、局部变量；快排有递归栈。末尾枢轴在有序、反序、重复键时可能退化，非所有快排实现结论。480组固定种子原始输入/输出/计数，evidence/experiment.json.gz 无损gzip，gzip -dc 解压SHA见 experiment.sha256，node experiment.cjs 重跑。实验不是墙钟速度。真实需求/参考：Princeton算法课程 https://www.cs.princeton.edu/courses/archive/spring26/cos226/lectures/23Quicksort.pdf；Cornell稳定性与分区 https://courses.cis.cornell.edu/courses/cs2110/2026sp/lectures/lec07/；Northeastern课程比较计数与排序 https://www.khoury.northeastern.edu/home/vip/teach/Algorithms/3_sortingA/lecture_notes/sortingA_gpt_0926.pdf。
+V0 oracle和反例先红；V1实际模型及数据；V2 双输出和计数台；V3双宽真实Chromium。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。
