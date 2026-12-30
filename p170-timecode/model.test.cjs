@@ -1,0 +1,6 @@
+const t=require('node:test'),a=require('node:assert/strict'),M=require('./model.js');
+t('29.97 DF minute and ten-minute boundaries',()=>{a.equal(M.decode('00:01:00;02',30,true).frame,1800);a.equal(M.encode(17982,30,true).tc,'00:10:00;00');a.throws(()=>M.decode('00:01:00;00',30,true));a.equal(M.encode(1800,30,true).tc,'00:01:00;02')});
+t('59.94 DF four skipped labels',()=>{a.equal(M.decode('00:01:00;04',60,true).frame,3600);a.throws(()=>M.decode('00:01:00;03',60,true));a.equal(M.encode(35964,60,true).tc,'00:10:00;00')});
+t('NDF and actual elapsed',()=>{let r=M.decode('01:00:00:00',30,false);a.equal(r.frame,108000);a.equal(r.seconds,3603.6);a.throws(()=>M.decode('00:00:00;00',30,false));});
+t('all minute starts and ends roundtrip',()=>{for(let fps of [30,60])for(let df of [false,true])for(let m=0;m<1440;m++){let start=M.minuteStart(m,fps,df),end=M.minuteStart(m+1,fps,df)-1;for(let n of [start,end])a.equal(M.decode(M.encode(n,fps,df).tc,fps,df).frame,n)}});
+t('day bounds and invalid labels',()=>{a.equal(M.minuteStart(1440,30,true),2589408);a.equal(M.minuteStart(1440,60,true),5178816);a.throws(()=>M.encode(2589408,30,true));a.throws(()=>M.decode('24:00:00;00',30,true));a.throws(()=>M.decode('00:00:00:60',60,false));});

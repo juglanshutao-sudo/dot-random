@@ -1,0 +1,13 @@
+✔ INI duplicate sections and keys separate scope (5.069594ms)
+✔ TOML dotted collisions (0.813418ms)
+✔ implicit parent may become explicit (0.255394ms)
+✔ scalar blocks child, quoted hash preserved (0.24476ms)
+✔ explicit table cannot reopened through dotted key; unsupported arrays (0.855256ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 225.902798

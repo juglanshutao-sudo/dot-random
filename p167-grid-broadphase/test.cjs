@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),c=require('./core');
+t('touching at cell boundary, degenerate, duplicate keys',()=>{let b=[{x1:0,y1:0,x2:10,y2:10},{x1:10,y1:10,x2:10,y2:10},{x1:10,y1:0,x2:20,y2:10},{x1:11,y1:11,x2:12,y2:12}];let v=c.brute(b),g=c.grid(b,10);a.deepEqual(v.pairs,[1,2,6]);a.deepEqual(v.pairs,g.pairs);a.ok(g.raw>=g.tests)})
+t('all fixed experiments exact full lists, <= all pair tests',()=>{let r=c.experiment();a.equal(r.length,108);for(let q of r){a.deepEqual(q.brutePairs,q.gridPairs);a.equal(q.missing+q.extra,0);a.ok(q.gridTests<=q.bruteTests&&q.rawPairs>=q.gridTests)}a.equal(c.summary(r).equalTests>=36,true)})
+t('closed overlap checks point and non-touch',()=>{a.ok(c.overlap({x1:3,y1:3,x2:3,y2:3},{x1:0,y1:0,x2:3,y2:3}));a.equal(c.overlap({x1:0,y1:0,x2:2,y2:2},{x1:3,y1:0,x2:5,y2:2}),false)})

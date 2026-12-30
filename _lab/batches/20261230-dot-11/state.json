@@ -15,7 +15,9 @@
       "id": "P162",
       "candidate": "复合行星轮系",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p162-stepped-planet",
+      "entry_sha256": "cc428315160563d103b2661b84ff94993228e5d31691899e40b0bf8c5480a068"
     },
     {
       "id": "P163",
@@ -49,7 +51,9 @@
       "id": "P167",
       "candidate": "AABB网格",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p167-grid-broadphase",
+      "entry_sha256": "1be531ac5ca65115eb005785681bda1b9ada8855c3f57a22649b801a4b3ba0a9"
     },
     {
       "id": "P168",
@@ -69,13 +73,17 @@
       "id": "P170",
       "candidate": "SMPTE帧码",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p170-timecode",
+      "entry_sha256": "4d8acc4a77043ae6be77c91b4cd048a7afcbac49ad752d7a1ba5ce50e41aee76"
     },
     {
       "id": "P171",
       "candidate": "INI/TOML键冲突",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p171-config-keys",
+      "entry_sha256": "8d93416c74311b266d2e5901ccf4e8be7972d5265ad8d324f77be206ea70b56b"
     },
     {
       "id": "P172",
@@ -95,13 +103,17 @@
       "id": "P174",
       "candidate": "插值检索",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p174-interpolation",
+      "entry_sha256": "768b0fe8a5b32fa5bff377f80290a4bb4a5c4e2b4e6cc4bd97f1123effa7c747"
     },
     {
       "id": "P175",
       "candidate": "区间并集",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p175-interval-union",
+      "entry_sha256": "2f8e9a2c742e3222cb650c3f8742fa68757966121566980d7286a02243e08cf5"
     },
     {
       "id": "P176",

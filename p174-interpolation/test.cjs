@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('duplicates, all equal, empty, missing, invalid',()=>{for(let f of [M.binary,M.interpolation]){a.ok(f([2,2,2],2).index>=0);a.equal(f([2,2,2],3).index,-1);a.equal(f([],0).index,-1);a.throws(()=>f([2,1],1));a.throws(()=>f([1],NaN))}});
+test('independent membership 100 seeds 4 distributions',()=>{for(let s=0;s<100;s++){let x=M.generate(200,s,['uniform','skew','duplicates','extreme'][s%4]);for(let k of [x[0],x[20],x[100],x.at(-1),-1,x[100]+1])for(let f of [M.binary,M.interpolation]){let r=f(x,k);a.equal(r.index>=0,x.includes(k));if(r.index>=0)a.equal(x[r.index],k);a.equal(r.probes,r.trace.length)}}});
+test('extreme fallback and actual endpoint probes',()=>{let x=M.generate(256,0,'extreme'),r=M.interpolation(x,x[150]);a.ok(r.fallback);a.ok(r.probes<100);a.equal(M.interpolation([1,2,3],2).probes,3);a.equal(M.binary([1,2,3],2).probes,1)});
