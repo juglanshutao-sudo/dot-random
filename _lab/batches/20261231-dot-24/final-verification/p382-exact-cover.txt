@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ independent all row subsets (320.826942ms)
+✔ duplicate rows distinct, impossible, invalid (3.067892ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 720.753855
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

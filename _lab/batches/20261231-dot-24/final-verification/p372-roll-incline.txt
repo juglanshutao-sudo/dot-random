@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 三形态加速度关系 (1.240346ms)
+✔ 水平无加速 (0.180071ms)
+✔ 45°环临界 (0.186671ms)
+✔ 零摩擦非水平 (0.105184ms)
+✔ 能量 (0.185978ms)
+✔ 非法 (0.248867ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 234.63214
+
+$ python browser_test.py
+PASS offline 1440/320 45 boundary, near vertical, invalid and stale clear

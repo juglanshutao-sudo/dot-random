@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 同电容一充一空 (1.428265ms)
+✔ 反向抵消 (0.343743ms)
+✔ 同电压无转移 (0.148062ms)
+✔ 相邻电压 (0.244053ms)
+✔ 电荷守恒 (0.137519ms)
+✔ 非法 (0.705809ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 297.858243
+
+$ python browser_test.py
+PASS offline 1440/320 equal caps, adjacent voltage, cancelling large charge, invalid and stale clear

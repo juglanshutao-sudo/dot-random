@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ clone, jump, flip, illegal (2.361431ms)
+✔ deterministic full games and cap (17.390984ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 494.871402
+
+$ python browser_test.py
+1440 PASS two complete clone/jump rounds
+320 PASS two complete clone/jump rounds

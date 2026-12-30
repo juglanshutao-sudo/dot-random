@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 同质量同弹簧 (6.934446ms)
+✔ 刚体平移 (3.960156ms)
+✔ 重复根 (1.712039ms)
+✔ 近重复根 (0.343343ms)
+✔ 特征残差 (0.37283ms)
+✔ 非法 (2.883941ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 571.589736
+
+$ python browser_test.py
+PASS offline 1440/320 repeated root, rigid mode, extreme ratio, invalid and stale clear

@@ -1,1 +1,32 @@
-{"id":"P383","batch_id":"20261231-dot-24","title":"异或蝶形","summary":"Walsh–Hadamard精确BigInt XOR卷积及真实蝶形逆阶段","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p383-walsh-xor","review":"independent_pending","references":["https://atcoder.jp/contests/abc265/editorial/4653","https://pages.hmc.edu/ruye/e161/lectures/wht/node4.html","https://www.timothywang.ca/OI-wiki/math/poly/fwt/"]}
+{
+  "id": "P383",
+  "batch_id": "20261231-dot-24",
+  "title": "异或蝶形",
+  "summary": "Walsh–Hadamard精确BigInt XOR卷积及真实蝶形逆阶段",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p383-walsh-xor",
+  "references": [
+    "https://atcoder.jp/contests/abc265/editorial/4653",
+    "https://pages.hmc.edu/ruye/e161/lectures/wht/node4.html",
+    "https://www.timothywang.ca/OI-wiki/math/poly/fwt/"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "ea38ca243bb8df85253330b3a912d5193a3771e81f50d8cb06e69886fae47274",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-24/B/P383.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

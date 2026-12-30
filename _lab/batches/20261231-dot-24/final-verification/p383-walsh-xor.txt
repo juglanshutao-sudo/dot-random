@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ independent direct XOR and Walsh matrix oracle (724.493077ms)
+✔ large exact and reject (4.756216ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1080.709625
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

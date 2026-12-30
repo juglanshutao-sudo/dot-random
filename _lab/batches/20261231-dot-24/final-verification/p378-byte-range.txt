@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ closed and clipping (2.215902ms)
+✔ suffix (0.475005ms)
+✔ unsatisfied (0.379044ms)
+✔ ignore policies (0.695538ms)
+✔ BigInt (0.412379ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 230.314007
+
+$ python browser_test.py
+PASS actual 206/416/200, suffix, zero, large BigInt, HEAD, stale, offline dual widths

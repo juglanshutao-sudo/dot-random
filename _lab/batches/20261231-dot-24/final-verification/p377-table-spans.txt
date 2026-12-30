@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ row span (3.504564ms)
+✔ colspan (0.407956ms)
+✔ overlap (0.337975ms)
+✔ outside (0.198845ms)
+✔ no anchors (0.278033ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 183.047949
+
+$ python browser_test.py
+PASS actual table span rectangles, 12x12, overlap rejected, offline dual widths

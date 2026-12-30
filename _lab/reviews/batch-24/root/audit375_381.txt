@@ -1,0 +1,8 @@
+P375 all36 independent polynomial derivative root candidates, max oracle delta 2.8324398327409694e-14 max bound gap 9.999306593178048e-05 bounded lower/higher/tie distances [23, 0, 13]
+P381 162 cases 6804 queries 1121945 direct additions; numpy prefix and slices exact; integral total lower/higher/tie [72, 90, 0]
+p375-bezier-nearest 320 offline UI PASS
+p381-integral-image 320 offline UI PASS
+p375-bezier-nearest 1440 offline UI PASS
+p381-integral-image 1440 offline UI PASS
+p375-bezier-nearest SHA c8931063fa25f40f05ef4d13cfe79eb7b80e4028517f3c8f8fefc1f72b5bd3af
+p381-integral-image SHA f29e5bb2f9299b97154c601b0ee0bf726ccc9f41ab85c7a991860ad87d1ae80c

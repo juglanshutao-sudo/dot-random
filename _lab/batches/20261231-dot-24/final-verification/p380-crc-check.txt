@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ standard check (9.599845ms)
+✔ empty (0.333076ms)
+✔ known hello (0.148981ms)
+✔ hex case and Unicode (2.194693ms)
+✔ invalid (3.214622ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 498.743097
+
+$ python browser_test.py
+PASS actual standard check, original classroom variation, hex/empty and real zlib, invalid/stale, offline dual widths

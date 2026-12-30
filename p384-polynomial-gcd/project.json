@@ -1,1 +1,32 @@
-{"id":"P384","batch_id":"20261231-dot-24","title":"有限域共因子","summary":"小素数域多项式Euclid真实除余及规范首一GCD","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p384-polynomial-gcd","review":"independent_pending","references":["https://www.math.hkust.edu.hk/~mamyan/ma2131/lecture.pdf","https://mosullivan.sdsu.edu/Teaching/Coding06/finite_fields.pdf","https://www.cecm.sfu.ca/personal/monaganm/teaching/TopicsinCA21/lec8/ModGcdZx.pdf"]}
+{
+  "id": "P384",
+  "batch_id": "20261231-dot-24",
+  "title": "有限域共因子",
+  "summary": "小素数域多项式Euclid真实除余及规范首一GCD",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p384-polynomial-gcd",
+  "references": [
+    "https://www.math.hkust.edu.hk/~mamyan/ma2131/lecture.pdf",
+    "https://mosullivan.sdsu.edu/Teaching/Coding06/finite_fields.pdf",
+    "https://www.cecm.sfu.ca/personal/monaganm/teaching/TopicsinCA21/lec8/ModGcdZx.pdf"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "ddf1893a623de055e90263cdabc646bad837f90cb7a646a0e965e980a2a7aeea",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-24/B/P384.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

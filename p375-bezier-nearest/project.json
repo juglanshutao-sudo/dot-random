@@ -1,1 +1,30 @@
-{"id":"P375","batch_id":"20261231-dot-24","path":"p375-bezier-nearest","title":"曲线最近点实验","summary":"36三次Bézier查询点，65均匀采样和有界细分，独立精确驻点Oracle","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P375",
+  "batch_id": "20261231-dot-24",
+  "path": "p375-bezier-nearest",
+  "title": "曲线最近点实验",
+  "summary": "36三次Bézier查询点，65均匀采样和有界细分，独立精确驻点Oracle",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "c8931063fa25f40f05ef4d13cfe79eb7b80e4028517f3c8f8fefc1f72b5bd3af",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-24/A/P375.md",
+    "_lab/reviews/batch-24/B/P375.md",
+    "_lab/reviews/batch-24/root/P375.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

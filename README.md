@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十四批 · 20261231-dot-24
+
+**16 个新项目独立评审通过；二十四批累计 384 个新项目，另有 1 个历史迁移作品。**
+
+[第二十四批账本](_lab/batches/20261231-dot-24/state.json) · [独立评审](_lab/reviews/batch-24/) · [最终回归](_lab/batches/20261231-dot-24/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P369 | [晶格游走扩散统计](p369-randomwalk-mass/index.html) | 探索研发 | 0.1.0 | 3 |
+| P370 | [双质量正常模态](p370-coupled-modes/index.html) | 普通 | 0.1.0 | 1 |
+| P371 | [双电容电荷重分配](p371-charge-sharing/index.html) | 普通 | 0.1.0 | 1 |
+| P372 | [斜面纯滚动对照](p372-roll-incline/index.html) | 普通 | 0.1.0 | 1 |
+| P373 | [像素线索](p373-pixel-clues/index.html) | 普通 | 0.1.0 | 1 |
+| P374 | [增殖棋](p374-ataxx-field/index.html) | 普通 | 0.1.0 | 1 |
+| P375 | [曲线最近点实验](p375-bezier-nearest/index.html) | 探索研发 | 0.1.0 | 3 |
+| P376 | [复根花轮](p376-complex-roots/index.html) | 普通 | 0.1.0 | 1 |
+| P377 | [合并单元格照相台](p377-table-spans/index.html) | 普通 | 0.1.0 | 1 |
+| P378 | [字节片段回执台](p378-byte-range/index.html) | 普通 | 0.1.0 | 1 |
+| P379 | [字节合词试验场](p379-byte-merge-study/index.html) | 探索研发 | 0.1.0 | 3 |
+| P380 | [循环校验课堂](p380-crc-check/index.html) | 普通 | 0.1.0 | 1 |
+| P381 | [矩形四角和](p381-integral-image/index.html) | 探索研发 | 0.1.0 | 3 |
+| P382 | [精确覆盖台](p382-exact-cover/index.html) | 普通 | 0.1.0 | 1 |
+| P383 | [异或蝶形](p383-walsh-xor/index.html) | 普通 | 0.1.0 | 1 |
+| P384 | [有限域共因子](p384-polynomial-gcd/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十三批 · 20261231-dot-23
 
 **16 个新项目独立评审通过；二十三批累计 368 个新项目，另有 1 个历史迁移作品。**

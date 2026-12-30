@@ -1,135 +1,382 @@
 {
   "batch_id": "20261231-dot-24",
-  "base_commit": "1f18d69df816823cf66c48bd87f43964cbd03829",
-  "status": "in_progress",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "1f18d69df816823cf66c48bd87f43964cbd03829",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P369",
-      "concept": "离散随机游走扩散实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p369-randomwalk-mass",
-      "entry_sha256": "8562c2c22738d4100aa0a471bd8a05b7deaeaba8e6f40e0856309330f4340e09"
+      "author": "mechanics03",
+      "title": "晶格游走扩散统计",
+      "summary": "无偏晶格随机游走真实端点频数、精确二项与连续性修正高斯质量",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "8562c2c22738d4100aa0a471bd8a05b7deaeaba8e6f40e0856309330f4340e09",
+      "entry_blob_sha": "37db4e93ceb5d8c0b8048c5952cd352d3ec77d3b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/A/P369.md",
+        "_lab/reviews/batch-24/B/P369.md",
+        "_lab/reviews/batch-24/root/P369.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P370",
-      "concept": "双自由度质量弹簧正常模态",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p370-coupled-modes",
-      "entry_sha256": "7ebebd2f741590f2eb040b0549178442604de261ef11e2a308312c75f396493b"
+      "author": "mechanics03",
+      "title": "双质量正常模态",
+      "summary": "理想双自由度弹簧质量广义特征值与模态形状、零频及重根",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7ebebd2f741590f2eb040b0549178442604de261ef11e2a308312c75f396493b",
+      "entry_blob_sha": "0dc544c04fd38de390c8d88dfc124830ab94da5a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/visual03/P370.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P371",
-      "concept": "电容电荷重分配",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p371-charge-sharing",
-      "entry_sha256": "97f730e76261feb74c66afd21cac3e5e6ea752a5ed9682829f38caf0b73ea86e"
+      "author": "mechanics03",
+      "title": "双电容电荷重分配",
+      "summary": "理想两电容平衡电压、上端电荷守恒与静电储能差",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "97f730e76261feb74c66afd21cac3e5e6ea752a5ed9682829f38caf0b73ea86e",
+      "entry_blob_sha": "db7570d71b42a0321e6dd05643262f76d44776f1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/visual03/P371.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P372",
-      "concept": "斜面纯滚动",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p372-roll-incline",
-      "entry_sha256": "ce6b609365abf75b6dc88e4f38112ec9934376921bd9d333dae009abedbe7b70"
+      "author": "mechanics03",
+      "title": "斜面纯滚动对照",
+      "summary": "同质量球柱环的纯滚动加速度、静摩擦条件及能量分配",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ce6b609365abf75b6dc88e4f38112ec9934376921bd9d333dae009abedbe7b70",
+      "entry_blob_sha": "16697455a29c0bce09ea084fcf60bf8b4b4ebf39",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/utility03/P372.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P373",
-      "concept": "Fill-a-pix",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p373-pixel-clues",
-      "entry_sha256": "e43fdfa7532b855172af9f630ff63b8a6f2969022d6004afc8d2e29ad40be6d7"
+      "author": "visual03",
+      "title": "像素线索",
+      "summary": "四原创Fill-a-Pix 3×3邻域线索唯一谜题，双色实玩",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e43fdfa7532b855172af9f630ff63b8a6f2969022d6004afc8d2e29ad40be6d7",
+      "entry_blob_sha": "fe40fdb5befa6ddf0453c6a165a7cd6af8329f99",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/A/P373.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P374",
-      "concept": "Ataxx棋",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p374-ataxx-field",
-      "entry_sha256": "1b00c19299509be99876e5c7e860b7236280de166c489d830b05cc14ae0474f6"
+      "author": "visual03",
+      "title": "增殖棋",
+      "summary": "4×4/5×5 Ataxx克隆跳跃翻转双人，有界真实终局和撤销",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "1b00c19299509be99876e5c7e860b7236280de166c489d830b05cc14ae0474f6",
+      "entry_blob_sha": "3f1b8ae93469ef8ab6567e6c44a279853eb4e231",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/A/P374.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P375",
-      "concept": "三次曲线最近点实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p375-bezier-nearest",
-      "entry_sha256": "c8931063fa25f40f05ef4d13cfe79eb7b80e4028517f3c8f8fefc1f72b5bd3af"
+      "author": "visual03",
+      "title": "曲线最近点实验",
+      "summary": "36三次Bézier查询点，65均匀采样和有界细分，独立精确驻点Oracle",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c8931063fa25f40f05ef4d13cfe79eb7b80e4028517f3c8f8fefc1f72b5bd3af",
+      "entry_blob_sha": "7f0a853fdc5c81ba59310482355f1e66f0dcbffa",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/A/P375.md",
+        "_lab/reviews/batch-24/B/P375.md",
+        "_lab/reviews/batch-24/root/P375.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P376",
-      "concept": "复数n次根",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p376-complex-roots",
-      "entry_sha256": "c81a8cd90df624c1fada279cd296446f2477fbc9d865c9ef6712be8b3d0049e2"
+      "author": "visual03",
+      "title": "复根花轮",
+      "summary": "复数n次根与单位根圆图，零根重数和主角/分支回代残差",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c81a8cd90df624c1fada279cd296446f2477fbc9d865c9ef6712be8b3d0049e2",
+      "entry_blob_sha": "b7f4c960bcdb26977eb74c093d2d8669a1ed55ff",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/A/P376.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P377",
-      "concept": "HTML表格跨行跨列",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p377-table-spans",
-      "entry_sha256": "2590c0aa5680ec1a4b775c702765260faccfe3e83455382318033958bbd00bad"
+      "author": "utility03",
+      "title": "合并单元格照相台",
+      "summary": "HTML表格rowspan/colspan有限槽位模型和真实DOM矩形",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "2590c0aa5680ec1a4b775c702765260faccfe3e83455382318033958bbd00bad",
+      "entry_blob_sha": "d5f402f04a884fb8dc6e989af842c4dd937a35e0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/B/P377.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P378",
-      "concept": "HTTP字节范围",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p378-byte-range",
-      "entry_sha256": "e6365ef5388b9d31218d2f762447f98d50e02f2da4c264d0a501e77d3a3102f8"
+      "author": "utility03",
+      "title": "字节片段回执台",
+      "summary": "RFC9110 GET/HEAD单bytes范围206/416/200精确模拟",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e6365ef5388b9d31218d2f762447f98d50e02f2da4c264d0a501e77d3a3102f8",
+      "entry_blob_sha": "61707a1644bd60eb440e2f21fdf2230fe37d1138",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/B/P378.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P379",
-      "concept": "玩具BPE学习实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p379-byte-merge-study",
-      "entry_sha256": "6dbe97695821e07208d6d0ea74fb8807948201ebf4a912716d1bdfb99d6f9a2f"
+      "author": "utility03",
+      "title": "字节合词试验场",
+      "summary": "144组原创中英toy byte-BPE训练与heldout精确重建、词表成本",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "6dbe97695821e07208d6d0ea74fb8807948201ebf4a912716d1bdfb99d6f9a2f",
+      "entry_blob_sha": "e4af541565e0ee4b64f0ff73bff7387e6a2cb3cc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/A/P379.md",
+        "_lab/reviews/batch-24/B/P379.md",
+        "_lab/reviews/batch-24/root/P379.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P380",
-      "concept": "CRC32校验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p380-crc-check",
-      "entry_sha256": "a61bf186f4161b1e2d18d9d12ad4ac122c39d52e0e56cb27da6e14933f91673d"
+      "author": "utility03",
+      "title": "循环校验课堂",
+      "summary": "CRC32 ISO-HDLC课堂字节校验与逐位移位寄存器及zlib核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a61bf186f4161b1e2d18d9d12ad4ac122c39d52e0e56cb27da6e14933f91673d",
+      "entry_blob_sha": "4cd68ef6dd2469defa66e96f86a713e071e7ee55",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/B/P380.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P381",
-      "concept": "二维积分图求和实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p381-integral-image",
-      "entry_sha256": "f29e5bb2f9299b97154c601b0ee0bf726ccc9f41ab85c7a991860ad87d1ae80c"
+      "author": "systems03",
+      "title": "矩形四角和",
+      "summary": "二维积分图与直接矩形求和真实构建、查询操作量探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f29e5bb2f9299b97154c601b0ee0bf726ccc9f41ab85c7a991860ad87d1ae80c",
+      "entry_blob_sha": "698801be4e1061a9e84745ffc0c87df608d5bfd4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/A/P381.md",
+        "_lab/reviews/batch-24/B/P381.md",
+        "_lab/reviews/batch-24/root/P381.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P382",
-      "concept": "Algorithm X",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p382-exact-cover",
-      "entry_sha256": "bf965a43da446d4d54aca55714cc641965ef28b2bdb84008b20ab2bdde089e8f"
+      "author": "systems03",
+      "title": "精确覆盖台",
+      "summary": "Algorithm X最少列启发式回溯全部精确覆盖解",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "bf965a43da446d4d54aca55714cc641965ef28b2bdb84008b20ab2bdde089e8f",
+      "entry_blob_sha": "65eec4608b560a8bf2be45bb212d7afd5b498064",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/B/P382.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P383",
-      "concept": "Walsh-Hadamard XOR卷积",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p383-walsh-xor",
-      "entry_sha256": "ea38ca243bb8df85253330b3a912d5193a3771e81f50d8cb06e69886fae47274"
+      "author": "systems03",
+      "title": "异或蝶形",
+      "summary": "Walsh–Hadamard精确BigInt XOR卷积及真实蝶形逆阶段",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ea38ca243bb8df85253330b3a912d5193a3771e81f50d8cb06e69886fae47274",
+      "entry_blob_sha": "4b5b3a4b57bf27fc29957702e6889aaa057e242e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/B/P383.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P384",
-      "concept": "有限域多项式GCD",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p384-polynomial-gcd",
-      "entry_sha256": "ddf1893a623de055e90263cdabc646bad837f90cb7a646a0e965e980a2a7aeea"
+      "author": "systems03",
+      "title": "有限域共因子",
+      "summary": "小素数域多项式Euclid真实除余及规范首一GCD",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ddf1893a623de055e90263cdabc646bad837f90cb7a646a0e965e980a2a7aeea",
+      "entry_blob_sha": "962cc0b1cf58b8a7d896a78bc2ff3f252975ddf8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-24/B/P384.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

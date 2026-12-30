@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 一步精确 (7.299849ms)
+✔ 二步精确 (2.345272ms)
+✔ 奇偶支撑及计数 (12.624889ms)
+✔ 概率和及尾部 (16.396286ms)
+✔ 种子重复与差异 (1.716607ms)
+✔ 拒绝输入 (1.755826ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 304.46574
+
+$ python browser_test.py
+PASS offline 1440/320 odd/even, seed0, 5.12M steps, invalid and stale clear

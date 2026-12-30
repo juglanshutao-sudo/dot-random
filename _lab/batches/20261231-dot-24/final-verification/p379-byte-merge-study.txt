@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ tie and greedy (7.786744ms)
+✔ overlap left-to-right (3.481524ms)
+✔ heldout reversible (27.283793ms)
+✔ no merges (0.622152ms)
+✔ strict (4.692335ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 584.527589
+
+$ python browser_test.py
+PASS actual BPE train heldout export and independent token byte reconstruction, stale/invalid, offline dual widths
