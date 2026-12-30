@@ -1,0 +1,14 @@
+$ node --test test.cjs
+PASS 910 signed heights, pressure and force balance, Bond number, 180 cases, input bounds
+✔ test.cjs (340.360877ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 359.601533
+
+$ python browser_test.py
+PASS actual offline 1440/320, alternate input, invalid data, stale clear, reset, SVG bounds

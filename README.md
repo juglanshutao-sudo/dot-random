@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十九批 · 20261231-dot-29
+
+**16 个新项目独立评审通过；二十九批累计 464 个新项目，另有 1 个历史迁移作品。**
+
+[第二十九批账本](_lab/batches/20261231-dot-29/state.json) · [独立评审](_lab/reviews/batch-29/) · [最终回归](_lab/batches/20261231-dot-29/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P449 | [偏振界面能量谱](p449-fresnel-power/index.html) | 探索研发 | 0.1.0 | 3 |
+| P450 | [毛细升降标尺](p450-capillary-rise/index.html) | 普通 | 0.1.0 | 1 |
+| P451 | [双阈状态回线](p451-schmitt-hysteresis/index.html) | 普通 | 0.1.0 | 1 |
+| P452 | [球面接触弹性谱](p452-hertz-contact/index.html) | 普通 | 0.1.0 | 1 |
+| P453 | [连岛拼四格](p453-tetromino-isles/index.html) | 普通 | 0.1.0 | 1 |
+| P454 | [潮岩跳石](p454-konane-stones/index.html) | 普通 | 0.1.0 | 1 |
+| P455 | [重心铺展实验](p455-centroid-relax/index.html) | 探索研发 | 0.1.0 | 3 |
+| P456 | [螺线等增与等比](p456-spiral-spacing/index.html) | 普通 | 0.1.0 | 1 |
+| P457 | [容器响应对照台](p457-container-responsive/index.html) | 普通 | 0.1.0 | 1 |
+| P458 | [内容协商评分台](p458-accept-negotiation/index.html) | 普通 | 0.1.0 | 1 |
+| P459 | [句界缝合实验室](p459-sentence-seams/index.html) | 探索研发 | 0.1.0 | 3 |
+| P460 | [子网格轨道对齐台](p460-subgrid-tracks/index.html) | 普通 | 0.1.0 | 1 |
+| P461 | [滚动指印实验台](p461-rabin-karp/index.html) | 探索研发 | 0.1.0 | 3 |
+| P462 | [度数造图](p462-degree-witness/index.html) | 普通 | 0.1.0 | 1 |
+| P463 | [树枝守点](p463-tree-cover/index.html) | 普通 | 0.1.0 | 1 |
+| P464 | [分数回折](p464-fraction-convergents/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十八批 · 20261231-dot-28
 
 **16 个新项目独立评审通过；二十八批累计 448 个新项目，另有 1 个历史迁移作品。**

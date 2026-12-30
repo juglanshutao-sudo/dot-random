@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ base, inherited gap and override geometry (6.485077ms)
+✔ bounds, impossible middle and malformed gap (0.413312ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 595.214123
+
+$ python browser_test.py
+264 actual grid parameter layouts at both widths; 2376 native item rects vs independent half-gap formulas, no page overflow and stale input PASS

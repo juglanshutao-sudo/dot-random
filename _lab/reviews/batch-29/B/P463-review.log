@@ -1,0 +1,5 @@
+49611ae048f6b5adc1b0f07f2756cf3e21b1b1fa1fc4ae56304dff502ab38da0  index.html
+PASS 169 tree covers independently via maximum bipartite matching, 121 small cases brute force, 695 forced-subtree DP states, exact witness/parent/depth/tie and 6 invalid trees
+desktop PASS
+mobile PASS
+{"sha256": "49611ae048f6b5adc1b0f07f2756cf3e21b1b1fa1fc4ae56304dff502ab38da0", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 463 / TREE DP\n树枝守点\n\n从一棵树选最少顶点，使每条边至少有一个被选端点。\n\n01 / 输入树\n节点数 根编号 无向边 u-v\n求最小覆盖\n\n最小顶点覆盖：3 点 · 全部边已逐一验证\n\n237\n02 /"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 463 / TREE DP\n树枝守点\n\n从一棵树选最少顶点，使每条边至少有一个被选端点。\n\n01 / 输入树\n节点数 根编号 无向边 u-v\n求最小覆盖\n\n最小顶点覆盖：3 点 · 全部边已逐一验证\n\n237\n02 /"}, "errors": [], "external_requests": []}]}

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS exhaustive labeled simple graphs and all bounded degree lists n≤5; n=24 boundary
+✔ test.cjs (518.265559ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 539.210085
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

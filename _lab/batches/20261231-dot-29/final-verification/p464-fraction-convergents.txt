@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 4050 signed rational pairs, independently nested reconstruction, exact error and determinant; 60-digit limit and invalid coefficients
+✔ test.cjs (267.291425ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 278.353628
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "[reviews]/A/P449-independent.py", line 52, in <module>
+    values.extend(check(r) for r in actual)
+  File "[reviews]/A/P449-independent.py", line 52, in <genexpr>
+    values.extend(check(r) for r in actual)
+                  ^^^^^^^^
+  File "[reviews]/A/P449-independent.py", line 32, in check
+    assert (a[k] is None and r[k] is None) or abs(a[k]-r[k])<1e-12
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

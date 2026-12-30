@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ threshold edges (0.988121ms)
+✔ valid dimensions and guard (3.138609ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 509.239432
+
+$ python browser_test.py
+216 width pairs over six actual viewports, 864 grid layouts and 2592 item rects vs independent formula, stale invalid and swap/no overflow PASS

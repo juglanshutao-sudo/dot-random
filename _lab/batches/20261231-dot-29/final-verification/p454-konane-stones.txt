@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ opening legal positions and colors (5.191516ms)
+✔ straight multi-jump and blocked turn (0.851519ms)
+✔ 100 independently simulated complete games (220.107782ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 700.157134
+
+$ python browser_test.py
+1440 complete game 21 capture turns, opening/undo/terminal, exact capture counts and no overflow/errors
+320 complete game 21 capture turns, opening/undo/terminal, exact capture counts and no overflow/errors

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ same endpoints, radial laws, tangent (1.748022ms)
+✔ analytical arc lengths compare independent Simpson (200.636595ms)
+✔ invalid input (1.15321ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 462.300445
+
+$ python browser_test.py
+1440 3 configurations, point slider, valid/invalid stale, all SVG shape bounds, no errors/overflow
+320 3 configurations, point slider, valid/invalid stale, all SVG shape bounds, no errors/overflow

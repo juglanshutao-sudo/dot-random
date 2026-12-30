@@ -2,153 +2,381 @@
   "batch_id": "20261231-dot-29",
   "mode": "create_batch",
   "target": 16,
-  "status": "source_checkpoint_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "fead7677a51c0155ff2274c1e1f02bdfcc61bb7c",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P449",
-      "title": "Fresnel reflectance and approximation",
-      "author": "engineering28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p449-fresnel-power",
-      "entry_sha256": "8e9c427fa798108df0a9e675cb5411481acfac1f65748219da7b5cb474956f57"
+      "author": "engineering28",
+      "title": "偏振界面能量谱",
+      "summary": "Fresnel s/p功率反射透射与法向近似的角度误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "8e9c427fa798108df0a9e675cb5411481acfac1f65748219da7b5cb474956f57",
+      "entry_blob_sha": "99a13d2ab6469f2c99c3f03dd3bd549d5b6b15ae",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/A/P449.md",
+        "_lab/reviews/batch-29/B/P449.md",
+        "_lab/reviews/batch-29/root/P449.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P450",
-      "title": "Capillary rise",
-      "author": "engineering28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p450-capillary-rise",
-      "entry_sha256": "e2aa7d9636aca71ddd15dfe378be7ab41a534ca091340dfd67eb6bc32ca5567b"
+      "author": "engineering28",
+      "title": "毛细升降标尺",
+      "summary": "Jurin 法则的有符号液面高度、界面压差及小 Bond 数范围图解",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e2aa7d9636aca71ddd15dfe378be7ab41a534ca091340dfd67eb6bc32ca5567b",
+      "entry_blob_sha": "393671806b7f164b251e17ca3e952c3624462694",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/visual28/P450.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P451",
-      "title": "Ideal Schmitt trigger",
-      "author": "engineering28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p451-schmitt-hysteresis",
-      "entry_sha256": "8c88d4adf92defffb5e50810b90a7583b9a79e57b33b42c8f87071e4c37d97f2"
+      "author": "engineering28",
+      "title": "双阈状态回线",
+      "summary": "理想反相 Schmitt 比较器的状态记忆与采样波形比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "8c88d4adf92defffb5e50810b90a7583b9a79e57b33b42c8f87071e4c37d97f2",
+      "entry_blob_sha": "93cf3842cb1e067eabc4279f7499d8635026ae32",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/visual28/P451.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P452",
-      "title": "Ideal Hertz contact",
-      "author": "engineering28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p452-hertz-contact",
-      "entry_sha256": "1978f149df34ed88661c9a104a013ffc0cc7528bfcbbd1306fcc849ea29ed36f"
+      "author": "engineering28",
+      "title": "球面接触弹性谱",
+      "summary": "理想非黏附无摩擦 Hertz 球-平面弹性载荷、接触半径和压力分布",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "1978f149df34ed88661c9a104a013ffc0cc7528bfcbbd1306fcc849ea29ed36f",
+      "entry_blob_sha": "6f15f999e290a321501004a297923e8a8b33d4fe",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/root/P452.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P453",
-      "title": "LITS puzzle",
-      "author": "visual28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p453-tetromino-isles",
-      "entry_sha256": "617b11e42ff2c0da8d0d8f11e42dc0c71da2a85e60ec0f1837abcdb6c5bf09b2"
+      "author": "visual28",
+      "title": "连岛拼四格",
+      "summary": "4关原创唯一 LITS 区域四连格逻辑题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "617b11e42ff2c0da8d0d8f11e42dc0c71da2a85e60ec0f1837abcdb6c5bf09b2",
+      "entry_blob_sha": "b8b7321fdda82818d1c1e218159982082087b6ef",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/A/P453.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P454",
-      "title": "Konane",
-      "author": "visual28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p454-konane-stones",
-      "entry_sha256": "fb83ac57da92121223c18063c85a4d07c6dc9eb284ad110892807a0ce709dd28"
+      "author": "visual28",
+      "title": "潮岩跳石",
+      "summary": "6×6 Kōnane 双人跳石，移石开局、同向多跳及回退",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "fb83ac57da92121223c18063c85a4d07c6dc9eb284ad110892807a0ce709dd28",
+      "entry_blob_sha": "13e1e07aed8bb65eace0034b626042509e302e79",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/A/P454.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P455",
-      "title": "Lloyd Voronoi relaxation",
-      "author": "visual28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p455-centroid-relax",
-      "entry_sha256": "d7c4a9ee1e377c5b391a27708cc3248f0ce6e4a9ecfbdfbaa4f3b8d9bad12aa6"
+      "author": "visual28",
+      "title": "重心铺展实验",
+      "summary": "24组216状态栅格 Lloyd 重心移动，最近距离与面积均匀度对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "d7c4a9ee1e377c5b391a27708cc3248f0ce6e4a9ecfbdfbaa4f3b8d9bad12aa6",
+      "entry_blob_sha": "2cbe0b8773714e8a4c9591a4014967ba6edb506c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/A/P455.md",
+        "_lab/reviews/batch-29/B/P455.md",
+        "_lab/reviews/batch-29/root/P455.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P456",
-      "title": "Spiral geometry",
-      "author": "visual28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p456-spiral-spacing",
-      "entry_sha256": "0a3e7ff85c52bfc5d19c4396ef9264cf5b65e1e691f27b92b319c9ad9256a193"
+      "author": "visual28",
+      "title": "螺线等增与等比",
+      "summary": "同端点阿基米德/对数螺线半径规律、切线与解析弧长比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "0a3e7ff85c52bfc5d19c4396ef9264cf5b65e1e691f27b92b319c9ad9256a193",
+      "entry_blob_sha": "9154b319a756bad25b81f03c88ddd0a9108e52a5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/A/P456.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P457",
-      "title": "CSS container queries",
-      "author": "utility28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p457-container-responsive",
-      "entry_sha256": "241daea96d4230e3ac6669533cc7c1dda48dac13c5a37bdc232b52575bc0fc28"
+      "author": "utility28",
+      "title": "容器响应对照台",
+      "summary": "CSS容器与视口查询的独立组件尺寸布局实测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "241daea96d4230e3ac6669533cc7c1dda48dac13c5a37bdc232b52575bc0fc28",
+      "entry_blob_sha": "5ef24cb89841a88e74d59eb4952ecf03d9b2057d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/B/P457.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P458",
-      "title": "Accept media range negotiation",
-      "author": "utility28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p458-accept-negotiation",
-      "entry_sha256": "ae09e1b2fd4714e4e95efe4b45d32511069837d7014d6fd62350cad9362f281b"
+      "author": "utility28",
+      "title": "内容协商评分台",
+      "summary": "RFC9110 Accept媒体范围具体性、q=0与候选选择预演",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ae09e1b2fd4714e4e95efe4b45d32511069837d7014d6fd62350cad9362f281b",
+      "entry_blob_sha": "1f177e3aa59239659345e23a3b1a0c1e39aee49f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/B/P458.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P459",
-      "title": "Sentence segmentation",
-      "author": "utility28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p459-sentence-seams",
-      "entry_sha256": "b4283267681969cf6391ffd38f5c824e0859d4894d61dd23975e34b66bd11b54"
+      "author": "utility28",
+      "title": "句界缝合实验室",
+      "summary": "Intl.Segmenter原生分句与朴素正则手标边界实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "b4283267681969cf6391ffd38f5c824e0859d4894d61dd23975e34b66bd11b54",
+      "entry_blob_sha": "ce125472b19fae17be977b45c0ba04589a305231",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/A/P459.md",
+        "_lab/reviews/batch-29/B/P459.md",
+        "_lab/reviews/batch-29/root/P459.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P460",
-      "title": "CSS subgrid",
-      "author": "utility28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p460-subgrid-tracks",
-      "entry_sha256": "9555408e6e3fc1e47a8149594836695bb2c5fe44a95e95d00325d0e3ae5db016"
+      "author": "utility28",
+      "title": "子网格轨道对齐台",
+      "summary": "CSS原生subgrid共享轨道与gap覆盖实测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "9555408e6e3fc1e47a8149594836695bb2c5fe44a95e95d00325d0e3ae5db016",
+      "entry_blob_sha": "b46cdecbc57843d301cd9eaeb6f5828d6cec5d30",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/B/P460.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P461",
-      "title": "Rabin-Karp vs KMP",
-      "author": "systems28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p461-rabin-karp",
-      "entry_sha256": "477a452415ef36823554e12e8ef7dd984b8ea161dccf1ae86a9964b01be2a23a"
+      "author": "systems28",
+      "title": "滚动指印实验台",
+      "summary": "精确 Rabin–Karp 与 KMP 全位置与碰撞核验探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "477a452415ef36823554e12e8ef7dd984b8ea161dccf1ae86a9964b01be2a23a",
+      "entry_blob_sha": "c29bef005d3df74575fe91533e0382bd5612cc89",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/A/P461.md",
+        "_lab/reviews/batch-29/B/P461.md",
+        "_lab/reviews/batch-29/root/P461.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P462",
-      "title": "Graphical degree sequence",
-      "author": "systems28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p462-degree-witness",
-      "entry_sha256": "c2153c15224e84481de525aad22325ce9e066f616b95d5af3c0c816fda753773"
+      "author": "systems28",
+      "title": "度数造图",
+      "summary": "Erdős–Gallai与Havel–Hakimi双判据及简单图见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c2153c15224e84481de525aad22325ce9e066f616b95d5af3c0c816fda753773",
+      "entry_blob_sha": "2210aa08194ab15c6fcc24a59225c2bcc8263f5a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/B/P462.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P463",
-      "title": "Tree vertex cover",
-      "author": "systems28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p463-tree-cover",
-      "entry_sha256": "49611ae048f6b5adc1b0f07f2756cf3e21b1b1fa1fc4ae56304dff502ab38da0"
+      "author": "systems28",
+      "title": "树枝守点",
+      "summary": "无权树最小顶点覆盖两状态DP与见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "49611ae048f6b5adc1b0f07f2756cf3e21b1b1fa1fc4ae56304dff502ab38da0",
+      "entry_blob_sha": "7ae3e21246353f305c729e60a39ce001fcb56257",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/B/P463.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P464",
-      "title": "Rational continued fractions",
-      "author": "systems28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p464-fraction-convergents",
-      "entry_sha256": "54547851fad799d0a89c2556c1209bf14f32fbbb6f3980e6b12f31ff1db70e0c"
+      "author": "systems28",
+      "title": "分数回折",
+      "summary": "有理数精确连分数、重建与收敛误差",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "54547851fad799d0a89c2556c1209bf14f32fbbb6f3980e6b12f31ff1db70e0c",
+      "entry_blob_sha": "2438ac5756cbba1b3835063319eb709b86dd1259",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-29/B/P464.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

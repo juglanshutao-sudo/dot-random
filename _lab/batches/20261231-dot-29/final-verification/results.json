@@ -1,0 +1,354 @@
+[
+  {
+    "path": "p449-fresnel-power",
+    "entry_sha256": "8e9c427fa798108df0a9e675cb5411481acfac1f65748219da7b5cb474956f57",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p450-capillary-rise",
+    "entry_sha256": "e2aa7d9636aca71ddd15dfe378be7ab41a534ca091340dfd67eb6bc32ca5567b",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p451-schmitt-hysteresis",
+    "entry_sha256": "8c88d4adf92defffb5e50810b90a7583b9a79e57b33b42c8f87071e4c37d97f2",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p452-hertz-contact",
+    "entry_sha256": "1978f149df34ed88661c9a104a013ffc0cc7528bfcbbd1306fcc849ea29ed36f",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p453-tetromino-isles",
+    "entry_sha256": "617b11e42ff2c0da8d0d8f11e42dc0c71da2a85e60ec0f1837abcdb6c5bf09b2",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p454-konane-stones",
+    "entry_sha256": "fb83ac57da92121223c18063c85a4d07c6dc9eb284ad110892807a0ce709dd28",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p455-centroid-relax",
+    "entry_sha256": "d7c4a9ee1e377c5b391a27708cc3248f0ce6e4a9ecfbdfbaa4f3b8d9bad12aa6",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p456-spiral-spacing",
+    "entry_sha256": "0a3e7ff85c52bfc5d19c4396ef9264cf5b65e1e691f27b92b319c9ad9256a193",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p457-container-responsive",
+    "entry_sha256": "241daea96d4230e3ac6669533cc7c1dda48dac13c5a37bdc232b52575bc0fc28",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p458-accept-negotiation",
+    "entry_sha256": "ae09e1b2fd4714e4e95efe4b45d32511069837d7014d6fd62350cad9362f281b",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p459-sentence-seams",
+    "entry_sha256": "b4283267681969cf6391ffd38f5c824e0859d4894d61dd23975e34b66bd11b54",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p460-subgrid-tracks",
+    "entry_sha256": "9555408e6e3fc1e47a8149594836695bb2c5fe44a95e95d00325d0e3ae5db016",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p461-rabin-karp",
+    "entry_sha256": "477a452415ef36823554e12e8ef7dd984b8ea161dccf1ae86a9964b01be2a23a",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p462-degree-witness",
+    "entry_sha256": "c2153c15224e84481de525aad22325ce9e066f616b95d5af3c0c816fda753773",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p463-tree-cover",
+    "entry_sha256": "49611ae048f6b5adc1b0f07f2756cf3e21b1b1fa1fc4ae56304dff502ab38da0",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p464-fraction-convergents",
+    "entry_sha256": "54547851fad799d0a89c2556c1209bf14f32fbbb6f3980e6b12f31ff1db70e0c",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

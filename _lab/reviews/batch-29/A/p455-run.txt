@@ -1,0 +1,5 @@
+mse decrease/tie/increase 24 0 0
+cv decrease/tie/increase 24 0 0
+PASS d7c4a9ee1e377c5b391a27708cc3248f0ce6e4a9ecfbdfbaa4f3b8d9bad12aa6 216 archive states plus 70 extra including all labels, deterministic initial sample, centroid updates, counts, energy and CSV
+PASS d7c4a9ee1e377c5b391a27708cc3248f0ce6e4a9ecfbdfbaa4f3b8d9bad12aa6 320 three live cases every row against independent centroid replay, deterministic canvas, stale invalid, exact CSV, no errors/network/overflow
+PASS d7c4a9ee1e377c5b391a27708cc3248f0ce6e4a9ecfbdfbaa4f3b8d9bad12aa6 1440 three live cases every row against independent centroid replay, deterministic canvas, stale invalid, exact CSV, no errors/network/overflow

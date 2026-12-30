@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ independent shape recognition (4.437592ms)
+✔ all unique by JS independent solver (175.325768ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 827.284886
+
+$ python browser_test.py
+1440 4 unique levels actual solved, hint/undo/reset, no overflow/errors
+320 4 unique levels actual solved, hint/undo/reset, no overflow/errors
