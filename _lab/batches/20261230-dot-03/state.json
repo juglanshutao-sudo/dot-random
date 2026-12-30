@@ -1,0 +1,140 @@
+{
+  "batch_id": "20261230-dot-03",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "in_progress_not_reviewed",
+  "baseline": "29153be7b75824d54fdfc16ce31eaa237167888e",
+  "runner": "Dot only",
+  "projects": [
+    {
+      "id": "P33",
+      "title": "阻尼振子数值实验",
+      "author": "mechanics03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P34",
+      "title": "平面桁架解算",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P35",
+      "title": "稳态热阻网络",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P36",
+      "title": "直流节点电压解算",
+      "author": "mechanics03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P37",
+      "title": "数织逻辑游戏",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P38",
+      "title": "重力翻转网格谜题",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P39",
+      "title": "元胞自动机实验",
+      "author": "visual03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P40",
+      "title": "几何对称印花",
+      "author": "visual03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P41",
+      "title": "文件命名预演",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P42",
+      "title": "字幕时间轴校验",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P43",
+      "title": "Markdown链接脚注审计",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P44",
+      "title": "时区会议窗口",
+      "author": "utility03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P45",
+      "title": "最大流算法实验",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P46",
+      "title": "Bloom过滤器实验",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    },
+    {
+      "id": "P47",
+      "title": "B+树索引",
+      "author": "systems03",
+      "exploration": false,
+      "status": "planned_not_accepted",
+      "review_minimum": 1
+    },
+    {
+      "id": "P48",
+      "title": "0/1背包对照实验",
+      "author": "systems03",
+      "exploration": true,
+      "status": "planned_not_accepted",
+      "review_minimum": 3
+    }
+  ],
+  "accepted": 0,
+  "checkpoint_note": "独立开发中；禁止将此分支视为已验收成品。"
+}
