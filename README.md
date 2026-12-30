@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十八批 · 20261231-dot-28
+
+**16 个新项目独立评审通过；二十八批累计 448 个新项目，另有 1 个历史迁移作品。**
+
+[第二十八批账本](_lab/batches/20261231-dot-28/state.json) · [独立评审](_lab/reviews/batch-28/) · [最终回归](_lab/batches/20261231-dot-28/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P433 | [椭圆周长误差谱](p433-ellipse-perimeter/index.html) | 探索研发 | 0.1.0 | 3 |
+| P434 | [三栅应变反解台](p434-strain-rosette/index.html) | 普通 | 0.1.0 | 1 |
+| P435 | [三相序分量拆装](p435-sequence-phasors/index.html) | 普通 | 0.1.0 | 1 |
+| P436 | [沉降双阻力谱](p436-sphere-settling/index.html) | 普通 | 0.1.0 | 1 |
+| P437 | [黑团量尺](p437-black-units/index.html) | 普通 | 0.1.0 | 1 |
+| P438 | [五阶突围](p438-pawn-race/index.html) | 普通 | 0.1.0 | 1 |
+| P439 | [迷途生长实验](p439-maze-growth/index.html) | 探索研发 | 0.1.0 | 3 |
+| P440 | [仿射种子图谱](p440-affine-seeds/index.html) | 普通 | 0.1.0 | 1 |
+| P441 | [框比例验算舱](p441-ratio-sandbox/index.html) | 普通 | 0.1.0 | 1 |
+| P442 | [模板展开刻度台](p442-uri-template-desk/index.html) | 普通 | 0.1.0 | 1 |
+| P443 | [表格字节实验室](p443-table-byte-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P444 | [关系选择器显影台](p444-has-relations/index.html) | 普通 | 0.1.0 | 1 |
+| P445 | [和数位图实验台](p445-subset-bits/index.html) | 探索研发 | 0.1.0 | 3 |
+| P446 | [分半寻同](p446-lcs-split/index.html) | 普通 | 0.1.0 | 1 |
+| P447 | [拓扑序账簿](p447-topo-count/index.html) | 普通 | 0.1.1 | 1 |
+| P448 | [递推拾阶](p448-recurrence/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十七批 · 20261231-dot-27
 
 **16 个新项目独立评审通过；二十七批累计 432 个新项目，另有 1 个历史迁移作品。**

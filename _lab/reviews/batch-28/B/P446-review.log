@@ -1,0 +1,5 @@
+12dd8ff4427ca73cec8f4ba11bdba948d3f1897cfdf019706857c9387fd953f5  index.html
+PASS 246 independent Unicode LCS full-length/witness and every recursive split row, leftmost tie rule and examined cell count
+desktop PASS
+mobile PASS
+{"sha256": "12dd8ff4427ca73cec8f4ba11bdba948d3f1897cfdf019706857c9387fd953f5", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 446 / HIRSCHBERG\n分半寻同\n\n用两向 DP 行找到最优切分；递归拼出实际公共子序列。\n\n01 / 两段序列（码点）\n序列 A\n序列 B\n找最长公共子序列\n\n完整表校验一致 · 长度 4；见证：BDAB；"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 446 / HIRSCHBERG\n分半寻同\n\n用两向 DP 行找到最优切分；递归拼出实际公共子序列。\n\n01 / 两段序列（码点）\n序列 A\n序列 B\n找最长公共子序列\n\n完整表校验一致 · 长度 4；见证：BDAB；"}, "errors": [], "external_requests": []}]}

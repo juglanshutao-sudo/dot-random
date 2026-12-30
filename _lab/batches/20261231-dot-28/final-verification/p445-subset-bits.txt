@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 384 seeded brute comparisons, domain and count boundaries
+✔ test.cjs (671.844109ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 710.981884
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

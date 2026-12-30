@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ tree, deterministic and geometric (417.657496ms)
+✔ two-by-two longest path (3.658207ms)
+✔ invalid (0.591853ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1560.417084
+
+$ python browser_test.py
+1440 4 pairs, invalid rejection, stale cleared, download equality, offline and no overflow
+320 4 pairs, invalid rejection, stale cleared, download equality, offline and no overflow

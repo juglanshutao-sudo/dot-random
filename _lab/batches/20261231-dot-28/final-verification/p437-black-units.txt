@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ distinct component counted once (3.803854ms)
+✔ all unique (41.691648ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 448.410697
+
+$ python browser_test.py
+1440 4 original puzzles, all solved, hint/undo/reset, no overflow/errors
+320 4 original puzzles, all solved, hint/undo/reset, no overflow/errors

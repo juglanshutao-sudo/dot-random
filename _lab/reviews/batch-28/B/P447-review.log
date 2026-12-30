@@ -1,0 +1,7 @@
+a66164816da560b26eb27087fad0a0ecc46b0ec4ec9684ca7a775ce035887a8a  index.html
+PASS 104 exhaustive permutation DAG/cycle/duplicate/self-loop instances, exact counts, rank/witness and branch completions; n=18 factorial rank boundary
+desktop PASS
+mobile PASS
+{"sha256": "a66164816da560b26eb27087fad0a0ecc46b0ec4ec9684ca7a775ce035887a8a", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 2, "text": "DOT RANDOM 447 / LINEAR EXTENSIONS\n拓扑序账簿\n\n约束不只决定一种排序。精确计算全部合法顺序，再按字典序取出指定序号的见证。\n\n01 / 任务依赖\n节点数 u>v 表示 u 必须在 v 前\n计算\n\n合法顺序"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 2, "text": "DOT RANDOM 447 / LINEAR EXTENSIONS\n拓扑序账簿\n\n约束不只决定一种排序。精确计算全部合法顺序，再按字典序取出指定序号的见证。\n\n01 / 任务依赖\n节点数 u>v 表示 u 必须在 v 前\n计算\n\n合法顺序"}, "errors": [], "external_requests": []}]}
+1440 PASS self-loops all 18 nodes and full 324-edge graph shapes/text bounded; mobile no overflow
+320 PASS self-loops all 18 nodes and full 324-edge graph shapes/text bounded; mobile no overflow

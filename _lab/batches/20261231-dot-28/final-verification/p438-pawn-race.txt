@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ initial positions, diagonal captures only (9.68452ms)
+✔ win by goal and stalemate (0.31507ms)
+✔ seeded complete games, independent move legality and monotone potential (130.577354ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 519.588999
+
+$ python browser_test.py
+1440 full game 29 plies, legal highlight, invalid rejected, terminal undo, reset, zero overflow
+320 full game 29 plies, legal highlight, invalid rejected, terminal undo, reset, zero overflow

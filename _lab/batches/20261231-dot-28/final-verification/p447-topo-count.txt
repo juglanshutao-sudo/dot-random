@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 100 exhaustive graphs and selected lexical ranks; n=18 factorial and cycle boundaries
+✔ test.cjs (1203.098514ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1223.945569
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

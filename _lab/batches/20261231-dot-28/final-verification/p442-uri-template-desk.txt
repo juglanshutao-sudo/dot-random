@@ -1,0 +1,15 @@
+$ node --test model.test.cjs
+✔ examples and distinction undefined vs empty (15.784287ms)
+✔ Unicode, exact reserved and punctuation (0.406872ms)
+✔ unsupported, malformed templates and invalid values rejected (0.684118ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 650.350251
+
+$ python browser_test.py
+60 actual expansions at both widths vs independent Python urllib percent-encoding oracle; invalid templates, stale state and long-value viewport PASS

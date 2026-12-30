@@ -1,0 +1,4613 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "direct",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "desc",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "next",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "later",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "strong",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": false,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "target",
+            "color": "rgb(91, 58, 168)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "where",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": true,
+        "results": [
+          {
+            "card": "A",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": true,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "invalid",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        false,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        false,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        false,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        true,
+        false
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": false,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "base",
+            "color": "rgb(65, 72, 85)"
+          }
+        ],
+        "weight": null
+      }
+    },
+    {
+      "mode": "pseudo",
+      "flags": [
+        true,
+        true,
+        true
+      ],
+      "rival": true,
+      "actual": {
+        "valid": false,
+        "results": [
+          {
+            "card": "A",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "B",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          },
+          {
+            "card": "C",
+            "match": null,
+            "winner": "rival",
+            "color": "rgb(179, 74, 18)"
+          }
+        ],
+        "weight": null
+      }
+    }
+  ]
+}

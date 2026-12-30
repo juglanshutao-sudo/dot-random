@@ -1,0 +1,17 @@
+$ node --test test.cjs
+✔ spectral norm exact examples (4.702988ms)
+✔ constant maps and reproducibility (13.876714ms)
+✔ presets stay within contraction bound and replay exact affine step (106.675019ms)
+✔ invalid maps and seed (3.606427ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 668.508586
+
+$ python browser_test.py
+1440 three deterministic presets, stale state, rejected invalid norm, PNG signature, no overflow
+320 three deterministic presets, stale state, rejected invalid norm, PNG signature, no overflow

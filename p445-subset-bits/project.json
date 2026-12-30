@@ -15,10 +15,22 @@
     "https://www.cs.ucdavis.edu/~martel/122a/Subset-sum.pdf",
     "https://www.cs.cornell.edu/courses/cs4820/2018fa/lectures/subset_sum.pdf"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "ffd121ff94f588a5f785b3ffcfe7d7d069491e4471fb32e00e46a5b3beeaef16",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-28/A/P445.md",
+    "_lab/reviews/batch-28/B/P445.md",
+    "_lab/reviews/batch-28/root/P445.md"
   ]
 }

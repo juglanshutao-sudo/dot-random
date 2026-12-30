@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ selector definitions scoped and specificities (4.240886ms)
+✔ independent fixed-tree reference (7.509896ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 413.989714
+
+$ python browser_test.py
+256 actual selected states / 768 card match and cascade outcomes vs independent Python oracle; invalid selectors rejected, live toggles and no width overflow PASS

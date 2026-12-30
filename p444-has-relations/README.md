@@ -1,0 +1,5 @@
+# 关系选择器显影台 P444 v0.1.0
+打开 index.html，无网络。前端卡片、表单和容器样式常需根据内部内容和后续兄弟状态显影，MDN :has() 说明此类相对选择器可直接选择容器；层叠调试需区分原生匹配与 specificity 获胜。此工具以固定原创三卡 DOM 实验展示，不是任意选择器解释器。
+核实参照：[Selectors Level 4 工作草案 §4.5](https://www.w3.org/TR/selectors-4/#relational) 与 specificity §17；[MDN :has()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:has)；[MDN Specificity](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)；[MDN Element.querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Element/querySelectorAll)。仅八内置选择器、三卡可变类，A/C标志直子、B标志嵌套；竞争规则后置、同层同源、不使用!important，所有测试目标/竞争规则统一添加相同 .fixture 前缀。:has() 参数取最大权重（即便不匹配 #never），:where() 参数权重0；非法直接嵌套 :has 与伪元素示例明确拒绝。不接受任意 CSS 文本，不测试跨浏览器、层叠层或动态加载资源。
+V0：Node 测试先缺模型失败。V1 实现8内置选择器与固定树参考模型，Node 通过。V2 在实际 Chromium 2宽×8选择器×8标志组合×2竞争开关=256组样式与选择器查询，共768卡片；用Python独立预期匹配及层叠结果逐一比对，检查真实编辑、非法及恢复、无页面横溢，并保存128组原生记录。V3独立Python逐组以权重元组复核384匹配及384层叠结论。作者测试不是独立评审。
+复现：node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

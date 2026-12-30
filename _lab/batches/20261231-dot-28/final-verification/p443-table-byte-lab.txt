@@ -1,0 +1,15 @@
+$ node --test model.test.cjs
+✔ exact escaping and byte sizes (3.168491ms)
+✔ empty ambiguity and formula rejection (0.856309ms)
+✔ all measured datasets (103.850347ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 333.717409
+
+$ python browser_test.py
+Both widths: 216 native UTF-8 comparisons verified with independent Python csv/json decoders; no overflow, stale results cleared, valid/invalid input checks PASS

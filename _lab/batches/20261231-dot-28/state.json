@@ -2,151 +2,383 @@
   "batch_id": "20261231-dot-28",
   "mode": "create_batch",
   "target": 16,
-  "status": "source_checkpoint_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "36f11f629c9b1c9e0f7932a89b4dea563d0c79f3",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P433",
-      "title": "Ellipse perimeter approximation experiment",
-      "author": "engineering28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p433-ellipse-perimeter",
-      "entry_sha256": "8ce90d3b9e1eccb2a3485bc0562a4f8f78fc243e3981dda91262f5cc0685cc1e"
+      "author": "engineering28",
+      "title": "椭圆周长误差谱",
+      "summary": "比较两种 Ramanujan 周长近似、Simpson 与内接折线的轴比误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "8ce90d3b9e1eccb2a3485bc0562a4f8f78fc243e3981dda91262f5cc0685cc1e",
+      "entry_blob_sha": "a41d24663b7af17e2e081a91f72421f5d8a86c7e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/A/P433.md",
+        "_lab/reviews/batch-28/B/P433.md",
+        "_lab/reviews/batch-28/root/P433.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P434",
-      "title": "Strain rosette inversion",
-      "author": "engineering28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p434-strain-rosette",
-      "entry_sha256": "6649f2196589c63e297f751eb24b10b3e9834c139e68cbf324df4d848e2a7cf5"
+      "author": "engineering28",
+      "title": "三栅应变反解台",
+      "summary": "矩形与等角增量应变花测量反解、主应变方向及理想平面应力",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "6649f2196589c63e297f751eb24b10b3e9834c139e68cbf324df4d848e2a7cf5",
+      "entry_blob_sha": "fa240f46249073d1aa02c8333590beadc8a9545c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/visual28/P434.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P435",
-      "title": "Symmetrical phasor components",
-      "author": "engineering28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p435-sequence-phasors",
-      "entry_sha256": "929e1adde4dc8bb94820b5a54a629af37f1cd8c85df51bebecc0597f7377bb53"
+      "author": "engineering28",
+      "title": "三相序分量拆装",
+      "summary": "任意三相复相量的正负零序分解和反变换校验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "929e1adde4dc8bb94820b5a54a629af37f1cd8c85df51bebecc0597f7377bb53",
+      "entry_blob_sha": "4b58b67cbae8bff7584eb1d48d279f30e23aaaa6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/visual28/P435.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P436",
-      "title": "Ideal sphere terminal settling",
-      "author": "engineering28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p436-sphere-settling",
-      "entry_sha256": "487220380b466aa0a19bae891fc8c3e09c759d03dfc88dedd3936bcfb9ddea88"
+      "author": "engineering28",
+      "title": "沉降双阻力谱",
+      "summary": "理想静止流体中小球 Stokes 与常数阻力系数 Newton 终端速度和瞬态曲线",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "487220380b466aa0a19bae891fc8c3e09c759d03dfc88dedd3936bcfb9ddea88",
+      "entry_blob_sha": "985b2ebda32e8f91e8029243b20ce763533baf69",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/root/P436.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P437",
-      "title": "Kurotto puzzle",
-      "author": "visual28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p437-black-units",
-      "entry_sha256": "eb33c0debe48053bf98a8afadd4d6489a24e2eff6313100624e8cd83c82772da"
+      "author": "visual28",
+      "title": "黑团量尺",
+      "summary": "四关原创唯一解 Kurotto 圆数与正交连通块面积谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "eb33c0debe48053bf98a8afadd4d6489a24e2eff6313100624e8cd83c82772da",
+      "entry_blob_sha": "8b7307b7d73e86c9540d990f320734c5e10750ce",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/A/P437.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P438",
-      "title": "Breakthrough",
-      "author": "visual28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p438-pawn-race",
-      "entry_sha256": "2fdd63ced4557c022d4cd247fb36b62e4a26e6c649c141c12a98b4dac83a3896"
+      "author": "visual28",
+      "title": "五阶突围",
+      "summary": "5×5 Breakthrough 双人前进棋，合法移动、终局及撤销",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "2fdd63ced4557c022d4cd247fb36b62e4a26e6c649c141c12a98b4dac83a3896",
+      "entry_blob_sha": "cb46e5b0b79c948c841755bc184fd211eca07bcd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/A/P438.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P439",
-      "title": "Maze generation DFS vs Prim",
-      "author": "visual28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p439-maze-growth",
-      "entry_sha256": "f82ad4b5ff584619c94e2d0b2e116b79e5b3e2ca8315e0f591f93744f850bc24"
+      "author": "visual28",
+      "title": "迷途生长实验",
+      "summary": "24对固定种子 DFS 与随机边界 Prim 迷宫树度数、最长最短路实证",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f82ad4b5ff584619c94e2d0b2e116b79e5b3e2ca8315e0f591f93744f850bc24",
+      "entry_blob_sha": "42bf113d263dcbec9b95e82d17283593e8993a2f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/A/P439.md",
+        "_lab/reviews/batch-28/B/P439.md",
+        "_lab/reviews/batch-28/root/P439.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P440",
-      "title": "Affine contraction IFS",
-      "author": "visual28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p440-affine-seeds",
-      "entry_sha256": "ec57a54d10b8d706ee9d57831524f3aac432f53699ea799b464070a70fbef17c"
+      "author": "visual28",
+      "title": "仿射种子图谱",
+      "summary": "可编辑仿射收缩矩阵与权重，确定性迭代点云和PNG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ec57a54d10b8d706ee9d57831524f3aac432f53699ea799b464070a70fbef17c",
+      "entry_blob_sha": "192c0b2c3ae211e89c935c533eaae672da170e9c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/A/P440.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P441",
-      "title": "CSS aspect-ratio sizing",
-      "author": "utility28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p441-ratio-sandbox",
-      "entry_sha256": "a2f4f42260985b6715d1723bce5cbab598b5051ce004cb5815757badd17b3cc8"
+      "author": "utility28",
+      "title": "框比例验算舱",
+      "summary": "原生CSS aspect-ratio 与尺寸约束、固有尺寸实测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a2f4f42260985b6715d1723bce5cbab598b5051ce004cb5815757badd17b3cc8",
+      "entry_blob_sha": "45fe2f7dcdb3a9f1e1fa6e050ca271bdafec140c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/B/P441.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P442",
-      "title": "URI templates",
-      "author": "utility28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p442-uri-template-desk",
-      "entry_sha256": "a18dde21268bd9994cbda0175b86197fca510d7fd094992e3c6f807e24e57511"
+      "author": "utility28",
+      "title": "模板展开刻度台",
+      "summary": "RFC6570单变量模板扩展的逐段预演与UTF8转义",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a18dde21268bd9994cbda0175b86197fca510d7fd094992e3c6f807e24e57511",
+      "entry_blob_sha": "ecfaf4a474f0c33d402c2af50dd0395da1bcec14",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/B/P442.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P443",
-      "title": "CSV vs JSON byte experiment",
-      "author": "utility28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p443-table-byte-lab",
-      "entry_sha256": "42094184a1c7d15201988722ad69bd7fc4bdbecf6ef64085179ae579024a5262"
+      "author": "utility28",
+      "title": "表格字节实验室",
+      "summary": "CSV与JSON同一字符串矩阵UTF-8字节及严格往返实测",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "42094184a1c7d15201988722ad69bd7fc4bdbecf6ef64085179ae579024a5262",
+      "entry_blob_sha": "8ae660efe84fc0f3cda120f8be4a02a0579137c0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/A/P443.md",
+        "_lab/reviews/batch-28/B/P443.md",
+        "_lab/reviews/batch-28/root/P443.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P444",
-      "title": "CSS :has matching",
+      "path": "p444-has-relations",
       "author": "utility28",
+      "title": "关系选择器显影台",
+      "summary": "CSS :has相对选择、权重与真实样式层叠实测",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "61eab9b11378ac5416e238f40756974588f6c11bd2bd982ea515cc6c4aa536b2",
+      "entry_blob_sha": "1bcaaf621ab36eb12a186bcbecc33b585d68c550",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/B/P444.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P445",
-      "title": "Subset sum bitset vs scalar",
-      "author": "systems28",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p445-subset-bits",
-      "entry_sha256": "ffd121ff94f588a5f785b3ffcfe7d7d069491e4471fb32e00e46a5b3beeaef16"
+      "author": "systems28",
+      "title": "和数位图实验台",
+      "summary": "精确子集和 BigInt 位图与倒序标量 DP 探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ffd121ff94f588a5f785b3ffcfe7d7d069491e4471fb32e00e46a5b3beeaef16",
+      "entry_blob_sha": "185ec1c12f9754819b0a08d0e05243d72043217b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/A/P445.md",
+        "_lab/reviews/batch-28/B/P445.md",
+        "_lab/reviews/batch-28/root/P445.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P446",
-      "title": "Hirschberg LCS",
-      "author": "systems28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p446-lcs-split",
-      "entry_sha256": "12dd8ff4427ca73cec8f4ba11bdba948d3f1897cfdf019706857c9387fd953f5"
+      "author": "systems28",
+      "title": "分半寻同",
+      "summary": "Hirschberg最长公共子序列见证和两向切分",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "12dd8ff4427ca73cec8f4ba11bdba948d3f1897cfdf019706857c9387fd953f5",
+      "entry_blob_sha": "fa3b2a88c45b1b60c5659532eb24e3795100cace",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/B/P446.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P447",
-      "title": "Topological order counting",
-      "author": "systems28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p447-topo-count",
-      "entry_sha256": "f5e947bdab0df9992709cc94c5d7d2b57d031d8c250213431be83ad91198bd24"
+      "author": "systems28",
+      "title": "拓扑序账簿",
+      "summary": "小图拓扑次序精确计数与字典序序号定位",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a66164816da560b26eb27087fad0a0ecc46b0ec4ec9684ca7a775ce035887a8a",
+      "entry_blob_sha": "ef2164bb9e0dbb568cf916a060df7e4eff756262",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/B/P447.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-28/B/P447-v0.1.0.md"
+      ]
     },
     {
       "id": "P448",
-      "title": "Linear recurrence inference",
-      "author": "systems28",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p448-recurrence",
-      "entry_sha256": "50b19e0bfbbbc23c7c324f7adcb943e3ce2c3da33fb0aacc55e9547ac3e3d6d7"
+      "author": "systems28",
+      "title": "递推拾阶",
+      "summary": "有限域最短线性递推与差量台阶、高斯可行性复核",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "50b19e0bfbbbc23c7c324f7adcb943e3ce2c3da33fb0aacc55e9547ac3e3d6d7",
+      "entry_blob_sha": "c374824f19145c1a1fa96d9362974691c5b527ad",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-28/B/P448.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

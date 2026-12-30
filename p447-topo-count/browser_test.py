@@ -11,5 +11,5 @@ with sync_playwright() as p:
   pg.locator('#rank').fill('6402373705728000');pg.locator('#select').click();assert pg.locator('#order .chip').first.inner_text()=='18'
   pg.locator('#rank').fill('6402373705728001');assert pg.locator('#order').inner_text()=='';pg.locator('#select').click();assert '序号必须' in pg.locator('#rankerr').inner_text()
   pg.locator('#n').fill('5');pg.locator('#edges').fill('1>3, 2>3, 2>4, 3>5, 4>5');pg.locator('#rank').fill('1');pg.locator('#go').click()
-  assert not errors and pg.evaluate('document.documentElement.scrollWidth<=innerWidth');pg.screenshot(path='evidence/'+name+'.png',full_page=True);pg.close();print(name,'PASS',flush=True)
+  assert pg.locator('#graph').evaluate('(e)=>e.scrollHeight<=e.clientHeight+1');assert not errors and pg.evaluate('document.documentElement.scrollWidth<=innerWidth');pg.screenshot(path='evidence/'+name+'.png',full_page=True);pg.close();print(name,'PASS',flush=True)
  b.close()
