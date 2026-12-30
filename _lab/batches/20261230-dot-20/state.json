@@ -1,13 +1,15 @@
 {
   "batch_id": "20261230-dot-20",
-  "status": "in_progress",
+  "status": "in_progress_not_accepted",
   "base_commit": "a6c7f9e0f32129a533c3a26cd604ba9b5ce614aa",
   "projects": [
     {
       "id": "P305",
       "concept": "Lumped versus convective slab series",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p305-slab-cooling",
+      "entry_sha256": "96b5ef9795302fc134dcce3dfbdade3ee2ce5957466d40f71233a0dc1e0ed60d"
     },
     {
       "id": "P306",
@@ -54,14 +56,18 @@
     {
       "id": "P313",
       "concept": "CSS margin collapse",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p313-margin-collapse",
+      "entry_sha256": "c535135e54637871fe0408bf9cff5d184a40b39b7a311489882274d82d3b0adb"
     },
     {
       "id": "P314",
       "concept": "Git synthetic merge bases",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p314-merge-ancestry",
+      "entry_sha256": "d7ccc7750d8c81853eb44d32163fef7725695ae0e048e0a44dc449da232c59d7"
     },
     {
       "id": "P315",
@@ -78,14 +84,18 @@
     {
       "id": "P317",
       "concept": "Quickselect pivot experiment",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p317-pivot-selection",
+      "entry_sha256": "eea982496aae279ea7d3626a8bab1ea645cba3d73deabba07fb640d9bf2bcdfe"
     },
     {
       "id": "P318",
       "concept": "Matrix chain parenthesization",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p318-matrix-chain",
+      "entry_sha256": "3af4a85102c9f17d9dd3afb7146792b8442a81aa9c24be21b9e30e17b670f83b"
     },
     {
       "id": "P319",

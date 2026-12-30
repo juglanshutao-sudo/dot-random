@@ -1,0 +1,7 @@
+(function(g){function root(Bi,k){let lo=k*Math.PI,hi=lo+Math.PI/2;for(let i=0;i<80;i++){let m=(lo+hi)/2;if(m===lo||m===hi)break;if(m*Math.tan(m)>Bi)hi=m;else lo=m}return (lo+hi)/2}
+function terms(Bi,Fo,N){return Array.from({length:N},(_,k)=>{let lambda=root(Bi,k),C=4*Math.sin(lambda)/(2*lambda+Math.sin(2*lambda)),amp=C*Math.exp(-lambda*lambda*Fo);return {k,lambda,C,amp}})}
+function summarize(t){return {center:t.reduce((s,a)=>s+a.amp,0),mean:t.reduce((s,a)=>s+a.amp*Math.sin(a.lambda)/a.lambda,0),surface:t.reduce((s,a)=>s+a.amp*Math.cos(a.lambda),0)}}
+function solve(Bi,Fo,N){if(!Number.isFinite(Bi)||Bi<.01||Bi>5||!Number.isFinite(Fo)||Fo<.05||Fo>10||!Number.isInteger(N)||N<1||N>64)throw Error('Bi=0.01–5，Fo=0.05–10，保留项数1–64');let t=terms(Bi,Fo,N),referenceTerms=terms(Bi,Fo,128),ref=summarize(referenceTerms),a=summarize(t),lumped=Math.exp(-Bi*Fo),maxDiff=Math.max(...['center','mean','surface'].map(k=>Math.abs(a[k]-ref[k]))),next=Math.PI*N,tail=4/(2*next-1)*Math.exp(-next*next*Fo)/(-Math.expm1(-Math.PI*Math.PI*Fo*(2*N+1))),converged=tail<=1e-10;
+function profile(x){if(!Number.isFinite(x)||x<0||x>1)throw Error('位置0–1');return t.reduce((s,r)=>s+r.amp*Math.cos(r.lambda*x),0)}
+return {Bi,Fo,N,terms:t,...a,lumped,reference:ref,referenceTerms,tail,maxDiff,converged,centerError:lumped-ref.center,meanError:lumped-ref.mean,profile}}
+let api={solve,root};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

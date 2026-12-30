@@ -1,0 +1,1 @@
+const M={calc(a,b){if(![a,b].every(x=>Number.isInteger(x)&&x>=-80&&x<=80))throw Error('整数边距 -80..80px');let c=Math.max(0,a,b)+Math.min(0,a,b);return {collapse:c,separate:a+b,border:a+b+2,directBfc:c}}};if(typeof module!='undefined')module.exports=M;

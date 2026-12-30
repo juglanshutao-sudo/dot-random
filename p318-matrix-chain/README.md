@@ -1,0 +1,2 @@
+# 乘法括号棋（P318）
+双击 index.html。2–33正整数维度1–100万；1–32矩阵；BigInt精确计数朴素标量矩阵乘法次数，动态规划最优括号，原尺寸每步重建，左连乘基准。单矩阵0，同值第一拆分。不是实际计算矩阵数值或计时。300组小链独立穷举递归括号、重建步骤成本核验。公开需求/参考：CMU https://www.cs.cmu.edu/~avrim/451f07/lectures/lect1004.pdf；Nebraska https://cse.unl.edu/~sscott/teach/Classes/cse423F19/slides/03-DynamicProgramming-6up-notes.pdf；Gustavus https://homepages.gac.edu/~sskulrat/Courses/2018F-375/lectures/2018-10-16-dp6.html。V0穷举oracle先红；V1 DP BigInt；V2成本表和最优步骤；V3双宽离线浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

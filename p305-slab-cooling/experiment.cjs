@@ -1,0 +1,3 @@
+const fs=require('fs'),{solve}=require('./model.js'),raw=[],rows=[];
+for(let Bi of [.01,.1,.5,1,5])for(let Fo of [.05,.1,.2,.5,1,2,5])for(let N of [1,4,8,16]){let {profile,referenceTerms,...r}=solve(Bi,Fo,N);raw.push(r);rows.push([Bi,Fo,N,r.converged,r.center,r.mean,r.surface,r.reference.center,r.reference.mean,r.lumped,r.centerError,r.meanError,r.maxDiff,r.tail])}
+fs.writeFileSync('evidence/experiment.json',JSON.stringify(raw));fs.writeFileSync('evidence/experiment.csv','Bi,Fo,N,converged,center,mean,surface,refCenter,refMean,lumped,centerError,meanError,maxDiff,tail\n'+rows.map(r=>r.join(',')).join('\n')+'\n');console.log(raw.length,raw.filter(r=>r.converged).length,'bounded tail')
