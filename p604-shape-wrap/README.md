@@ -1,0 +1,5 @@
+# 圆形绕排观察台 P604 v0.1.0
+ 真实需求：网页杂志、教学图片和文本绕排时，border-radius可使浮动视觉圆但默认文字仍绕矩形。CSS shape-outside可改变浮动周围排斥域。核实：[MDN shape-outside](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/shape-outside)；[MDN shapes overview](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shapes/Overview)；[MDN basic shapes](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shapes/Using_shape-outside)；[MDN CSS Shapes](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shapes)。打开 index.html 离线。
+ 同一实际左浮动及border-radius圆视觉，圆直径72/96/120、固定240px版心、24px行高、14px monospace、35/60/85组自写短ASCII词。原生 none/inset(0)/circle(50%)，实际字符片段通过Range.getClientRects取位置，非模拟字体。none与inset应为矩形排斥，circle行带近似最右边界=r+sqrt(r²−d²)，d为行带距圆心纵坐标最近值，超浮动高度后0。实际比对允许1.5px字体/排版取整差，以原生实测优先；限定LTR/本例固定行带和单浮动、不推广复杂形状/shape-margin/真实可读性。
+ V0预先写矩形及圆行带几何和域Node测试缺模块失败；V1模型通过；V2两宽各27原生形状和文本长度组合，54真实状态、none/inset原生片段完全相等、circle每行近似公式、首行向圆角靠拢、控件即时刷新无页面溢出和实际截图；V3独立Python重算所有片段及最大误差/首行差，原始几何保留。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

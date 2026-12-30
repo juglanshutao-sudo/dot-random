@@ -47,7 +47,9 @@
       "id": "P598",
       "title": "Fanorona",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p598-fanorona",
+      "entry_sha256": "0948d3f8b8213184ec902750c698a68f1c37ee3307b1b253129dc947d9881b39"
     },
     {
       "id": "P599",
@@ -61,7 +63,9 @@
       "id": "P600",
       "title": "Bézier次数提升",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p600-bezier-elevate",
+      "entry_sha256": "f3aea805948b563df354115d932bf33a5c5b0615bd9f96f0693e1990733e0527"
     },
     {
       "id": "P601",
@@ -91,7 +95,9 @@
       "id": "P604",
       "title": "CSS shape-outside",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p604-shape-wrap",
+      "entry_sha256": "ac175435edbd0e46b1fbd458a66c56b11e82188e1e2841d8de110c2bffbbad0c"
     },
     {
       "id": "P605",
@@ -121,7 +127,9 @@
       "id": "P608",
       "title": "树重根距离和",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p608-reroot-distances",
+      "entry_sha256": "5754a5696c76596fd37c37f178a139897b697fd6a134e3ec8040ab771f903e9b"
     }
   ],
   "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"

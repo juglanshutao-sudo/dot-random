@@ -1,0 +1,1 @@
+(function(g){function x(f,i,m){if(![72,96,120].includes(f)||!Number.isInteger(i)||i<0||!['none','inset','circle'].includes(m))throw Error('domain');let y=i*24;if(y>=f)return 0;if(m!=='circle')return f;let r=f/2,d=Math.max(0,y-r,r-(y+24));return r+Math.sqrt(r*r-d*d)}let api={x};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)
