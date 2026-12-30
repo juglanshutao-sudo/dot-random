@@ -1,0 +1,245 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": null
+      },
+      "result": "AZ",
+      "expected": "AZ"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": ""
+      },
+      "result": "AZ",
+      "expected": "AZ"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": "hello !"
+      },
+      "result": "Ahello%20%21Z",
+      "expected": "Ahello%20%21Z"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": "汉字🌟"
+      },
+      "result": "A%E6%B1%89%E5%AD%97%F0%9F%8C%9FZ",
+      "expected": "A%E6%B1%89%E5%AD%97%F0%9F%8C%9FZ"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": ":/?#[]@!$&'()*+,;="
+      },
+      "result": "A%3A%2F%3F%23%5B%5D%40%21%24%26%27%28%29%2A%2B%2C%3B%3DZ",
+      "expected": "A%3A%2F%3F%23%5B%5D%40%21%24%26%27%28%29%2A%2B%2C%3B%3DZ"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": "%20%2f%zz%"
+      },
+      "result": "A%2520%252f%25zz%25Z",
+      "expected": "A%2520%252f%25zz%25Z"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": "x/y?z=1"
+      },
+      "result": "Ax%2Fy%3Fz%3D1Z",
+      "expected": "Ax%2Fy%3Fz%3D1Z"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "result": "AaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZ",
+      "expected": "AaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZ"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": "\n\r\t"
+      },
+      "result": "A%0A%0D%09Z",
+      "expected": "A%0A%0D%09Z"
+    },
+    {
+      "template": "A{v}Z",
+      "variables": {
+        "v": "%E6%B1%89"
+      },
+      "result": "A%25E6%25B1%2589Z",
+      "expected": "A%25E6%25B1%2589Z"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": null
+      },
+      "result": "AZ",
+      "expected": "AZ"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": ""
+      },
+      "result": "AZ",
+      "expected": "AZ"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": "hello !"
+      },
+      "result": "Ahello%20!Z",
+      "expected": "Ahello%20!Z"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": "汉字🌟"
+      },
+      "result": "A%E6%B1%89%E5%AD%97%F0%9F%8C%9FZ",
+      "expected": "A%E6%B1%89%E5%AD%97%F0%9F%8C%9FZ"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": ":/?#[]@!$&'()*+,;="
+      },
+      "result": "A:/?#[]@!$&'()*+,;=Z",
+      "expected": "A:/?#[]@!$&'()*+,;=Z"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": "%20%2f%zz%"
+      },
+      "result": "A%20%2f%25zz%25Z",
+      "expected": "A%20%2f%25zz%25Z"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": "x/y?z=1"
+      },
+      "result": "Ax/y?z=1Z",
+      "expected": "Ax/y?z=1Z"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "result": "AaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZ",
+      "expected": "AaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZ"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": "\n\r\t"
+      },
+      "result": "A%0A%0D%09Z",
+      "expected": "A%0A%0D%09Z"
+    },
+    {
+      "template": "A{+v}Z",
+      "variables": {
+        "v": "%E6%B1%89"
+      },
+      "result": "A%E6%B1%89Z",
+      "expected": "A%E6%B1%89Z"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": null
+      },
+      "result": "AZ",
+      "expected": "AZ"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": ""
+      },
+      "result": "A#Z",
+      "expected": "A#Z"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": "hello !"
+      },
+      "result": "A#hello%20!Z",
+      "expected": "A#hello%20!Z"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": "汉字🌟"
+      },
+      "result": "A#%E6%B1%89%E5%AD%97%F0%9F%8C%9FZ",
+      "expected": "A#%E6%B1%89%E5%AD%97%F0%9F%8C%9FZ"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": ":/?#[]@!$&'()*+,;="
+      },
+      "result": "A#:/?#[]@!$&'()*+,;=Z",
+      "expected": "A#:/?#[]@!$&'()*+,;=Z"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": "%20%2f%zz%"
+      },
+      "result": "A#%20%2f%25zz%25Z",
+      "expected": "A#%20%2f%25zz%25Z"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": "x/y?z=1"
+      },
+      "result": "A#x/y?z=1Z",
+      "expected": "A#x/y?z=1Z"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "result": "A#aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZ",
+      "expected": "A#aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZ"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": "\n\r\t"
+      },
+      "result": "A#%0A%0D%09Z",
+      "expected": "A#%0A%0D%09Z"
+    },
+    {
+      "template": "A{#v}Z",
+      "variables": {
+        "v": "%E6%B1%89"
+      },
+      "result": "A#%E6%B1%89Z",
+      "expected": "A#%E6%B1%89Z"
+    }
+  ]
+}

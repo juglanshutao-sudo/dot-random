@@ -1,0 +1,36 @@
+✖ spectral norm exact examples (3.708804ms)
+✔ constant maps and reproducibility (22.303831ms)
+✔ presets stay within contraction bound and replay exact affine step (70.748615ms)
+✔ invalid maps and seed (3.239047ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 388.582131
+
+✖ failing tests:
+
+test at test.cjs:2:1
+✖ spectral norm exact examples (3.708804ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 0.7000000000000001
+  - 0.7
+       ^
+  
+      at TestContext.<anonymous> ([project]/p440-affine-seeds/test.cjs:2:44)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.7000000000000001,
+    expected: 0.7,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
