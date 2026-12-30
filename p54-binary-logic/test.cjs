@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),c=require('./core');
+test('line constraints',()=>{a.ok(c.validLine([0,1,1,0,1,0]));a.equal(c.validLine([0,0,0,1,1,1]),false);a.equal(c.validLine([1,1,0,1,1,0]),false)})
+test('four unique original puzzles and final rules',()=>{for(let l of c.levels){const s=c.solve(l.g);a.equal(s.length,1);let g=s[0],n=g.length;for(let i=0;i<n;i++){a.ok(c.validLine(g[i]));a.ok(c.validLine(g.map(r=>r[i])))}a.equal(new Set(g.map(String)).size,n);a.equal(new Set(g[0].map((_,i)=>String(g.map(r=>r[i])))).size,n);a.ok(!c.errors(g).rs.some(Boolean));a.ok(l.g.flat().filter(v=>v<0).length>=18)}})
+test('ambiguous empty board and contradictory clue',()=>{let g=Array.from({length:6},()=>Array(6).fill(-1));a.equal(c.solve(g).length,2);g[0][0]=g[0][1]=g[0][2]=0;a.equal(c.solve(g).length,0);a.equal(c.errors(g).rs[0],true)})

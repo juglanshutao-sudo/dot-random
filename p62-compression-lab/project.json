@@ -1,0 +1,21 @@
+{
+  "id": "P62",
+  "title": "字节折叠所",
+  "summary": "实际 RLE/Huffman 自定义文件编解码、头部载荷分解与72组字节实验",
+  "version": "0.1.1",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p62-compression-lab",
+  "review": "independent_pending",
+  "references": [
+    "https://algs4.cs.princeton.edu/55compression/",
+    "https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/Huffman.html",
+    "https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/RunLength.html",
+    "https://coursera.cs.princeton.edu/algs4/assignments/burrows/specification.php",
+    "https://web.stanford.edu/class/ee398a/handouts/papers/Huffman%20-%20Min%20Redundancy%20Codes%20-%20IRE52.pdf#page=2",
+    "https://datatracker.ietf.org/doc/html/rfc1951"
+  ]
+}

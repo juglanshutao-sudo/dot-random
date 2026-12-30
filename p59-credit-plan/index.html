@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>学程棋盘</title><style>
+*{box-sizing:border-box}body{background:#f7f1e7;color:#3c392b;margin:0;font:15px/1.56 system-ui,sans-serif}main{max-width:1300px;margin:auto;padding:25px clamp(10px,3vw,36px)}header{border-top:5px solid #a57935;padding:14px 0 20px}.k{font-size:12px;color:#94702d;letter-spacing:.25em;font-weight:800}h1{font-size:clamp(42px,7vw,72px);letter-spacing:-.06em;margin:3px 0}p{margin:6px 0;color:#82765d}section{background:#fffdfa;border:1px solid #dfd3be;border-radius:12px;padding:18px;margin-bottom:14px}h2{margin:0 0 11px;font-size:20px}.grid{display:grid;grid-template-columns:1fr 1.35fr;gap:14px}.fields{display:flex;gap:8px;flex-wrap:wrap}.fields>*{flex:1;min-width:120px}label{display:block;color:#7d6a4b;font-size:12px;font-weight:750;margin:7px 0 4px}textarea,input,button{font:inherit}textarea,input{width:100%;background:#fff;color:#463a26;padding:9px;border:1px solid #cfc0a4;border-radius:7px}textarea{min-height:230px;font:14px/1.5 ui-monospace,monospace;resize:vertical}button{background:#956c28;color:white;border:0;border-radius:7px;padding:10px 14px;font-weight:750;cursor:pointer}button.secondary{background:#f0e4cc;color:#76551e}button:disabled{opacity:.5}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.metric{background:#f4ebd7;padding:10px;border-radius:7px;font-size:12px}.metric b{display:block;font-size:25px;color:#9a712e}.line{display:grid;grid-template-columns:70px 1fr 85px;gap:8px;align-items:center;margin:8px 0;font-size:12px}.bar{height:19px;background:#eee5d3;position:relative;border-radius:4px;overflow:hidden}.scheduled,.valid{height:100%;position:absolute;left:0}.scheduled{background:#d9bc85}.valid{background:#997334}.over .scheduled{background:#d98d70}.over .valid{background:#b86448}.table{overflow:auto;max-height:460px}table{border-collapse:collapse;min-width:590px;width:100%}td,th{padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid #e7dfd0}th{position:sticky;top:0;background:#efe5d1}tr.bad{background:#fff0e3;color:#a5522b}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}#message{color:#a6502f}footer{font-size:12px;color:#81745e}@media(max-width:750px){main{padding:12px 10px}.grid{display:block}section{padding:12px}h1{font-size:44px}textarea,input{font-size:16px}.line{grid-template-columns:60px 1fr 75px}}
+</style><main><header><span class="k">FAIRY / 059 · PREREQUISITE GRAPH</span><h1>学程棋盘</h1><p>假定课程按计划完成，检查先修关系、学期上限与学分目标。数据全为原创示例，不代表任何学校规则。</p></header>
+<div class="grid"><section><h2>01 · 自定义课程</h2><div class="fields"><div><label for="target">总目标学分</label><input id="target" value="16" type="number" step=".25"></div><div><label for="cap">未来每学期上限</label><input id="cap" value="7" type="number" step=".25"></div></div>
+<label for="source">编号 | 名称 | 学分 | 先修编号（逗号） | 学期（0已完成，-未排，1–8）</label><textarea id="source">A01 | 造物数学 | 3 | - | 0
+A02 | 图形表达 | 2 | - | 1
+B01 | 动态建模 | 3 | A01 | 1
+B02 | 传感工坊 | 2 | B01 | 1
+C01 | 协同设计 | 4 | A02,B02 | 2
+C02 | 项目反思 | 2 | C01 | 3</textarea><div class="row"><button id="calc">审核计划</button><button id="sample" class="secondary">载入可行例</button></div><p id="message" role="status"></p></section>
+<section><h2>02 · 学分分布</h2><div class="stats"><div class="metric">已有有效<b id="earned">—</b></div><div class="metric">条件性计划<b id="projected">—</b></div><div class="metric">尚差<b id="remaining">—</b></div></div><p>深色是目前先修审查有效的学分，浅色为总安排；红褐色表示超过学期上限。超限仍须调整，不视为可行。</p><div id="bars"></div></section></div>
+<section><div class="row"><h2>03 · 先修诊断</h2><button id="export">导出审核 JSON</button></div><div class="table"><table><thead><tr><th>课程</th><th>学分</th><th>学期</th><th>先修</th><th>诊断</th></tr></thead><tbody id="rows"></tbody></table></div></section><footer>默认先修必须先于课程完成；0 表示计划之前已完成，内部顺序未知但仍核验其依赖且禁止循环。无真实课程目录、成绩/必修类配额、时间冲突或学籍认证。</footer></main><script>'use strict';
+const Plan=(()=>{
+ const dec=(v,label)=>{v=String(v);if(!/^\d{1,3}(?:\.\d{1,2})?$/.test(v))throw Error(label+'须为非负学分，最多三位整数、两位小数');let [a,b='']=v.split('.');return +a*100+ +b.padEnd(2,'0')};
+ const fmt=v=>(v/100).toFixed(2).replace(/\.?0+$/,'');
+ function parse(text){let lines=text.split(/\r?\n/).filter(s=>s.trim());if(!lines.length||lines.length>300)throw Error('课程数量须为 1–300');let map=new Map();
+ for(let i=0;i<lines.length;i++){let r=lines[i].split('|').map(s=>s.trim());if(r.length!==5)throw Error('第 '+(i+1)+' 条需5列：编号|名称|学分|先修|学期');let [id,name,c,p,t]=r;
+ if(!/^[A-Za-z0-9_-]{1,32}$/.test(id)||!name)throw Error('第 '+(i+1)+' 条编号/名称无效');if(map.has(id))throw Error('重复编号 '+id);
+ let credit=dec(c,'学分');if(!credit)throw Error(id+' 学分必须大于0');if(!/^(?:-|0|[1-8])$/.test(t))throw Error(id+' 学期须为 - 或0–8');let prereq=p==='-'||p===''?[]:p.split(',').map(s=>s.trim());if(prereq.some(s=>!/^[A-Za-z0-9_-]{1,32}$/.test(s)))throw Error(id+' 先修编号格式错误');
+ map.set(id,{id,name,credit,prereq:[...new Set(prereq)],term:t==='-'?null:+t});
+ }return map}
+ function cycles(map){let index=0,indices=new Map(),low=new Map(),stack=[],inStack=new Set(),out=new Set();
+ function visit(id){indices.set(id,index);low.set(id,index++);stack.push(id);inStack.add(id);
+ for(const p of map.get(id).prereq){if(!map.has(p))continue;if(!indices.has(p)){visit(p);low.set(id,Math.min(low.get(id),low.get(p)))}else if(inStack.has(p))low.set(id,Math.min(low.get(id),indices.get(p)))}
+ if(low.get(id)===indices.get(id)){let s=[],x;do{x=stack.pop();inStack.delete(x);s.push(x)}while(x!==id);if(s.length>1||map.get(id).prereq.includes(id))s.forEach(x=>out.add(x))}
+ }for(const k of map.keys())if(!indices.has(k))visit(k);return out;}
+ function audit(text,target,cap){const courses=parse(text),goal=dec(target,'目标学分'),max=dec(cap,'学期上限');if(!goal||!max)throw Error('目标与学期上限必须大于0');let cyclic=cycles(courses),memo=new Map();
+ function verify(id){if(memo.has(id))return memo.get(id);const c=courses.get(id),issues=[];if(cyclic.has(id))issues.push('位于先修循环');
+ for(const pid of c.prereq){const p=courses.get(pid);if(!p){issues.push('未知先修 '+pid);continue}
+ if(c.term===null)continue;
+ if(p.term===null){issues.push('先修未排 '+pid);continue}
+ if(c.term===0?p.term>0:p.term>=c.term){issues.push('先修必须较早完成 '+pid);continue}
+ if(cyclic.has(pid)||(!cyclic.has(id)&&!verify(pid).valid))issues.push('先修自身无效 '+pid);
+ }
+ let valid=c.term!==null&&!issues.length;let r={...c,issues,valid};memo.set(id,r);return r;
+ }
+ const rows=[...courses.keys()].map(verify);let terms=Array.from({length:9},(_,term)=>({term,scheduled:rows.filter(r=>r.term===term).reduce((s,r)=>s+r.credit,0),validCredit:rows.filter(r=>r.term===term&&r.valid).reduce((s,r)=>s+r.credit,0)}));terms=terms.map(t=>({...t,over:t.term>0&&t.scheduled>max}));
+ const earned=terms[0].validCredit,projected=terms.slice(1).reduce((s,t)=>s+t.validCredit,0),remaining=Math.max(0,goal-earned-projected),issueCount=rows.filter(r=>r.issues.length).length;
+ return {rows,terms,goal,max,earned,projected,remaining,cycle:[...cyclic],issueCount,planValid:!issueCount&&!terms.some(t=>t.over)&&remaining===0}
+ }
+ return {dec,fmt,parse,cycles,audit};
+})();
+if(typeof module!=='undefined')module.exports=Plan;
+</script><script>const $=x=>document.getElementById(x),f=Plan.fmt;let data=null;
+function clear(){for(const k of ['earned','projected','remaining'])$(k).textContent='—';$('bars').replaceChildren();$('rows').replaceChildren();$('export').disabled=true}
+function calc(){try{data=Plan.audit($('source').value,$('target').value,$('cap').value);for(const k of ['earned','projected','remaining'])$(k).textContent=f(data[k]);$('export').disabled=false;$('message').textContent=data.planValid?'在此模型约束内可行。':'尚需调整：'+data.issueCount+' 门有先修问题，'+data.terms.filter(t=>t.over).length+' 学期超限，学分尚差 '+f(data.remaining)+'。';
+ const limit=Math.max(data.max,...data.terms.map(t=>t.scheduled),1);$('bars').replaceChildren(...data.terms.filter(t=>t.term===0||t.scheduled>0).map(t=>{let line=document.createElement('div'),label=document.createElement('span'),bar=document.createElement('div'),s=document.createElement('div'),v=document.createElement('div'),num=document.createElement('span');line.className='line'+(t.over?' over':'');label.textContent=t.term===0?'已完成':'学期 '+t.term;bar.className='bar';s.className='scheduled';s.style.width=t.scheduled/limit*100+'%';v.className='valid';v.style.width=t.validCredit/limit*100+'%';bar.append(s,v);num.textContent=f(t.validCredit)+' / '+f(t.scheduled);line.append(label,bar,num);return line}));
+ $('rows').replaceChildren(...data.rows.map(r=>{let tr=document.createElement('tr');if(r.issues.length)tr.className='bad';for(const s of [r.id+' '+r.name,f(r.credit),r.term===null?'未排':r.term===0?'已完成':r.term,r.prereq.join(', ')||'—',r.issues.join('；')||(r.valid?'先修通过':'未纳入计划')]){let td=document.createElement('td');td.textContent=s;tr.append(td)}return tr}));
+ }catch(e){data=null;clear();$('message').textContent=e.message}}
+for(const k of ['source','target','cap'])$(k).oninput=()=>{data=null;clear();$('message').textContent='条件已修改，点击审核计划。'};$('calc').onclick=calc;
+$('sample').onclick=()=>{$('target').value='16';$('cap').value='7';$('source').value='A01 | 造物数学 | 3 | - | 0\nA02 | 图形表达 | 2 | - | 1\nB01 | 动态建模 | 3 | A01 | 1\nB02 | 传感工坊 | 2 | B01 | 2\nC01 | 协同设计 | 4 | A02,B02 | 3\nC02 | 项目反思 | 2 | C01 | 4';calc()};
+$('export').onclick=()=>{if(!data)return;let u=URL.createObjectURL(new Blob([JSON.stringify({units:'integer hundredths of credit',...data},null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='credit-plan.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};calc();
+</script></html>

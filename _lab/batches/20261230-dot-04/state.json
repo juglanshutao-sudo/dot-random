@@ -21,8 +21,10 @@
       "title": "开口带轮传动几何",
       "author": "mechanics03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p50-open-belt",
+      "entry_sha256": "d07fcc14fdb7388c75081e412cfeaec858457468b794aec499c52d7f6b34b73d"
     },
     {
       "id": "P51",
@@ -55,24 +57,30 @@
       "title": "二进制逻辑谜题",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p54-binary-logic",
+      "entry_sha256": "9a7e3946f71a9a2c53476ce27c2b982e15128c61046c10e146ceaf84b191cc94"
     },
     {
       "id": "P55",
       "title": "线迹简化实验",
       "author": "visual03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p55-line-simplify",
+      "entry_sha256": "aef81206e54105a3ec7e84a5d56faea90e10ab3310c2d71b98c8d60bc3cc7c6f"
     },
     {
       "id": "P56",
       "title": "贝塞尔曲线编辑器",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p56-bezier-drafting",
+      "entry_sha256": "10b619e391fae96599c1d04cfc18372a1d9d6e86c6f83ffbc25af135cc64ad8e"
     },
     {
       "id": "P57",
@@ -89,24 +97,30 @@
       "title": "SVG尺寸预演",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p58-svg-viewport",
+      "entry_sha256": "e8ddaedf3c75bb62b646e6764451fd2c8479bf63a9d23b05b6c52f29c5a9e71f"
     },
     {
       "id": "P59",
       "title": "学分课程规划模拟",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p59-credit-plan",
+      "entry_sha256": "765bb1f1be7c54eacdb9b8c8adbd72f13e5b091a7f65a3f1b4039bed9280ca2a"
     },
     {
       "id": "P60",
       "title": "屏幕物理尺寸PPI",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p60-screen-scale",
+      "entry_sha256": "b28c6372e004981812fd3cfc25754d7a8216804dee6e6cf15bb39d6ab19bb6c3"
     },
     {
       "id": "P61",
@@ -123,16 +137,20 @@
       "title": "无损压缩对照实验",
       "author": "systems03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p62-compression-lab",
+      "entry_sha256": "da0b330d0f3236da416ab5bfd4f8527526032d3a048e7ca68865d8351dafea70"
     },
     {
       "id": "P63",
       "title": "稳定匹配算法",
       "author": "systems03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p63-stable-match",
+      "entry_sha256": "04861143b22011ec32acdd6bff02b658232024879b819e8641f2a14618e56911"
     },
     {
       "id": "P64",
@@ -144,5 +162,5 @@
     }
   ],
   "accepted": 0,
-  "checkpoint_note": "保存4个作者源码/实测快照，未独立终验不计成品。"
+  "checkpoint_note": "保存13个作者源码/实测快照，未独立终验不计成品。"
 }

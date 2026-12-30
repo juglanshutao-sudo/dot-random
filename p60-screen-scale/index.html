@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>像素量尺</title><style>
+*{box-sizing:border-box}body{background:#17253a;color:#edf5ff;margin:0;font:15px/1.55 system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:26px clamp(10px,3vw,36px) 36px}header{border-top:5px solid #91d6da;padding:14px 0 18px}.k{font-size:12px;color:#91d6da;font-weight:800;letter-spacing:.25em}h1{font-size:clamp(44px,7vw,72px);letter-spacing:-.06em;margin:3px 0}p{margin:6px 0;color:#b3c9de}section{border:1px solid #485e78;border-radius:12px;background:#24384e;padding:18px;margin-bottom:14px}h2{font-size:20px;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1.25fr;gap:14px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}label{font-size:12px;color:#b8cce2;font-weight:750;display:block;margin:7px 0 3px}input,select,button{font:inherit}input,select{width:100%;padding:9px;border:1px solid #6885a2;border-radius:6px;background:#1c2c40;color:#eafaff}button{background:#91d6da;color:#19364b;border:0;padding:9px 13px;border-radius:6px;font-weight:800;cursor:pointer}button:disabled{opacity:.42}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric{border:1px solid #486581;border-radius:7px;padding:10px;background:#1c2e43;font-size:12px;color:#b0cadf}.metric b{font-size:22px;display:block;color:#91d6da;overflow-wrap:anywhere}.row{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.preview{background:#1b2c42;padding:10px;border-radius:8px}.preview svg{width:100%;display:block;max-height:360px}.warn{color:#ffc9a3}footer{font-size:12px;color:#a1b9d5}@media(max-width:735px){main{padding:12px 10px}.grid{display:block}section{padding:12px}h1{font-size:45px}input,select{font-size:16px}.metric b{font-size:19px}}
+</style><main><header><span class="k">FAIRY / 060 · DISPLAY GEOMETRY</span><h1>像素量尺</h1><p>在原生像素、实际面板大小、PPI 和系统缩放之间反推。不会读取你的电脑或修改屏幕设置。</p></header>
+<div class="grid"><section><h2>01 · 选择已知量</h2><label for="mode">模式</label><select id="mode"><option value="diag">分辨率 + 对角英寸</option><option value="ppi">分辨率 + PPI</option><option value="size">分辨率 + 实际宽高</option><option value="ratio">比例 + 对角英寸 + 目标 PPI（估算像素）</option></select><div class="fields">
+<div data-input="w"><label for="w">原生宽像素</label><input id="w" value="3840" type=number></div><div data-input="h"><label for="h">原生高像素</label><input id="h" value="2160" type=number></div>
+<div data-input="diag"><label for="diag">有效对角英寸</label><input id="diag" value="27" type=number step=any></div><div data-input="ppi"><label for="ppi">每英寸像素 PPI</label><input id="ppi" value="163" type=number step=any></div>
+<div data-input="cmW"><label for="cmW">有效宽 (cm)</label><input id="cmW" value="60" type=number step=any></div><div data-input="cmH"><label for="cmH">有效高 (cm)</label><input id="cmH" value="34" type=number step=any></div>
+<div data-input="ra"><label for="ra">比例宽</label><input id="ra" value="16" type=number step=any></div><div data-input="rb"><label for="rb">比例高</label><input id="rb" value="9" type=number step=any></div>
+</div><label for="scale">模拟系统缩放（%）</label><input id="scale" value="150" type=number min=25 max=800 step=25><p id="message" role="status" class="warn"></p><button id="sample">27 英寸 5K 样例</button></section>
+<section><h2>02 · 推算结果</h2><div id="stats" class="stats"></div><p>可用逻辑像素约 = 原生像素 ÷ 模拟缩放。并非真实窗口可用面积，也不等于实际 DPR。</p></section></div>
+<section><div class="row"><h2>03 · 面板比例与 100 逻辑像素示意</h2><button id="export">导出几何 JSON</button></div><div id="preview" class="preview"></div><p>与 24 英寸 1920×1080、100% 缩放的数学示例同比例画框。屏幕自身不会被绘图校准，因此不等于真实尺寸。</p></section><footer>假设矩形有效显示区域，非整机边框。通常采用方像素；实际宽高模式会分别给出横纵 PPI、像素间距，明显不一致时标记。显示器规格与实际可视尺寸可能有误差，计算值仅供预演。</footer></main><script>'use strict';
+const ScreenLab=(()=>{
+ const val=(x,k,min,max,int=false)=>{if(typeof x==='string'&&!x.trim())throw Error(k+' 不能为空');let v=Number(x);if(!Number.isFinite(v)||v<min||v>max||(int&&!Number.isInteger(v)))throw Error(k+' 需在 '+min+'–'+max+(int?' 的整数':'')+' 内');return v;};
+ function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+ function calc(o){
+  const scale=val(o.scale,'缩放百分比',25,800)/100,mode=o.mode;
+  if(!['diag','ppi','size','ratio'].includes(mode))throw Error('未知计算模式');
+  let w,h,diagonal,wi,hi,targetPPI=null,estimate=false;
+  if(mode==='ratio'){
+    diagonal=val(o.diag,'对角英寸',.1,500);const a=val(o.ra,'比例宽',.01,1000),b=val(o.rb,'比例高',.01,1000),p=val(o.ppi,'目标 PPI',1,10000);const d=Math.hypot(a,b);wi=diagonal*a/d;hi=diagonal*b/d;w=val(Math.round(wi*p),'估算宽像素',1,65536,true);h=val(Math.round(hi*p),'估算高像素',1,65536,true);estimate=true;targetPPI=p;
+  }else{
+    w=val(o.w,'原生宽像素',1,65536,true);h=val(o.h,'原生高像素',1,65536,true);
+    if(mode==='size'){wi=val(o.cmW,'可见宽厘米',.01,1270)/2.54;hi=val(o.cmH,'可见高厘米',.01,1270)/2.54;diagonal=Math.hypot(wi,hi)}
+    else{const pd=Math.hypot(w,h);diagonal=mode==='ppi'?pd/val(o.ppi,'PPI',1,10000):val(o.diag,'对角英寸',.1,500);wi=diagonal*w/pd;hi=diagonal*h/pd}
+  }
+  const ppiX=w/wi,ppiY=h/hi,diagPPI=Math.hypot(w,h)/diagonal;
+  if(![wi,hi,diagonal,ppiX,ppiY,diagPPI].every(Number.isFinite)||wi<=0||hi<=0)throw Error('尺寸无法推算');
+  const d=gcd(w,h),nonSquare=Math.abs(ppiX-ppiY)/Math.max(ppiX,ppiY)>.005;
+  return {mode,w,h,wi,hi,cmW:wi*2.54,cmH:hi*2.54,diagonal,ppiX,ppiY,diagPPI,targetPPI,estimate,nonSquare,ratioW:w/d,ratioH:h/d,scale,logicalW:w/scale,logicalH:h/scale,pitchX:25.4/ppiX,pitchY:25.4/ppiY,width100:100*scale/ppiX*25.4,height100:100*scale/ppiY*25.4};
+ }
+ return {calc,gcd};
+})();
+if(typeof module!=='undefined')module.exports=ScreenLab;
+</script><script>const $=x=>document.getElementById(x),keys=['mode','w','h','diag','ppi','cmW','cmH','ra','rb','scale'],show={diag:['w','h','diag'],ppi:['w','h','ppi'],size:['w','h','cmW','cmH'],ratio:['ra','rb','diag','ppi']};let result=null;
+const f=(x,n=2)=>Number(x.toFixed(n)).toString();
+function diagram(a,b){let k=Math.min(300/Math.max(a.cmW,b.cmW),205/Math.max(a.cmH,b.cmH));let rows=[a,b].map((r,i)=>{let w=r.cmW*k,h=r.cmH*k,left=20+i*350,top=40+(205-h)/2;
+let ww=Math.min(w, r.width100/10*k),hh=Math.min(h,r.height100/10*k);return '<text x="'+left+'" y="24" font-size="14" fill="#c2deee">'+(i?'参考 24in / 100%':'当前模拟 / '+f(r.scale*100,0)+'%')+'</text><rect x="'+left+'" y="'+top+'" width="'+w+'" height="'+h+'" fill="#365471" stroke="#91d6da" stroke-width="1.8"/><path d="M '+left+' '+top+' l '+w+' '+h+'" stroke="#a0bdcf" stroke-dasharray="4 5"/><rect x="'+(left+w/2-ww/2)+'" y="'+(top+h/2-hh/2)+'" width="'+ww+'" height="'+hh+'" fill="#ffc48b"/><text x="'+left+'" y="269" font-size="13" fill="#c2deee">'+f(r.cmW)+' × '+f(r.cmH)+' cm</text>';}).join('');
+return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 286" role="img" aria-label="当前屏幕与参考屏幕相同比例比较">'+rows+'</svg>'}
+function calc(){let mode=$('mode').value;document.querySelectorAll('[data-input]').forEach(x=>x.hidden=!show[mode].includes(x.dataset.input));try{result=ScreenLab.calc(Object.fromEntries(keys.map(k=>[k,$(k).value])));$('export').disabled=false;let r=result;$('message').textContent=(r.estimate?'按指定比例与 PPI 四舍五入像素；':'')+(r.nonSquare?'横纵 PPI 差异 >0.5%，请复核面板尺寸或非方像素假设。':'');
+ let rows=[['原生分辨率',r.w+' × '+r.h+' px'],['像素整数比',r.ratioW+':'+r.ratioH],['对角英寸',f(r.diagonal)+' in'],['可视宽 × 高',f(r.cmW)+' × '+f(r.cmH)+' cm'],['横 / 纵 PPI',f(r.ppiX)+' / '+f(r.ppiY)],['横 / 纵像素间距',f(r.pitchX,3)+' / '+f(r.pitchY,3)+' mm'],['逻辑空间约',f(r.logicalW,1)+' × '+f(r.logicalH,1)],['100 逻辑像素块约',f(r.width100)+' × '+f(r.height100)+' mm']];
+$('stats').replaceChildren(...rows.map(([a,b])=>{let d=document.createElement('div'),t=document.createElement('b');d.className='metric';d.textContent=a;t.textContent=b;d.append(t);return d}));$('preview').innerHTML=diagram(r,ScreenLab.calc({mode:'diag',w:1920,h:1080,diag:24,scale:100}));
+}catch(e){result=null;$('message').textContent=e.message;$('stats').replaceChildren();$('preview').replaceChildren();$('export').disabled=true}}
+keys.forEach(k=>$(k).oninput=calc);$('sample').onclick=()=>{for(const [k,v] of Object.entries({mode:'diag',w:5120,h:2880,diag:27,scale:200}))$(k).value=v;calc()};$('export').onclick=()=>{if(!result)return;let url=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='screen-geometry.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};calc();
+</script></html>

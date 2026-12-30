@@ -1,0 +1,6 @@
+const test=require('node:test'),a=require('node:assert/strict'),M=require('./model.js'),near=(x,y,t=1e-8)=>a.ok(Math.abs(x-y)<t,`${x} vs ${y}`);
+test('equal diameters exact length and speed',()=>{let r=M.solve({d1:100,d2:100,C:300,n1:600});near(r.L,600+100*Math.PI);near(r.theta1,Math.PI);near(r.theta2,Math.PI);near(r.n2,600);near(r.speed,Math.PI)});
+test('unequal diameter tangent and wrap geometry',()=>{let r=M.solve({d1:100,d2:200,C:300,n1:1200});near(r.theta1+r.theta2,2*Math.PI);near(r.span,Math.sqrt(300*300-50*50));near(r.L,2*r.span+50*r.theta1+100*r.theta2);near(r.n2,600);near(r.top1.x-r.bottom1.x,0);near(Math.hypot(r.top1.x,r.top1.y),50);near(r.top1.x*(r.top2.x-r.top1.x)+r.top1.y*(r.top2.y-r.top1.y),0,1e-7)});
+test('swapping diameters preserves length and swaps wrap',()=>{let a=M.solve({d1:100,d2:200,C:300,n1:0}),b=M.solve({d1:200,d2:100,C:300,n1:100});near(a.L,b.L);near(a.theta1,b.theta2);near(a.speed,0);near(b.n2,200)});
+test('overlap and invalid dimensions rejected',()=>{for(let p of [{d1:100,d2:200,C:150,n1:10},{d1:0,d2:200,C:300,n1:10},{d1:100,d2:200,C:300,n1:''}])a.throws(()=>M.solve(p))});
+test('inverse center distance reproduces exact length',()=>{let p={d1:80,d2:210,C:425,n1:1000};near(M.inverse(p.d1,p.d2,M.solve(p).L),p.C,1e-7);a.throws(()=>M.inverse(80,210,100),/目标/);a.throws(()=>M.inverse(80,210,1e9),/目标/)});

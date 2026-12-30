@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),c=require('./core');
+test('segment clamp and degenerate segment',()=>{a.equal(c.segDist([2,1],[0,0],[1,0]),Math.sqrt(2));a.equal(c.segDist([3,4],[0,0],[0,0]),5)})
+test('line and endpoints',()=>{let p=[[0,0],[1,0],[2,0],[3,0]];a.deepEqual(c.rdp(p,0),[p[0],p.at(-1)]);a.deepEqual(c.radial(p,2),[p[0],p.at(-1)]);a.deepEqual(c.rdp([[0,0],[1,2],[2,0]],1),[[0,0],[1,2],[2,0]])})
+test('fixed 256 cases, sample bound, finer grid failure',()=>{const rows=c.experiment(),s=c.summary(rows);a.equal(rows.length,256);a.equal(s.less,256);a.equal(s.violations,0);a.equal(s.fineViolations,41);let w=rows.find(x=>x.rdpFine>x.e+1e-9);a.equal(w.seed,101);a.equal(w.dist,'cluster');a.ok(w.rdpSample<=w.e);a.deepEqual(c.trial(w.kind,w.seed,w.dist,w.e),w)})

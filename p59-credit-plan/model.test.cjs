@@ -1,0 +1,6 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),m=require('./model.js');
+test('precision and parse',()=>{a.equal(m.dec('3.25',''),325);a.equal(m.fmt(550),'5.5');a.equal(m.fmt(0),'0');a.throws(()=>m.parse('A|a|3|-|1\nA|b|2|-|2'));a.throws(()=>m.dec('',''))});
+test('valid chain credits',()=>{let r=m.audit('A|a|3|-|0\nB|b|2|A|1\nC|c|1.5|B|2','6.5','3');a.equal(r.earned,300);a.equal(r.projected,350);a.equal(r.remaining,0);a(r.planValid)});
+test('missing same-term and transitive invalid',()=>{let r=m.audit('A|a|1|Q|1\nB|b|2|A|2\nC|c|2|B|2\nU|u|1|-|-','5','8');a.equal(r.projected,0);a(r.rows[0].issues.some(s=>s.includes('未知')));a(r.rows[1].issues.some(s=>s.includes('自身')));a(r.rows[2].issues.some(s=>s.includes('较早')));a(!r.rows[3].valid)});
+test('Tarjan identifies full SCC and self loop; downstream blocked',()=>{let r=m.audit('A|a|1|B|0\nB|b|1|A,C|0\nC|c|1|B|0\nD|d|1|D|1\nE|e|1|A|2','5','8');a.deepEqual(new Set(r.cycle),new Set(['A','B','C','D']));a.equal(r.earned+r.projected,0);a(r.rows[4].issues.some(s=>s.includes('自身')))});
+test('term cap and unmet target',()=>{let r=m.audit('A|a|3|-|1\nB|b|2|-|1','7','4');a.equal(r.projected,500);a.equal(r.remaining,200);a(r.terms[1].over);a(!r.planValid)});
