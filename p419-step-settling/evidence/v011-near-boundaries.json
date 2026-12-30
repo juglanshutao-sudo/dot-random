@@ -1,0 +1,35 @@
+[
+  {
+    "z": 0.6,
+    "w": 1,
+    "band": 0.09478022484215486,
+    "overshoot": 0.09478022484215487,
+    "peak": 3.9269908169872414,
+    "settle": 2.36855322194502,
+    "lastExtreme": 0,
+    "uncertain": false,
+    "overshootUnderflow": false
+  },
+  {
+    "z": 0.9,
+    "w": 1,
+    "band": 0.001523755820519411,
+    "overshoot": 0.0015237558205194123,
+    "peak": 7.207307841456679,
+    "settle": 7.2073078495289575,
+    "lastExtreme": 1,
+    "uncertain": false,
+    "overshootUnderflow": false
+  },
+  {
+    "z": 0.9999999999999999,
+    "w": 100,
+    "band": 0.02,
+    "overshoot": 0,
+    "peak": 2221441.4690791834,
+    "settle": 0.058339217019173904,
+    "lastExtreme": 0,
+    "uncertain": false,
+    "overshootUnderflow": true
+  }
+]

@@ -1,0 +1,4 @@
+const a=require('node:assert/strict'),{test}=require('node:test'),M=require('./core.js');
+test('placement win',()=>{let g=M.start();for(let i of [0,3,1,4,2])g=M.place(g,i);a.equal(g.result,'win1');a.equal(M.place(g,5),g)});
+test('move edges and repeat',()=>{a.ok(M.adj(0,4));a.ok(!M.adj(1,3));a.ok(!M.adj(0,2));let g=M.start();for(let i of [0,1,2,3,4,8])g=M.place(g,i);a.equal(g.phase,'slide');a.equal(M.slide(g,0,8),g);let s=M.slide(g,2,5);a.equal(s.board[5],1);a.equal(M.undo(s),g)});
+test('third repetition with same side, undo restores history',()=>{let g=M.start();for(let i of [0,1,2,3,4,8])g=M.place(g,i);let steps=[[2,5],[3,6],[5,2],[6,3]];for(let k=0;k<2;k++)for(let [i,j] of steps)g=M.slide(g,i,j);a.equal(g.result,'repeat');g=M.undo(g);a.equal(g.result,'');a.equal(M.slide(g,6,3).result,'repeat')});

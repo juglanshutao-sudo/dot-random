@@ -1,0 +1,4 @@
+const $=id=>document.getElementById(id);
+function nativeTest(r,width,limit){for(let j of ['miter','bevel','round']){$(j).setAttribute('d',r.path);$(j).setAttribute('stroke-width',width)}$('miter').setAttribute('stroke-miterlimit',limit);let y=135-(r.tip+r.bevel)/2; $('guide').setAttribute('d','M105 '+y+' H255');return $('miter').isPointInStroke(new DOMPoint(180,y))}
+function calc(){try{let [a,l,w]=['angle','limit','width'].map(x=>$(x).value.trim()===''?NaN:Number($(x).value)),r=Model.calc(a,l,w),n=nativeTest(r,w,l);$('out').hidden=false;$('status').textContent='比值 '+r.ratio.toFixed(4)+' · 理论 '+r.effective+' · 尖端距 '+r.tip.toFixed(3)+' 用户单位';$('native').textContent='两边界中点原生命中：'+(n?'是':'否')+'（预期 '+(r.effective==='miter'?'是':'否')+'）'}catch(e){$('status').textContent=e.message;$('out').hidden=true}}
+for(let id of ['angle','limit','width'])$(id).oninput=calc;calc()

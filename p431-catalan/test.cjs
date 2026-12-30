@@ -1,0 +1,3 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),{rank,unrank,count}=require('./model')
+test('independent exhaustive strings',()=>{for(let n=0;n<=8;n++){let q=[];for(let mask=0;mask<2**(2*n);mask++){let s='',b=0,ok=true;for(let i=2*n-1;i>=0;i--){let c=mask>>i&1;s+=c?')':'(';b+=c?-1:1;if(b<0)ok=false}if(ok&&b===0)q.push(s)}a.equal(count(n),BigInt(q.length));q.forEach((s,i)=>{a.equal(rank(s).rank,BigInt(i));a.equal(unrank(n,BigInt(i)).word,s)})}})
+test('bounds',()=>{a.throws(()=>rank(')('));a.throws(()=>rank('('));a.throws(()=>unrank(5,count(5)));let n=100;a.equal(rank(unrank(n,count(n)-1n).word).rank,count(n)-1n)})

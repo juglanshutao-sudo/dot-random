@@ -1,0 +1,4 @@
+const Model=(()=>{function trig(deg){let q=deg*Math.PI/180;return [deg===0?0:Math.sin(q),deg===90?0:Math.cos(q)]}
+function integrate(r,deg,N){let [s,c]=trig(deg),x=r*s,z=r*c,sum=0,k=0;for(let i=0;i<N;i++){let a=2*Math.PI*(i+.5)/N,v=1/Math.hypot(x-Math.cos(a),Math.sin(a),z)/N,y=v-k,t=sum+y;k=(t-sum)-y;sum=t}return sum}
+function solve(r,deg,N){if(![r,deg,N].every(Number.isFinite)||r<1.2||r>1000||deg<0||deg>90||!Number.isInteger(N)||N<8||N>4096)throw Error('r/R=1.2–1000；极角0–90°；N=8–4096整数');let [s,c]=trig(deg),numeric=integrate(r,deg,N),ref=integrate(r,deg,8192),refHalf=integrate(r,deg,4096),mono=1/r,quad=mono+(1-3*c*c)/(4*r**3),numericErr=Math.abs(numeric-ref)/ref,monoErr=Math.abs(mono-ref)/ref,quadErr=Math.abs(quad-ref)/ref;return {r,deg,N,numeric,ref,refHalf,refinement:Math.abs(ref-refHalf)/ref,mono,quad,numericErr,monoErr,quadErr,rho:r*s,z:r*c}}
+return {solve,integrate}})();if(typeof module!=='undefined')module.exports=Model;

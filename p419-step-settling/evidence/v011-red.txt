@@ -1,0 +1,38 @@
+✔ 初值与无阻尼 (3.009966ms)
+✔ 临界误差 (0.365175ms)
+✔ 欠阻尼峰值 (0.250822ms)
+✔ 持久带 (15.042429ms)
+✔ 临界邻近 (0.185902ms)
+✔ 非法 (0.474393ms)
+✖ 近极值规范十进制分支 (1.080732ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 380.743455
+
+✖ failing tests:
+
+test at test.cjs:8:1
+✖ 近极值规范十进制分支 (1.080732ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> ([project]/p419-step-settling/test.cjs:8:63)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

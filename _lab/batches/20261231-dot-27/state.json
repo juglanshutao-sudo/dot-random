@@ -7,25 +7,33 @@
       "id": "P417",
       "title": "离轴环势实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p417-ring-multipoles",
+      "entry_sha256": "6840f3298a5d0de38a99204c7508d33d827a8a5161cd92004d6baf431ac5d79c"
     },
     {
       "id": "P418",
       "title": "气体混合熵",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p418-mixing-entropy",
+      "entry_sha256": "9c3d7c733ce25b3a62b03001e6b5543b38e36d1ab7a79489ca414b50ac32d725"
     },
     {
       "id": "P419",
       "title": "二阶阶跃图谱",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p419-step-settling",
+      "entry_sha256": "9671a295b4d21f795616d6eac8806d90914cc2cad074f14bc82215c05e0cbfe5"
     },
     {
       "id": "P420",
       "title": "双层热梁",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p420-bilayer-curvature",
+      "entry_sha256": "9ad5b4d6bc1193beb87f9a608615e2d1ee2ce38ad5363db163091698ee2f9b88"
     },
     {
       "id": "P421",
@@ -39,7 +47,9 @@
       "id": "P422",
       "title": "三子移动棋",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p422-three-shift",
+      "entry_sha256": "892f732eeef1a6db5f478cd840ef2b15dc2d97aa2425f9d694a01dab189daacd"
     },
     {
       "id": "P423",
@@ -53,19 +63,25 @@
       "id": "P424",
       "title": "球面立体投影",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p424-stereo-sphere",
+      "entry_sha256": "a6487dcd93a9deadad35e20d901bc3f1ebb1c90444f365c944afdaa3ae934cf7"
     },
     {
       "id": "P425",
       "title": "CSS多栏观察",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p425-column-fragments",
+      "entry_sha256": "c1eed373878b91fe56c4aaf51ee935bb2babb128ca17d5da4e1c0b1591b9def4"
     },
     {
       "id": "P426",
       "title": "线角笔尖",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p426-join-corner",
+      "entry_sha256": "910b282247e682386134f8a07733aae56a168046ab34401d189aae0268647823"
     },
     {
       "id": "P427",
@@ -79,7 +95,9 @@
       "id": "P428",
       "title": "CSS缓动对照",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p428-ease-curve",
+      "entry_sha256": "c29675c4a1f3aa23dd7fd6e4d6a99ad594c60e04b906788856909d47e39b70ce"
     },
     {
       "id": "P429",
@@ -101,13 +119,17 @@
       "id": "P431",
       "title": "括号排名",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p431-catalan",
+      "entry_sha256": "bca3b6ab0c670582506517895769b125af5b26d345aa3c65a727b72c32d723d2"
     },
     {
       "id": "P432",
       "title": "GF2异或方程",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p432-gf2",
+      "entry_sha256": "8c10ac2348b9080e10af41c9963797b8bdb2785fbc122dd3b4d916ddfc9e2e46"
     }
   ]
 }

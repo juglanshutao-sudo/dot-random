@@ -1,0 +1,6 @@
+const M=(()=>{const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]],adj=(a,b)=>lines.some(l=>Math.abs(l.indexOf(a)-l.indexOf(b))===1&&l.includes(a)&&l.includes(b)),win=(b,p)=>lines.some(l=>l.every(i=>b[i]===p)),key=(b,p)=>b.join('')+':'+p;
+const start=()=>({board:Array(9).fill(0),turn:1,phase:'place',result:'',seen:{},previous:null});function legal(g){let a=[];for(let i=0;i<9;i++)if(g.board[i]===g.turn)for(let j=0;j<9;j++)if(!g.board[j]&&adj(i,j))a.push([i,j]);return a}
+function advance(g,b){let turn=3-g.turn,phase=b.filter(Boolean).length===6?'slide':'place',seen={...g.seen},result=win(b,g.turn)?'win'+g.turn:'';let z={board:b,turn,phase,result,seen,previous:g};if(!result&&phase==='slide'){let k=key(b,turn);seen[k]=(seen[k]||0)+1;if(seen[k]>=3)z.result='repeat';else if(!legal(z).length)z.result='blocked'}return z}
+function place(g,i){if(g.result||g.phase!=='place'||!Number.isInteger(i)||i<0||i>=9||g.board[i])return g;let b=g.board.slice();b[i]=g.turn;return advance(g,b)}
+function slide(g,i,j){if(g.result||g.phase!=='slide'||!legal(g).some(([a,b])=>a===i&&b===j))return g;let b=g.board.slice();b[i]=0;b[j]=g.turn;return advance(g,b)}
+const undo=g=>g.previous||g;return{start,place,slide,legal,adj,undo}})();if(typeof module!=='undefined')module.exports=M;

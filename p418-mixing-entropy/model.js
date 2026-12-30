@@ -1,0 +1,2 @@
+const Model=(()=>{const R=8.314462618;function solve(n1,n2,T,mode){if(![n1,n2,T].every(Number.isFinite)||[n1,n2].some(x=>x<0||x>1e9||x!==0&&x<1e-12)||n1+n2===0||T<1||T>3000||!['same','different'].includes(mode))throw Error('n=0或1e−12–1e9 mol，合计非零；T=1–3000 K');let total=n1+n2,x1=n1/total,x2=n2/total,S1=mode==='different'&&n1>0?R*n1*Math.log1p(n2/n1):0,S2=mode==='different'&&n2>0?R*n2*Math.log1p(n1/n2):0,S=S1+S2,G=-T*S||0;return {n1,n2,T,mode,total,x1,x2,S1,S2,S,G,H:0,Sper:S/total}}
+return {solve,R}})();if(typeof module!=='undefined')module.exports=Model;

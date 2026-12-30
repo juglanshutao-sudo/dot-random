@@ -1,0 +1,2 @@
+const a=require('node:assert/strict'),{test}=require('node:test'),M=require('./core.js');test('inverse and forward',()=>{for(let u of [-10,-1,0,.5,10])for(let v of [-10,0,10]){let p=M.inv(u,v),q=M.forward(...p);a.ok(Math.abs(Math.hypot(...p)-1)<1e-14);a.ok(Math.hypot(q[0]-u,q[1]-v)<1e-11)}a.equal(M.forward(0,0,1),null)});
+test('circle/line equation by inverse samples',()=>{for(let b of [-1,-.1,0,.1,1]){let c=M.circle(b);for(let j=0;j<20;j++){let t=j*Math.PI/10,u=b===0?0:c.x+c.r*Math.cos(t),v=b===0?j-10:c.r*Math.sin(t),p=M.inv(u,v);a.ok(Math.abs(p[0]+b*p[2])<1e-12)}}});
