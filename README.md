@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十三批 · 20261230-dot-13
+
+**16 个新项目独立评审通过；十三批累计 208 个新项目，另有 1 个历史迁移作品。**
+
+[第十三批账本](_lab/batches/20261230-dot-13/state.json) · [独立评审](_lab/reviews/batch-13/) · [最终回归](_lab/batches/20261230-dot-13/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P193 | [节点边缘实验](p193-node-edge/index.html) | 探索研发 | 0.1.0 | 3 |
+| P194 | [绕弧张力谱](p194-wrap-friction/index.html) | 普通 | 0.1.0 | 1 |
+| P195 | [三端等效镜像](p195-star-delta/index.html) | 普通 | 0.1.1 | 1 |
+| P196 | [冷热流交汇](p196-heat-exchanger/index.html) | 普通 | 0.1.0 | 1 |
+| P197 | [算术笼谱](p197-cage-arithmetic/index.html) | 普通 | 0.1.0 | 1 |
+| P198 | [岛数织图](p198-island-numbers/index.html) | 普通 | 0.1.0 | 1 |
+| P199 | [凹角切片实证](p199-ear-triangulation/index.html) | 探索研发 | 0.1.0 | 3 |
+| P200 | [叠格光纹室](p200-moire-studio/index.html) | 普通 | 0.1.0 | 1 |
+| P201 | [字素显微镜](p201-graphemes/index.html) | 普通 | 0.1.0 | 1 |
+| P202 | [围栏巡检台](p202-fence-audit/index.html) | 普通 | 0.1.0 | 1 |
+| P203 | [触发时刻预演台](p203-cron-preview/index.html) | 普通 | 0.1.0 | 1 |
+| P204 | [六位编码验算台](p204-base64/index.html) | 普通 | 0.1.0 | 1 |
+| P205 | [时线连通回滚](p205-dynamic-connect/index.html) | 探索研发 | 0.1.0 | 3 |
+| P206 | [基数估计薄雾](p206-hll/index.html) | 探索研发 | 0.1.0 | 3 |
+| P207 | [时段价值拼图](p207-weighted-interval/index.html) | 普通 | 0.1.0 | 1 |
+| P208 | [树叶序列机](p208-prufer/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、15 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十二批 · 20261230-dot-12
 
 **16 个新项目独立评审通过；十二批累计 192 个新项目，另有 1 个历史迁移作品。**

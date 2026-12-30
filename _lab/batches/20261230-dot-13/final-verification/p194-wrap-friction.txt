@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS ratio
+PASS direction
+PASS zero
+PASS no contact
+PASS threshold
+PASS bounds
+6 passed
+✔ test.cjs (1552.073914ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1636.2613
+
+$ python browser_test.py
+PASS offline 1440/320 direction, inequality, stale clear, invalid, reset

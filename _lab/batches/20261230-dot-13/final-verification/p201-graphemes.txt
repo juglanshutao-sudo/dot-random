@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ combining (81.54758ms)
+✔ flag (0.689652ms)
+✔ family (0.582636ms)
+✔ CRLF (0.239985ms)
+✔ empty limit surrogate (0.561736ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 652.988049
+
+$ python browser_test.py
+PASS family, raw CRLF, empty, mixed multilingual, offline 1440/320

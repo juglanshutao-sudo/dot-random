@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand path/star/two (8.290515ms)
+✔ exhaustive all n≤5 sequences inverse and degree oracle (29.92912ms)
+✔ invalid cycle disconnected duplicate sequence (5.701845ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 470.924025
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

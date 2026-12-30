@@ -1,0 +1,24 @@
+533e74a776522a08fdebdb79891261db2acd8d720d408443ad8d7b8edf396b78  index.html
+48cdcfaee161020a0eb25e84437a802b714ac57f914d5b7e6af4242d5fb23582  model.js
+92c104bebe73bc4edc8705f6e532b7004190ef23fa2bf01fa9e1e61a1d8c0cdc  app.js
+83793d33f693587586ee052a29e1d8ec93c18c95eef5cd62c869ce871f4a560b  evidence/experiment.csv
+5d3904086c8bd706a9fa1d489a54d5e09c57eaed428770734450ed925c46af1d  evidence/experiment.json
+PASS exact nodes
+PASS endpoints
+PASS Runge example
+PASS exp example
+PASS metrics
+PASS bounds
+6 passed
+✔ test.cjs (1597.857971ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1633.151066
+32 archived method runs + 12 extra; 88044 points; exact rounded-node 65-digit Newton oracle max absolute p delta {'uniform': 5.496405719895847e-06, 'cheb': 1.3322676295501878e-15} max fraction of conditioning tolerance 0.014268307765656083
+320 actual extreme degree2/32 and two functions, 2001 points, stale clear, invalid/reset, no error/network/overflow
+1440 actual extreme degree2/32 and two functions, 2001 points, stale clear, invalid/reset, no error/network/overflow

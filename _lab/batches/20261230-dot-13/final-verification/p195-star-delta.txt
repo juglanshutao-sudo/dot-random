@@ -1,0 +1,21 @@
+$ node --test test.cjs
+PASS balanced
+PASS roundtrip
+PASS port measurements
+PASS node voltages
+PASS equal terminal voltages
+PASS invalid
+PASS high common-mode and extreme ratio
+7 passed
+✔ test.cjs (2187.505681ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2199.684415
+
+$ python browser_test.py
+PASS offline 1440/320 topology, terminal currents, stale clear, invalid, reset

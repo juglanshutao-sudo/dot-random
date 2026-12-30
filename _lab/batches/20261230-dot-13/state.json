@@ -1,135 +1,384 @@
 {
   "batch_id": "20261230-dot-13",
-  "baseline_commit": "5d9e127eb17bb47abd4093425e01c97495d48fb5",
-  "status": "研发中，尚无正式验收",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "5d9e127eb17bb47abd4093425e01c97495d48fb5",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P193",
-      "candidate": "Runge/Chebyshev interpolation",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p193-node-edge",
-      "entry_sha256": "533e74a776522a08fdebdb79891261db2acd8d720d408443ad8d7b8edf396b78"
+      "author": "mechanics03",
+      "title": "节点边缘实验",
+      "summary": "双解析函数等距与Chebyshev全局插值误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "533e74a776522a08fdebdb79891261db2acd8d720d408443ad8d7b8edf396b78",
+      "entry_blob_sha": "81112c6322640b7cb1a11c423f639ff25859bd26",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/A/P193.md",
+        "_lab/reviews/batch-13/B/P193.md",
+        "_lab/reviews/batch-13/root/P193.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P194",
-      "candidate": "Capstan绳带摩擦",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p194-wrap-friction",
-      "entry_sha256": "4cea42bc8a130477e65dcf9c9c41b558f131e97f0f0b612cd60feb4979864041"
+      "author": "mechanics03",
+      "title": "绕弧张力谱",
+      "summary": "理想绳带接触角与静摩擦张力指数包络",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "4cea42bc8a130477e65dcf9c9c41b558f131e97f0f0b612cd60feb4979864041",
+      "entry_blob_sha": "ccb3708ac55ee4c0203585eedf82afa77999d56f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/visual03/P194.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P195",
-      "candidate": "Y-Δ等效电阻",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p195-star-delta",
-      "entry_sha256": "8318a90c99e3254110f3fce6daa6de73a23ee06e2aa80c83861298af911c214d"
+      "author": "mechanics03",
+      "title": "三端等效镜像",
+      "summary": "三端无源电阻星三角等效、三对电阻及节点电流验证",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ddac8e3b8fa35ebe88b3a831d7a6c7a86b5d76528b325a30502090795f2b09b0",
+      "entry_blob_sha": "549d370c1ede36bab3e318240a13b9099339ee5a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/visual03/P195.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-13/visual03/P195-v0.1.0.md"
+      ]
     },
     {
       "id": "P196",
-      "candidate": "热交换器NTU-ε",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p196-heat-exchanger",
-      "entry_sha256": "d0c59a4bd85930d320bbfb01c65d73270edc7af4f7100774a1bf195b269d170b"
+      "author": "mechanics03",
+      "title": "冷热流交汇",
+      "summary": "理想并流/逆流ε–NTU、端温与热平衡验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "d0c59a4bd85930d320bbfb01c65d73270edc7af4f7100774a1bf195b269d170b",
+      "entry_blob_sha": "4109df5ea1890bb4fbeb488a64bf2d9705472778",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/utility03/P196.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P197",
-      "candidate": "KenKen",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p197-cage-arithmetic",
-      "entry_sha256": "b88c1ea509ce79a147c40fa54bad0222c34c6f0394e78b199878ed40e0052eb5"
+      "author": "visual03",
+      "title": "算术笼谱",
+      "summary": "四原创唯一算术笼拉丁方谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "b88c1ea509ce79a147c40fa54bad0222c34c6f0394e78b199878ed40e0052eb5",
+      "entry_blob_sha": "b1c1c4cdc04771752fce591102cb6507ecb74c65",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/A/P197.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P198",
-      "candidate": "Fillomino",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p198-island-numbers",
-      "entry_sha256": "a7796859b561111405cd83f4174f2f37253beb8a15005233d452734d5f6f5d5e"
+      "author": "visual03",
+      "title": "岛数织图",
+      "summary": "四原创唯一解Fillomino全数字值域逻辑谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a7796859b561111405cd83f4174f2f37253beb8a15005233d452734d5f6f5d5e",
+      "entry_blob_sha": "17f6d82cb59b490604067329737a716507adb8d7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/A/P198.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P199",
-      "candidate": "耳切vs扇形",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p199-ear-triangulation",
-      "entry_sha256": "cac588b26b58422a68a0b8bc32fbb5f098f6e7cf8ed92718577060c218c06a5e"
+      "author": "visual03",
+      "title": "凹角切片实证",
+      "summary": "40整数简单多边形耳切vs扇形覆盖与面积实证",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "cac588b26b58422a68a0b8bc32fbb5f098f6e7cf8ed92718577060c218c06a5e",
+      "entry_blob_sha": "2b1abcf131b6a6c621d86a59923156948358e420",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/A/P199.md",
+        "_lab/reviews/batch-13/B/P199.md",
+        "_lab/reviews/batch-13/root/P199.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P200",
-      "candidate": "摩尔纹双栅",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p200-moire-studio",
-      "entry_sha256": "1fec14d43cce302b40f3a42589821886a936be6028fbc12d70d4ad3c44b6c14c"
+      "author": "visual03",
+      "title": "叠格光纹室",
+      "summary": "双二维栅格可调周期和旋转、理论频差可视化及SVG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "1fec14d43cce302b40f3a42589821886a936be6028fbc12d70d4ad3c44b6c14c",
+      "entry_blob_sha": "001badb967a5c267c9b3c895163c488a4fa4c51a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/A/P200.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P201",
-      "candidate": "Unicode字素",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p201-graphemes",
-      "entry_sha256": "939b890ff836c635a88154ba48e062819707f778b8e83a7310dbb47578bc99fd"
+      "author": "utility03",
+      "title": "字素显微镜",
+      "summary": "Intl.Segmenter字素簇与UTF16/代码点统计、原始CRLF及多语示例",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "939b890ff836c635a88154ba48e062819707f778b8e83a7310dbb47578bc99fd",
+      "entry_blob_sha": "51f51171d1b1f67858c5d9368bb6c835b11e183c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/B/P201.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P202",
-      "candidate": "Markdown围栏",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p202-fence-audit",
-      "entry_sha256": "a019fe181373ea378ea707dc28597fa961c0a43c9d73e2c5ba7575bdbf8bed85"
+      "author": "utility03",
+      "title": "围栏巡检台",
+      "summary": "Markdown顶层物理围栏诊断与长度、类型、缩进、结束提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a019fe181373ea378ea707dc28597fa961c0a43c9d73e2c5ba7575bdbf8bed85",
+      "entry_blob_sha": "8b67ade06533eeacc95437edc88d9e34d62d0443",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/B/P202.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P203",
-      "candidate": "Cron UTC",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p203-cron-preview",
-      "entry_sha256": "35916f043cfb607ef556f52aea3647bdbc3692109c4a2cc92a3b1e644e459804"
+      "author": "utility03",
+      "title": "触发时刻预演台",
+      "summary": "有限五字段Cron UTC下一触发点、步进、DOM/DOW及闰日边界",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "35916f043cfb607ef556f52aea3647bdbc3692109c4a2cc92a3b1e644e459804",
+      "entry_blob_sha": "b1e9fc9e1dde152875a0ebd8dcb12b3ca48e431e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/B/P203.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P204",
-      "candidate": "Base64严格校验",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p204-base64",
-      "entry_sha256": "f243d188d794b00a11aed34e94a561f65b07980b7e131aad4b1f8ec15cac396d"
+      "author": "utility03",
+      "title": "六位编码验算台",
+      "summary": "Base64两字母表、显式填充、非规范未用位及UTF8/HEX字节验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f243d188d794b00a11aed34e94a561f65b07980b7e131aad4b1f8ec15cac396d",
+      "entry_blob_sha": "a6ffa6c001262a0f17011cfe5360d66d81f54c39",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/B/P204.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P205",
-      "candidate": "Rollback动态连通",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p205-dynamic-connect",
-      "entry_sha256": "6e0afe4c804eb7e7a7e83cdcef55ba1ead291e2b6602273c55b83e1398cb3416"
+      "author": "systems03",
+      "title": "时线连通回滚",
+      "summary": "离线动态连通时间树+rollback DSU与查询重建BFS真实比较",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "6e0afe4c804eb7e7a7e83cdcef55ba1ead291e2b6602273c55b83e1398cb3416",
+      "entry_blob_sha": "493da864e99052166378c96cc24c28ed02d0bd18",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/A/P205.md",
+        "_lab/reviews/batch-13/B/P205.md",
+        "_lab/reviews/batch-13/root/P205.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P206",
-      "candidate": "HyperLogLog",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p206-hll",
-      "entry_sha256": "db23da8b979bb63bd490a1635cd7a2d3606c9282d0e46b50b2e011652df34209"
+      "author": "systems03",
+      "title": "基数估计薄雾",
+      "summary": "HyperLogLog实际寄存器、小基数校正、精确Set及相对误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "db23da8b979bb63bd490a1635cd7a2d3606c9282d0e46b50b2e011652df34209",
+      "entry_blob_sha": "7014274d868bb45106774d951b4ee318fa6c141c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/A/P206.md",
+        "_lab/reviews/batch-13/B/P206.md",
+        "_lab/reviews/batch-13/root/P206.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P207",
-      "candidate": "加权区间调度",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p207-weighted-interval",
-      "entry_sha256": "b7777d0ef4deab963369454c467e7770d5b50c3eca65b260990a450034dc0464"
+      "author": "systems03",
+      "title": "时段价值拼图",
+      "summary": "带权区间排程真实DP、端点规则和最优集合回溯",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b7777d0ef4deab963369454c467e7770d5b50c3eca65b260990a450034dc0464",
+      "entry_blob_sha": "4f681db2390edcbcaacab71cc222322e418f8ed9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/B/P207.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P208",
-      "candidate": "Prüfer树编码",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p208-prufer",
-      "entry_sha256": "0afd741e79c4dd4f39a6f123692b6e8d3d3c6d2d536441ce7d889c7a8481a8f9"
+      "author": "systems03",
+      "title": "树叶序列机",
+      "summary": "Prüfer标准标号树双向编码解码、最小叶步骤与树校验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "0afd741e79c4dd4f39a6f123692b6e8d3d3c6d2d536441ce7d889c7a8481a8f9",
+      "entry_blob_sha": "1805f4f2b18b441279b88143e03af5a1784693fc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-13/B/P208.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 15,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ simple diverse fixed cases ear exact area and sampled coverage (885.248028ms)
+✔ orientation normalization and rejected invalid geometry (0.544937ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1401.000999
+
+$ python browser_test.py
+1440 PASS convex concave data, exact CSV, SVG geometry
+320 PASS convex concave data, exact CSV, SVG geometry

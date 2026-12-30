@@ -1,1 +1,36 @@
-{"id":"P205","title":"时线连通回滚","summary":"离线动态连通时间树+rollback DSU与查询重建BFS真实比较","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p205-dynamic-connect","review":"independent_pending","references":["https://usaco.guide/adv/offline-del","https://cp-algorithms.com/data_structures/deleting_in_log_n.html","https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15850-f18/www/scribes/lecture03.pdf"]}
+{
+  "id": "P205",
+  "title": "时线连通回滚",
+  "summary": "离线动态连通时间树+rollback DSU与查询重建BFS真实比较",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p205-dynamic-connect",
+  "references": [
+    "https://usaco.guide/adv/offline-del",
+    "https://cp-algorithms.com/data_structures/deleting_in_log_n.html",
+    "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15850-f18/www/scribes/lecture03.pdf"
+  ],
+  "batch_id": "20261230-dot-13",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "6e0afe4c804eb7e7a7e83cdcef55ba1ead291e2b6602273c55b83e1398cb3416",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-13/A/P205.md",
+    "_lab/reviews/batch-13/B/P205.md",
+    "_lab/reviews/batch-13/root/P205.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

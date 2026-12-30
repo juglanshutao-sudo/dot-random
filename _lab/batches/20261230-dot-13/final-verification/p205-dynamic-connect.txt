@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ delete reconnect answered correctly (9.249326ms)
+✔ 100 generated sequences independent BFS and answer timestamps (591.711325ms)
+✔ invalid duplicate remove missing and empty (13.406344ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1590.086434
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

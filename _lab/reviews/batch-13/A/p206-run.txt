@@ -1,0 +1,21 @@
+db23da8b979bb63bd490a1635cd7a2d3606c9282d0e46b50b2e011652df34209  index.html
+fb834976241a5ab6b08ea4c68fda70d3e489e47d23269d888e584f3805787f39  model.js
+38f0045f09fd58cd9e151ac53b6fe5eb1def86943bea7ac8a4200c1f39b1cf12  app.js
+fe9f3a81bc5600f1ee079478c73fce00d54402c1f6d3ee8f942289f846aeed6d  evidence/experiment.json
+✔ empty and repeat invariant (14.029608ms)
+✔ independent bit-string register oracle 100 streams (416.279016ms)
+✔ invalid parameters and deterministic (4.154895ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1718.901288
+360 archived + 22 additional register/estimate exact within 1e-12 relative; all streams independent LCG, uint32 vector avalanche/bit_length
+4 MAE 0.22398619428978084 RMSE 0.2685029827452968 max 0.7597242259814876
+6 MAE 0.08991699866748952 RMSE 0.11319025534820877 max 0.4140341475737135
+8 MAE 0.04708769159386736 RMSE 0.06280226863556014 max 0.2441985837067683
+320 actual empty/max10000, full register DOM independent, all four stale invalidations, bad count
+1440 actual empty/max10000, full register DOM independent, all four stale invalidations, bad count

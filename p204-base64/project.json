@@ -1,1 +1,27 @@
-{"id":"P204","batch_id":"20261230-dot-13","path":"p204-base64","title":"六位编码验算台","summary":"Base64两字母表、显式填充、非规范未用位及UTF8/HEX字节验证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P204",
+  "batch_id": "20261230-dot-13",
+  "path": "p204-base64",
+  "title": "六位编码验算台",
+  "summary": "Base64两字母表、显式填充、非规范未用位及UTF8/HEX字节验证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "f243d188d794b00a11aed34e94a561f65b07980b7e131aad4b1f8ec15cac396d",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-13/B/P204.md"
+  ]
+}

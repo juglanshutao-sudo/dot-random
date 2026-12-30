@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ length (1.464976ms)
+✔ different fence (0.22863ms)
+✔ indent/trailing (8.015954ms)
+✔ unclosed (0.355981ms)
+✔ bad backtick info (0.362831ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 949.031997
+
+$ python browser_test.py
+PASS mismatch, proper long fence, EOF, input clear, offline dual viewport

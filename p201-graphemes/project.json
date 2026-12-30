@@ -1,1 +1,27 @@
-{"id":"P201","batch_id":"20261230-dot-13","path":"p201-graphemes","title":"字素显微镜","summary":"Intl.Segmenter字素簇与UTF16/代码点统计、原始CRLF及多语示例","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P201",
+  "batch_id": "20261230-dot-13",
+  "path": "p201-graphemes",
+  "title": "字素显微镜",
+  "summary": "Intl.Segmenter字素簇与UTF16/代码点统计、原始CRLF及多语示例",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "939b890ff836c635a88154ba48e062819707f778b8e83a7310dbb47578bc99fd",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-13/B/P201.md"
+  ]
+}

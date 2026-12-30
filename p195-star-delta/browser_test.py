@@ -9,6 +9,9 @@ with sync_playwright() as p:
   assert pg.locator('#result tr').count()==3;assert pg.locator('#currents tr').count()==3
   pg.locator('#mode').select_option('D');assert '待重算' in pg.locator('#status').inner_text();assert pg.locator('#result tr').count()==0
   pg.locator('#solve').click();assert pg.locator('#result tr').count()==3
+  for id,v in [('r1','.01'),('r2','.01'),('r3','1000000'),('v1','100'),('v2','100'),('v3','100')]:pg.locator('#'+id).fill(v)
+  pg.locator('#solve').click();assert all(float(pg.locator('#currents tr').nth(i).locator('td').nth(1).inner_text())==0 for i in range(3))
+  pg.locator('#v3').fill('99');pg.locator('#solve').click();assert all(float(pg.locator('#currents tr').nth(i).locator('td').nth(3).inner_text())<1e-10 for i in range(3))
   pg.locator('#r1').fill('0');pg.locator('#solve').click();assert pg.locator('#result tr').count()==0
   pg.locator('#reset').click();assert pg.locator('#diagram rect').count()==6
   assert pg.evaluate('document.documentElement.scrollWidth<=innerWidth');pg.screenshot(path=str(r/f'evidence/{name}.png'),full_page=True);assert not err;assert all(x.startswith('file:') for x in req);pg.close()

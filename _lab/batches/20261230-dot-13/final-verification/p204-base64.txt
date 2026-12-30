@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ RFC cases (5.958896ms)
+✔ url (2.677826ms)
+✔ canonical rejects (2.431421ms)
+✔ UTF8 (1.831155ms)
+✔ hex validation (3.058888ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 468.648898
+
+$ python browser_test.py
+PASS multilingual UTF8, URL-safe binary, noncanonical pad bits, stale/illegal, offline dual widths

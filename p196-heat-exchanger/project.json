@@ -1,1 +1,31 @@
-{"id":"P196","batch_id":"20261230-dot-13","path":"p196-heat-exchanger","title":"冷热流交汇","summary":"理想并流/逆流ε–NTU、端温与热平衡验证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P196",
+  "batch_id": "20261230-dot-13",
+  "path": "p196-heat-exchanger",
+  "title": "冷热流交汇",
+  "summary": "理想并流/逆流ε–NTU、端温与热平衡验证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "d0c59a4bd85930d320bbfb01c65d73270edc7af4f7100774a1bf195b269d170b",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-13/utility03/P196.md"
+  ]
+}

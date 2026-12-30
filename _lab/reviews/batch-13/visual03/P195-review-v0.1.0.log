@@ -1,0 +1,14 @@
+1440 checked 24 independent nodal solutions and open-port equivalent resistances; invalid, stale, offline pass
+320 checked 24 independent nodal solutions and open-port equivalent resistances; invalid, stale, offline pass
+DEFECTS 6
+(1440, 'D', [0.01, 0.01, 1000000.0], [100, 100, 99], 'currents', 1, 'Y', '99.99994', '100')
+(1440, 'D', [0.01, 1000000.0, 0.01], [100, 99, 100], 'currents', 0, 'Y', '99.99994', '100')
+(1440, 'D', [0.01, 0.01, 1000000.0], [100, 100, 100], 'currents', 1, 'Y', '-0.0001421085', '0')
+(320, 'D', [0.01, 0.01, 1000000.0], [100, 100, 99], 'currents', 1, 'Y', '99.99994', '100')
+(320, 'D', [0.01, 1000000.0, 0.01], [100, 99, 100], 'currents', 0, 'Y', '99.99994', '100')
+(320, 'D', [0.01, 0.01, 1000000.0], [100, 100, 100], 'currents', 1, 'Y', '-0.0001421085', '0')
+Traceback (most recent call last):
+  File "[review]/visual03/review_p195.py", line 48, in <module>
+    print('DEFECTS',len(defects));print(*defects[:20],sep='\n');assert not defects
+                                                                       ^^^^^^^^^^^
+AssertionError

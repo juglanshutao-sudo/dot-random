@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ touch interval semantics, negatives, ties (1.751166ms)
+✔ 200 random 10 intervals brute subsets both conventions (804.671245ms)
+✔ invalid (5.962984ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1262.74569
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

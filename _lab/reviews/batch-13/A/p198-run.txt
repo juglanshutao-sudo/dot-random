@@ -1,0 +1,20 @@
+a7796859b561111405cd83f4174f2f37253beb8a15005233d452734d5f6f5d5e  index.html
+3a49e09d10eee742f2951445a570ad3b2954e4e5c1d6d0a742c168ab9c94a0c6  core.js
+83283c8f13a84d80472425abdc2026f8d6347326e825a0285244060b33e0c798  ui.js
+✔ 4 original unique levels, no value limit below board area (449.886184ms)
+✔ reject oversized and closed undersized region, accept incomplete possible (1.090566ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 858.38183
+3 unique connected-region exact-cover with equal-size border exclusion, candidates 68
+4 unique connected-region exact-cover with equal-size border exclusion, candidates 45
+4 unique connected-region exact-cover with equal-size border exclusion, candidates 164
+5 unique connected-region exact-cover with equal-size border exclusion, candidates 101
+[{"n": 3, "givens": [0, 5, 1, 0, 3, 0, 0, 0, 0], "solution": [5, 5, 1, 5, 3, 3, 5, 5, 3]}, {"n": 4, "givens": [1, 0, 0, 0, 0, 3, 3, 5, 4, 5, 0, 0, 0, 0, 4, 5], "solution": [1, 2, 2, 1, 3, 3, 3, 5, 4, 5, 5, 5, 4, 4, 4, 5]}, {"n": 4, "givens": [0, 4, 0, 0, 0, 0, 0, 0, 3, 5, 3, 3, 5, 0, 1, 0], "solution": [3, 4, 4, 4, 3, 5, 5, 4, 3, 5, 3, 3, 5, 5, 1, 3]}, {"n": 5, "givens": [1, 5, 5, 0, 3, 0, 5, 0, 2, 0, 4, 5, 0, 4, 3, 0, 1, 0, 4, 4, 0, 0, 0, 2, 1], "solution": [1, 5, 5, 1, 3, 5, 5, 2, 2, 3, 4, 5, 1, 4, 3, 4, 1, 4, 4, 4, 4, 4, 2, 2, 1]}]
+320 four unique Fillomino manual solutions, given lock, impossible island, hint/undo/reset
+1440 four unique Fillomino manual solutions, given lock, impossible island, hint/undo/reset

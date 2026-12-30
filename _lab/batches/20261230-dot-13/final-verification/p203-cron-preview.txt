@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ steps (25.127692ms)
+✔ OR (6.572968ms)
+✔ leap (0.337938ms)
+✔ none (13.004315ms)
+✔ invalid and Sunday (13.226316ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1027.802553
+
+$ python browser_test.py
+PASS step, OR, leap, no match, invalid, offline 1440/320

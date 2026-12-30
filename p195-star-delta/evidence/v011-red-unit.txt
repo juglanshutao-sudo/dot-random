@@ -1,0 +1,35 @@
+PASS balanced
+PASS roundtrip
+PASS port measurements
+PASS node voltages
+PASS equal terminal voltages
+PASS invalid
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ -1.4210854999419097e-12
+- 0
+
+    at [project]/p195-star-delta/test.cjs:7:272
+    at Array.forEach (<anonymous>)
+    at [project]/p195-star-delta/test.cjs:7:254
+    at t ([project]/p195-star-delta/test.cjs:1:98)
+    at Object.<anonymous> ([project]/p195-star-delta/test.cjs:7:160)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: -1.4210854999419097e-12,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
