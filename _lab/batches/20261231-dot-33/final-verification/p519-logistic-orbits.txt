@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ known fixed point, period two, boundary orbit (6.599722ms)
+✔ known period window and sensitive trajectory (1.074752ms)
+✔ invalid values rejected (0.552845ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 235.025908
+
+$ python browser_test.py
+1440 four presets, r4 special seed, invalid/stale/CSV/SVG bbox and no overflow/errors
+320 four presets, r4 special seed, invalid/stale/CSV/SVG bbox and no overflow/errors

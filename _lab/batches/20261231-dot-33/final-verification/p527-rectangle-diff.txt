@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 720 independent per-cell inclusion sums, corner/naive counts, padded boundary & 100-op extremes
+✔ test.cjs (369.21513ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 391.533573
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

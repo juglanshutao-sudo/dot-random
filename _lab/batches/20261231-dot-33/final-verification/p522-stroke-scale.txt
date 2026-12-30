@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ perpendicular factor vs non-scaling (2.385894ms)
+✔ invalid domains (1.551047ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 296.661823
+
+$ python browser_test.py
+72 geometry states /144 actual SVG screenshots with center cross-section coverage and length vs independent perpendicular scaling, invalid/no overflow PASS

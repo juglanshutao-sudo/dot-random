@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ metric counts and extents (3.306645ms)
+✔ bounded text and width (2.872651ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 345.001132
+
+$ python browser_test.py
+56 actual input states /224 native whitespace layouts and every character Range metric, independent anchored collapse/LF/wrap/hanging differences, stale/no overflow PASS

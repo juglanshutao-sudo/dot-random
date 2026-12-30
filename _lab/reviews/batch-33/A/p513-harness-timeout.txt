@@ -1,0 +1,31 @@
+PASS 33e2d714f4b7e63b2ce3339c8d14df9fe930be8018ac8f4f8c184f210d7485b2 27×601 archive full complex physical matrices, 135 complex probes,24 extra 50-digit LU boundary cases, CSV/summary, max amplitude discrepancy 2.4868995751603507e-14 improved/worse/tie 18 9 0
+PASS 33e2d714f4b7e63b2ce3339c8d14df9fe930be8018ac8f4f8c184f210d7485b2 320 five live cases, all four response rows and sampled actual curve coordinates, zero-damping antiresonance and axis bounds, control/invalid/stale, offline
+Traceback (most recent call last):
+  File "[reviews]/A/P513-browser.py", line 12, in <module>
+    pg.locator('#'+id).fill(str(v));assert pg.locator('#rows tr').count()==0
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 18242, in fill
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_locator.py", line 219, in fill
+    return await self._frame.fill(self._selector, strict=True, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 636, in fill
+    await self._fill(**locals_to_params(locals()))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 648, in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#f")
+    - locator resolved to <input id="f" min=".7" max="1.3" value="1" step="any" type="number"/>
+    - fill("0.7")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+

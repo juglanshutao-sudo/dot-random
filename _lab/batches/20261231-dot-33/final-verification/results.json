@@ -1,0 +1,354 @@
+[
+  {
+    "path": "p513-tuned-mass-response",
+    "entry_sha256": "33e2d714f4b7e63b2ce3339c8d14df9fe930be8018ac8f4f8c184f210d7485b2",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p514-cantilever-superposition",
+    "entry_sha256": "9a204476af55e7bf7d5d215a8ccc5b8e73f35e55f555d9fdb877fda432dae469",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p515-annulus-polar-moment",
+    "entry_sha256": "9adf7149805785b984bbec788b0e94e35f8369fd31e91a4548e384af5f24ab18",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p516-wien-rc-filter",
+    "entry_sha256": "0252bc0d9c5e7dbefdd07e60deb7cbb7521bd8c74b8bd862518e9af4320db6f0",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p517-tatami-mats",
+    "entry_sha256": "2ce1c86714cc1bfa0233fac966ef803d0fcbd59e0245666f430f79b5ff2562d0",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p518-hare-hounds",
+    "entry_sha256": "b7c8951090ec476cd78699a9c9f16370bfa913f5f26763c460ac64385666aea2",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p519-logistic-orbits",
+    "entry_sha256": "ef04b933f64c535c1a8ce1f194464beffa9d2cce64118f6e426f93dd31380c4f",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p520-pascal-lucas",
+    "entry_sha256": "1ea61247749aae61cd1c4e71dd9000cb4a0d9e5799e1c116737163d76e17da62",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p521-white-space-geometry",
+    "entry_sha256": "5e8be5de37b39fb3008ff43682c17781cbd158e93683d15c3420a0f4fadc7027",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p522-stroke-scale",
+    "entry_sha256": "7c841af69f91695f9d81d8c23b90dba78d0d7430cc15ff1f9f9a567646bb7711",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p523-color-mix-lab",
+    "entry_sha256": "ae0c9432558c8593bfb9700458a89c7b64ea0817d6409dc37b1b9eaf09ac259c",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p524-focus-visible",
+    "entry_sha256": "3ac6c7a3f4b18caab16e3d927d8de9ef7af5e703ad9749cae36f6ead50587156",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p525-optimal-bst",
+    "entry_sha256": "bb86521533484fa24855c1922053ae324ef63fbfb3c02af09055bc0872d0f1d3",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p526-treap-lab",
+    "entry_sha256": "2be1af24ed3de5732361b19c77e3831a436dee3ee03a5a9c2acd4452a8b07c0b",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p527-rectangle-diff",
+    "entry_sha256": "c020359e778ef878e36cce129ccf1a002398c0290e1dc207e1ca6e46f78f65da",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p528-interval-stab",
+    "entry_sha256": "5247478d100c907d96b4b3065b28c7e5cfbd3549712f5ea2f88be834529f0316",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

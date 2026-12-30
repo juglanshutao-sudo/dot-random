@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:path'),P=process.argv[2],expected=process.argv[3],model=require(path.resolve(P,'model.js'));
+assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(P,'index.html'))).digest('hex'),expected);
+const near=(a,b,tol=1e-10)=>assert(Math.abs(a-b)<=tol*Math.max(1,Math.abs(b)),[a,b]);
+function gauss(f,a,b){const m=(a+b)/2,h=(b-a)/2,k=Math.sqrt(3/5);return h*(5/9*f(m-h*k)+8/9*f(m)+5/9*f(m+h*k))}
+let cases=0;for(const R of [1,1.001,2.2,8,40,99,300,777.7,1000])for(let j=0;j<=100;j++){const q=.001+.999*j/100,z=model.solve(R,q),r=R*(1-q),A=gauss(x=>2*Math.PI*x,r,R),J=gauss(x=>2*Math.PI*x*x*x,r,R),rm=(R+r)/2,t=R-r,thin=2*Math.PI*rm*rm*rm*t,outer=2*Math.PI*R*R*R*t;near(z.ri,r);near(z.A,A);near(z.exact,J);near(z.k,Math.sqrt(J/A));near(z.thin,thin);near(z.outer,outer);near(z.err,thin/J-1);near(z.wrong,outer/J-1);near(z.correction,J-thin,1e-7);assert(z.err<0&&z.wrong>0);cases++}
+const solid=model.solve(1,1);near(solid.err,-.5);near(solid.wrong,3);assert.throws(()=>model.solve(1,0));assert.throws(()=>model.solve(1001,.1));console.log({cases,quadrature:'3-node Gauss-Legendre radial integral',solid:'PASS -0.5/+3',invalid:'PASS'});

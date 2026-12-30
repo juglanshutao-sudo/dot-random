@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ style classification uses native state flags (1.046446ms)
+✔ bounded log and no sensitive key logging (0.367674ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 154.528267
+
+$ python browser_test.py
+28 actual keyboard/pointer focus states, computed outline, label delegation, disabled skip, bounded log and no overflow PASS

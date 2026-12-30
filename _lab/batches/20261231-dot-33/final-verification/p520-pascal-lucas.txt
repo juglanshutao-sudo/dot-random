@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all coefficients via recurrence vs Lucas, row and block counts (161.041025ms)
+✔ independent exact bigint samples including known Lucas example (19.090612ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 472.204868
+
+$ python browser_test.py
+1440 5 primes and depths, exact selected residues/counts, stale/invalid/PNG download, no overflow/errors
+320 5 primes and depths, exact selected residues/counts, stale/invalid/PNG download, no overflow/errors

@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三十三批 · 20261231-dot-33
+
+**16 个新项目独立评审通过；三十三批累计 528 个新项目，另有 1 个历史迁移作品。**
+
+[第三十三批账本](_lab/batches/20261231-dot-33/state.json) · [独立评审](_lab/reviews/batch-33/) · [最终回归](_lab/batches/20261231-dot-33/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P513 | [双振子吸振频谱](p513-tuned-mass-response/index.html) | 探索研发 | 0.1.0 | 3 |
+| P514 | [悬臂端载叠加曲线](p514-cantilever-superposition/index.html) | 普通 | 0.1.0 | 1 |
+| P515 | [圆环极惯性矩尺](p515-annulus-polar-moment/index.html) | 普通 | 0.1.0 | 1 |
+| P516 | [文氏RC选频双谱](p516-wien-rc-filter/index.html) | 普通 | 0.1.0 | 1 |
+| P517 | [畳形拼域](p517-tatami-mats/index.html) | 普通 | 0.1.0 | 1 |
+| P518 | [十一点追逃](p518-hare-hounds/index.html) | 普通 | 0.1.0 | 1 |
+| P519 | [离散增长分岔实验](p519-logistic-orbits/index.html) | 探索研发 | 0.1.0 | 3 |
+| P520 | [帕斯卡余数织图](p520-pascal-lucas/index.html) | 普通 | 0.1.0 | 1 |
+| P521 | [空白行态显微台](p521-white-space-geometry/index.html) | 普通 | 0.1.0 | 1 |
+| P522 | [描边缩放显影台](p522-stroke-scale/index.html) | 普通 | 0.1.0 | 1 |
+| P523 | [颜色混合三镜实验室](p523-color-mix-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P524 | [焦点显隐观察台](p524-focus-visible/index.html) | 普通 | 0.1.0 | 1 |
+| P525 | [频率择根实验台](p525-optimal-bst/index.html) | 探索研发 | 0.1.0 | 3 |
+| P526 | [随机树拆合台](p526-treap-lab/index.html) | 普通 | 0.1.0 | 1 |
+| P527 | [矩形加值印记](p527-rectangle-diff/index.html) | 普通 | 0.1.0 | 1 |
+| P528 | [闭区间穿点](p528-interval-stab/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三十二批 · 20261231-dot-32
 
 **16 个新项目独立评审通过；三十二批累计 512 个新项目，另有 1 个历史迁移作品。**

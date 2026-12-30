@@ -1,0 +1,17 @@
+$ node --test test.cjs
+{ hare: 198, hounds: 2 } moves 4606
+✔ classic graph, allowed forward, sideways only (2.016808ms)
+✔ trap, escape, ten vertical stalls (0.425031ms)
+✔ independent all graph edge legality and terminal random runs (76.677318ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 230.453009
+
+$ python browser_test.py
+1440 both hare/hounds full terminal replay, undo/reset, touch hit areas, no overflow/errors
+320 both hare/hounds full terminal replay, undo/reset, touch hit areas, no overflow/errors

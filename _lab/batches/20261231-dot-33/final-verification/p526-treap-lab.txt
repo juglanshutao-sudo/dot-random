@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 4800 independent Set/LCG/Cartesian-tree canonical witness and split/merge checks
+✔ test.cjs (398.991182ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 418.47713
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

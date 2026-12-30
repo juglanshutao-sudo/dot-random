@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four corner forbidden, shape rules (3.079015ms)
+✔ all levels independently unique (12.340362ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 367.88665
+
+$ python browser_test.py
+1440 4 uniquely solved full tile placements, hint undo reset, no overflow/errors
+320 4 uniquely solved full tile placements, hint undo reset, no overflow/errors

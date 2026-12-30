@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 286 full integer point-set enumeration oracle, closed endpoints, duplicates, disjoint witness and maximum input
+✔ test.cjs (699.213485ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 721.864238
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,103 +1,382 @@
 {
   "batch_id": "20261231-dot-33",
-  "base_commit": "637f8130029bd82ed7504047eddc7f39167d8076",
-  "status": "all_sources_checkpointed_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "637f8130029bd82ed7504047eddc7f39167d8076",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P513",
-      "status": "source_checkpoint_not_accepted",
       "path": "p513-tuned-mass-response",
-      "entry_sha256": "33e2d714f4b7e63b2ce3339c8d14df9fe930be8018ac8f4f8c184f210d7485b2"
+      "author": "engineering28",
+      "title": "双振子吸振频谱",
+      "summary": "理想受迫主振子与附加吸振子：调谐、阻尼及有限扫频峰值实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "33e2d714f4b7e63b2ce3339c8d14df9fe930be8018ac8f4f8c184f210d7485b2",
+      "entry_blob_sha": "7d9a469d0d7313ab16c5a5aaeaca4391e1260524",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/A/P513.md",
+        "_lab/reviews/batch-33/B/P513.md",
+        "_lab/reviews/batch-33/root/P513.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P514",
-      "status": "source_checkpoint_not_accepted",
       "path": "p514-cantilever-superposition",
-      "entry_sha256": "9a204476af55e7bf7d5d215a8ccc5b8e73f35e55f555d9fdb877fda432dae469"
+      "author": "engineering28",
+      "title": "悬臂端载叠加曲线",
+      "summary": "理想悬臂梁自由端力与端弯矩的带符号弹性线、转角及曲率",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "9a204476af55e7bf7d5d215a8ccc5b8e73f35e55f555d9fdb877fda432dae469",
+      "entry_blob_sha": "7c893b26b6bb50cdae9a41fa11153e9e17263457",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/systems28/P514.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P515",
-      "status": "source_checkpoint_not_accepted",
       "path": "p515-annulus-polar-moment",
-      "entry_sha256": "9adf7149805785b984bbec788b0e94e35f8369fd31e91a4548e384af5f24ab18"
+      "author": "engineering28",
+      "title": "圆环极惯性矩尺",
+      "summary": "圆环截面精确极惯性矩与平均半径薄环近似、外半径误用对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "9adf7149805785b984bbec788b0e94e35f8369fd31e91a4548e384af5f24ab18",
+      "entry_blob_sha": "e3d92388efadf2ceaa816c6a0d5b0fe9ee6fc6e0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/systems28/P515.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P516",
-      "status": "source_checkpoint_not_accepted",
       "path": "p516-wien-rc-filter",
-      "entry_sha256": "0252bc0d9c5e7dbefdd07e60deb7cbb7521bd8c74b8bd862518e9af4320db6f0"
+      "author": "engineering28",
+      "title": "文氏RC选频双谱",
+      "summary": "理想无源文氏串并RC网络的幅相响应、峰值频率与相对半功率点",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "0252bc0d9c5e7dbefdd07e60deb7cbb7521bd8c74b8bd862518e9af4320db6f0",
+      "entry_blob_sha": "510c2109046c091e935ebd421c6fa49bb518e426",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/root/P516.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P517",
-      "status": "source_checkpoint_not_accepted",
       "path": "p517-tatami-mats",
-      "entry_sha256": "2ce1c86714cc1bfa0233fac966ef803d0fcbd59e0245666f430f79b5ff2562d0"
+      "author": "visual28",
+      "title": "畳形拼域",
+      "summary": "4关原创唯一Tatamibari符号方向矩形，含四角禁止规则",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "2ce1c86714cc1bfa0233fac966ef803d0fcbd59e0245666f430f79b5ff2562d0",
+      "entry_blob_sha": "f14310c45c6a83e8e0cef30a83d287de29df50bd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/A/P517.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P518",
-      "status": "source_checkpoint_not_accepted",
       "path": "p518-hare-hounds",
-      "entry_sha256": "b7c8951090ec476cd78699a9c9f16370bfa913f5f26763c460ac64385666aea2"
+      "author": "visual28",
+      "title": "十一点追逃",
+      "summary": "经典11节点 Hare and Hounds 双人追逃及连续竖移判定",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "b7c8951090ec476cd78699a9c9f16370bfa913f5f26763c460ac64385666aea2",
+      "entry_blob_sha": "6bda4866248d9704bccd95ccc27765a6c6c17bab",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/A/P518.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P519",
-      "status": "source_checkpoint_not_accepted",
       "path": "p519-logistic-orbits",
-      "entry_sha256": "ef04b933f64c535c1a8ce1f194464beffa9d2cce64118f6e426f93dd31380c4f"
+      "author": "visual28",
+      "title": "离散增长分岔实验",
+      "summary": "36对离散 logistic map 初值扰动、有限Lyapunov与周期候选实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ef04b933f64c535c1a8ce1f194464beffa9d2cce64118f6e426f93dd31380c4f",
+      "entry_blob_sha": "7106ea287425bf4b669c93ab8cc16344f369d80a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/A/P519.md",
+        "_lab/reviews/batch-33/B/P519.md",
+        "_lab/reviews/batch-33/root/P519.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P520",
-      "status": "source_checkpoint_not_accepted",
       "path": "p520-pascal-lucas",
-      "entry_sha256": "1ea61247749aae61cd1c4e71dd9000cb4a0d9e5799e1c116737163d76e17da62"
+      "author": "visual28",
+      "title": "帕斯卡余数织图",
+      "summary": "5素数模Pascal三角、Lucas逐位同余与非零计数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "1ea61247749aae61cd1c4e71dd9000cb4a0d9e5799e1c116737163d76e17da62",
+      "entry_blob_sha": "8f1dcbd91da8e1d7f0328df005dbda991ad6ffa7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/A/P520.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P521",
-      "status": "source_checkpoint_not_accepted",
       "path": "p521-white-space-geometry",
-      "entry_sha256": "5e8be5de37b39fb3008ff43682c17781cbd158e93683d15c3420a0f4fadc7027"
+      "author": "utility28",
+      "title": "空白行态显微台",
+      "summary": "CSS white-space 四模式真实空白折叠/断行Range几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "5e8be5de37b39fb3008ff43682c17781cbd158e93683d15c3420a0f4fadc7027",
+      "entry_blob_sha": "a5963e76d1f911975752199c1da0cae1adffc7ba",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/B/P521.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P522",
-      "status": "source_checkpoint_not_accepted",
       "path": "p522-stroke-scale",
-      "entry_sha256": "7c841af69f91695f9d81d8c23b90dba78d0d7430cc15ff1f9f9a567646bb7711"
+      "author": "utility28",
+      "title": "描边缩放显影台",
+      "summary": "SVG non-scaling-stroke 与普通描边实际截图法向像素对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "7c841af69f91695f9d81d8c23b90dba78d0d7430cc15ff1f9f9a567646bb7711",
+      "entry_blob_sha": "6b76ebdfc5fd2794e39b807fd5bad4421045fd88",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/B/P522.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P523",
-      "status": "source_checkpoint_not_accepted",
       "path": "p523-color-mix-lab",
-      "entry_sha256": "ae0c9432558c8593bfb9700458a89c7b64ea0817d6409dc37b1b9eaf09ac259c"
+      "author": "utility28",
+      "title": "颜色混合三镜实验室",
+      "summary": "CSS color-mix 三空间原生像素及独立XYZ色转换实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ae0c9432558c8593bfb9700458a89c7b64ea0817d6409dc37b1b9eaf09ac259c",
+      "entry_blob_sha": "8dc54d27c49ba99a624e74bdc40292a503e6021b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/A/P523.md",
+        "_lab/reviews/batch-33/B/P523.md",
+        "_lab/reviews/batch-33/root/P523.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P524",
-      "status": "source_checkpoint_not_accepted",
       "path": "p524-focus-visible",
-      "entry_sha256": "3ac6c7a3f4b18caab16e3d927d8de9ef7af5e703ad9749cae36f6ead50587156"
+      "author": "utility28",
+      "title": "焦点显隐观察台",
+      "summary": "原生键盘/指针focus-visible及实际computed outline观察",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "3ac6c7a3f4b18caab16e3d927d8de9ef7af5e703ad9749cae36f6ead50587156",
+      "entry_blob_sha": "f02a5278278363f7a9267b70c6bc3247f0b592dc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/B/P524.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P525",
-      "status": "source_checkpoint_not_accepted",
       "path": "p525-optimal-bst",
-      "entry_sha256": "bb86521533484fa24855c1922053ae324ef63fbfb3c02af09055bc0872d0f1d3"
+      "author": "systems28",
+      "title": "频率择根实验台",
+      "summary": "固定成功频率最佳BST动态规划与加权中位贪心探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "bb86521533484fa24855c1922053ae324ef63fbfb3c02af09055bc0872d0f1d3",
+      "entry_blob_sha": "5b19e9d3fe6650796ee4c012d36cccc3fc46214b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/A/P525.md",
+        "_lab/reviews/batch-33/B/P525.md",
+        "_lab/reviews/batch-33/root/P525.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P526",
-      "status": "source_checkpoint_not_accepted",
       "path": "p526-treap-lab",
-      "entry_sha256": "2be1af24ed3de5732361b19c77e3831a436dee3ee03a5a9c2acd4452a8b07c0b"
+      "author": "systems28",
+      "title": "随机树拆合台",
+      "summary": "种子Treap查找插删与真实split/merge回放",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2be1af24ed3de5732361b19c77e3831a436dee3ee03a5a9c2acd4452a8b07c0b",
+      "entry_blob_sha": "61978ec8b9790af504271af83851f794c21f1a11",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/B/P526.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P527",
-      "status": "source_checkpoint_not_accepted",
       "path": "p527-rectangle-diff",
-      "entry_sha256": "c020359e778ef878e36cce129ccf1a002398c0290e1dc207e1ca6e46f78f65da"
+      "author": "systems28",
+      "title": "矩形加值印记",
+      "summary": "二维差分四角批量矩形加值与朴素逐格核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c020359e778ef878e36cce129ccf1a002398c0290e1dc207e1ca6e46f78f65da",
+      "entry_blob_sha": "7b3409e505a8209198f761b8e460ea3cfc9b2714",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/B/P527.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P528",
-      "status": "source_checkpoint_not_accepted",
       "path": "p528-interval-stab",
-      "entry_sha256": "5247478d100c907d96b4b3065b28c7e5cfbd3549712f5ea2f88be834529f0316"
+      "author": "systems28",
+      "title": "闭区间穿点",
+      "summary": "闭区间最少刺点贪心、互不相交下界证书",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5247478d100c907d96b4b3065b28c7e5cfbd3549712f5ea2f88be834529f0316",
+      "entry_blob_sha": "122ceacf454cf669902df108756e4a84fd48451f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-33/B/P528.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

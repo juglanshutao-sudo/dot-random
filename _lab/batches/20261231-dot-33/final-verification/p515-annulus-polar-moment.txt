@@ -1,0 +1,14 @@
+$ node --test test.cjs
+PASS 177 assertions: radial Simpson independent integral, exact correction, scaling, solid/thin signs, input bounds
+✔ test.cjs (199.824092ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 218.656345
+
+$ python browser_test.py
+PASS actual offline 1440/320, alternate input, invalid data, stale clear, reset, SVG bounds
