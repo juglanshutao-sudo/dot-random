@@ -1,0 +1,4 @@
+3a4d3541816a3df84c0939266273eb13a7ac78198d1bdbcd97f7d1dea1266cf9  index.html
+PASS native stacking 6 cases, nested vs auto, negative/tie, stale/invalid, offline dual widths
+{"sha256": "3a4d3541816a3df84c0939266273eb13a7ac78198d1bdbcd97f7d1dea1266cf9", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM / P329\n层叠隔舱\nz-index 嵌套层级与真实浏览器命中\n父层 A\n整数\nauto\nA z子层 C z兄弟 B z比较\n\n已在真实重叠中心点核验\n\n重叠中心点\n\n模型 B / 浏览器 B · 吻合\n\n限定A、B"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM / P329\n层叠隔舱\nz-index 嵌套层级与真实浏览器命中\n父层 A\n整数\nauto\nA z子层 C z兄弟 B z比较\n\n已在真实重叠中心点核验\n\n重叠中心点\n\n模型 B / 浏览器 B · 吻合\n\n限定A、B"}, "errors": [], "external_requests": []}]}
+PASS independent 100 native stacking cases at both widths from P329-oracle.py (separate run)

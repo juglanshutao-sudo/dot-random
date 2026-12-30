@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十一批 · 20261230-dot-21
+
+**16 个新项目独立评审通过；二十一批累计 336 个新项目，另有 1 个历史迁移作品。**
+
+[第二十一批账本](_lab/batches/20261230-dot-21/state.json) · [独立评审](_lab/reviews/batch-21/) · [最终回归](_lab/batches/20261230-dot-21/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P321 | [刚体守恒漂移台](p321-rotation-invariants/index.html) | 探索研发 | 0.1.0 | 3 |
+| P322 | [声管模态光谱](p322-pipe-harmonics/index.html) | 普通 | 0.1.0 | 1 |
+| P323 | [二极管交点实验台](p323-diode-intersection/index.html) | 普通 | 0.1.0 | 1 |
+| P324 | [曲柄滑块运动尺](p324-crank-kinematics/index.html) | 普通 | 0.1.0 | 1 |
+| P325 | [点链数独](p325-dot-sudoku/index.html) | 普通 | 0.1.0 | 1 |
+| P326 | [双堆轨迹](p326-two-heaps/index.html) | 普通 | 0.1.0 | 1 |
+| P327 | [调色板分组实验](p327-palette-clusters/index.html) | 探索研发 | 0.1.0 | 3 |
+| P328 | [球面大圆](p328-great-circle/index.html) | 普通 | 0.1.0 | 1 |
+| P329 | [层叠隔舱](p329-stacking/index.html) | 普通 | 0.1.0 | 1 |
+| P330 | [权限位推演纸](p330-mode-bits/index.html) | 普通 | 0.1.0 | 1 |
+| P331 | [分片汇流实验](p331-stream-merge/index.html) | 探索研发 | 0.1.0 | 3 |
+| P332 | [公式搬位图](p332-a1-copy/index.html) | 普通 | 0.1.0 | 1 |
+| P333 | [像素群岛](p333-ccl/index.html) | 探索研发 | 0.1.0 | 3 |
+| P334 | [回文镜窗](p334-manacher/index.html) | 普通 | 0.1.0 | 1 |
+| P335 | [三乘分解](p335-karatsuba-poly/index.html) | 普通 | 0.1.0 | 1 |
+| P336 | [阶乘密码尺](p336-lehmer/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十批 · 20261230-dot-20
 
 **16 个新项目独立评审通过；二十批累计 320 个新项目，另有 1 个历史迁移作品。**

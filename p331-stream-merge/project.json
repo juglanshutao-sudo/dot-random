@@ -1,1 +1,31 @@
-{"id":"P331","batch_id":"20261230-dot-21","path":"p331-stream-merge","title":"分片汇流实验","summary":"288组合heap k-way与pairwise稳定日志合并真实比较数","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P331",
+  "batch_id": "20261230-dot-21",
+  "path": "p331-stream-merge",
+  "title": "分片汇流实验",
+  "summary": "288组合heap k-way与pairwise稳定日志合并真实比较数",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "a37cc97b5f20f2db53a9bf989b7ff0c627ad1721c5a9d281f6bc99f8f2d148b8",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-21/A/P331.md",
+    "_lab/reviews/batch-21/B/P331.md",
+    "_lab/reviews/batch-21/root/P331.md"
+  ]
+}

@@ -1,0 +1,5 @@
+371d1c5013dc410bde43c065ad39376ba0de960abf6dc39ac1c171508ad957ea  index.html
+PASS 254 independent exhaustive palindrome substring enumerations: Unicode / empty / repeats/earliest tie, both radius arrays
+desktop PASS
+mobile PASS
+{"sha256": "371d1c5013dc410bde43c065ad39376ba0de960abf6dc39ac1c171508ad957ea", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 334 / MANACHER\n回文镜窗\n\n最长连续回文：镜像半径复用 vs 每个中心从头扩展。\n\n文本找最长回文\n\n长度 3；起点 0；回文 aba\n\nManacher 比较 28；朴素比较 28\n\n原文与选中回文\na"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 334 / MANACHER\n回文镜窗\n\n最长连续回文：镜像半径复用 vs 每个中心从头扩展。\n\n文本找最长回文\n\n长度 3；起点 0；回文 aba\n\nManacher 比较 28；朴素比较 28\n\n原文与选中回文\na"}, "errors": [], "external_requests": []}]}

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ nested stays below (4.443618ms)
+✔ auto spills (0.812622ms)
+✔ tie later (0.121986ms)
+✔ negative (0.087487ms)
+✔ invalid (0.577536ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 583.776815
+
+$ python browser_test.py
+PASS native stacking 6 cases, nested vs auto, negative/tie, stale/invalid, offline dual widths

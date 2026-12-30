@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 主轴定常 (53.138794ms)
+✔ 导数与守恒 (0.965487ms)
+✔ 球对称 (6.303356ms)
+✔ 非对称 RK4 精度 (35.330751ms)
+✔ 粗 Euler 可增长 (0.341774ms)
+✔ 非法物理参数 (1.471337ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1671.318737
+
+$ python browser_test.py
+PASS offline 1440/320 axis, coarse trajectory, bounds, stale clear, reset

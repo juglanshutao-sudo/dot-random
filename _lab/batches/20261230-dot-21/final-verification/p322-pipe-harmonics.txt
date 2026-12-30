@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ 双开基频 (9.363312ms)
+✔ 单闭基频及第三谐波 (9.780897ms)
+✔ 双闭基频 (2.390692ms)
+✔ 压力边界 (0.312348ms)
+✔ 位移边界 (1.505757ms)
+✔ 输入拒绝 (2.143814ms)
+✔ 声压与位移空间导数负号 (0.294237ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 948.281565
+
+$ python browser_test.py
+PASS offline 1440/320 open/closed harmonics, extremes, stale clear, invalid, reset

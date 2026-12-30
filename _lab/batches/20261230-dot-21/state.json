@@ -1,135 +1,382 @@
 {
   "batch_id": "20261230-dot-21",
-  "base_commit": "15d7d3146957f0caf11116244fde78313ad48da2",
-  "status": "in_progress",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "15d7d3146957f0caf11116244fde78313ad48da2",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P321",
-      "concept": "刚体自由转动积分实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p321-rotation-invariants",
-      "entry_sha256": "3fbad39259b9feca5017883055fc6972d5c2da2ecc4a90599deb691355b07353"
+      "author": "mechanics03",
+      "title": "刚体守恒漂移台",
+      "summary": "无外力矩Euler方程的显式Euler/RK4不变量漂移与高精度轨迹对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "3fbad39259b9feca5017883055fc6972d5c2da2ecc4a90599deb691355b07353",
+      "entry_blob_sha": "a64633f73546b75f82d043dacf8e66d43035e491",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/A/P321.md",
+        "_lab/reviews/batch-21/B/P321.md",
+        "_lab/reviews/batch-21/root/P321.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P322",
-      "concept": "开闭声管驻波",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p322-pipe-harmonics",
-      "entry_sha256": "6561f49d50d8e4199798c52382c25a63f0ac9c0e25bb39e91188778933decf87"
+      "author": "mechanics03",
+      "title": "声管模态光谱",
+      "summary": "理想开闭声管共振模态及声压与粒子位移驻波对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "6561f49d50d8e4199798c52382c25a63f0ac9c0e25bb39e91188778933decf87",
+      "entry_blob_sha": "776be44a34b958beb99eb316cdc29482c015abf7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/visual03/P322.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P323",
-      "concept": "二极管负载线",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p323-diode-intersection",
-      "entry_sha256": "622bd6e6b7a2272714824d23017c7bf541f772da77600161f34da4f16b5d59ad"
+      "author": "mechanics03",
+      "title": "二极管交点实验台",
+      "summary": "理想Shockley二极管与电阻负载线唯一工作点、局部交点及KVL残差",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "622bd6e6b7a2272714824d23017c7bf541f772da77600161f34da4f16b5d59ad",
+      "entry_blob_sha": "ac0dc972f843c73a7c620ee198e5a9162001d556",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/visual03/P323.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P324",
-      "concept": "滑块曲柄运动学",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p324-crank-kinematics",
-      "entry_sha256": "6e5efc29cd2bcce099c0f6e37fa3986753999a3b430f16f83628ea4238d538fb"
+      "author": "mechanics03",
+      "title": "曲柄滑块运动尺",
+      "summary": "理想同轴曲柄滑块右装配几何及精确速度加速度曲线",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "6e5efc29cd2bcce099c0f6e37fa3986753999a3b430f16f83628ea4238d538fb",
+      "entry_blob_sha": "479617daba9c9e2ae811b103c974af91fd93b07c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/utility03/P324.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P325",
-      "concept": "点阵数独",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p325-dot-sudoku",
-      "entry_sha256": "98faff52ab6381ac747474210adf7ef51dec03e8f03ae8d808f2f91fd7a14c11"
+      "author": "visual03",
+      "title": "点链数独",
+      "summary": "原创四关4×4全点Kropki，白/黑/双点/无点唯一解",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "98faff52ab6381ac747474210adf7ef51dec03e8f03ae8d808f2f91fd7a14c11",
+      "entry_blob_sha": "9b3031f166e659a3c3290b3b2ec324ce72c19ca3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/A/P325.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P326",
-      "concept": "双堆棋局",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p326-two-heaps",
-      "entry_sha256": "61a1264b0e391dadd40a6a0b1d7e16fdd00e7e81b8a2d80c2e15f7251bcfc936"
+      "author": "visual03",
+      "title": "双堆轨迹",
+      "summary": "Wythoff双堆同屏博弈与441状态最优策略，可提示撤销",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "61a1264b0e391dadd40a6a0b1d7e16fdd00e7e81b8a2d80c2e15f7251bcfc936",
+      "entry_blob_sha": "338eac0f8dd2e1f750d4c27e4fa48fcb9a5473f5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/A/P326.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P327",
-      "concept": "调色板量化实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p327-palette-clusters",
-      "entry_sha256": "6f2f32d0160648b7240ccfff3da87d6a9129ef7f2a77723885039b6896122596"
+      "author": "visual03",
+      "title": "调色板分组实验",
+      "summary": "30组固定合成RGB同K中值切分与迭代K-means，真实最近色重构MSE",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "6f2f32d0160648b7240ccfff3da87d6a9129ef7f2a77723885039b6896122596",
+      "entry_blob_sha": "a6128d3e1952c1f5b31991163efa4dc461eff4c7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/A/P327.md",
+        "_lab/reviews/batch-21/B/P327.md",
+        "_lab/reviews/batch-21/root/P327.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P328",
-      "concept": "球面大圆",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p328-great-circle",
-      "entry_sha256": "4d9f409fe1dda2f504f7ec7f47d93f4451e0cd6862da83a9daa5496fb29b1502"
+      "author": "visual03",
+      "title": "球面大圆",
+      "summary": "单位球大圆与较短测地弧、旋转正交投影及弦弧对比",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "4d9f409fe1dda2f504f7ec7f47d93f4451e0cd6862da83a9daa5496fb29b1502",
+      "entry_blob_sha": "ea8ff2c36a97bdd1aed19ddeae836bf015f4fa84",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/A/P328.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P329",
-      "concept": "层叠上下文",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p329-stacking",
-      "entry_sha256": "3a4d3541816a3df84c0939266273eb13a7ac78198d1bdbcd97f7d1dea1266cf9"
+      "author": "utility03",
+      "title": "层叠隔舱",
+      "summary": "限定CSS stacking context层次真实命中对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "3a4d3541816a3df84c0939266273eb13a7ac78198d1bdbcd97f7d1dea1266cf9",
+      "entry_blob_sha": "950b84cc438b786f15776059545e4dcddba87eb9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/B/P329.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P330",
-      "concept": "权限符号计算",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p330-mode-bits",
-      "entry_sha256": "3c9b6bfbee737c057e474094c070e5700fa958cdcdf6c6344ec3b3d064a67292"
+      "author": "utility03",
+      "title": "权限位推演纸",
+      "summary": "课堂普通文件chmod符号权限有限模拟和临时stat核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "3c9b6bfbee737c057e474094c070e5700fa958cdcdf6c6344ec3b3d064a67292",
+      "entry_blob_sha": "494f9c7daa983efb61a3a6703ce0ed1f580752e1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/B/P330.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P331",
-      "concept": "有序分片归并实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p331-stream-merge",
-      "entry_sha256": "a37cc97b5f20f2db53a9bf989b7ff0c627ad1721c5a9d281f6bc99f8f2d148b8"
+      "author": "utility03",
+      "title": "分片汇流实验",
+      "summary": "288组合heap k-way与pairwise稳定日志合并真实比较数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a37cc97b5f20f2db53a9bf989b7ff0c627ad1721c5a9d281f6bc99f8f2d148b8",
+      "entry_blob_sha": "55ca993f92cdf44b9bf2575930e9a55c277b9a80",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/A/P331.md",
+        "_lab/reviews/batch-21/B/P331.md",
+        "_lab/reviews/batch-21/root/P331.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P332",
-      "concept": "A1引用平移",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p332-a1-copy",
-      "entry_sha256": "82a58d4b62fb6e9dbca26f7f08714a6676e6037292c209e5adc055e4756180c4"
+      "author": "utility03",
+      "title": "公式搬位图",
+      "summary": "A1相对绝对混合引用同页复制位移与有限词法预览",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "82a58d4b62fb6e9dbca26f7f08714a6676e6037292c209e5adc055e4756180c4",
+      "entry_blob_sha": "55b428cf7762c331d0bc7478d455eb9adb411a4b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/B/P332.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P333",
-      "concept": "连通组件标记实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p333-ccl",
-      "entry_sha256": "8d5c263f6e11145f6e6d93ba76b2d3e613561b9f4ca2757ecc0d0025d0dc3c2a"
+      "author": "systems03",
+      "title": "像素群岛",
+      "summary": "全图4/8连通分量BFS与两遍并查集实际操作计数探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "8d5c263f6e11145f6e6d93ba76b2d3e613561b9f4ca2757ecc0d0025d0dc3c2a",
+      "entry_blob_sha": "31429a0008cc48404a33069f70263ceccced0cd4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/A/P333.md",
+        "_lab/reviews/batch-21/B/P333.md",
+        "_lab/reviews/batch-21/root/P333.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P334",
-      "concept": "回文中心",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p334-manacher",
-      "entry_sha256": "371d1c5013dc410bde43c065ad39376ba0de960abf6dc39ac1c171508ad957ea"
+      "author": "systems03",
+      "title": "回文镜窗",
+      "summary": "Manacher最长回文子串奇偶半径与朴素中心扩展比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "371d1c5013dc410bde43c065ad39376ba0de960abf6dc39ac1c171508ad957ea",
+      "entry_blob_sha": "4b6f95763b76aec74f74e28d0cfdbb7026a48f6c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/B/P334.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P335",
-      "concept": "Karatsuba多项式乘法",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p335-karatsuba-poly",
-      "entry_sha256": "b2a1e2df0858c0a578c0e223d6ffe3a82e1eb82a92a9209275287e2edba60bac"
+      "author": "systems03",
+      "title": "三乘分解",
+      "summary": "Karatsuba与逐项BigInt整数多项式乘法精确比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b2a1e2df0858c0a578c0e223d6ffe3a82e1eb82a92a9209275287e2edba60bac",
+      "entry_blob_sha": "91469a4782751d011f84b79235ccf13ba1799664",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/B/P335.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P336",
-      "concept": "Lehmer排列排名",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p336-lehmer",
-      "entry_sha256": "7b8249fb46011a52a130805ed64b3ac1424fcd1c298ee37a64a4419984d8ec94"
+      "author": "systems03",
+      "title": "阶乘密码尺",
+      "summary": "Lehmer码排列字典序BigInt精确排名与反排名",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "7b8249fb46011a52a130805ed64b3ac1424fcd1c298ee37a64a4419984d8ec94",
+      "entry_blob_sha": "fd30bcbe779ce39322b3ea8a94c8577b837e7bd4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-21/B/P336.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ unit sphere, plane, endpoints, spherical distance (4.610482ms)
+✔ coincident/antipodal and invalid (0.533133ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 571.858851
+
+$ python browser_test.py
+1440 PASS six independent distances, camera rotation, antipodal and SVG
+320 PASS six independent distances, camera rotation, antipodal and SVG

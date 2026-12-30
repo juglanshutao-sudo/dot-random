@@ -1,1 +1,32 @@
-{"id":"P334","title":"回文镜窗","summary":"Manacher最长回文子串奇偶半径与朴素中心扩展比较","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p334-manacher","review":"independent_pending","references":["https://algs4.cs.princeton.edu/53substring/Manacher.java.html","https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2022.20","https://reed.cs.depaul.edu/jriely/ds2/code/doc-public/src-html/algs53/XManacher.html"]}
+{
+  "id": "P334",
+  "title": "回文镜窗",
+  "summary": "Manacher最长回文子串奇偶半径与朴素中心扩展比较",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p334-manacher",
+  "references": [
+    "https://algs4.cs.princeton.edu/53substring/Manacher.java.html",
+    "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2022.20",
+    "https://reed.cs.depaul.edu/jriely/ds2/code/doc-public/src-html/algs53/XManacher.html"
+  ],
+  "batch_id": "20261230-dot-21",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "371d1c5013dc410bde43c065ad39376ba0de960abf6dc39ac1c171508ad957ea",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-21/B/P334.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

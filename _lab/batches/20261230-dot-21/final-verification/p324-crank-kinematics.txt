@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ 外死点 (26.634697ms)
+✔ 内死点 (3.93771ms)
+✔ 杆长约束 (3.471333ms)
+✔ 数值导数 (1.789633ms)
+✔ 零速 (81.623287ms)
+✔ 非法 (10.707068ms)
+✔ 十进制边界 (4.022633ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1847.6866
+
+$ python browser_test.py
+PASS offline 1440/320 dead centers, near ratio limit, invalid, labels, stale clear, reset

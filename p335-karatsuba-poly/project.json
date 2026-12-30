@@ -1,1 +1,32 @@
-{"id":"P335","title":"三乘分解","summary":"Karatsuba与逐项BigInt整数多项式乘法精确比较","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p335-karatsuba-poly","review":"independent_pending","references":["https://math.mit.edu/classes/18.783/2017/LectureNotes3.pdf","https://people.eecs.berkeley.edu/~venkatg/teaching/15252-sp21/notes/FFT.pdf","https://algo.inria.fr/seminars/sem99-00/zimmermann.html"]}
+{
+  "id": "P335",
+  "title": "三乘分解",
+  "summary": "Karatsuba与逐项BigInt整数多项式乘法精确比较",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p335-karatsuba-poly",
+  "references": [
+    "https://math.mit.edu/classes/18.783/2017/LectureNotes3.pdf",
+    "https://people.eecs.berkeley.edu/~venkatg/teaching/15252-sp21/notes/FFT.pdf",
+    "https://algo.inria.fr/seminars/sem99-00/zimmermann.html"
+  ],
+  "batch_id": "20261230-dot-21",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "b2a1e2df0858c0a578c0e223d6ffe3a82e1eb82a92a9209275287e2edba60bac",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-21/B/P335.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

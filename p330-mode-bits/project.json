@@ -1,1 +1,27 @@
-{"id":"P330","batch_id":"20261230-dot-21","path":"p330-mode-bits","title":"权限位推演纸","summary":"课堂普通文件chmod符号权限有限模拟和临时stat核验","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P330",
+  "batch_id": "20261230-dot-21",
+  "path": "p330-mode-bits",
+  "title": "权限位推演纸",
+  "summary": "课堂普通文件chmod符号权限有限模拟和临时stat核验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "3c9b6bfbee737c057e474094c070e5700fa958cdcdf6c6344ec3b3d064a67292",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-21/B/P330.md"
+  ]
+}

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ 441 exact DP versus Beatty formula and moves (49.831585ms)
+✔ reject overdraw/asymmetric two (17.872728ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1834.353347
+
+$ python browser_test.py
+1440 PASS four complete optimal matches, invalid new game, undo
+320 PASS four complete optimal matches, invalid new game, undo

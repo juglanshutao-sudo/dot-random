@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ add (12.174501ms)
+✔ remove (1.677452ms)
+✔ assign (2.455695ms)
+✔ sequential (0.515574ms)
+✔ invalid (2.649301ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1184.659876
+
+$ python browser_test.py
+PASS browser sequential bits and clearing, unsupported rejected, offline dual widths

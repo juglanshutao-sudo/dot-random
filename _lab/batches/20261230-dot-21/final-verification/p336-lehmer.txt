@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ lexicographic exhaustive enumeration n<=7 (111.052131ms)
+✔ BigInt edges and invalid duplicates (1.672316ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 308.25439
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

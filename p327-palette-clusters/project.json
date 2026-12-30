@@ -1,1 +1,30 @@
-{"id":"P327","path":"p327-palette-clusters","title":"调色板分组实验","summary":"30组固定合成RGB同K中值切分与迭代K-means，真实最近色重构MSE","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P327",
+  "path": "p327-palette-clusters",
+  "title": "调色板分组实验",
+  "summary": "30组固定合成RGB同K中值切分与迭代K-means，真实最近色重构MSE",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-21",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "6f2f32d0160648b7240ccfff3da87d6a9129ef7f2a77723885039b6896122596",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-21/A/P327.md",
+    "_lab/reviews/batch-21/B/P327.md",
+    "_lab/reviews/batch-21/root/P327.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

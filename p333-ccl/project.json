@@ -1,1 +1,36 @@
-{"id":"P333","title":"像素群岛","summary":"全图4/8连通分量BFS与两遍并查集实际操作计数探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p333-ccl","review":"independent_pending","references":["https://www.mathworks.com/help/images/label-and-measure-objects-in-a-binary-image.html","https://suzukilab.first.iir.titech.ac.jp/ja/wp-content/uploads/2020/01/KWuEOtooKSuzuki_Opt2PassCCLabeling_PAA2009.pdf","https://ece.northwestern.edu/publications/pdf/GPP14.pdf"]}
+{
+  "id": "P333",
+  "title": "像素群岛",
+  "summary": "全图4/8连通分量BFS与两遍并查集实际操作计数探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p333-ccl",
+  "references": [
+    "https://www.mathworks.com/help/images/label-and-measure-objects-in-a-binary-image.html",
+    "https://suzukilab.first.iir.titech.ac.jp/ja/wp-content/uploads/2020/01/KWuEOtooKSuzuki_Opt2PassCCLabeling_PAA2009.pdf",
+    "https://ece.northwestern.edu/publications/pdf/GPP14.pdf"
+  ],
+  "batch_id": "20261230-dot-21",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "8d5c263f6e11145f6e6d93ba76b2d3e613561b9f4ca2757ecc0d0025d0dc3c2a",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-21/A/P333.md",
+    "_lab/reviews/batch-21/B/P333.md",
+    "_lab/reviews/batch-21/root/P333.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

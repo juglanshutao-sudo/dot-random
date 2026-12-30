@@ -1,1 +1,32 @@
-{"id":"P336","title":"阶乘密码尺","summary":"Lehmer码排列字典序BigInt精确排名与反排名","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p336-lehmer","review":"independent_pending","references":["https://www.site.uottawa.ca/~lucia/courses/5165-10/GenCombObj.pdf","https://publications.uni.lu/bitstream/10993/15456/1/Mehdi%20-%20Thesis.pdf","https://webhome.cs.uvic.ca/~ruskey/Publications/RankPerm/MyrvoldRuskey.pdf"]}
+{
+  "id": "P336",
+  "title": "阶乘密码尺",
+  "summary": "Lehmer码排列字典序BigInt精确排名与反排名",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p336-lehmer",
+  "references": [
+    "https://www.site.uottawa.ca/~lucia/courses/5165-10/GenCombObj.pdf",
+    "https://publications.uni.lu/bitstream/10993/15456/1/Mehdi%20-%20Thesis.pdf",
+    "https://webhome.cs.uvic.ca/~ruskey/Publications/RankPerm/MyrvoldRuskey.pdf"
+  ],
+  "batch_id": "20261230-dot-21",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "7b8249fb46011a52a130805ed64b3ac1424fcd1c298ee37a64a4419984d8ec94",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-21/B/P336.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
