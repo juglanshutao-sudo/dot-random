@@ -22,8 +22,10 @@
     {
       "id": "P291",
       "concept": "Thevenin Norton one-port",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p291-oneport-equivalent",
+      "entry_sha256": "2c5e4bc164f4aa4369d9011d776105ef68e7eb926d3629e6ce1afa3d69ed0af6"
     },
     {
       "id": "P292",
@@ -34,26 +36,34 @@
     {
       "id": "P293",
       "concept": "Masyu",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p293-pearl-loop",
+      "entry_sha256": "c4556128eb538a5a22462e3757bbeacbde4a5b3cfbc1a26c08ca90187bcf50aa"
     },
     {
       "id": "P294",
       "concept": "Domineering",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p294-domino-duel",
+      "entry_sha256": "be46e4cfc7458f7a4f5add28c6fc863d2e483bc4dba7efd81fa7215934866d95"
     },
     {
       "id": "P295",
       "concept": "Poisson disk sampling dispersion",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p295-point-dispersal",
+      "entry_sha256": "f55ac96c43a8cfc7384a44a9b1c5015fa2c919fed81472465a2c279a44136835"
     },
     {
       "id": "P296",
       "concept": "Clothoid curve",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p296-curvature-ribbon",
+      "entry_sha256": "b65767722624fb6c40c9cec40b13e301115a24ca68b5fb7298b7b04ba91c0636"
     },
     {
       "id": "P297",
@@ -74,8 +84,10 @@
     {
       "id": "P299",
       "concept": "Histogram bin density experiment",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p299-histogram-study",
+      "entry_sha256": "f6e877704c122a29fb209765112d1c32e3be2ae4cc1c0c9d2677ff4512b5f453"
     },
     {
       "id": "P300",
@@ -102,14 +114,18 @@
     {
       "id": "P303",
       "concept": "Linear FFT convolution",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p303-convolution",
+      "entry_sha256": "8f03c6b966532e8b80fcd3349f79a53793a82052c156305e17e7713dd0638848"
     },
     {
       "id": "P304",
       "concept": "Shunting-yard expressions",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p304-shunting-yard",
+      "entry_sha256": "dfde151b2ec4f3f19ddde9c3ca56b748f8a0fedeec0106fe64f590d28bc12605"
     }
   ]
 }

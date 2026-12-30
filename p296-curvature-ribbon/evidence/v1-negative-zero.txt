@@ -1,0 +1,33 @@
+✖ Simpson against independent integrated Taylor series (6.023835ms)
+✔ extremes and straight (5.322148ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 396.439995
+
+✖ failing tests:
+
+test at test.cjs:2:1
+✖ Simpson against independent integrated Taylor series (6.023835ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 0
+  - -0
+  
+      at TestContext.<anonymous> ([project]/p296-curvature-ribbon/test.cjs:2:220)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: -0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
