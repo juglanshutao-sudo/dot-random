@@ -9,3 +9,6 @@ V0五组先写失败测试；V1有限模型；V2原生DOM命中对比及同尺�
 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/to/chromium python browser_test.py。作者自测。
 
 V2首次hit-test在小角距理论边界约1px处出现1差异，保留失败记录；用2px保守物理距离带排除边界，与像素/命中舍入区分。
+
+## v0.1.1 独评修复
+独评发现对角圆角覆盖盒可相交，同一点需满足所有相交角椭圆约束。inside AND, near OR，补先红后绿的(55,95)回归及原生DOM对角100/0/100/0浏览器回归。

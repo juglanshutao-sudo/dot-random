@@ -30,8 +30,10 @@
     {
       "id": "P276",
       "concept": "Composite cutout moment of inertia",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p276-cutout-mass",
+      "entry_sha256": "303e9af647805b631556728ea6069efaa8fae0750d619a6cf5cd3dbfd632cd8c"
     },
     {
       "id": "P277",
@@ -71,7 +73,7 @@
       "status": "source_checkpoint_not_accepted",
       "exploration": false,
       "path": "p281-radius-scale",
-      "entry_sha256": "93833f07014ec66cd95ed5c6edbef160bf951bf3b17b5121ac8457c9615af2c5"
+      "entry_sha256": "c85033ac045ce59951de02caca1d6fb514d846e0cd56c4a2630535b7b12fba54"
     },
     {
       "id": "P282",
@@ -84,8 +86,10 @@
     {
       "id": "P283",
       "concept": "Greedy vs optimal line wrapping",
-      "status": "planned_not_accepted",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p283-word-wrap",
+      "entry_sha256": "f511dad45cac07e4475565dc0f9eb7375172b4a547be35f422b2f4eb65697cdb"
     },
     {
       "id": "P284",
