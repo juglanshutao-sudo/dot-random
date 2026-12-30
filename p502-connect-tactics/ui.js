@@ -1,0 +1,8 @@
+const $=s=>document.querySelector(s),name=t=>t===1?'浅绿':'深色',cell=i=>String.fromCharCode(65+i%6)+(6-(i/6|0));let s,selected,history,log;
+function reset(){s=M.initial();selected=-1;history=[];log=[];draw()}
+function move(m){let next=M.apply(s,m);if(!next)return;history.push([s,log.slice()]);log.push(name(s.turn)+' '+(m?cell(m[0])+'→'+cell(m[1])+(s.board[m[1]]===-s.turn?' 吃子':''):'让步'));s=next;selected=-1;draw()}
+function click(i){if(s.end)return;if(s.board[i]===s.turn){selected=selected===i?-1:i;draw();return}move([selected,i])}
+function draw(){let ms=M.moves(s.board,s.turn),targets=ms.filter(x=>x[0]===selected).map(x=>x[1]),box=$('#board');box.replaceChildren();for(let i=0;i<36;i++){let b=document.createElement('button');b.className='cell'+((i%6+(i/6|0))%2?' alt':'');b.dataset.i=i;b.classList.toggle('selected',i===selected);b.classList.toggle('legal',!s.end&&targets.includes(i));b.setAttribute('aria-label',cell(i)+' '+(s.board[i]?name(s.board[i]):'空格'));b.innerHTML=s.board[i]?`<span class="piece ${s.board[i]===-1?'dark':''}">●</span>`:'';b.onclick=()=>click(i);box.append(b)}
+ $('#status').textContent=s.end===3?'和棋！':s.end?name(s.end)+'获胜！':name(s.turn)+'行动 · '+ms.length+' 个合法移动';$('#counts').textContent=`浅绿 ${s.board.filter(x=>x===1).length} 枚 · 深色 ${s.board.filter(x=>x===-1).length} 枚`;
+ $('#pass').disabled=!!s.end||!!ms.length;$('#undo').disabled=!history.length;$('#log').replaceChildren(...log.map(x=>{let li=document.createElement('li');li.textContent=x;return li}))}
+$('#pass').onclick=()=>move(null);$('#reset').onclick=reset;$('#undo').onclick=()=>{if(history.length){[s,log]=history.pop();selected=-1;draw()}};reset()

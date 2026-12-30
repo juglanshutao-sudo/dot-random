@@ -1,0 +1,24 @@
+{
+  "id": "P512",
+  "batch_id": "20261231-dot-32",
+  "title": "路径接班簿",
+  "summary": "DAG顶点不交最小路径覆盖、最大匹配及独立分拆核验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p512-dag-path-cover",
+  "references": [
+    "https://courses.cs.duke.edu/compsci309s/spring14/notes/flow.pdf",
+    "https://jeffe.cs.illinois.edu/teaching/algorithms/book/11-maxflowapps.pdf",
+    "https://www.comp.nus.edu.sg/~stevenha/myteaching/competitive_programming/cp2.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'),M=require('./model');let count=0;function c(a,b,e=1e-10){assert.ok(Math.abs(a-b)<e*Math.max(1,Math.abs(a),Math.abs(b)));count++}function ok(v){assert.ok(v);count++}
+let a=M.solve(50,100,5,2,100);c(a.Rsh,.005/.00495);c(a.Ra,1);c(a.Rs,39900);c(a.Rv,40000);c(a.headA,a.g);c(a.headV,a.g);
+for(let ig of [1,50,1000])for(let rg of [10,100,1000])for(let mult of [1,2,5])for(let pct of [0,60,100]){let I=ig*mult/1000,V=ig*1e-6*rg*mult;if(I>100||V>5)continue;let z=M.solve(ig,rg,I,V,pct);c(z.headA,z.headV);c(z.ia,z.headA+z.sh);c(z.va,z.dropHead+z.dropSeries);c(z.dropA,z.headA*rg);if(mult===1){ok(z.Rsh===null);c(z.Rs,0)}else{c(z.sh*z.Rsh,z.dropA);c(1/z.Ra,1/rg+1/z.Rsh)}c(z.Rv,rg+z.Rs)}
+for(let v of [[0,100,5,2,60],[100,100,.01,2,60],[50,100,5,.001,60],[50,100,5,2,101]]){assert.throws(()=>M.solve(...v));count++}console.log('PASS',count,'assertions: exact unexpanded range, full-scale branch voltage/current, KCL/KVL, bounds')
