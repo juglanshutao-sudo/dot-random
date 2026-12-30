@@ -14,44 +14,58 @@
     {
       "id": "P338",
       "concept": "双材料杆热应力",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p338-bonded-thermal",
+      "entry_sha256": "660a6cc25063d94f6fb0218e52c4e95cdbc0b8887c83b3f0cfeb52aae0eb3f9f"
     },
     {
       "id": "P339",
       "concept": "两级RC梯形网络",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p339-rc-ladder",
+      "entry_sha256": "c6f21daa0f027af70dc4719ba2779332baaa86bf69af05983edfeb3220508e6d"
     },
     {
       "id": "P340",
       "concept": "双透镜矩阵",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p340-double-lens",
+      "entry_sha256": "3259854e1dc2fb64c9af29836948e62e0d6e11763a07fcfaa7b4a9fb89c958df"
     },
     {
       "id": "P341",
       "concept": "涟漪数阵",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p341-ripple-numbers",
+      "entry_sha256": "a4e01a86c5421a10de1e7c87d7dfe15903a53ac770002170f5e888b3512aab62"
     },
     {
       "id": "P342",
       "concept": "Hex连接棋",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p342-hex-connection",
+      "entry_sha256": "efb1360307cd541075f3f643ddd775e2d00d1ea4a76d7ee1fa97b7c34b152acd"
     },
     {
       "id": "P343",
       "concept": "脉冲噪声滤波实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p343-impulse-cleaning",
+      "entry_sha256": "77ca95ac4f3131ac2b125b222f8414e098d2b8361c8d1bca27f196fbe2a950b4"
     },
     {
       "id": "P344",
       "concept": "椭圆双焦点反射",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p344-ellipse-reflect",
+      "entry_sha256": "1bfe8a3912326679e7215eb2eae8396f61930b58efe809d1269734a25ef3a180"
     },
     {
       "id": "P345",
@@ -72,14 +86,18 @@
     {
       "id": "P347",
       "concept": "行列JSON编码实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p347-json-storage",
+      "entry_sha256": "2a53eb931119c27f8d5f3558c7b1dae3061434841ed7b93960fb29dc08c3c232"
     },
     {
       "id": "P348",
       "concept": "SQL集合多重集",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p348-set-bags",
+      "entry_sha256": "bd38519d1367cba1c1aae3ecdc84c0bc583c92cfa8da8d0aa772ce765d2bd425"
     },
     {
       "id": "P349",
@@ -100,14 +118,18 @@
     {
       "id": "P351",
       "concept": "多数投票",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p351-majority-vote",
+      "entry_sha256": "e3db72581ac46f1c5f97179bb8b0acf813ddbffea8a764dcf24d209402470d84"
     },
     {
       "id": "P352",
       "concept": "Wavelet树秩查询",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p352-wavelet-tree",
+      "entry_sha256": "fbf7adf16f8419584cf7cc50259a7ec359571bf570f2e8d34e46792fafd74e9f"
     }
   ]
 }

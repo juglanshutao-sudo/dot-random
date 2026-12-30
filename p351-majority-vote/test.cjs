@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./model');
+t('all sequences through length 9 brute frequency',()=>{for(let n=0;n<=9;n++)for(let i=0;i<3**n;i++){let x=Array.from({length:n},(_,k)=>Math.floor(i/3**k)%3),r=m.solve(x),expected=[0,1,2].find(v=>x.filter(y=>y===v).length>n/2)??null;a.equal(r.majority,expected);if(r.candidate!==null)a.equal(r.frequency,x.filter(v=>v===r.candidate).length)}});
+t('no majority, zero, empty and invalid',()=>{a.equal(m.solve([1,2,3]).majority,null);a.equal(m.solve([0,1,0]).majority,0);a.equal(m.solve([0,1]).majority,null);a.equal(m.solve([]).candidate,null);a.throws(()=>m.solve([NaN]));a.throws(()=>m.parse('1,,2'))});

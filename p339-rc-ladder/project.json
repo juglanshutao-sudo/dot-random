@@ -1,0 +1,24 @@
+{
+  "id": "P339",
+  "batch_id": "20261230-dot-22",
+  "path": "p339-rc-ladder",
+  "title": "双阶RC梯形谱",
+  "summary": "理想无源两级RC梯形网络加载耦合、频率响应与双极点",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_verified_review_pending",
+  "review_status": "pending",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

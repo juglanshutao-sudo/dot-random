@@ -1,0 +1,3 @@
+repeat 36 column raw smaller 36 column gzip smaller 24 row gzip smaller 12 same gzip 0 sum raw row/col 395976 173088 sum gzip row/col 24100 19847
+unique 36 column raw smaller 36 column gzip smaller 34 row gzip smaller 1 same gzip 1 sum raw row/col 595052 372164 sum gzip row/col 142709 131656
+nullheavy 36 column raw smaller 36 column gzip smaller 27 row gzip smaller 9 same gzip 0 sum raw row/col 384807 161919 sum gzip row/col 16675 14194

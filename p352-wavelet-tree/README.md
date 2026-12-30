@@ -1,0 +1,2 @@
+# 波树索引（P352）
+双击 index.html。1–256整数−10000..10000，半开索引范围0≤l≤r≤N，k从0起，重复保留；rank为指定值区间频数，空rank0，空kth无定义。波树稳定按值域中点划分，每节点显式左分支前缀计数；查询映射端点与第k小序号，展示实际节点及路径。120随机数组全子区间独立排序/filter oracle。显式前缀整数数组，不声称简洁位存储。需求/参考：KIT文本索引 https://ae.iti.kit.edu/download/kurpicz/2022_text_indexing/06_wavelet_trees_handout_ws2223.pdf；range quantile研究 https://arxiv.org/abs/0903.4726；信息检索应用 https://www.sciencedirect.com/science/article/pii/S0304397511009625。V0排序filter oracle先红；V1树模型；V2实际路径和节点；V3双宽真实浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

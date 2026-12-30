@@ -1,0 +1,2 @@
+# 多数候选证（P351）
+双击 index.html。Boyer–Moore候选抵消+精确第二遍认证，严格>n/2；多数0值有效，恰一半、无多数、空输入不认证。0–2000整数绝对值≤100万。全部0–9长度三元序列29524组独立频数oracle。余量不是实际频数，算法核心常状态，但实际教学轨迹及原样本另占空间。公开需求/参考：Moore原作者 https://www.cs.utexas.edu/~moore/best-ideas/mjrty/index.html；Groningen证明 https://www.cs.rug.nl/~wim/pub/whh348.pdf；TLA+验证实例 https://learning.tlapl.us/specs/Majority/。V0频数oracle先红；V1两遍认证；V2实际轨迹示例；V3双宽离线浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

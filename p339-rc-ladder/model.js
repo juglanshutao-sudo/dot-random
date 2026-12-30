@@ -1,0 +1,3 @@
+const Model=(()=>{function at(tSlow,tFast,f){let x=2*Math.PI*f*tSlow,y=2*Math.PI*f*tFast,mag=1/Math.hypot(1,x)/Math.hypot(1,y),phase=-(Math.atan(x)+Math.atan(y))*180/Math.PI;return {mag,phase,db:20*Math.log10(mag)}}
+function solve(R1,R2,C1,C2,f){if(![R1,R2,C1,C2,f].every(Number.isFinite)||[R1,R2,C1,C2].some(x=>x<.001||x>1e6)||f<0||f>1e9||f>0&&f<1e-12)throw Error('R/kΩ、C/nF各 .001–1e6；f=0 或1e−12–1e9Hz');let x=R1*C1*1e-6,y=R2*C2*1e-6,z=R1*C2*1e-6,b=x+y+z,a=x*y,root=Math.sqrt((x-y)**2+z*(2*x+2*y+z)),tSlow=(b+root)/2,tFast=a/tSlow,pSlow=-1/tSlow,pFast=-1/tFast;return {a,b,tSlow,tFast,pSlow,pFast,f,fSlow:-pSlow/(2*Math.PI),fFast:-pFast/(2*Math.PI),...at(tSlow,tFast,f)}}
+return {solve,at}})();if(typeof module!=='undefined')module.exports=Model;

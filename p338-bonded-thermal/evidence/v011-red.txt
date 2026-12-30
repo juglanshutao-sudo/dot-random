@@ -1,0 +1,39 @@
+✔ 同材零应力 (1.152501ms)
+✔ 对称约束 (0.219158ms)
+✔ 总轴力 (0.21759ms)
+✔ 降温应力反向 (0.139156ms)
+✔ 零温差 (0.299781ms)
+✔ 非法输入 (0.320619ms)
+✖ 规范十进制相邻膨胀系数 (7.204333ms)
+✔ 正负共同应变抵消 (0.240007ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 7
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 371.824443
+
+✖ failing tests:
+
+test at test.cjs:8:1
+✖ 规范十进制相邻膨胀系数 (7.204333ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    a.ok(Math.abs(z.s1/1e-16-1)<1e-14)
+  
+      at TestContext.<anonymous> ([project]/p338-bonded-thermal/test.cjs:8:81)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
