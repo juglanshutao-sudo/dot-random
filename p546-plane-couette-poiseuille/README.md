@@ -1,0 +1,2 @@
+# 平行板流的叠加与逆流
+[Caltech plane flow](https://brennen.caltech.edu/fluidbook/basicfluiddynamics/Navierstokesexactsolutions/couetteflow.pdf) 稳态方程；[Purdue examples](https://engineering.purdue.edu/~wassgren/teaching/ME30800/Examples/NS_Equations_Example_01.pdf) 压梯/壁面驱动剖面；[ERAU worked problems](https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/worked-examples-unsteady-flows-viscous-flows/) 零净流量、反向流和壁剪切实际教学需求。归一化 s=y/h、P=−h²(dp/dx)/(2μ)、U=-3–3、P=-6–6。τ*=τh/μ，Q*=Q/h（Q为单位宽度流量）。稳定充分发展、恒黏度、无滑移；仅数学，不代表实流稳定性或设计。独立 Simpson 流量和差分剪切对照。

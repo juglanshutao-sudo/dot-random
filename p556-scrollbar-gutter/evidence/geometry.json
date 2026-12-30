@@ -1,0 +1,413 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "viewport": 1440,
+      "style": "native",
+      "n": 2,
+      "reference": 15,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 220,
+        "gutter": 0,
+        "left": 0,
+        "content": 220,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "native",
+      "n": 2,
+      "reference": 15,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 205,
+        "gutter": 15,
+        "left": 0,
+        "content": 205,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "native",
+      "n": 2,
+      "reference": 15,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 190,
+        "gutter": 30,
+        "left": 15,
+        "content": 190,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "native",
+      "n": 12,
+      "reference": 15,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 205,
+        "gutter": 15,
+        "left": 0,
+        "content": 205,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "native",
+      "n": 12,
+      "reference": 15,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 205,
+        "gutter": 15,
+        "left": 0,
+        "content": 205,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "native",
+      "n": 12,
+      "reference": 15,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 190,
+        "gutter": 30,
+        "left": 15,
+        "content": 190,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "custom",
+      "n": 2,
+      "reference": 14,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 220,
+        "gutter": 0,
+        "left": 0,
+        "content": 220,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "custom",
+      "n": 2,
+      "reference": 14,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 206,
+        "gutter": 14,
+        "left": 0,
+        "content": 206,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "custom",
+      "n": 2,
+      "reference": 14,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 192,
+        "gutter": 28,
+        "left": 14,
+        "content": 192,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "custom",
+      "n": 12,
+      "reference": 14,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 206,
+        "gutter": 14,
+        "left": 0,
+        "content": 206,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "custom",
+      "n": 12,
+      "reference": 14,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 206,
+        "gutter": 14,
+        "left": 0,
+        "content": 206,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 1440,
+      "style": "custom",
+      "n": 12,
+      "reference": 14,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 192,
+        "gutter": 28,
+        "left": 14,
+        "content": 192,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "native",
+      "n": 2,
+      "reference": 15,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 220,
+        "gutter": 0,
+        "left": 0,
+        "content": 220,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "native",
+      "n": 2,
+      "reference": 15,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 205,
+        "gutter": 15,
+        "left": 0,
+        "content": 205,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "native",
+      "n": 2,
+      "reference": 15,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 190,
+        "gutter": 30,
+        "left": 15,
+        "content": 190,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "native",
+      "n": 12,
+      "reference": 15,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 205,
+        "gutter": 15,
+        "left": 0,
+        "content": 205,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "native",
+      "n": 12,
+      "reference": 15,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 205,
+        "gutter": 15,
+        "left": 0,
+        "content": 205,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "native",
+      "n": 12,
+      "reference": 15,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 190,
+        "gutter": 30,
+        "left": 15,
+        "content": 190,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "custom",
+      "n": 2,
+      "reference": 14,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 220,
+        "gutter": 0,
+        "left": 0,
+        "content": 220,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "custom",
+      "n": 2,
+      "reference": 14,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 206,
+        "gutter": 14,
+        "left": 0,
+        "content": 206,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "custom",
+      "n": 2,
+      "reference": 14,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 192,
+        "gutter": 28,
+        "left": 14,
+        "content": 192,
+        "scrollHeight": 100,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "custom",
+      "n": 12,
+      "reference": 14,
+      "actual": {
+        "mode": "auto",
+        "outer": 220,
+        "client": 206,
+        "gutter": 14,
+        "left": 0,
+        "content": 206,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "auto"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "custom",
+      "n": 12,
+      "reference": 14,
+      "actual": {
+        "mode": "stable",
+        "outer": 220,
+        "client": 206,
+        "gutter": 14,
+        "left": 0,
+        "content": 206,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable"
+      }
+    },
+    {
+      "viewport": 320,
+      "style": "custom",
+      "n": 12,
+      "reference": 14,
+      "actual": {
+        "mode": "stable both-edges",
+        "outer": 220,
+        "client": 192,
+        "gutter": 28,
+        "left": 14,
+        "content": 192,
+        "scrollHeight": 288,
+        "clientHeight": 100,
+        "css": "stable both-edges"
+      }
+    }
+  ]
+}

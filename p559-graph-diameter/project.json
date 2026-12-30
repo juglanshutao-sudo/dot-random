@@ -1,0 +1,24 @@
+{
+  "id": "P559",
+  "batch_id": "20261231-dot-35",
+  "title": "图的远近谱",
+  "summary": "全源BFS直径和离心率、组件中心及双扫不精确反例",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p559-graph-diameter",
+  "references": [
+    "https://faculty.uml.edu/klevasseur/ads/s-Connectivity.html",
+    "https://sporadic.stanford.edu/reference/graphs/sage/graphs/distances_all_pairs.html",
+    "https://math.gatech.edu/node/32841275"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

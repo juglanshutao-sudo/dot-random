@@ -1,0 +1,24 @@
+{
+  "id": "P546",
+  "batch_id": "20261231-dot-35",
+  "path": "p546-plane-couette-poiseuille",
+  "title": "平行板流的叠加与逆流",
+  "summary": "理想稳态平行板 Couette–Poiseuille 叠加，流速反转、剪应力及流量",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 612,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

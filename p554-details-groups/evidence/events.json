@@ -1,0 +1,1251 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "viewport": 1440,
+      "step": "initial",
+      "native": {
+        "flags": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "active": ""
+      },
+      "logs": []
+    },
+    {
+      "viewport": 1440,
+      "step": "Enter A1",
+      "native": {
+        "flags": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "active": "A1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "Space A2",
+      "native": {
+        "flags": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "active": "A2"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer A3",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          3,
+          0,
+          0
+        ],
+        "active": "A3"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer B1",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          3,
+          1,
+          0
+        ],
+        "active": "B1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "Enter B2",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          3,
+          1,
+          0
+        ],
+        "active": "B2"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer C1",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "C1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "Space C2",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "C2"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "pointer B3",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "B3"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "close B3",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          0,
+          1
+        ],
+        "active": "B3"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "reopen B1",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "B1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "closed"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "step": "reset",
+      "native": {
+        "flags": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "active": ""
+      },
+      "logs": [
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "closed"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "A1",
+          "state": "closed"
+        },
+        {
+          "id": "A2",
+          "state": "closed"
+        },
+        {
+          "id": "A3",
+          "state": "closed"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C2",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "initial",
+      "native": {
+        "flags": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "active": ""
+      },
+      "logs": []
+    },
+    {
+      "viewport": 320,
+      "step": "Enter A1",
+      "native": {
+        "flags": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "active": "A1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "Space A2",
+      "native": {
+        "flags": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "active": "A2"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "pointer A3",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          3,
+          0,
+          0
+        ],
+        "active": "A3"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "pointer B1",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          3,
+          1,
+          0
+        ],
+        "active": "B1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "Enter B2",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          3,
+          1,
+          0
+        ],
+        "active": "B2"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "pointer C1",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "C1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "Space C2",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "C2"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "pointer B3",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "B3"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "close B3",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          0,
+          1
+        ],
+        "active": "B3"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "reopen B1",
+      "native": {
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "counts": [
+          3,
+          1,
+          1
+        ],
+        "active": "B1"
+      },
+      "logs": [
+        {
+          "id": "A1",
+          "state": "open"
+        },
+        {
+          "id": "A2",
+          "state": "open"
+        },
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "closed"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "viewport": 320,
+      "step": "reset",
+      "native": {
+        "flags": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "active": ""
+      },
+      "logs": [
+        {
+          "id": "A3",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "open"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C1",
+          "state": "open"
+        },
+        {
+          "id": "C2",
+          "state": "open"
+        },
+        {
+          "id": "C1",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "open"
+        },
+        {
+          "id": "B2",
+          "state": "closed"
+        },
+        {
+          "id": "B3",
+          "state": "closed"
+        },
+        {
+          "id": "B1",
+          "state": "open"
+        },
+        {
+          "id": "A1",
+          "state": "closed"
+        },
+        {
+          "id": "A2",
+          "state": "closed"
+        },
+        {
+          "id": "A3",
+          "state": "closed"
+        },
+        {
+          "id": "B1",
+          "state": "closed"
+        },
+        {
+          "id": "C2",
+          "state": "closed"
+        }
+      ]
+    }
+  ]
+}

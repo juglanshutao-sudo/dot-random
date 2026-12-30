@@ -1,0 +1,1 @@
+(function(g){function expected(mode,w,token,one){if(!['normal','anywhere','break-word'].includes(mode)||![120,180,240].includes(w)||!(token>0&&one>0&&one<=token))throw Error('out of range');let min=mode==='anywhere'?one:token;return [min,Math.max(min,w-56)]}let api={expected};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

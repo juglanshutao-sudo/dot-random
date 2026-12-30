@@ -1,0 +1,2 @@
+# 横向剪应力剖面
+[Illinois transverse shear](https://mechref.engr.illinois.edu/sol/transverse.html) 细长梁与宽度平均；[Boston University shear stress](https://www.bu.edu/moss/mechanics-of-materials-bending-shear-stress/) VQ/(Ib) 推导；[TAMU engineering textbook](https://jackson.engr.tamu.edu/wp-content/uploads/sites/229/2023/03/Shigleys-Mechanical-Engineering-Design_TextBook.pdf#page=120) 截面剪应力关系。理想均质细长梁，矩形或实心圆同面积，A=.1–10、矩形 c=.1–3、V=-10–10、q=-1–1。圆弦宽端点为零，采用连续极限而不除零。圆截面是沿弦宽平均的初等公式，不代表实际局部三维应力。独立 Simpson 面积积分回算剪力。无真实梁或结构设计/安全判断。

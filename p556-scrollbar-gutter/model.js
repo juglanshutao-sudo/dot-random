@@ -1,0 +1,1 @@
+(function(g){function expected(mode,overflow,t){if(!['auto','stable','stable both-edges'].includes(mode)||typeof overflow!=='boolean'||!Number.isFinite(t)||t<0||t>100)throw Error('invalid');return mode==='auto'?(overflow?t:0):mode==='stable'?t:2*t}const api={expected};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

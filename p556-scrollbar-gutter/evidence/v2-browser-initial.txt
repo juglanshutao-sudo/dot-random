@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p556-scrollbar-gutter/browser_test.py", line 14, in <module>
+    assert a['gutter']==g and a['content']==a['client'] and a['left']==(thickness if a['mode']=='stable both-edges' else 0) and (a['scrollHeight']>a['clientHeight'])==(n==12),(a,thickness,n,style)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'mode': 'stable', 'outer': 220, 'client': 205, 'gutter': 15, 'left': 0, 'content': 205, 'scrollHeight': 100, 'clientHeight': 100, 'css': 'stable'}, 0, 2, 'native')

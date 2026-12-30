@@ -1,0 +1,2 @@
+# 有限开环增益与闭环带宽
+[MIT feedback model](https://introcontrol.mit.edu/fall26/prelabs/prelab4/opAmp_ss) 反馈闭环、稳态误差题；[HMC feedback in amplifiers](https://pages.hmc.edu/mspencer/e151/sp24/notes/24.pdf#page=27) 单极点闭环；[USU Microelectronics I](https://left.engr.usu.edu/courses/3410/microelectronics_1_book.pdf#page=49) 有限带宽与增益积。数学模型 A₀=10–10000，G=1–100，fp=.1–10，观察 f=0–10000，模型扫频0.01–10^6。H=A/(1+βA) 与独立复分式对照。无器件选型、无实际电路搭建、安全或稳定性结论。
