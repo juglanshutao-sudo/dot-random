@@ -15,10 +15,22 @@
     "https://www.jstage.jst.go.jp/article/ipsjjip/25/0/25_667/_article/-char/en",
     "https://globals.ieice.org/en_transactions/information/10.1587/transinf.E96.D.1286/_p"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "eb224b4d019574f48915939855851e51f3bd75544127d1d9d0ec0897e669f247",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-34/A/P541.md",
+    "_lab/reviews/batch-34/B/P541.md",
+    "_lab/reviews/batch-34/root/P541.md"
   ]
 }

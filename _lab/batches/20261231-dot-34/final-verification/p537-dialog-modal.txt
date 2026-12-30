@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ events bounded (0.927861ms)
+✔ state distinction (0.248667ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 180.670984
+
+$ python browser_test.py
+native dialog open/modal/inert background/probe/Esc, close and focus return at dual widths PASS

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+280 graphs exact independent subset oracle; witness, complete/empty, invalid edges PASS
+✔ test.cjs (1379.096154ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1393.365301
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

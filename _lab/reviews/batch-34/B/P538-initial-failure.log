@@ -1,0 +1,8 @@
+8175787b0b624ed460309742ddda827d1655397bc9ddfe0f56b40db7060e4b42  index.html
+PASS 24 archived native geometry and raster difference/hash witnesses
+1440 PASS 3 fresh actual LTR/RTL/short cases, native range and screenshot diff, invalid clear | zero page errors/external requests/whole-page overflow
+Traceback (most recent call last):
+  File "[reviews]/B/P538-ui.py", line 13, in <module>
+    diff=ImageChops.difference(*imgs);assert bool(diff.getbbox())==over
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

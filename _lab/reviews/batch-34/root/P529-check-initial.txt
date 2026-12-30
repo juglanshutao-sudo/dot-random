@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[reviews]/root/P529-check.py", line 21, in <module>
+    assert len(r['events'])==len(t) and np.max(abs(np.array(r['events'])-t))<.05
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

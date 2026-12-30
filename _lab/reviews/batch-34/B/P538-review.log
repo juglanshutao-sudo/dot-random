@@ -1,0 +1,14 @@
+8175787b0b624ed460309742ddda827d1655397bc9ddfe0f56b40db7060e4b42  index.html
+PASS 24 archived native geometry and raster difference/hash witnesses
+Controlled same-origin browser run (separate lock-protected native rerun):
+8175787b0b624ed460309742ddda827d1655397bc9ddfe0f56b40db7060e4b42  index.html
+[reviews]/B/P538-ui-controlled.py:24: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  diff=ImageChops.difference(*imgs);nd=sum(any(t) for t in diff.getdata())
+CONTROLLED PIXELS 1440 ltr 80 True (65, 10, 80, 23) 127
+CONTROLLED PIXELS 1440 rtl 120 True (1, 20, 11, 23) 27
+CONTROLLED PIXELS 1440 ltr 200 False None 0
+1440 PASS 3 fresh actual LTR/RTL/short cases, both lanes native geometry+computed CSS, same-origin raster toggle, invalid clear | zero page errors/external requests/whole-page overflow
+CONTROLLED PIXELS 320 ltr 80 True (65, 9, 80, 22) 127
+CONTROLLED PIXELS 320 rtl 120 True (1, 19, 11, 22) 27
+CONTROLLED PIXELS 320 ltr 200 False None 0
+320 PASS 3 fresh actual LTR/RTL/short cases, both lanes native geometry+computed CSS, same-origin raster toggle, invalid clear | zero page errors/external requests/whole-page overflow

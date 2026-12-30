@@ -1,0 +1,16 @@
+8175787b0b624ed460309742ddda827d1655397bc9ddfe0f56b40db7060e4b42  index.html
+PASS 24 archived native geometry and raster difference/hash witnesses
+[reviews]/B/P538-ui.py:13: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  diff=ImageChops.difference(*imgs);print('PIXEL DIAGNOSTIC',w,repr(text),d,width,over,diff.getbbox(),sum(any(t) for t in diff.getdata()),[im.size for im in imgs],flush=True);assert bool(diff.getbbox())==over
+PIXEL DIAGNOSTIC 1440 'ABCDEFGHIJKLMN1234567890' ltr 80 True (65, 10, 80, 23) 127 [(80, 33), (80, 33)]
+PIXEL DIAGNOSTIC 1440 'تجربة قياس النص العربي والحروف' rtl 120 True (1, 20, 11, 23) 27 [(120, 33), (120, 33)]
+PIXEL DIAGNOSTIC 1440 'AB' ltr 200 False None 0 [(200, 33), (200, 33)]
+1440 PASS 3 fresh actual LTR/RTL/short cases, native range and screenshot diff, invalid clear | zero page errors/external requests/whole-page overflow
+PIXEL DIAGNOSTIC 320 'ABCDEFGHIJKLMN1234567890' ltr 80 True (0, 0, 80, 33) 722 [(80, 33), (80, 33)]
+PIXEL DIAGNOSTIC 320 'تجربة قياس النص العربي والحروف' rtl 120 True (0, 0, 120, 33) 788 [(120, 33), (120, 33)]
+PIXEL DIAGNOSTIC 320 'AB' ltr 200 False (0, 0, 200, 33) 562 [(200, 33), (200, 33)]
+Traceback (most recent call last):
+  File "[reviews]/B/P538-ui.py", line 13, in <module>
+    diff=ImageChops.difference(*imgs);print('PIXEL DIAGNOSTIC',w,repr(text),d,width,over,diff.getbbox(),sum(any(t) for t in diff.getdata()),[im.size for im in imgs],flush=True);assert bool(diff.getbbox())==over
+                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

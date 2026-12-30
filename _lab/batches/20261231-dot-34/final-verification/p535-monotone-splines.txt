@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS knot/plateau overshoot
+✔ test.cjs (207.440322ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 225.834371
+
+$ python browser_test.py
+PASS 1440 6 datasets/stale/CSV/no-overflow
+PASS 320 6 datasets/stale/CSV/no-overflow

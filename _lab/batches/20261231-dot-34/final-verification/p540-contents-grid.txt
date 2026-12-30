@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ geometry (3.722047ms)
+✔ domain (0.690725ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 283.206206
+
+$ python browser_test.py
+36 actual grid placements and wrapper box counts; same DOM count, dual viewport PASS

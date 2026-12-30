@@ -1,0 +1,16 @@
+$ node --test model.test.cjs
+✔ valid and clipping side (1.414068ms)
+✔ overflow (0.178437ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 210.54522
+
+$ python browser_test.py
+[project]/browser_test.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  diff=ImageChops.difference(*imgs);box=diff.getbbox();n=sum(any(t) for t in diff.getdata());o=r[0]['scroll']>r[0]['client']
+24 native text-overflow geometry and raster comparisons, stale invalidation, dual viewport PASS

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS exponential reference/central derivative/symmetry/critical locations: 861 points
+✔ test.cjs (209.138449ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 223.469062
+
+$ python browser_test.py
+PASS 1440 9 ranges, critical, invalid, pointer/no overflow
+PASS 320 9 ranges, critical, invalid, pointer/no overflow

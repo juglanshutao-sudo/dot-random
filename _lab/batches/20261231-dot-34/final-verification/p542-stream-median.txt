@@ -1,0 +1,15 @@
+$ node --test test.cjs
+3450 independent sorted prefixes, heap invariants and multiset conservation PASS
+✔ test.cjs (342.096837ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 359.142185
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,119 +1,382 @@
 {
   "batch_id": "20261231-dot-34",
-  "status": "all_source_checkpoint_not_accepted",
-  "base_commit": "5548f58ed439ba216cb8db6e81c1dec0d42717da",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "5548f58ed439ba216cb8db6e81c1dec0d42717da",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P529",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p529-vanderpol-convergence",
-      "entry_sha256": "a522b6ffc4b7f4d271835d881d4f92b3c3c97f2a956b2b6d6373e0f5f2c69a5b"
+      "author": "engineering28",
+      "title": "Van der Pol 松弛振荡实验",
+      "summary": "非线性振荡器固定步长RK4有限时间收敛与周期估计",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a522b6ffc4b7f4d271835d881d4f92b3c3c97f2a956b2b6d6373e0f5f2c69a5b",
+      "entry_blob_sha": "740e39022142e29832bbd0921fd6cc0163234e29",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/A/P529.md",
+        "_lab/reviews/batch-34/B/P529.md",
+        "_lab/reviews/batch-34/root/P529.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P530",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p530-viscoelastic-step",
-      "entry_sha256": "f1e675d18e705765cf0739c91b83b46be163aa5f56fd17aa4447507b72ef2e24"
+      "author": "engineering28",
+      "title": "黏弹性阶跃响应",
+      "summary": "Maxwell 与 Kelvin–Voigt 理想线性模型的蠕变、松弛与瞬态限制",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f1e675d18e705765cf0739c91b83b46be163aa5f56fd17aa4447507b72ef2e24",
+      "entry_blob_sha": "15d9eea3b47a576c76484b83d8a2336224295f13",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/systems28/P530.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P531",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p531-compound-pendulum",
-      "entry_sha256": "f4f46f9c311db44bc6b2fe506f1ab5ef141d655e7a7896508d761006c99268a1"
+      "author": "engineering28",
+      "title": "复摆等效摆长",
+      "summary": "均匀细杆与端点集中质量的小角度复摆，质心、转动惯量和等效长度",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f4f46f9c311db44bc6b2fe506f1ab5ef141d655e7a7896508d761006c99268a1",
+      "entry_blob_sha": "aae4a1e1dab087019702b0aa814b5365f3eef9b0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/systems28/P531.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P532",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p532-twoport-abcd-order",
-      "entry_sha256": "4a9285aee4b1334af92571a2f06a2ad7ab4ea2cfce2ddabed4248d3b75d5a697"
+      "author": "engineering28",
+      "title": "两端口级联次序",
+      "summary": "理想串联复阻抗与并联复导纳的 ABCD 矩阵、级联顺序及端口状态",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "4a9285aee4b1334af92571a2f06a2ad7ab4ea2cfce2ddabed4248d3b75d5a697",
+      "entry_blob_sha": "aa87d1ae3ea212a1e910ed60b0cfba7d593a56b1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/root/P532.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P533",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p533-gravity-rooms",
-      "entry_sha256": "3132dc552046c9e1c280357ae9a81a8babe1ce3d592b9c8668d07ed835e7e6bc"
+      "author": "visual28",
+      "title": "浮沉之室",
+      "summary": "气球与铁球的跨区域重力约束，四个原创唯一解小关",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3132dc552046c9e1c280357ae9a81a8babe1ce3d592b9c8668d07ed835e7e6bc",
+      "entry_blob_sha": "824bbfdbaf66b27fad36a58268cb24ff883248b6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/A/P533.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P534",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p534-neutron",
-      "entry_sha256": "6c7121bfe50562744d08497754f288c23231706924f907e0bd5d32f2df88ffef"
+      "author": "visual28",
+      "title": "中子轨道",
+      "summary": "双人5×5强制滑行与中子底线争夺",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "6c7121bfe50562744d08497754f288c23231706924f907e0bd5d32f2df88ffef",
+      "entry_blob_sha": "167f5d94703c69354c985a0761e02f2aa6c5fa5c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/A/P534.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P535",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p535-monotone-splines",
-      "entry_sha256": "f663ad716c7a04dae9fbc6182c8603980a97938be4bf12e9fd2ed41506fa5dc3"
+      "author": "visual28",
+      "title": "单调样条实验",
+      "summary": "自然三次样条与 PCHIP 的有限单调数据超调实测",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f663ad716c7a04dae9fbc6182c8603980a97938be4bf12e9fd2ed41506fa5dc3",
+      "entry_blob_sha": "e27bf02abc5c064f499657a882727c2d7de64919",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/A/P535.md",
+        "_lab/reviews/batch-34/B/P535.md",
+        "_lab/reviews/batch-34/root/P535.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P536",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p536-complex-sine",
-      "entry_sha256": "a07e7a4d6991573b839f13bdc926cbdfcb69943ac7cc6a3028f8e05b4f6bf788"
+      "author": "visual28",
+      "title": "复正弦折叠图",
+      "summary": "复正弦等比例网格映射、临界点与局部导数交互",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a07e7a4d6991573b839f13bdc926cbdfcb69943ac7cc6a3028f8e05b4f6bf788",
+      "entry_blob_sha": "1fddfe6a8aae6abefe2b0444f8e3214977745dfe",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/A/P536.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P537",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p537-dialog-modal",
-      "entry_sha256": "7ce1ce873739bdf532fdca9c6b7373eca59fee36cea6a009cc98131e7540e43e"
+      "author": "utility28",
+      "title": "原生弹窗焦点观察台",
+      "summary": "原生dialog模态/非模态、背景互动与真实焦点",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "7ce1ce873739bdf532fdca9c6b7373eca59fee36cea6a009cc98131e7540e43e",
+      "entry_blob_sha": "174def22bba2a5e480e94bb946a8699f0eae8092",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/B/P537.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P538",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p538-text-overflow",
-      "entry_sha256": "8175787b0b624ed460309742ddda827d1655397bc9ddfe0f56b40db7060e4b42"
+      "author": "utility28",
+      "title": "省略号截断显影台",
+      "summary": "原生clip/ellipsis与RTL行末截断的几何及像素实测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "8175787b0b624ed460309742ddda827d1655397bc9ddfe0f56b40db7060e4b42",
+      "entry_blob_sha": "eb7f60914a8e42d920747d5a11aa7d1a64020f2c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/B/P538.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P539",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p539-text-metrics",
-      "entry_sha256": "78d60676e987cfb2850e439f655a564655310c9bd836cae950be2bf23a9a0277"
+      "author": "utility28",
+      "title": "字形边界实验室",
+      "summary": "Canvas TextMetrics、DOM Range与原生栅格边界对照实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "78d60676e987cfb2850e439f655a564655310c9bd836cae950be2bf23a9a0277",
+      "entry_blob_sha": "abdbdac8d1be83877597cfdd1868fc5a82e7bf8d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/A/P539.md",
+        "_lab/reviews/batch-34/B/P539.md",
+        "_lab/reviews/batch-34/root/P539.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P540",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p540-contents-grid",
-      "entry_sha256": "0a9b68938903aca149ab75c7bf6be1b4269de5c09ac5a938b14bc085e40b2aaa"
+      "author": "utility28",
+      "title": "网格盒消隐观察台",
+      "summary": "display:contents与普通wrapper的原生网格几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "0a9b68938903aca149ab75c7bf6be1b4269de5c09ac5a938b14bc085e40b2aaa",
+      "entry_blob_sha": "c8a42e0df696a031aea7915903b3fe3c1e7c4148",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/B/P540.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P541",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p541-max-clique",
-      "entry_sha256": "eb224b4d019574f48915939855851e51f3bd75544127d1d9d0ec0897e669f247"
+      "author": "systems28",
+      "title": "团簇搜索台",
+      "summary": "最大团分支定界与穷举独立验证及合成图计数探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "eb224b4d019574f48915939855851e51f3bd75544127d1d9d0ec0897e669f247",
+      "entry_blob_sha": "d52078555e202ba4011af2f54a0fce2e5caef45b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/A/P541.md",
+        "_lab/reviews/batch-34/B/P541.md",
+        "_lab/reviews/batch-34/root/P541.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P542",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p542-stream-median",
-      "entry_sha256": "471e14c8cac6dcc95895b0bb13b0ffc771d0cd4a440433d9db99205d5fe0fbb0"
+      "author": "systems28",
+      "title": "双堆中位数仪",
+      "summary": "流式双堆在线中位数与排序数组对照、逐前缀不变量",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "471e14c8cac6dcc95895b0bb13b0ffc771d0cd4a440433d9db99205d5fe0fbb0",
+      "entry_blob_sha": "7b9c4b8002a6d3d8c47f7bb6d45e3a404f12dd11",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/B/P542.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P543",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p543-triangulation-cost",
-      "entry_sha256": "663a01156d63e0bb6005027d84b9a6f04a896da436ed390a3441decff3bb48a7"
+      "author": "systems28",
+      "title": "凸多边形配线",
+      "summary": "最小新增对角线总长区间动态规划与短边贪心",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "663a01156d63e0bb6005027d84b9a6f04a896da436ed390a3441decff3bb48a7",
+      "entry_blob_sha": "eaf15bba7a21c52e1f7ad2485adf99d03f42aa2d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/B/P543.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P544",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p544-palindrome-cuts",
-      "entry_sha256": "5fabe5e4cd56b84771acbd50513ece2da8f2753a663350b2794f9efdaa2e42e8"
+      "author": "systems28",
+      "title": "镜语切分台",
+      "summary": "最少回文分割动态规划、Unicode码点见证及区间矩阵",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5fabe5e4cd56b84771acbd50513ece2da8f2753a663350b2794f9efdaa2e42e8",
+      "entry_blob_sha": "1dfbf6749bc36f175f4a3f26db93b54a7d833154",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-34/B/P544.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }
