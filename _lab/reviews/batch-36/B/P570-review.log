@@ -1,0 +1,8 @@
+1ddc1c8cb3cc86453db11872b9bba79089b420259d4e0bff8ffa54d38fbc9e71  index.html
+PASS 648 archives, reference agrees 644 explicit exceptions: [(1440, 5, 40, 10, 120, 110, 120), (1440, 5, 40, 20, 120, 100, 120), (320, 5, 40, 10, 120, 110, 120), (320, 5, 40, 20, 120, 100, 120)]
+native separately disclosed nearest 1440 40 10 110 120
+native separately disclosed nearest 1440 40 20 100 120
+1440 PASS 7 fresh native alignments incl clamp/nearest/center/stale, direct scrollTop and computed margin/padding | zero page errors/external requests/whole-page overflow
+native separately disclosed nearest 320 40 10 110 120
+native separately disclosed nearest 320 40 20 100 120
+320 PASS 7 fresh native alignments incl clamp/nearest/center/stale, direct scrollTop and computed margin/padding | zero page errors/external requests/whole-page overflow

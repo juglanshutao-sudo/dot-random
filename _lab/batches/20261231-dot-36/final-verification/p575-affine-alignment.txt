@@ -1,0 +1,15 @@
+$ node --test test.cjs
+432 exhaustive complete alignment enumerations, reconstructed sequence and affine run score PASS
+✔ test.cjs (315.911485ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 335.687952
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

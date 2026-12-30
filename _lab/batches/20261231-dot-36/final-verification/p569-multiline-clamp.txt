@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ domain (2.205718ms)
+✔ line box (0.163753ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 224.320846
+
+$ python browser_test.py
+72 native clamped/unclamped line box geometries, exact text preserved, stale clear, dual width PASS

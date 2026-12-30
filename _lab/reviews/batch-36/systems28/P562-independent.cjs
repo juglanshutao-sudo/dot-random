@@ -1,0 +1,6 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),assert=require('assert/strict');let d=process.argv[2];assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(d,'index.html'))).digest('hex'),process.argv[3]);let {calc}=require(path.join(d,'model.js'));let cases=0;function eq(a,b){assert(Math.abs(a-b)<=1e-8*Math.max(1,Math.abs(b)),[a,b].join(' != '))}
+function integrate(rho,z0,z1,p){let n=40,h=(z1-z0)/n;for(let i=0;i<n;i++)p-=9.81*rho*h;return p}
+for(let a of [100,420,800,1500])for(let b of [100,670,1200,1500])for(let c of [1500,2000,3000])for(let ha of [0,.125,1.1,2])for(let hb of [0,.6,2])for(let [zl,zr] of [[.1,2],[1.2,.3],[.7,.7],[2,.1]]){
+ let r=calc(a,b,c,ha,hb,zl,zr),p0=integrate(c,zl,0,integrate(a,zl+ha,zl,0)),pB=integrate(b,zr,zr+hb,integrate(c,0,zr,p0)),back=integrate(c,zr,0,integrate(b,zr+hb,zr,pB));eq(r.dp,pB);eq(r.p0,p0);eq(r.res,0);eq(back,p0);eq(r.zA,zl+ha);eq(r.zB,zr+hb);let p=0;for(let [k,rho,x,y] of [[0,a,zl+ha,zl],[1,c,zl,0],[2,c,0,zr],[3,b,zr,zr+hb]]){let q=integrate(rho,x,y,p);eq(r.d[k],q-p);p=q}cases++
+}
+assert.throws(()=>calc(99,1000,2000,0,0,.1,.2));assert.throws(()=>calc(1000,1000,1499,0,0,.1,.2));console.log(cases+' independent signed hydrostatic pressure integrations and bottom balance, zero columns and reversed heights, invalid ranges; exact SHA')

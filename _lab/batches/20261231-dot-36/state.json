@@ -1,119 +1,382 @@
 {
   "batch_id": "20261231-dot-36",
-  "status": "all_source_checkpoint_not_accepted",
-  "base_commit": "6b0cd618699ec4b2a89879095de89e9edcdfd912",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "6b0cd618699ec4b2a89879095de89e9edcdfd912",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P561",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p561-newton-rings-sagitta",
-      "entry_sha256": "cbd1429988cccacfe76c7700e7ea7aabdc20142bea0b02e81165db2cece6ba80"
+      "author": "engineering28",
+      "title": "牛顿环：球面弓高近似",
+      "summary": "理想反射薄膜的球面精确几何与近轴环半径误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cbd1429988cccacfe76c7700e7ea7aabdc20142bea0b02e81165db2cece6ba80",
+      "entry_blob_sha": "8a1a560092e8a23f17c51bfdbe4e047f6ae39777",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/A/P561.md",
+        "_lab/reviews/batch-36/B/P561.md",
+        "_lab/reviews/batch-36/root/P561.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P562",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p562-utube-multifluid",
-      "entry_sha256": "109abdc023d53ed148f4dd980f830f8d5799a3d2e4dcd48192f6c0deaead9c3a"
+      "author": "engineering28",
+      "title": "多流体 U 形管压差",
+      "summary": "两/三理想液体 U 形管逐段静水压积分与参考高程",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "109abdc023d53ed148f4dd980f830f8d5799a3d2e4dcd48192f6c0deaead9c3a",
+      "entry_blob_sha": "c615990764ac76d8035b468d4ca2940fa6c2de69",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/systems28/P562.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P563",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p563-floating-star-neutral",
-      "entry_sha256": "ec246d3d0429337f49541d6400dfaed3cdbd780b46401b4d7e5fcfc93c40724c"
+      "author": "engineering28",
+      "title": "不平衡星形负载的中性点",
+      "summary": "理想三相平衡电源、不平衡星形复负载：悬浮与连接中性点的相量及 KCL",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ec246d3d0429337f49541d6400dfaed3cdbd780b46401b4d7e5fcfc93c40724c",
+      "entry_blob_sha": "ca33e70b45510694f07a14888eca1f6e9d20ddae",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/systems28/P563.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P564",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p564-beam-unit-load-energy",
-      "entry_sha256": "67345d7e045570517735cef987d7b8177e9dfbf035712c9425a86f32f1b0cf7f"
+      "author": "engineering28",
+      "title": "虚单位力与弯曲能",
+      "summary": "简支梁与悬臂梁的 Castigliano 单位力位移及弯曲能积分",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "67345d7e045570517735cef987d7b8177e9dfbf035712c9425a86f32f1b0cf7f",
+      "entry_blob_sha": "7e13c34e0d9ce63add27a134f2749dceb65d0230",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/root/P564.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P565",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p565-cloud-radar",
-      "entry_sha256": "93f3b805a8f566967b73c6dd14de51ee50f8a4c0981931d6a775b94cd57284e1"
+      "author": "visual28",
+      "title": "云图雷达",
+      "summary": "原创矩形云块隔离与行列计数的四个唯一解谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "93f3b805a8f566967b73c6dd14de51ee50f8a4c0981931d6a775b94cd57284e1",
+      "entry_blob_sha": "8b584422636bab91ba23f8c698fbb893534c8e8e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/A/P565.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P566",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p566-nine-mills",
-      "entry_sha256": "dadb0762df1a41ce160564163daedb52e6e9d7342c9b72fd72207f919092e1c5"
+      "author": "visual28",
+      "title": "九子成行",
+      "summary": "24点三环双人棋，落子、磨坊吃子、飞行及完整终局",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "dadb0762df1a41ce160564163daedb52e6e9d7342c9b72fd72207f919092e1c5",
+      "entry_blob_sha": "3ba87ff1b853fc5eb9ef4cdf0ef0a370d434c078",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/A/P566.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P567",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p567-enclosing-circle",
-      "entry_sha256": "d4e468a9b9d336b9617d9d0db1741f5640b0aa82da5616dad6605cb452028d1a"
+      "author": "visual28",
+      "title": "最小包围圆实验",
+      "summary": "随机增量与独立边界枚举的有限点集实测",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "d4e468a9b9d336b9617d9d0db1741f5640b0aa82da5616dad6605cb452028d1a",
+      "entry_blob_sha": "d37c038ca45f1999b4b127b868cff5692ec60105",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/A/P567.md",
+        "_lab/reviews/batch-36/B/P567.md",
+        "_lab/reviews/batch-36/root/P567.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P568",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p568-projective-ratio",
-      "entry_sha256": "baf6a4f27099655eedb2a0f626d7f1120592e33ff4da137d12bf406ab15145f3"
+      "author": "visual28",
+      "title": "射影交比尺",
+      "summary": "实射影直线有向交比与齐次极点守护",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "baf6a4f27099655eedb2a0f626d7f1120592e33ff4da137d12bf406ab15145f3",
+      "entry_blob_sha": "eabb06bd70df10b403ca298887d9a9acd8416465",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/A/P568.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P569",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p569-multiline-clamp",
-      "entry_sha256": "c40244b68de09fdd1dd7bfaf3a6a778f648d84a2d817e39a500fc187d37bfcf5"
+      "author": "utility28",
+      "title": "多行截断显影台",
+      "summary": "原生多行line-clamp/未限制行盒几何和完整DOM文本对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "c40244b68de09fdd1dd7bfaf3a6a778f648d84a2d817e39a500fc187d37bfcf5",
+      "entry_blob_sha": "90d4755aa02bec8addb6e8f065d80c8e04794847",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/B/P569.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P570",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p570-scroll-align",
-      "entry_sha256": "1ddc1c8cb3cc86453db11872b9bba79089b420259d4e0bff8ffa54d38fbc9e71"
+      "author": "utility28",
+      "title": "滚动对齐观察台",
+      "summary": "scrollIntoView原生block alignment与margin/padding局部滚动几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "1ddc1c8cb3cc86453db11872b9bba79089b420259d4e0bff8ffa54d38fbc9e71",
+      "entry_blob_sha": "3fed43775687e66ede8461a40a312fc4b4d25dd2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/B/P570.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P571",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p571-zoom-transform",
-      "entry_sha256": "5b80497967bc3e344d559ea776d40d305fe74cfae18aa34dabac0a9db58ba358"
+      "author": "utility28",
+      "title": "缩放几何实验室",
+      "summary": "原生zoom与transform scale布局脚印、视觉矩形和兄弟位置对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "5b80497967bc3e344d559ea776d40d305fe74cfae18aa34dabac0a9db58ba358",
+      "entry_blob_sha": "7186b398fafba0290c30be5fe10604d376c70edf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/A/P571.md",
+        "_lab/reviews/batch-36/B/P571.md",
+        "_lab/reviews/batch-36/root/P571.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P572",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p572-textpath-offset",
-      "entry_sha256": "a0153cffba12e17e7c4893e51acb388b6c091f0f38e746c46adb94c36cddaddc"
+      "author": "utility28",
+      "title": "路径文字游标观察台",
+      "summary": "SVG textPath startOffset和路径方向原生字符位置观测",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a0153cffba12e17e7c4893e51acb388b6c091f0f38e746c46adb94c36cddaddc",
+      "entry_blob_sha": "11f5495e6a9acad40be7261b86e717e5a265d59d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/B/P572.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P573",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p573-tsp-exact",
-      "entry_sha256": "eb196d95d3e56721ea50189f19802b5eb3aaa437b0350a127b6a120dfcbf1e84"
+      "author": "systems28",
+      "title": "闭环巡访实验",
+      "summary": "欧氏TSP Held–Karp精确优化对照最近邻，独立全排列与种子实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "eb196d95d3e56721ea50189f19802b5eb3aaa437b0350a127b6a120dfcbf1e84",
+      "entry_blob_sha": "a7cf85a8b11042ebc7b061e1fb7f266d692c80cf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/A/P573.md",
+        "_lab/reviews/batch-36/B/P573.md",
+        "_lab/reviews/batch-36/root/P573.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P574",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p574-set-partition-rank",
-      "entry_sha256": "4f86bca575196dd1a8d641753e5aa9587d8f789d0413f0b518236ba43acc43e3"
+      "author": "systems28",
+      "title": "集合分组索引",
+      "summary": "Bell数限制增长字符串集合分割精确排名和反排名",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "4f86bca575196dd1a8d641753e5aa9587d8f789d0413f0b518236ba43acc43e3",
+      "entry_blob_sha": "b3a74a634a41ed674f8b4bec3262d0fa1f8faf95",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/B/P574.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P575",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p575-affine-alignment",
-      "entry_sha256": "ef4f4e1046dd25f7d6b72ccc2891c0be1e64e9cae3478e2620c5d97c3e28a9a9"
+      "author": "systems28",
+      "title": "间隙有代价",
+      "summary": "仿射间隙罚分的全局序列对齐三状态DP、重建与独立穷举",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ef4f4e1046dd25f7d6b72ccc2891c0be1e64e9cae3478e2620c5d97c3e28a9a9",
+      "entry_blob_sha": "b25150844e46d4575bf52e2e2f631dfee9ac9fcd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/B/P575.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P576",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p576-histogram-rectangle",
-      "entry_sha256": "fdcba8e9608eac0513bc166fa474041853dc8c6696c92a57a066c517cc042f3e"
+      "author": "systems28",
+      "title": "柱状图最大矩形",
+      "summary": "单调栈最大柱下矩形、面积和确定性见证及独立区间枚举",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "fdcba8e9608eac0513bc166fa474041853dc8c6696c92a57a066c517cc042f3e",
+      "entry_blob_sha": "4734a76d3018dc56a80ba2887e3667484290d702",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-36/B/P576.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

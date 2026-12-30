@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ align (0.895632ms)
+✔ domain (0.235842ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 226.132483
+
+$ python browser_test.py
+MISMATCH {'i': 5, 'p': 40, 'm': 10, 'block': 'nearest', 'init': 120, 'before': 120, 'after': 120, 'top': 40, 'bottom': 80, 'max': 240, 'windowDelta': 0} 110
+MISMATCH {'i': 5, 'p': 40, 'm': 20, 'block': 'nearest', 'init': 120, 'before': 120, 'after': 120, 'top': 40, 'bottom': 80, 'max': 240, 'windowDelta': 0} 100
+MISMATCH {'i': 5, 'p': 40, 'm': 10, 'block': 'nearest', 'init': 120, 'before': 120, 'after': 120, 'top': 40, 'bottom': 80, 'max': 240, 'windowDelta': 0} 110
+MISMATCH {'i': 5, 'p': 40, 'm': 20, 'block': 'nearest', 'init': 120, 'before': 120, 'after': 120, 'top': 40, 'bottom': 80, 'max': 240, 'windowDelta': 0} 100
+648 native scrollIntoView block alignment geometry cases, form interaction and dual-width PASS

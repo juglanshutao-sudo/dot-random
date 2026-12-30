@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三十六批 · 20261231-dot-36
+
+**16 个新项目独立评审通过；三十六批累计 576 个新项目，另有 1 个历史迁移作品。**
+
+[第三十六批账本](_lab/batches/20261231-dot-36/state.json) · [独立评审](_lab/reviews/batch-36/) · [最终回归](_lab/batches/20261231-dot-36/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P561 | [牛顿环：球面弓高近似](p561-newton-rings-sagitta/index.html) | 探索研发 | 0.1.0 | 3 |
+| P562 | [多流体 U 形管压差](p562-utube-multifluid/index.html) | 普通 | 0.1.0 | 1 |
+| P563 | [不平衡星形负载的中性点](p563-floating-star-neutral/index.html) | 普通 | 0.1.0 | 1 |
+| P564 | [虚单位力与弯曲能](p564-beam-unit-load-energy/index.html) | 普通 | 0.1.0 | 1 |
+| P565 | [云图雷达](p565-cloud-radar/index.html) | 普通 | 0.1.0 | 1 |
+| P566 | [九子成行](p566-nine-mills/index.html) | 普通 | 0.1.0 | 1 |
+| P567 | [最小包围圆实验](p567-enclosing-circle/index.html) | 探索研发 | 0.1.0 | 3 |
+| P568 | [射影交比尺](p568-projective-ratio/index.html) | 普通 | 0.1.0 | 1 |
+| P569 | [多行截断显影台](p569-multiline-clamp/index.html) | 普通 | 0.1.0 | 1 |
+| P570 | [滚动对齐观察台](p570-scroll-align/index.html) | 普通 | 0.1.0 | 1 |
+| P571 | [缩放几何实验室](p571-zoom-transform/index.html) | 探索研发 | 0.1.0 | 3 |
+| P572 | [路径文字游标观察台](p572-textpath-offset/index.html) | 普通 | 0.1.0 | 1 |
+| P573 | [闭环巡访实验](p573-tsp-exact/index.html) | 探索研发 | 0.1.0 | 3 |
+| P574 | [集合分组索引](p574-set-partition-rank/index.html) | 普通 | 0.1.0 | 1 |
+| P575 | [间隙有代价](p575-affine-alignment/index.html) | 普通 | 0.1.0 | 1 |
+| P576 | [柱状图最大矩形](p576-histogram-rectangle/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三十五批 · 20261231-dot-35
 
 **16 个新项目独立评审通过；三十五批累计 560 个新项目，另有 1 个历史迁移作品。**

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+PASS 18907 moves, capture 1092 fly 876 outcomes [ 0, 44, 51, 55 ]
+PASS final placement quiet=0
+✔ test.cjs (1495.037407ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1508.501395
+
+$ python browser_test.py
+PASS 1440 2 terminal replays/placement/capture/fly/undo/reset {'1': 61, '2': 61, '3': 129}
+PASS 320 2 terminal replays/placement/capture/fly/undo/reset {'1': 61, '2': 61, '3': 129}

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 1325 non-singular integer cases, true pole and rejected singular/duplicates
+✔ test.cjs (141.412244ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 153.145264
+
+$ python browser_test.py
+PASS 1440 finite/pole/singular/duplicate/stale/no overflow
+PASS 320 finite/pole/singular/duplicate/stale/no overflow

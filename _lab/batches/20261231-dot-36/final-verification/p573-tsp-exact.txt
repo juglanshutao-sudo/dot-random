@@ -1,0 +1,15 @@
+$ node --test test.cjs
+96 seed point sets independently enumerated permutation tours, witness, rectangle and invalid duplicates PASS
+✔ test.cjs (706.940109ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 715.125346
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

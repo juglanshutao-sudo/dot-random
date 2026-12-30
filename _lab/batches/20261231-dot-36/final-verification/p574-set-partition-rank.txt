@@ -1,0 +1,15 @@
+$ node --test test.cjs
+5296 independently enumerated block partitions; rank/unrank and 25 independent Bell recurrence points PASS
+✔ test.cjs (183.047297ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 203.4612
+
+$ python browser_test.py
+desktop PASS
+mobile PASS
