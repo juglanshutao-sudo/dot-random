@@ -1,0 +1,6 @@
+const t=require('node:test'),a=require('node:assert/strict'),M=require('./model.js'),p={shared:false,apparent:10,delay:2,resident:5};
+t('corrected age and precedence',()=>{let r=M.calc('Cache-Control: max-age=60, s-maxage=30\nAge: 20',p);a.equal(r.age,27);a.equal(r.freshness,60);a.equal(M.calc('Cache-Control: max-age=60, s-maxage=30\nAge: 20',{...p,shared:true}).freshness,30)});
+t('no-store, private, no-cache and exact expiry',()=>{a.equal(M.calc('Cache-Control: no-store,max-age=60',p).status,'禁止存储');a.equal(M.calc('Cache-Control: private,max-age=60',{...p,shared:true}).status,'共享缓存禁止存储');a.equal(M.calc('Cache-Control: no-cache,max-age=60',p).status,'存储后须验证');a.equal(M.calc('Cache-Control: max-age=15',p).status,'过期，通常验证')});
+t('date fallback',()=>a.equal(M.calc('Date: Sat, 02 Jan 2027 00:00:00 GMT\nExpires: Sat, 02 Jan 2027 00:01:00 GMT',p).freshness,60));
+t('invalid header and no heuristic',()=>{a.throws(()=>M.calc('Cache-Control: max-age=1,max-age=2',p));a.throws(()=>M.calc('Age: -1',p));a.equal(M.calc('',p).freshness,null);a.throws(()=>M.calc('Expires: invalid',p))});
+t('stale s-maxage requires validation and unknown fails closed',()=>{a.equal(M.calc('Cache-Control: s-maxage=0',{...p,shared:true}).status,'过期，必须验证');a.equal(M.calc('Cache-Control: max-age=60, stale-if-error=60',p).status,'含未建模指令，结论不确定')});
