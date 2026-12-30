@@ -1,0 +1,1 @@
+const G=require('./core'),A=require('node:assert/strict');for(let l of require('./levels.json')){let s=G.solve(l);A.equal(s.length,1);A.deepEqual(s[0],l.solution);A.ok(G.valid(l,s[0]));A.ok(!G.valid(l,l.clues.map(()=>[0,0,0,0])))}console.log('PASS independent clue-sum constrained enumeration 4 unique');

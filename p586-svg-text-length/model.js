@@ -1,0 +1,1 @@
+(function(g){function pred(a,b,L,n,w,i,mode){if(![4,6].includes(n)||i<0||i>=n||![40,80,120,180].includes(w)||!(L>0)||!['spacing','spacingAndGlyphs'].includes(mode))throw Error('domain');return mode==='spacing'?[a+i*(w-L)/(n-1),b+i*(w-L)/(n-1)]:[a*w/L,b*w/L]}let api={pred};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

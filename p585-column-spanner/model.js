@@ -1,0 +1,1 @@
+(function(g){function pred(n,a,b){if(![2,3].includes(n)||![4,7,10].includes(a)||![3,6,9].includes(b))throw Error('range');let y=Math.ceil(a/n)*24;return{col:(240-(n-1)*12)/n,spanY:y,height:y+32+Math.ceil(b/n)*24}}let api={pred};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

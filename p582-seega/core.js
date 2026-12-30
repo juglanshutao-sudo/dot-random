@@ -1,0 +1,9 @@
+(function(g){const D=[[1,0],[-1,0],[0,1],[0,-1]],idx=(x,y)=>x>=0&&x<5&&y>=0&&y<5?y*5+x:-1;function start(){return {b:Array(25).fill(0),turn:1,place:true,pair:0,chain:-1,win:0,why:'',quiet:0,pass:0}}
+function capture(b,t,i,j){let a=b.slice();a[i]=0;a[j]=t;let x=j%5,y=j/5|0,o=[];for(let [dx,dy]of D){let p=idx(x+dx,y+dy),q=idx(x+2*dx,y+2*dy);if(p>=0&&q>=0&&p!==12&&a[p]===3-t&&a[q]===t)o.push(p)}return o}
+function raw(s,only=-1,capt=false){let out=[];for(let i=0;i<25;i++)if(s.b[i]===s.turn&&(only<0||i===only)){let x=i%5,y=i/5|0;for(let [dx,dy]of D){let j=idx(x+dx,y+dy);if(j>=0&&!s.b[j]&&(!capt||capture(s.b,s.turn,i,j).length))out.push([i,j])}}return out}
+function moves(s){if(s.win)return [];if(s.place)return s.b.flatMap((v,i)=>v||i===12?[]:[[-1,i]]);if(s.chain>=0)return [...raw(s,s.chain,true),[-2,-2]];return raw(s)}
+function adjudicate(n,why){let a=n.b.filter(v=>v===1).length,b=n.b.filter(v=>v===2).length;n.win=a===b?3:a>b?1:2;n.why=why}
+function ensure(n){if(n.win)return n;if(raw(n).length)return n;n.turn=3-n.turn;n.pass++;if(!raw(n).length)adjudicate(n,'双方无合法步，按余子数');return n}
+function end(n){n.chain=-1;n.turn=3-n.turn;if(n.quiet>=60){adjudicate(n,'60移动步无吃子，按余子数');return n}return ensure(n)}
+function play(s,i,j){if(!moves(s).some(m=>m[0]===i&&m[1]===j))return null;let n={...s,b:s.b.slice()};if(i===-1){n.b[j]=n.turn;n.pair++;if(n.b.filter(Boolean).length===24){n.place=false;n.pair=0;return ensure(n)}if(n.pair===2){n.turn=3-n.turn;n.pair=0}return n}if(i===-2)return end(n);let c=capture(s.b,s.turn,i,j);n.b[j]=n.turn;n.b[i]=0;c.forEach(k=>n.b[k]=0);n.quiet=c.length?0:n.quiet+1;if(n.b.filter(v=>v===3-n.turn).length<=1){n.win=n.turn;n.why='对方仅余一枚或无棋';return n}if(c.length&&raw(n,j,true).length){n.chain=j;return n}return end(n)}
+g.G={start,moves,play,capture};if(typeof module!=='undefined')module.exports=g.G})(globalThis)

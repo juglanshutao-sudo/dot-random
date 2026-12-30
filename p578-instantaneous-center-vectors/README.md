@@ -1,0 +1,2 @@
+# 瞬心：由两点速度构造
+[PSU ICZV](https://mechanicsmap.psu.edu/websites/12_rigid_body_kinematics/12-7_instantaneous_center_of_zero_velocity/instantaneous_center_of_zero_velocity.html) 平行速度情况；[MIT instant centers](https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-spring-2007/db3e670201e4fb7668ce2c92c1340c1a_lec08.pdf#page=2) 垂线图解；[UNL velocity center](https://emweb.unl.edu/NEGAHBAN/EM373/note16/note.htm) 平移及平行同线的相似三角形。A固定原点，B及速度分量±5，两点距离≥.01。由刚体长度不变 r·Δv=0 判相容，有限角速度由叉积推算，瞬心 Jv/ω。相容阈值1e−9相对尺度，近零1e−10为数值退化处理。独立构造指定ω并代入速度/垂线。只瞬时平面运动，不代表加速度零。

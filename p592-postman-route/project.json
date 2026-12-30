@@ -1,0 +1,24 @@
+{
+  "id": "P592",
+  "batch_id": "20261231-dot-37",
+  "title": "街巷闭环巡检",
+  "summary": "无向中国邮差闭环、奇点最短路配对及独立边奇偶枚举",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p592-postman-route",
+  "references": [
+    "https://web.eecs.umich.edu/~pettie/matching/Edmonds-Johnson-chinese-postman.pdf",
+    "https://www.mit.edu/course/other/urban_or_book/www/book/chapter6/6.4.4.html",
+    "https://users.wpi.edu/~martin/TEACHING/3233/MA3233LectureNotes.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -15,67 +15,89 @@
       "id": "P578",
       "title": "平面刚体瞬心",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p578-instantaneous-center-vectors",
+      "entry_sha256": "0d3f0dbee2b2ef4e1646bb75914a7d814b89a9fb9d9328609f21c1f6ade10c6f"
     },
     {
       "id": "P579",
       "title": "离散LC梯形色散",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p579-lc-ladder-dispersion",
+      "entry_sha256": "34416b83619734b715237b544e61d5e290d3dd1206cfdb1730c332966d4d7f9f"
     },
     {
       "id": "P580",
       "title": "体热源圆柱传导",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p580-heated-cylinder-radial",
+      "entry_sha256": "4affaf16f98dfc83bb66f74bfc6fc095b72f392eecb12d7cdf639297fb107217"
     },
     {
       "id": "P581",
       "title": "Four Winds",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p581-four-winds",
+      "entry_sha256": "19fa3d9fdcfaecb461ed422fbd43e6d40487dce5fe1481c5fe91c74d48ea4a3d"
     },
     {
       "id": "P582",
       "title": "Seega",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p582-seega",
+      "entry_sha256": "637bd90d8d02ca634379fdf5952494cdcb459a32594668f315133200c15fc800"
     },
     {
       "id": "P583",
       "title": "Marching tetrahedra等值面",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p583-sphere-tetra",
+      "entry_sha256": "71d4bc00bf7731ede60fa95ddaf27cc8456ce48d99cadfaccb63681aa9e8ba0b"
     },
     {
       "id": "P584",
       "title": "Soddy外切圆",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p584-soddy-circles",
+      "entry_sha256": "dc3f2433d66814fae417c7f8efb84f837fa936fb3623f0a390c436a942336f4c"
     },
     {
       "id": "P585",
       "title": "CSS跨栏",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p585-column-spanner",
+      "entry_sha256": "ccb668f5c2f4f24f7776e3d3cbea0208ce670ef8e1b606202073994b9f1e4f7a"
     },
     {
       "id": "P586",
       "title": "SVG textLength",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p586-svg-text-length",
+      "entry_sha256": "26f2d42b87acfd7de461b63382981c3c090ed92fa51497bd39a13df3228497ab"
     },
     {
       "id": "P587",
       "title": "CSS mask-mode",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p587-mask-luminance",
+      "entry_sha256": "c524e4c08f4e8cde893707e20eb4f22b9767081d1f038d0b0fe7ff3974b7077e"
     },
     {
       "id": "P588",
       "title": "原生range",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p588-range-sanitize",
+      "entry_sha256": "0100241e94872e71741ee8ae05b5cb887a4f92d0226113ec6e38fe1671910cec"
     },
     {
       "id": "P589",
@@ -97,13 +119,17 @@
       "id": "P591",
       "title": "双有序数组中位数",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p591-two-array-median",
+      "entry_sha256": "cd1e9d48e7320762e8587848275a7fa0180ed2eedb28b1b12d62c99b6cb43aba"
     },
     {
       "id": "P592",
       "title": "Chinese postman",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p592-postman-route",
+      "entry_sha256": "63fc9cf7192af1d35cee1d6b25cb4617ab674bfcb1134b3829248863db6887ca"
     }
   ],
   "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"

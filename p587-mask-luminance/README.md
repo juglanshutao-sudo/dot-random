@@ -1,0 +1,5 @@
+# 遮罩亮度实验室 P587 v0.1.0（探索）
+ 真实需求：使用彩色gradient或图片对元素遮罩时，alpha仅看透明度、luminance结合RGB亮度，有可能得到完全不同的显示，不能把颜色等同亮度或剪裁。核实：[MDN mask-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mask-mode)；[MDN CSS masking introduction](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Masking/Introduction)；[MDN mask properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Masking/Mask_properties)；[MDN mask-image](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mask-image)。打开 index.html 离线。
+ 8个固定合成RGB遮罩色×3共同alpha(.25,.5,1)×2前景/背景对×2真实CSS模式×2宽屏=192实际原生色带中心RGB。硬边gradient、同一元素同位置截图时临时切换maskMode再恢复（排除亚像素位置误差），每个截图8中心点，24份原始RGB压缩及未压缩SHA保存。理论模型 m=A 或 A*(.2125R+.7154G+.0721B)/255, 颜色 round(F*m+B*(1-m))，浏览器量化误差容限3通道值；网页表格标明预测，不声称程序读取了屏幕。实测量化指标见 evidence/v3-oracle.txt。限当前Chromium与这套sRGB有限颜色、单图层、硬边色带中心，不做人体感知或其他色域/线性空间/复杂透明度推断。
+ V0预写模型边界/已知点Node测试缺模块失败；V1初测白色覆盖0.5000000000000001 vs0.5浮点严格比较失败，保留实际日志，改成1e-12数值容差并通过；V2真实Chromium192样本和24同原点截图中心像素全部误差≤3，两宽截图无溢出、控件更新通过；V3独立Python解压/原始SHA/像素索引、理论合成、色差最大平均值均重新计算。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

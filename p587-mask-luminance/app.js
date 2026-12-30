@@ -1,0 +1,6 @@
+const $=id=>document.getElementById(id);let records=[];
+for(let [i,c] of M.palette.entries()){let e=document.createElement('span');e.style.background='rgb('+c.join(',')+')';$('swatches').append(e);let f=document.createElement('span');f.textContent=M.names[i];$('legend').append(f)}
+function update(){records=[];$('rows').replaceChildren();let a=+$('a').value,p=+$('pair').value,[f,b]=M.pairs[p];let grad='linear-gradient(to right,'+M.palette.flatMap((c,i)=>{let color='rgba('+c.join(',')+','+a+')';return [color+' '+i*12.5+'%',color+' '+(i+1)*12.5+'%']}).join(',')+')';
+for(let [id,layer,mode] of [['alpha','alphaLayer','alpha'],['luminance','lumLayer','luminance']]){$(id).style.background='rgb('+b.join(',')+')';$(layer).style.background='rgb('+f.join(',')+')';$(layer).style.maskImage=grad;$(layer).style.maskMode=mode}
+for(let [i,c] of M.palette.entries()){let ma=M.mask(c,a,'alpha'),ml=M.mask(c,a,'luminance'),ra=M.blend(f,b,ma),rl=M.blend(f,b,ml);records.push({color:c,a,p,ma,ml,ra,rl});let tr=document.createElement('tr');for(let v of [M.names[i],ma.toFixed(3),ml.toFixed(3),ra.join(','),rl.join(',')]){let td=document.createElement('td');td.textContent=v;tr.append(td)}$('rows').append(tr)}$('status').textContent='原生 mask-mode 支持 '+CSS.supports('mask-mode','luminance')+' · 预测黑色 luminance覆盖率0，白色与alpha覆盖率相同'}
+$('a').onchange=update;$('pair').onchange=update;update()

@@ -1,0 +1,24 @@
+{
+  "id": "P580",
+  "batch_id": "20261231-dot-37",
+  "path": "p580-heated-cylinder-radial",
+  "title": "均匀内热源圆柱温度场",
+  "summary": "理想长实心圆柱稳态径向导热与外表面对流，解析温升和能量守恒",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 1621,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

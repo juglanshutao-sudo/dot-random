@@ -1,0 +1,34 @@
+✖ alpha (3.629699ms)
+✔ domain (2.830308ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 254.401563
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ alpha (3.629699ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 0.5000000000000001
+  - 0.5
+       ^
+  
+      at TestContext.<anonymous> ([project]/p587-mask-luminance/model.test.cjs:2:99)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.5000000000000001,
+    expected: 0.5,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,2 @@
+# LC 离散链色散
+[MIT Physics of Waves](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/ef731c1b91d77a6db003f6c27e300d25_MIT8_03SCF16_Textbook.pdf#page=198) 离散到连续；[Caltech Feynman AC](https://www.feynmanlectures.caltech.edu/II_22.html) 阶梯截止；[UT wave exercise](https://farside.ph.utexas.edu/teaching/315/Waveshtml/node30.html) 离散链差分演化教学。先前 P339 RC梯形、P467连续线反射与本项无限LC色散不同。无量纲 L,C=.2–5、a=.2–3、q=0–1。正支实波数，q=0用极限，边缘vg=0。差分方程残差与群速度中心差分独立检查；纯数学波模型，不讨论真实设备。

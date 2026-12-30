@@ -1,0 +1,1 @@
+const LC=(()=>{function calc(L,C,a,q){if(![L,C,a,q].every(Number.isFinite)||L<.2||L>5||C<.2||C>5||a<.2||a>3||q<0||q>1)throw Error('输入超范围');let t=Math.PI*q,s=Math.sqrt(L*C),c=a/s,w=2*Math.sin(t/2)/s,cont=t/s,k=t/a,vp=q===0?c:w/k,vg=q===1?0:c*Math.cos(t/2);return{w,cont,k,vp,vg,c,wc:2/s,ratio:q===0?1:w/cont,phase:t}}return{calc}})();if(typeof module!=='undefined')module.exports=LC;

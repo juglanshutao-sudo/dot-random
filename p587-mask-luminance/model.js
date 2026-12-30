@@ -1,0 +1,3 @@
+(function(g){const palette=[[255,255,255],[0,0,0],[255,0,0],[0,255,0],[0,0,255],[255,255,0],[128,128,128],[37,180,221]],names=['白','黑','红','绿','蓝','黄','灰','青'],pairs=[[[0,0,0],[255,255,255]],[[28,110,166],[238,218,174]]];
+function mask(c,a,mode){if(c.length!==3||!c.every(x=>Number.isInteger(x)&&x>=0&&x<=255)||![.25,.5,1].includes(a)||!['alpha','luminance'].includes(mode))throw Error('domain');return mode==='alpha'?a:a*(.2125*c[0]+.7154*c[1]+.0721*c[2])/255}
+function blend(f,b,a){return f.map((x,i)=>Math.round(x*a+b[i]*(1-a)))}let api={palette,names,pairs,mask,blend};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

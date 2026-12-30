@@ -1,0 +1,5 @@
+# 分栏跨列显影台 P585 v0.1.0
+ 真实需求：多栏文章的中间标题、图示或节间小标题需要跨所有列，而非只在一列中。核实：[MDN column-span](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/column-span) 明确 spanner 与前部平衡；[MDN spanning and balancing columns](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Multicol_layout/Spanning_balancing_columns)；[MDN column-fill](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/column-fill)。打开 index.html 离线。
+ 原生 CSS multi-column 240px宽、12px gap、2/3列、before4/7/10、after3/6/9、普通等高24px，标题32px；break-inside:avoid，column-fill:balance，标题直接为容器子块。normal与column-span:all 的真实 rects、盒高、标题宽与位置。all 时前后段最大行数分别 ceil(前块/列数)、ceil(后块/列数)，标题在前一段之后，后段重启平衡；不推断所有文字、非等高碎片、嵌套spanner或固定高度的行为。控件立即重新测量；内滚动防止窄屏溢出。不同P425一般分栏fragmentation：本项专门研究中间跨列标题切分前后平衡段的几何。
+ V0预先写spanner解析几何及域Node测试缺模块失败；V1模型通过；V2两宽各36情形真实原生72状态，所有块的片段数量/高度/列宽，all标题占240px及前后段位置/总高精确匹配，普通标题单列宽，截图；V3 Python重算全部72原始记录（36 all、36 none）独立解析条件、核验标题前后区域。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

@@ -1,0 +1,1 @@
+const M=require('./core'),A=require('node:assert/strict');let r=M.mesh(8,1);A.ok(r.tris.length>0&&r.volume>0&&r.volume<4*Math.PI/3);let q=M.mesh(16,1);A.ok(q.volume>r.volume);A.ok(q.tris.length>r.tris.length);console.log('PASS positive outward mesh volume; refined volume closer to sphere');

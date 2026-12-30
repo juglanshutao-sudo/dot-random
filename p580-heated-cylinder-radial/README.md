@@ -1,0 +1,2 @@
+# 均匀内热源圆柱温度场
+[Illinois conduction with generation](https://etrl.mechanical.illinois.edu/pdf/ME320/Lecture%207%20-%20Conduction%20with%20Heat%20Generation.pdf#page=6) 径向圆柱对流边界；[Michigan Tech heat transfer](https://pages.mtu.edu/~fmorriso/cm310/2014LectureHeat2.pdf#page=7) 均匀热源温度题；[UNL steady cylinder](https://www.engr.unl.edu/~glibrary/glibcontent/cyl_3d_mar2005b/node1.html) 圆柱稳态边界。R=.2–3、Q=0–20、k,h=.2–10、s=0–1，归一化一致单位；环境参考0，不是绝对温度。长圆柱轴对称稳态、均匀体热源、恒物性、无端部散热。中心正则、外对流条件；独立微分及圆柱控制体积能量守恒。仅课堂公式，无真实设备热设计。

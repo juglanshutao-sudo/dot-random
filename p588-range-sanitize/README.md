@@ -1,0 +1,5 @@
+# 原生滑条取值观察台 P588 v0.1.0
+ 真实需求：控制参数、音量或实验设置使用 HTML range 时，同一输入可能因min/max/step和净化规则被自动调整。核实：[MDN input range](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/range)；[MDN step](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/step)；[MDN min](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/min)；[MDN HTML input types](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/HTML5_input_types)。打开 index.html 离线。
+ 原生 input type=range，四有效显式预设0..10 step2、−3..7 step2、0..1 step0.2、1..8 step3（最高合法7）。尝试原始字符串赋值实际 .value，读取 value/valueAsNumber/validity；键盘方向、Home/End支持当前UA实际行为，真实 input/change 日志（最多8条）。固定10样本含空白/非数字/上下越界/不贴步长/小数；简化模型为有效数值最近合法步长点，等距取较大，非法数值默认中点再对齐；不声称模型覆盖所有浮点极限或属性错误。模型不是UI真实 value 的来源，raw 改变清旧参考，实际用户滑动清旧程序赋值参考。原始字符串最多32字符、无外部提交。
+ V0预写已知边界与非法预设Node测试缺模块；V1模型通过；V2两宽各4×10原生净化结果、4×5真实键盘操作，共80和40结果；原生 max非格点处理，陈旧参考清理、真实双宽截图和无页面溢出；V3 Python Decimal独立列举有限合法取值集合，逐项选择最近格点并独立验证全部真实键盘值。作者测试非独评。限当前引擎/键盘和简单有效步长组合，不预测 step=any 或非法属性，也不作无障碍通用结论。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。
