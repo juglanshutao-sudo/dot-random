@@ -1,0 +1,14 @@
+const $=id=>document.getElementById(id),ids=['n1','n2','n0','alpha'],f=x=>Number(x).toPrecision(5),ang=x=>x===null?'—':f(x)+'°',rad=Math.PI/180;
+function clear(){for(let id of ['metrics','details','rows','diagram'])$(id).innerHTML='';$('status').textContent='参数已修改，等待计算。'}
+function draw(z){let x=200,y=135,L=110,t=z.alpha*rad,b=z.accept*rad;
+ let s='<rect x="8" y="8" width="564" height="254" rx="10" fill="#eef3fa"/><rect x="200" y="35" width="360" height="200" fill="#bacfdd"/><rect x="200" y="75" width="360" height="120" fill="#e4f3ff" stroke="#286ea0"/><path d="M30 135H560" stroke="#8ca5bc" stroke-dasharray="5 3"/><path d="M'+(x-L*Math.cos(b))+' '+(y-L*Math.sin(b))+'L'+x+' '+y+'L'+(x-L*Math.cos(b))+' '+(y+L*Math.sin(b))+'Z" fill="#b8e0d4" opacity=".6"/><path d="M'+(x-L*Math.cos(t))+' '+(y+L*Math.sin(t))+'L200 135" stroke="#255d83" stroke-width="3" fill="none"/><text x="18" y="25">外介质</text><text x="545" y="27" text-anchor="end">包层</text><text x="545" y="115" text-anchor="end">芯层</text>';
+ if(z.phi===null){s+='<path d="M200 135L'+(x-L*Math.cos(t))+' '+(y-L*Math.sin(t))+'" stroke="#be5831" stroke-width="2.5" fill="none"/>'}
+ else{let k=Math.tan(z.phi*rad),hit=k>0?60/k:Infinity,ex=Math.min(350,hit),ey=y-ex*k;ey=Math.max(75,ey);s+='<path d="M200 135L'+(200+ex)+' '+ey+'" stroke="#286ea0" stroke-width="3" fill="none"/>';
+ if(hit<=350){let xh=200+hit;s+='<circle cx="'+xh+'" cy="75" r="4" fill="#be5831"/>';if(z.kind==='几何可导引'||z.kind==='侧壁临界'){let d=Math.min(350-hit,120/k);s+='<path d="M'+xh+' 75L'+(xh+d)+' '+(75+d*k)+'" stroke="#286ea0" stroke-width="3" fill="none"/>'}}
+ }
+ s+='<text x="290" y="254" text-anchor="middle">'+z.kind+'</text>';
+ $('diagram').innerHTML=s;
+}
+function run(){clear();try{let z=Fiber.solve(...ids.map(id=>$(id).valueAsNumber));$('metrics').innerHTML=[['几何 NA',f(z.NA)],['接收半角',ang(z.accept)],['侧壁临界角',ang(z.theta)],['芯内最大轴角',ang(z.phimax)]].map(v=>'<div class="metric">'+v[0]+'<b>'+v[1]+'</b></div>').join('');$('details').textContent=z.kind+'；NA−n₀sinα='+z.margin.toExponential(4)+(z.full?'；接收半角达90°几何极限。':'。');$('rows').innerHTML=[['外部轴角 α',ang(z.alpha),'相对端面法线'],['芯内轴角 φ',ang(z.phi),'Snell折射'],['侧壁入射角',ang(z.wall),'相对侧壁法线'],['侧壁临界角',ang(z.theta),'严格大于才全反射']].map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>').join('');$('status').textContent='计算完成。';draw(z)}catch(e){$('status').textContent=e.message}}
+function load(v){ids.forEach((id,i)=>$(id).value=v[i]);run()}
+ids.forEach(id=>$(id).oninput=clear);$('solve').onclick=run;$('reset').onclick=()=>load([1.5,1.46,1,15]);$('wide').onclick=()=>load([2.5,1,1,80]);$('edge').onclick=()=>{try{let z=Fiber.solve(...ids.slice(0,3).map(id=>$(id).valueAsNumber),0);if(z.accept>89.9){$('status').textContent='接收边界在输入范围之外。';return}$('alpha').value=z.accept;run()}catch(e){clear();$('status').textContent=e.message}};run();

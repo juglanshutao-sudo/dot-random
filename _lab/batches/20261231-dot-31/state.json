@@ -18,13 +18,17 @@
       "id": "P482",
       "title": "理想光纤接受锥",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p482-fiber-acceptance",
+      "entry_sha256": "a59334ceb77e1fe9701eb7c887dbf9db415c7ebdc2aa3b629b7f3d30331bf93d"
     },
     {
       "id": "P483",
       "title": "交流共轭最大功率",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p483-ac-conjugate-power",
+      "entry_sha256": "9a2b9fc4b442a8039a66a9756b8c2193d3dbe563868458620fcf54dbbd91b825"
     },
     {
       "id": "P484",
@@ -36,7 +40,9 @@
       "id": "P485",
       "title": "Slitherlink 闭合环",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p485-single-loop",
+      "entry_sha256": "c3cffbc1bc69b4acfdd9c76861c001ea1aa3786149d8abfdb1a3e0cadab8e98f"
     },
     {
       "id": "P486",
@@ -56,7 +62,9 @@
       "id": "P488",
       "title": "球面三角形面积",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p488-sphere-triangle",
+      "entry_sha256": "f3716e20585a4230fba1f1c3360758fa0b84a0d23bab0b55ec8754bd1a70a816"
     },
     {
       "id": "P489",
@@ -68,7 +76,9 @@
       "id": "P490",
       "title": "quoted-printable 编码",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p490-quoted-printable",
+      "entry_sha256": "a82ae7cac4bfd1d603d73d0810783dd2254dcba41d6884121e9d0252ed928442"
     },
     {
       "id": "P491",
@@ -96,19 +106,25 @@
       "id": "P494",
       "title": "功能图后继跳转",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p494-successor-jumps",
+      "entry_sha256": "a3e230e9df134eedab8767e04e65625c07c8884d0bb4ff27890e427b285589df"
     },
     {
       "id": "P495",
       "title": "二维最大矩形和",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p495-max-rectangle",
+      "entry_sha256": "e953cff0a32f0a657792edf3423299511709d1ecb441c1bca132b123cd9a03cd"
     },
     {
       "id": "P496",
       "title": "整数分拆 rank/unrank",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p496-partition-rank",
+      "entry_sha256": "90859d983f89c1e29853118dd67534254fbcd4722b036fbcd5d66e36f26541f4"
     }
   ]
 }

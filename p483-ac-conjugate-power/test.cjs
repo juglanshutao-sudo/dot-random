@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'),M=require('./model');let count=0;function c(a,b,e=1e-9){assert.ok(Math.abs(a-b)<e*Math.max(1,Math.abs(a),Math.abs(b)));count++}function ok(v){assert.ok(v);count++}
+for(let V of [.1,2,5])for(let Rs of [1,10,100])for(let Xs of [-100,0,100]){let z=M.solve(V,Rs,Xs,Rs,-Xs);c(z.P,z.Pmax);c(z.fraction,1);c(z.eff,.5);c(z.balance,0);let best=z.realBest,p=M.solve(V,Rs,Xs,best,0).P;ok(p>=M.solve(V,Rs,Xs,best*.9,0).P);ok(p>=M.solve(V,Rs,Xs,best*1.1,0).P);
+ for(let Rl of [0,.5,10,100,1000])for(let Xl of [-100,-5,0,100]){let w=M.solve(V,Rs,Xs,Rl,Xl);ok(w.P>=0&&w.P<=w.Pmax*(1+1e-12));c(w.P/w.Pmax,w.fraction);c(w.balance,0);c(w.Ir*w.Ir+w.Ii*w.Ii,w.I2);if(Rl===0)c(w.P,0)}}
+for(let v of [[0,10,0,10,0],[1,0,0,1,0],[1,10,0,-1,0],[1,10,101,1,0]]){assert.throws(()=>M.solve(...v));count++}console.log('PASS',count,'assertions: conjugate optimum, pure-resistive restriction, passive power and complex current, bounds')

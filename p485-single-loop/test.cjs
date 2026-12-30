@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js'),P=require('./puzzles.json');
+t('reject two loops and disconnected/open edges',()=>{let e=m.edges,n=m.cells;let a1=Array(24).fill(0);for(let i of [...n[0],...n[8]])a1[i]=1;a.equal(m.loop(a1),false);let a2=Array(24).fill(0);for(let i of n[0])a2[i]=1;a.equal(m.loop(a2),true);a2[n[0][0]]=0;a.equal(m.loop(a2),false)})
+t('four unique original clue sets via cycle DFS',()=>{const cycles=m.cycles();a.equal(new Set(cycles.map(x=>x.join(''))).size,cycles.length);for(let p of P){let s=cycles.filter(b=>m.valid(p,b));a.equal(s.length,1);a.deepEqual(s[0],p.solution)}})

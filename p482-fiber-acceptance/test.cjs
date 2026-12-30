@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),M=require('./model');let count=0;function c(a,b,e=1e-10){assert.ok(Math.abs(a-b)<e);count++}function ok(v){assert.ok(v);count++}
+let z=M.solve(1.5,1.46,1,0);ok(z.kind==='几何可导引');c(z.NA,Math.sqrt(1.5**2-1.46**2));c(z.phi,0);
+for(let n1 of [1.1,1.5,2,3])for(let n2 of [1,1.05,1.4,1.9,2.9])for(let n0 of [1,1.33,2,3])if(n2<n1){z=M.solve(n1,n2,n0,0);c(z.theta+z.phimax,90);if(z.full)ok(z.NA>=n0&&z.accept===90);else c(z.NA,n0*Math.sin(z.accept*Math.PI/180));if(!z.full&&z.accept<=89.9){let w=M.solve(n1,n2,n0,z.accept);ok(w.kind==='侧壁临界');c(w.wall,w.theta)}
+for(let a of [0,10,30,60,89.9]){let w=M.solve(n1,n2,n0,a);if(w.phi===null)ok(w.kind==='端面全反射');else{c(n1*Math.sin(w.phi*Math.PI/180),w.p);c(w.phi+w.wall,90);if(w.kind==='几何可导引')ok(w.wall>w.theta);if(w.kind==='侧壁不满足全反射')ok(w.wall<w.theta)}}}
+z=M.solve(1.5,1.2,3,30);ok(z.kind==='端面临界（掠射）');c(z.phi,90);for(let a of [[1,1,1,0],[1,1.5,1,0],[1.5,1,0,0],[1.5,1,1,90]]){assert.throws(()=>M.solve(...a));count++}console.log('PASS',count,'assertions, Snell, critical, full-halfspace, entrance TIR, sidewall and range')

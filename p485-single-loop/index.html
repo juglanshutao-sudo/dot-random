@@ -1,0 +1,164 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一线闭合</title><style>
+*{box-sizing:border-box}body{margin:0;background:#e7ebe4;color:#2d4037;font-family:system-ui,sans-serif}main{max-width:960px;margin:auto;padding:18px}header{border-bottom:2px solid #435b42}h1{font-size:clamp(30px,5vw,52px);margin:3px 0}.tag{font-size:12px;font-weight:800;letter-spacing:.14em;color:#a16638}p{line-height:1.65}.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:14px;margin-top:14px}.panel{background:#fdfbf2;border:1px solid #c4ccbc;border-radius:11px;padding:13px}button,select{font:inherit;padding:8px;border:1px solid #b3bfaa;border-radius:5px;background:#fdfbf2;color:#344b3b;cursor:pointer}.controls{display:flex;flex-wrap:wrap;gap:7px}#board{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));aspect-ratio:1;max-width:390px;margin:16px auto;background:#f1eddd;gap:0;align-items:stretch}.dot{align-self:center;justify-self:center;width:9px;height:9px;background:#314839;border-radius:50%;z-index:2}.clue{align-self:center;justify-self:center;font-size:clamp(18px,5vw,31px);font-weight:800;color:#78643e}.clue.bad{color:#b43f30}.clue.good{color:#28865e}.edge{border:0;border-radius:3px;background:transparent;position:relative;padding:0;min-width:0;min-height:0;background:#e2e7db}.edge:before{content:'';position:absolute;background:#a5b2a3;border-radius:3px}.edge.h:before{left:0;right:0;top:calc(50% - 1px);height:2px}.edge.v:before{top:0;bottom:0;left:calc(50% - 1px);width:2px}.edge.on:before{background:#155c45}.edge.h.on:before{height:6px;top:calc(50% - 3px)}.edge.v.on:before{width:6px;left:calc(50% - 3px)}.edge.off:before{display:none}.edge.off:after{content:'×';font-size:clamp(18px,4vw,26px);color:#a3653b;font-weight:800}.mode[aria-pressed=true],.action{background:#345a43;color:white}#status{font-weight:700;min-height:2em}.small{font-size:13px;color:#64745f}@media(max-width:660px){main{padding:9px}.layout{grid-template-columns:1fr}.panel{padding:10px}}
+</style><main><header><div class="tag">P485 · SLITHERLINK / 环线逻辑</div><h1>一线闭合</h1><p>在点与点之间选择线段，让数字周围线段数吻合，并形成唯一一条非自交闭环，不能有分支、断点或第二条环。</p></header><div class="layout"><section class="panel"><label>关卡 <select id="level"><option value="0">一 · 柳叶</option><option value="1">二 · 回弯</option><option value="2">三 · 方折</option><option value="3">四 · 长环</option></select></label><div id="board" aria-label="3×3 Slitherlink"></div><div class="controls"><button id="on" class="mode" aria-pressed="true">画线</button><button id="off" class="mode" aria-pressed="false">排除边</button><button id="erase" class="mode" aria-pressed="false">擦除</button><button id="undo">撤销</button><button id="reset">重开</button><button id="hint">提示一边</button><button id="check" class="action">核对</button></div><p id="status" role="status"></p></section><aside class="panel"><h2>如何操作？</h2><p>点击点之间的横向或竖向槽位。绿粗线为使用，棕叉为排除，灰细线为待定。数字只限制所属格四边，非数字格的边数不受线索限制。每个点最终度数为0或2；所有使用线段必须属于同一环。</p><p class="small">四关用原始网格生成、独立遍历确认唯一。核对把未画的边视为不使用，不强制每一条排除边都打叉。</p></aside></div></main><script>(function(root,f){if(typeof module==='object')module.exports=f();else root.M=f()})(globalThis,()=>{
+const edges=[...Array.from({length:12},(_,i)=>[(i/3|0)*4+i%3,(i/3|0)*4+i%3+1]),...Array.from({length:12},(_,i)=>[i,i+4])],cells=Array.from({length:9},(_,i)=>{let y=i/3|0,x=i%3;return [i,i+3,12+y*4+x,13+y*4+x]});
+const adj=Array.from({length:16},(_,u)=>edges.flatMap(([a,b],i)=>a===u?[[b,i]]:b===u?[[a,i]]:[]));
+function loop(b){let d=Array(16).fill(0);for(let i=0;i<24;i++)if(b[i])for(let u of edges[i])d[u]++;if(!d.some(x=>x)||d.some(x=>x!==0&&x!==2))return false;let s=d.findIndex(x=>x),q=[s],seen=new Set(q);for(let u of q){}for(let i=0;i<q.length;i++)for(let[v,e]of adj[q[i]])if(b[e]&&!seen.has(v)){seen.add(v);q.push(v)}return seen.size===d.filter(x=>x).length}
+function valid(p,b){return b.length===24&&b.every(x=>x===0||x===1)&&loop(b)&&Object.entries(p.clues).every(([i,n])=>cells[i].reduce((s,e)=>s+b[e],0)===n)}
+function cycles(){let r=[];for(let s=0;s<16;s++){let seen=new Set([s]),path=[],vertices=[s];function dfs(u){for(let [v,e]of adj[u]){if(v===s){if(path.length>=3&&vertices[1]<u){let b=Array(24).fill(0);for(let i of [...path,e])b[i]=1;r.push(b)}continue}if(v<s||seen.has(v))continue;seen.add(v);path.push(e);vertices.push(v);dfs(v);vertices.pop();path.pop();seen.delete(v)}}dfs(s)}return r}
+return {edges,cells,loop,valid,cycles}
+})
+</script><script>const P=[
+  {
+    "clues": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "6": 2,
+      "7": 2,
+      "8": 2
+    },
+    "solution": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "clues": {
+      "0": 1,
+      "3": 2,
+      "4": 1,
+      "5": 2,
+      "6": 3,
+      "7": 2
+    },
+    "solution": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "clues": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "6": 3,
+      "8": 1
+    },
+    "solution": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "clues": {
+      "0": 1,
+      "1": 3,
+      "3": 0,
+      "5": 2,
+      "6": 0,
+      "7": 1
+    },
+    "solution": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+]
+,$=s=>document.querySelector(s);let p,b,prev,done,mode=1;
+function reset(){p=P[+$('#level').value];b=Array(24).fill(-1);prev=[];done=false;$('#status').textContent='请选择工具并点击边。';draw()}
+function draw(){let box=$('#board');box.replaceChildren();for(let y=0;y<7;y++)for(let x=0;x<7;x++){
+ let el;if(y%2===0&&x%2===0){el=document.createElement('span');el.className='dot'}else if(y%2&&x%2){el=document.createElement('span');el.className='clue';let i=(y/2|0)*3+(x/2|0);el.dataset.clue=i;el.textContent=p.clues[i]??''}else{let i=y%2===0?(y/2)*3+(x/2|0):12+(y/2|0)*4+x/2;el=document.createElement('button');el.className='edge '+(y%2===0?'h':'v')+(b[i]===1?' on':b[i]===0?' off':'');el.dataset.e=i;el.setAttribute('aria-label',`边 ${i+1} ${b[i]===1?'线':b[i]===0?'排除':'待定'}`);el.onclick=()=>{if(done)return;prev.push(b.slice());b[i]=b[i]===mode?-1:mode;$('#status').textContent='已编辑。';draw()}}box.append(el)}}
+for(let [id,v]of [['on',1],['off',0],['erase',-1]])$('#'+id).onclick=()=>{mode=v;for(let k of ['on','off','erase'])$('#'+k).setAttribute('aria-pressed',k===id)};
+$('#level').onchange=reset;$('#reset').onclick=reset;$('#undo').onclick=()=>{if(prev.length){b=prev.pop();done=false;$('#status').textContent='撤销。';draw()}};$('#hint').onclick=()=>{if(done)return;let i=b.findIndex((v,i)=>v!==p.solution[i]);if(i<0){$('#status').textContent='当前已正确，请核对。';return}prev.push(b.slice());b[i]=p.solution[i];$('#status').textContent='提示一边。';draw()};
+$('#check').onclick=()=>{let a=b.map(v=>v===1?1:0);if(M.valid(p,a)){done=true;$('#status').textContent='正确！线段构成一条完整闭环。';return}let n=0;for(let[i,v]of Object.entries(p.clues)){let good=M.cells[i].reduce((s,e)=>s+a[e],0)===v;if(!good)n++;let el=$('#board').querySelector(`[data-clue="${i}"]`);el.classList.remove('good','bad');el.classList.add(good?'good':'bad')}$('#status').textContent=`数字错误 ${n} 个；${M.loop(a)?'单环条件符合':'尚未形成单个闭合环'}。`};reset()
+</script></html>

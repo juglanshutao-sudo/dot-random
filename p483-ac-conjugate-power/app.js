@@ -1,0 +1,13 @@
+const $=id=>document.getElementById(id),ids=['V','Rs','Xs','Rl','Xl'],f=x=>Number(x).toPrecision(5),pc=x=>(100*x).toFixed(3)+'%';
+function clear(){for(let id of ['metrics','details','chart','rows'])$(id).innerHTML='';$('status').textContent='参数变化，请重新计算。'}
+function draw(z){const X=r=>70+r*120,Y=x=>145-x*25,W=480,H=200;let s='';
+ for(let i=0;i<40;i++)for(let j=0;j<40;j++){let r=(i+.5)/10,x=-4+(j+.5)/5,p=AC.fraction(r,x),col='rgb('+Math.round(248-153*p)+','+Math.round(245-163*p)+','+Math.round(253-90*p)+')';s+='<rect x="'+(70+i*12)+'" y="'+(245-(j+1)*5)+'" width="12.1" height="5.1" fill="'+col+'"/>'}
+ for(let r of [0,1,2,3,4])s+='<text x="'+X(r)+'" y="267" text-anchor="middle">'+r+'</text>';for(let v of [-4,-2,0,2,4])s+='<text x="61" y="'+(Y(v)+4)+'" text-anchor="end">'+v+'</text>';
+ s+='<path d="M70 145H550 M190 45V245" stroke="#ffffff" stroke-width="1" stroke-dasharray="5 3"/><path d="M184 139L196 151M184 151L196 139" stroke="#281a40" stroke-width="3"/>';
+ if(z.r<=4&&Math.abs(z.x)<=4)s+='<circle cx="'+X(z.r)+'" cy="'+Y(z.x)+'" r="7" fill="none" stroke="#d6812b" stroke-width="3"/>';
+ for(let j=0;j<11;j++){let p=j/10,col='rgb('+Math.round(248-153*p)+','+Math.round(245-163*p)+','+Math.round(253-90*p)+')';s+='<rect x="'+(80+j*22)+'" y="16" width="23" height="15" fill="'+col+'"/>'}
+ s+='<text x="70" y="28" text-anchor="end">0</text><text x="332" y="28">1（P/Pmax）</text><text x="315" y="290" text-anchor="middle">Rl/Rs</text><text x="310" y="312" text-anchor="middle">横坐标归一化；纵坐标为净电抗/Rs</text>';$('chart').innerHTML=s;
+}
+function run(){clear();try{let z=AC.solve(...ids.map(id=>$(id).valueAsNumber));$('metrics').innerHTML=[['平均负载功率（W）',f(z.P)],['理论最大功率（W）',f(z.Pmax)],['最大功率分数',pc(z.fraction)],['理想实功率效率',pc(z.eff)]].map(r=>'<div class="metric">'+r[0]+'<b>'+r[1]+'</b></div>').join('');$('details').textContent='理论最优 Zl = '+f(z.Rs)+' − j('+f(z.Xs)+') Ω；当前 r='+f(z.r)+'，x='+f(z.x)+(z.r>4||Math.abs(z.x)>4?'，当前点在曲面画幅外。':'。');$('rows').innerHTML=[['复电流实部/虚部 (A RMS)',f(z.Ir)+' / '+f(z.Ii)],['负载有功 (W)',f(z.P)],['负载无功 (var)',f(z.Q)],['源内阻有功损耗 (W)',f(z.loss)],['理想源输出有功 (W)',f(z.sourceP)],['实功率余额 (W)',z.balance.toExponential(3)],['纯电阻最优值 (Ω)',f(z.realBest)]].map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('');$('status').textContent='单频理想模型已计算。';draw(z)}catch(e){$('status').textContent=e.message}}
+function optimum(pure){try{let z=AC.solve(...ids.map(id=>$(id).valueAsNumber));$('Rl').value=pure?z.realBest:z.Rs;$('Xl').value=pure?0:-z.Xs;run()}catch(e){clear();$('status').textContent=e.message}}
+ids.forEach(id=>$(id).oninput=clear);$('solve').onclick=run;$('reset').onclick=()=>{[2,10,15,20,-5].forEach((v,i)=>$(ids[i]).value=v);run()};$('match').onclick=()=>optimum(false);$('real').onclick=()=>optimum(true);run();

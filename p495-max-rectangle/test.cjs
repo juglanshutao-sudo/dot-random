@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),{solve,parse}=require('./model.js');
+function brute(m){let best=null;for(let t=0;t<m.length;t++)for(let l=0;l<m[0].length;l++)for(let b=t;b<m.length;b++)for(let r=l;r<m[0].length;r++){let sum=0;for(let i=t;i<=b;i++)for(let j=l;j<=r;j++)sum+=m[i][j];if(!best||sum>best.sum)best={sum,top:t,left:l,bottom:b,right:r}}return best}
+let x=14,cases=0;for(let R=1;R<=7;R++)for(let C=1;C<=7;C++)for(let seed=1;seed<=10;seed++){const m=Array.from({length:R},()=>Array.from({length:C},()=>((x=(Math.imul(x,1664525)+1013904223)>>>0)%11)-5));const r=solve(m);assert.deepEqual(r.best,brute(m));assert.deepEqual(r.best,r.oracle);cases++}
+for(const m of [[[-5,-2],[-2,-2]],[[0,0],[0,0]],[[1,-1,1]],[[0],[1],[0]],[[10]],Array.from({length:20},()=>Array(20).fill(10000))])assert.deepEqual(solve(m).best,brute(m));
+assert.throws(()=>parse('1,2\n3'));assert.throws(()=>solve([]));assert.throws(()=>solve([[10001]]));assert.deepEqual(parse('1 -2\n3,4'),[[1,-2],[3,4]]);console.log('PASS',cases,'independent direct-sum all-rectangle oracle comparisons, ties/all negative and 20x20 boundary');
