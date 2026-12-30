@@ -1,0 +1,23 @@
+{
+  "n": 192,
+  "contaminated": 144,
+  "robustWins": 144,
+  "cleanWins": 16,
+  "clean": 48,
+  "byLocation": [
+    {
+      "loc": "end",
+      "n": 72,
+      "wins": 72,
+      "avgOLS": 1.4694840434261955,
+      "avgSen": 0.22195479737759427
+    },
+    {
+      "loc": "spread",
+      "n": 72,
+      "wins": 72,
+      "avgOLS": 0.957274527861682,
+      "avgSen": 0.07526770700546548
+    }
+  ]
+}

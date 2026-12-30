@@ -1,0 +1,19 @@
+{
+  "id": "P61",
+  "title": "缺页轨道",
+  "summary": "FIFO/LRU/OPT 页面置换逐步轨迹、Belady 反例和144组独立访问对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p61-page-replacement",
+  "review": "independent_pending",
+  "references": [
+    "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf#page=5",
+    "https://pages.cs.wisc.edu/~bart/537/lecturenotes/s19.html",
+    "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf#page=18",
+    "https://www.cs.cornell.edu/courses/cs414/2001SU/program2_update.htm"
+  ]
+}

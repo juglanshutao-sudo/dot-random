@@ -1,0 +1,14 @@
+✔ exact known line both methods (2.474191ms)
+✔ one extreme endpoint leaves median slope stable (0.79589ms)
+✔ repeated x valid if other distinct readings (2.129768ms)
+✔ invalid or blank CSV and nonfinite reject (1.142548ms)
+✔ synthetic seeds reproducible and labels count exact (2.706689ms)
+✔ ground-truth errors approach zero on exact line (1.801518ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 358.365174

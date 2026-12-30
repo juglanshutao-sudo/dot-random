@@ -1,0 +1,6 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),m=require('./model.js'),h='part,qty,unit,spec\n';
+test('RFC style quotes and multiline',()=>{a.deepEqual(m.records('a,"b,c","d""e"\r\nf,"g\nh",i'),[['a','b,c','d"e'],['f','g\nh','i']]);a.throws(()=>m.records('a,"b"z'))});
+test('decimal exact',()=>{a.equal(m.format(m.qty('0.1')+m.qty('0.2')),'0.3');a.throws(()=>m.qty(''));a.throws(()=>m.qty('-1'));a.throws(()=>m.qty('1e3'))});
+test('aggregate and added removed matched',()=>{let r=m.compare(h+'A,0.1,m,x\nA,0.2,m,x\nB,1,ea,x',h+'A,0.3,m,x\nC,2,ea,x');a.deepEqual(r.map(x=>[x.part,x.status,x.delta]),[['A','same','0'],['B','removed','-1'],['C','added','2']]);a(r[0].issues.length===1);a.equal(r[0].aQty,'0.3')});
+test('conflict never aggregates incompatible units or specs',()=>{let r=m.compare(h+'A,1,m,x\nA,2,cm,x\nB,7,ea,old',h+'A,4,m,x\nB,1,ea,new');a.deepEqual(r.map(x=>x.status),['conflict','conflict']);a(r.every(x=>x.delta===null));a.equal(r[0].aGroups.length,2)});
+test('large aggregates exact and dangerous part export prefixed',()=>{let r=m.compare(h+'=SUM(1),999999999999999,ea,x\n=SUM(1),999999999999999,ea,x',h);a.equal(r[0].aQty,'1999999999999998');a(m.exportCSV(r).includes('"\'=SUM(1)"'));a.equal(r[0].delta,'-1999999999999998')});

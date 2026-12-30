@@ -11,8 +11,10 @@
       "title": "传感器标定鲁棒拟合",
       "author": "mechanics03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p49-calibration-fit",
+      "entry_sha256": "e02f357d407fb86a5313b166b8eba089f849fbef1f9b247d5fd5824ea59f7703"
     },
     {
       "id": "P50",
@@ -43,8 +45,10 @@
       "title": "数字滑块拼图",
       "author": "visual03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p53-slide-number",
+      "entry_sha256": "48658308e80feb9b592bc47e2a707e0d5b9fe58bb840dba29e0db191b7f90818"
     },
     {
       "id": "P54",
@@ -75,8 +79,10 @@
       "title": "BOM数量对账",
       "author": "utility03",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 1,
+      "path": "p57-bom-compare",
+      "entry_sha256": "f4de2dcb32395d1af500db3d87c9195059a91e557cb5133dceafb4cc1e387583"
     },
     {
       "id": "P58",
@@ -107,8 +113,10 @@
       "title": "缓存置换实验",
       "author": "systems03",
       "exploration": true,
-      "status": "planned_not_accepted",
-      "review_minimum": 3
+      "status": "source_checkpoint_not_accepted",
+      "review_minimum": 3,
+      "path": "p61-page-replacement",
+      "entry_sha256": "3134a1a56fad0da29a2ab8644a44e0bd627aa9cbca2b002ef0c923125ebae1f3"
     },
     {
       "id": "P62",
@@ -136,5 +144,5 @@
     }
   ],
   "accepted": 0,
-  "checkpoint_note": "在独立分支研发；未验收不计成品。"
+  "checkpoint_note": "保存4个作者源码/实测快照，未独立终验不计成品。"
 }
