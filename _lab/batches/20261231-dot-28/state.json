@@ -2,7 +2,7 @@
   "batch_id": "20261231-dot-28",
   "mode": "create_batch",
   "target": 16,
-  "status": "planned_author_execution_in_progress",
+  "status": "source_checkpoint_not_accepted",
   "baseline": "36f11f629c9b1c9e0f7932a89b4dea563d0c79f3",
   "runner": "Dot only",
   "projects": [
@@ -11,7 +11,9 @@
       "title": "Ellipse perimeter approximation experiment",
       "author": "engineering28",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p433-ellipse-perimeter",
+      "entry_sha256": "8ce90d3b9e1eccb2a3485bc0562a4f8f78fc243e3981dda91262f5cc0685cc1e"
     },
     {
       "id": "P434",
@@ -53,7 +55,9 @@
       "title": "Maze generation DFS vs Prim",
       "author": "visual28",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p439-maze-growth",
+      "entry_sha256": "f82ad4b5ff584619c94e2d0b2e116b79e5b3e2ca8315e0f591f93744f850bc24"
     },
     {
       "id": "P440",
@@ -81,7 +85,9 @@
       "title": "CSV vs JSON byte experiment",
       "author": "utility28",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p443-table-byte-lab",
+      "entry_sha256": "42094184a1c7d15201988722ad69bd7fc4bdbecf6ef64085179ae579024a5262"
     },
     {
       "id": "P444",
@@ -95,7 +101,9 @@
       "title": "Subset sum bitset vs scalar",
       "author": "systems28",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p445-subset-bits",
+      "entry_sha256": "ffd121ff94f588a5f785b3ffcfe7d7d069491e4471fb32e00e46a5b3beeaef16"
     },
     {
       "id": "P446",

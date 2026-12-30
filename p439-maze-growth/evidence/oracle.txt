@@ -1,0 +1,5 @@
+dead DFS>Prim/equal/less 0 0 24 mean DFS 16.958333333333332 Prim 48.541666666666664
+diameter DFS>Prim/equal/less 24 0 0 mean DFS 95.75 Prim 38.666666666666664
+branch3 DFS>Prim/equal/less 0 0 24 mean DFS 14.541666666666666 Prim 35.625
+branch4 DFS>Prim/equal/less 0 0 24 mean DFS 0.20833333333333334 Prim 5.458333333333333
+all-pairs BFS oracle, all 48 trees PASS

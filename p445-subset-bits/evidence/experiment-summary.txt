@@ -1,0 +1,27 @@
+{
+  "total": 162,
+  "brute": 54,
+  "summary": {
+    "uniform": {
+      "cases": 54,
+      "reachable": 39,
+      "scalarUpdates": 1668628,
+      "shiftRounds": 2448,
+      "finalBitsCount": 28945
+    },
+    "multiples": {
+      "cases": 54,
+      "reachable": 0,
+      "scalarUpdates": 952350,
+      "shiftRounds": 2306,
+      "finalBitsCount": 4297
+    },
+    "nearcap": {
+      "cases": 54,
+      "reachable": 13,
+      "scalarUpdates": 121943,
+      "shiftRounds": 1125,
+      "finalBitsCount": 839
+    }
+  }
+}

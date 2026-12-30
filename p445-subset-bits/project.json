@@ -1,0 +1,24 @@
+{
+  "id": "P445",
+  "batch_id": "20261231-dot-28",
+  "title": "和数位图实验台",
+  "summary": "精确子集和 BigInt 位图与倒序标量 DP 探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p445-subset-bits",
+  "references": [
+    "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-18-dynamic-programming-part-4-rods-subset-sum-pseudopolynomial/",
+    "https://www.cs.ucdavis.edu/~martel/122a/Subset-sum.pdf",
+    "https://www.cs.cornell.edu/courses/cs4820/2018fa/lectures/subset_sum.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
