@@ -1,0 +1,3 @@
+(function(g){function at(x){if(!Number.isFinite(x)||x<0||x>1e12)throw Error('频率比0–1e12');let a=x<=1?(1-x)*(1+x):(1/x-1)*(1/x+1),b=x<=1?4*x:4/x,d=a*a+b*b,re=a*a/d,im=-a*b/d,mag=Math.abs(a)/Math.hypot(a,b),phase=mag===0?null:Math.atan2(im,re)*180/Math.PI;return {x,mag,re,im,phase,db:mag===0?null:20*Math.log10(mag)}}
+function solve(R,C,x){if(!Number.isFinite(R)||R<.01||R>1000||!Number.isFinite(C)||C<.01||C>10000||!Number.isFinite(x)||x<0||x>1000)throw Error('R=0.01–1000 kΩ；C=0.01–10000 nF；f/f₀=0–1000');let f0=1/(2*Math.PI*R*1000*C*1e-9);return {R,C,f0,f:x*f0,...at(x)}}
+let api={solve,at};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

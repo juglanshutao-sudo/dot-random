@@ -21,13 +21,17 @@
       "id": "P211",
       "topic": "双T陷波滤波器",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p211-twin-t-notch",
+      "entry_sha256": "63316d7b1dfcb2d7b4bb2027612d13a1803f0c42a67a1c697229f1002f208ec1"
     },
     {
       "id": "P212",
       "topic": "静水浮力与浮体平衡",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p212-floating-block",
+      "entry_sha256": "3fac873b0a6c2a45324d2a73f18832224c07a233d704ba99d4829ea3cee20037"
     },
     {
       "id": "P213",
@@ -41,7 +45,9 @@
       "id": "P214",
       "topic": "Tapa墙格",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p214-wall-rings",
+      "entry_sha256": "543c4420c696114aa443f7742a5dd510341594566f632837628b945510ba526d"
     },
     {
       "id": "P215",
@@ -53,7 +59,9 @@
       "id": "P216",
       "topic": "焦点准线圆锥曲线",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p216-focus-directrix",
+      "entry_sha256": "9839c92c88d98b355a3e35ef177b4db6390e94659dfba5ed9f6de03268cac09a"
     },
     {
       "id": "P217",
@@ -103,13 +111,17 @@
       "id": "P223",
       "topic": "DAG传递约简",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p223-dag-reduction",
+      "entry_sha256": "0d4c3520d09e5cffdf927a0eb86006e3eb2b0efa0ea96616f3abfb535eec1cf3"
     },
     {
       "id": "P224",
       "topic": "稳定匹配",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p224-incomplete-matching",
+      "entry_sha256": "69c705454a56395fa150f9e30b16b1ef703246243ac1262f2f87c5a42d5fd395"
     }
   ]
 }

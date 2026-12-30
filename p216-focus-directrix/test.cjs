@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('focus/directrix ratio for both branches across eccentricities',()=>{for(let e of [.25,.5,.95,1,1.05,1.5,2])for(let d of [1,2.5,4])for(let frac of [-1,-.6,0,.7,1]){let span=10,y=frac*m.ymax(e,d,span);for(let p of m.points(e,d,y)){let r=m.metrics(p,e,d);a.ok(Math.abs(r.ratio-e)<1e-10);a.ok(Math.abs(r.residual)<1e-9)}}})
+t('parabola and ellipse vertices, hyperbola branches',()=>{a.ok(Math.abs(m.points(1,2,0)[0][0]-1)<1e-12);let p=m.points(.5,2,0);a.ok(Math.abs(p[0][0]-2/3)<1e-12);a.ok(Math.abs(p[1][0]+2)<1e-12);p=m.points(2,2,0);a.ok(Math.abs(p[0][0]-4/3)<1e-12);a.ok(Math.abs(p[1][0]-4)<1e-12);a.throws(()=>m.points(0,2,0));a.throws(()=>m.points(.5,2,99))})
