@@ -1,0 +1,2 @@
+# 素数筛网（P288）
+双击 index.html。Eratosthenes筛及最小质因子表，1–100000整数；从p²开始访问倍数，首标记为最小质因子，逐步除得到完整分解。1分解为空积，非素数。独立试除校验1–10000每个分解及素数完整列表，100000时9592个素数。教学小整数。真实需求/参考：NIST算法定义 https://xlinux.nist.gov/dads/HTML/sieve.html；Bielefeld大学筛法介绍 https://wwwhomes.uni-bielefeld.de/achim/prime_sieve.html；Wolfram MathWorld https://mathworld.wolfram.com/SieveofEratosthenes.html。V0试除oracle先红；V1实际筛和分解模型；V2实际筛步及列表；V3双宽真实浏览器含最大规模。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

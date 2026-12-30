@@ -1,0 +1,3 @@
+(function(g){function ratio(s,sb){let x=s/sb;return 2*x/(1+x*x)}
+function solve(f,poles,s,sb){if(!Number.isFinite(f)||f<1||f>400||!Number.isInteger(poles)||poles<2||poles>32||poles%2!==0||!Number.isFinite(s)||s<-.5||s>1||!Number.isFinite(sb)||sb<.005||sb>2)throw Error('频率1–400 Hz、偶数总极数2–32、滑差−0.5–1、峰值滑差0.005–2');let ns=120*f/poles,nr=ns*(1-s),fr=Math.abs(s)*f,torque=ratio(s,sb);return {f,poles,s,sb,ns,nr,fr,torque,mode:s===0?'sync':s<0?'generating':s===1?'start':'motoring',peakSpeed:ns*(1-sb),peakInDomain:sb<=1}}
+let api={solve,ratio};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

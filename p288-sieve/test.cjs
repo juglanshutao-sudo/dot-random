@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./model');
+t('independent trial division through 10000',()=>{let r=m.sieve(10000),prime=x=>x>=2&&Array.from({length:Math.max(0,Math.floor(Math.sqrt(x))-1)},(_,i)=>i+2).every(p=>x%p!==0);a.deepEqual(r.primes,Array.from({length:9999},(_,i)=>i+2).filter(prime));for(let n=1;n<=10000;n++){let x=n,expected=[];for(let p=2;p<=x;p++)while(x%p===0){expected.push(p);x/=p}a.deepEqual(m.factor(r,n),expected)}});
+t('edge bounds',()=>{let r=m.sieve(1);a.deepEqual(r.primes,[]);a.deepEqual(m.factor(r,1),[]);a.throws(()=>m.factor(r,0));a.throws(()=>m.factor(r,2));a.throws(()=>m.sieve(100001));a.throws(()=>m.sieve(1.5));a.equal(m.sieve(100000).primes.length,9592)});

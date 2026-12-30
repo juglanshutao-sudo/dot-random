@@ -1,10 +1,11 @@
-✔ exact simple rational, floating cancellation (7.49127ms)
-✔ generated deterministic, invalid (8.411077ms)
-ℹ tests 2
+✔ exact simple rational, floating cancellation (12.824827ms)
+✔ generated deterministic, invalid (1.463364ms)
+✔ cancellation below former bound and subnormal inputs (1.226056ms)
+ℹ tests 3
 ℹ suites 0
-ℹ pass 2
+ℹ pass 3
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 554.122074
+ℹ duration_ms 1304.50909

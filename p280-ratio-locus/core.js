@@ -1,0 +1,2 @@
+const M=(()=>{function locus(d,r){if(!Number.isFinite(d)||!Number.isFinite(r)||d<.5||d>10||r<.2||r>5)throw Error('范围 d=0.5–10, r=0.2–5');if(r===1)return {type:'line',x:0};let q=(r-1)*(r+1);return {type:'circle',center:d*(1+r*r)/(2*q),radius:d*r/Math.abs(q)}}
+function point(d,r,t){let l=locus(d,r);if(l.type==='line')return [0,d*Math.sin(t)];let sign=Math.sign(r-1),x=d*(r-1)/(2*(r+1))+sign*l.radius*2*Math.sin(t/2)**2,y=l.radius*Math.sin(t);return [x,y]}return {locus,point};})();if(typeof module!=='undefined')module.exports=M;

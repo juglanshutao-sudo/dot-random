@@ -1,0 +1,2 @@
+# 区间极值树（P286）
+双击 index.html。1–256整数数组绝对值≤100万；闭区间0起索引，线段树每节点min/max，点更新仅沿根叶路径重算，区间查询完整覆盖取摘要，部分递归，空区间拒绝。独立数组切片oracle验证69尺寸×80更新查询5520次。实际需求/参考：Princeton SegmentTree https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/SegmentTree.html；Illinois 动态区间课程 https://courses.physics.illinois.edu/cs491cap/fa2019/transcripts/segment-trees/；NYCU教学 https://people.cs.nycu.edu.tw/~mjkao/CourseMaterial/113-1-algo/Prog-3-SegmentTree-v3.pdf。V0切片测试先红；V1树模型；V2真实更新与查询节点；V3 双宽实际浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

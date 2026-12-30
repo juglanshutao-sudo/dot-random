@@ -14,14 +14,18 @@
     {
       "id": "P274",
       "concept": "Base excitation transmissibility",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p274-base-motion",
+      "entry_sha256": "e2b96e804a5e19fd0d70aacf9ac814300c37a85db24d24e95ca1f84b954ce825"
     },
     {
       "id": "P275",
       "concept": "Induction motor slip",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p275-slip-curve",
+      "entry_sha256": "7749dd263e9bcdea4dbe8e8ad17fa21bdffba8cedf103f1bb4a66a8e359f980e"
     },
     {
       "id": "P276",
@@ -32,14 +36,18 @@
     {
       "id": "P277",
       "concept": "Kuromasu visibility puzzle",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p277-visibility-garden",
+      "entry_sha256": "c204cd356d4b09e731f9422e34e0a24140606ae9842ff04593e4a8508d20b72b"
     },
     {
       "id": "P278",
       "concept": "Peg solitaire",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p278-peg-jump",
+      "entry_sha256": "f169d33b9c2c82975895e2e445d8595552aeb5e787d96683cd720cfe066cf00a"
     },
     {
       "id": "P279",
@@ -52,8 +60,10 @@
     {
       "id": "P280",
       "concept": "Apollonius locus",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p280-ratio-locus",
+      "entry_sha256": "ea787853c98affccc0e2b17e625986b5049be5b3e99e3f0b81871cf4e855c9c9"
     },
     {
       "id": "P281",
@@ -66,8 +76,10 @@
     {
       "id": "P282",
       "concept": "RFC3339 timestamp normalization",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p282-rfc3339",
+      "entry_sha256": "353a9ec37ff1ed80cea3d851869d65daf4341f58c22d0fe625cc1a4094b57c02"
     },
     {
       "id": "P283",
@@ -87,25 +99,31 @@
       "status": "source_checkpoint_not_accepted",
       "exploration": true,
       "path": "p285-stream-variance",
-      "entry_sha256": "5241e0c06ad05535cd366fac28488db3e395cc5efcd4b8d29e4f5e1f7635dbc3"
+      "entry_sha256": "d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6"
     },
     {
       "id": "P286",
       "concept": "Segment tree min/max",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p286-segment-tree",
+      "entry_sha256": "3adaa75fb143900269de433496484729a9f5c79805e8ac9bf290f44e0c1c4501"
     },
     {
       "id": "P287",
       "concept": "2-SAT implication graph",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p287-two-sat",
+      "entry_sha256": "a66212e9b3ab82adf27fd9b04d32d31cbfcc46cf56c313d5102615297ae81c84"
     },
     {
       "id": "P288",
       "concept": "Prime sieve and factorization",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p288-sieve",
+      "entry_sha256": "435e1154710d946cbb285c1318d5790674f9eeb1f5922b0baf1b57c198477067"
     }
   ]
 }

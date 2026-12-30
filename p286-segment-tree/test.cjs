@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./model');
+t('updates and queries compare slices',()=>{let s=1,r=n=>Math.floor(((s=Math.imul(s,1664525)+1013904223>>>0)/2**32)*n);for(let n=1;n<70;n++){let v=Array.from({length:n},()=>r(100)-50),z=m.build(v);for(let k=0;k<80;k++){let i=r(n),x=r(100)-50;v[i]=x;m.update(z,i,x);let l=r(n),h=l+r(n-l),q=m.query(z,l,h);a.equal(q.min,Math.min(...v.slice(l,h+1)));a.equal(q.max,Math.max(...v.slice(l,h+1)));a.deepEqual(z.values,v)}}});
+t('bounds',()=>{let z=m.build([0,-4]);a.throws(()=>m.query(z,0,2));a.throws(()=>m.query(z,1,0));a.throws(()=>m.update(z,-1,2));a.throws(()=>m.update(z,0,Infinity));a.throws(()=>m.build([]));a.deepEqual(m.query(z,0,0).min,0)});

@@ -1,0 +1,2 @@
+(function(g){function solve(r,zeta){if(!Number.isFinite(r)||r<0||r>10||!Number.isFinite(zeta)||zeta<0||zeta>2||zeta>0&&zeta<1e-8)throw Error('频率比0–10，阻尼比0或1e−8–2');let a=(1-r)*(1+r),b=2*zeta*r,D=Math.hypot(a,b);if(D===0)return {r,zeta,status:'unbounded',mag:null,phase:null,rel:null,re:null,im:null};let mag=Math.hypot(1,b)/D,phase=(Math.atan2(b,1)-Math.atan2(b,a))*180/Math.PI,rel=r*r/D,re=(a+b*b)/(D*D),im=b*(a-1)/(D*D);return {r,zeta,status:'finite',mag,phase,rel,re,im}}
+let api={solve};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

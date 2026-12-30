@@ -1,0 +1,2 @@
+# 二元逻辑证书（P287）
+双击 index.html。1–40变量，最多300个二文字子句，文字整数±1..n，重复文字为单位子句，重复子句允许，空公式真。Kosaraju SCC拓扑编号构造赋值；若矛盾分量内含互补文字，真实BFS双向路径证实不可满足。500随机公式逐真值表oracle及解/证书真实边核验。需求/参考：Oxford Logic and Proof https://www.cs.ox.ac.uk/people/james.worrell/lecture04.pdf；Northeastern课程 https://www.khoury.northeastern.edu/home/pete/courses/Computer-Aided-Reasoning/2022-Fall/L8.pdf；UT Austin https://users.ece.utexas.edu/~garg/publicCompanion/chapter18-classical.html。V0 真值oracle先红；V1 SCC和证书；V2实际边分量表；V3双宽真实浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。
