@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./model');
+t('exhaustive comparison',()=>{for(let n=1;n<=7;n++)for(let k=0;k<3**n;k++){let x=Array.from({length:n},(_,i)=>Math.floor(k/3**i)%3-1),all=[];for(let l=0;l<n;l++)for(let r=l;r<n;r++)all.push({l,r,sum:x.slice(l,r+1).reduce((a,b)=>a+b,0)});all.sort((a,b)=>b.sum-a.sum||a.l-b.l||a.r-b.r);let z=m.solve(x);a.deepEqual(z.best,all[0])}});
+t('empty, all negative, invalid',()=>{a.equal(m.solve([]).best,null);a.deepEqual(m.solve([-7,-2,-2]).best,{l:1,r:1,sum:-2});a.throws(()=>m.solve([NaN]));a.throws(()=>m.parse('1,,2'));a.deepEqual(m.parse(''),[])});

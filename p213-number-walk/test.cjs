@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('four fixed unique full Hamiltonian paths',()=>{for(let i=0;i<4;i++){let p=m.level(i),s=m.solve(p);a.equal(s.length,1);a.ok(m.check(p,s[0]).done);a.deepEqual(m.level(i),p);a.ok(p.givens.filter(x=>!x).length>=8)}})
+t('reject diagonals, duplicates and changed givens',()=>{let p={n:3,givens:Array(9).fill(0)};a.equal(m.check(p,[1,0,0,0,2,0,0,0,0]).valid,false);a.equal(m.check(p,[1,1,0,0,0,0,0,0,0]).valid,false);a.ok(m.check(p,[1,2,3,6,5,4,7,8,9]).done);p.givens[0]=1;a.equal(m.solve(p,[2,0,0,0,0,0,0,0,0]).length,0)})

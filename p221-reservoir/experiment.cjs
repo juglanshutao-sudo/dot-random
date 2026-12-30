@@ -1,0 +1,1 @@
+const fs=require('fs'),z=require('zlib'),m=require('./model');let rows=[];for(let type of ['ramp','periodic','step'])for(let n of [120,240])for(let k of [12,24])for(let seed=0;seed<100;seed++)rows.push(m.run(n,k,type,seed));fs.writeFileSync('evidence/experiment.json.gz',z.gzipSync(JSON.stringify(rows)));console.log(rows.length,'runs');
