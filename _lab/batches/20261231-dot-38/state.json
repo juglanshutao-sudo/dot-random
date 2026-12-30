@@ -1,0 +1,104 @@
+{
+  "batch_id": "20261231-dot-38",
+  "base_sha": "603b47f783f396400c15d834bb7fecd875bb9867",
+  "status": "planned_not_accepted",
+  "projects": [
+    {
+      "id": "P593",
+      "title": "端点弱奇异数值求积",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P594",
+      "title": "旋转流体自由面",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P595",
+      "title": "理想霍尔效应",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P596",
+      "title": "斜面静摩擦临界",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P597",
+      "title": "Kojun",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P598",
+      "title": "Fanorona",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P599",
+      "title": "Catmull-Rom参数化",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P600",
+      "title": "Bézier次数提升",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P601",
+      "title": "CSS safe/unsafe",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P602",
+      "title": "CSS flow-root",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P603",
+      "title": "CSS background-blend-mode",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P604",
+      "title": "CSS shape-outside",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P605",
+      "title": "有限库存找零",
+      "exploration": true,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P606",
+      "title": "Heavy-light decomposition",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P607",
+      "title": "整数平方根",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    },
+    {
+      "id": "P608",
+      "title": "树重根距离和",
+      "exploration": false,
+      "status": "planned_not_accepted"
+    }
+  ],
+  "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"
+}
