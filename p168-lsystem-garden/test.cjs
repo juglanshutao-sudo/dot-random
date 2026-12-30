@@ -1,0 +1,5 @@
+const t=require('node:test'),a=require('node:assert/strict'),c=require('./core')
+t('parallel rewriting and literal identity',()=>{let r=c.parse('FX','F=FF\nX=F');a.equal(c.expand('FX',r,1),'FFF');a.equal(c.expand('FX',r,2),'FFFFFF');a.equal(c.expand('Y',r,8),'Y')})
+t('balanced bracket turtle saves/restores orientation & position',()=>{let d=c.turtle('F[+F]F',90,1),[a1,b,c1]=d.segments;a.equal(d.maxDepth,1);a.ok(Math.abs(b.x2-1)<1e-10);a.ok(Math.abs(c1.x1-a1.x2)<1e-10&&Math.abs(c1.y2+2)<1e-10);a.equal(c.turtle('fF',0,1).segments.length,1)})
+t('grammar errors and growth bounds',()=>{a.throws(()=>c.parse('F','F=F['));a.throws(()=>c.parse('F','F=F\nF=FF'));a.throws(()=>c.expand('F',{F:'FFFFFFFFFF'},8));a.throws(()=>c.turtle('F'.repeat(12001),0,1))})
+t('all original presets bounded deterministic SVG',()=>{for(let p of c.presets){let a1=c.build(p),b=c.build(p);a.deepEqual(a1,b);a.ok(a1.segments.length>0&&a1.segments.length<=12000);a.equal((c.svg(a1).match(/<path /g)||[]).length,a1.segments.length)}})

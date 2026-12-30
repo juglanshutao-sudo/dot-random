@@ -1,0 +1,7 @@
+(function(g){
+function validate(c){if(!Array.isArray(c)||!c.length||c.length>12||c.some(r=>!Array.isArray(r)||r.length!==c.length||r.some(x=>!Number.isInteger(x)||Math.abs(x)>10000)))throw Error('需1–12阶整数方阵，值±10000')}
+function parse(s){if(typeof s!=='string'||!s.trim())throw Error('请输入矩阵');let c=s.trim().split(/\n/).map(l=>l.split(',').map(x=>{if(!/^[+-]?\d+$/.test(x.trim()))throw Error('请输入逗号分隔整数');return Number(x)}));validate(c);return c}
+function solve(c){validate(c);let n=c.length,u=Array(n+1).fill(0),v=Array(n+1).fill(0),p=Array(n+1).fill(0),way=Array(n+1).fill(0),trace=[];
+for(let i=1;i<=n;i++){p[0]=i;let j0=0,minv=Array(n+1).fill(Infinity),used=Array(n+1).fill(false);do{used[j0]=true;let i0=p[j0],delta=Infinity,j1=0;for(let j=1;j<=n;j++)if(!used[j]){let cur=c[i0-1][j-1]-u[i0]-v[j];if(cur<minv[j]){minv[j]=cur;way[j]=j0}if(minv[j]<delta){delta=minv[j];j1=j}}for(let j=0;j<=n;j++){if(used[j]){u[p[j]]+=delta;v[j]-=delta}else minv[j]-=delta}j0=j1;trace.push({event:'potential',row:i-1,delta,column:j0-1,u:u.slice(1),v:v.slice(1),matching:p.slice(1).map(x=>x-1)})}while(p[j0]!==0);do{let j1=way[j0];p[j0]=p[j1];j0=j1}while(j0!==0);trace.push({event:'augment',row:i-1,u:u.slice(1),v:v.slice(1),matching:p.slice(1).map(x=>x-1)})}
+let assignment=Array(n);for(let j=1;j<=n;j++)assignment[p[j]-1]=j-1;let cost=assignment.reduce((s,j,i)=>s+c[i][j],0);return{assignment,cost,u:u.slice(1),v:v.slice(1),trace}}
+const api={parse,solve};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

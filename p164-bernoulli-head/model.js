@@ -1,0 +1,5 @@
+(function(g){const n=(x,l,h)=>typeof x==='number'&&Number.isFinite(x)&&x>=l&&x<=h;
+function solve(p){const {Q,rho,g:grav,p1,D1,D2,D3,z1,z2,z3}=p;if(!n(Q,0,50)||!n(rho,100,2000)||!n(grav,.1,20)||!n(p1,1,1000)||![D1,D2,D3].every(x=>n(x,.02,2))||![z1,z2,z3].every(x=>n(x,-20,20)))throw Error('输入无效或超出范围');let q=Q/1000,vel=D=>q/(Math.PI*D*D/4),v1=vel(D1),H=p1*1000/(rho*grav)+z1+v1*v1/(2*grav),Ds=[D1,D2,D3],zs=[z1,z2,z3];
+function at(x){if(!n(x,0,2))throw Error('位置超范围');let i=x===2?1:Math.floor(x),u=x-i,D=Ds[i]+u*(Ds[i+1]-Ds[i]),z=zs[i]+u*(zs[i+1]-zs[i]),A=Math.PI*D*D/4,v=vel(D),velocityHead=v*v/(2*grav),pressureHead=H-z-velocityHead,P=pressureHead*rho*grav/1000,HGL=z+pressureHead;return {x,D,z,A,v,velocityHead,pressureHead,P,HGL,H:HGL+velocityHead,flow:A*v}}
+let stations=[0,1,2].map(at),samples=Array.from({length:201},(_,i)=>at(i/100)),admissible=stations.every(x=>x.P>0);return {p,q,H,stations,samples,at,admissible}}
+const api={solve};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)
