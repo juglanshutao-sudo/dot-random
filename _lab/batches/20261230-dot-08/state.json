@@ -1,6 +1,6 @@
 {
   "batch_id": "20261230-dot-08",
-  "status": "6_source_checkpoints_not_accepted",
+  "status": "15_source_checkpoints_not_accepted",
   "baseline": "f157b7dff28c0b9f3ebf5ca6ba94dd3e22507b98",
   "target": 16,
   "runner": "Dot only",
@@ -17,13 +17,17 @@
       "id": "P114",
       "candidate": "滑轮绳长约束",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p114-rope-block",
+      "entry_sha256": "c18ebcd1f639f972a09a7d3468adfbc3e1dd15dd96d62f548eb2953a5f0c7346"
     },
     {
       "id": "P115",
       "candidate": "电流环轴向磁场",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p115-loop-field",
+      "entry_sha256": "77754698444f50fc05bf352225cddf438700defc85f7bc152ed985009a505379"
     },
     {
       "id": "P116",
@@ -45,19 +49,23 @@
       "exploration": false,
       "status": "source_checkpoint_not_accepted",
       "path": "p118-island-bridges",
-      "entry_sha256": "f72ef586c46bb8ba640bd585c2ecc9c8237cf2295d51728c2a48a46ed1e61c5b"
+      "entry_sha256": "4e6fdb9414762c90989aa71ae2145c0a31d3bd87f1e5188ec082066b4aa07d78"
     },
     {
       "id": "P119",
       "candidate": "栅格距离变换实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p119-distance-field",
+      "entry_sha256": "c3eb16fbe60d3989415d4e25b47d8a8e84288bfe9db11371ea9fc1f1ae2e1b5b"
     },
     {
       "id": "P120",
       "candidate": "立方体展开网",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p120-cube-nets",
+      "entry_sha256": "890b874d9f708e122763042d143b3779e6c68f9d88db48517f0e02b2cb3ef3f5"
     },
     {
       "id": "P121",
@@ -79,13 +87,17 @@
       "id": "P123",
       "candidate": "CSS Grid跨度",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p123-grid-span",
+      "entry_sha256": "17290c50a3d4b76cc6f845b3b3bd8b97519859d8d04fdcb2cefa21c3789e436c"
     },
     {
       "id": "P124",
       "candidate": "URL查询编码",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p124-url-query",
+      "entry_sha256": "89e00e7f0e354baa6136b40a332de10d1e452b9d537b9240a03c319e4a6457ff"
     },
     {
       "id": "P125",
@@ -99,19 +111,25 @@
       "id": "P126",
       "candidate": "A星与Dijkstra实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p126-grid-path",
+      "entry_sha256": "2311a9b72ccbd52c2186b502b1d665b53fdca2d65765dd8531c559b8f5f251be"
     },
     {
       "id": "P127",
       "candidate": "Trie前缀树",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p127-trie",
+      "entry_sha256": "47ccc8e182a5bab0e0366771d0c5b769a53bd884a7650c5cd639d80fa92b523f"
     },
     {
       "id": "P128",
       "candidate": "归并逆序数",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p128-merge-sort",
+      "entry_sha256": "3c226953f5bc9523bbd0b68994716a9e96778c514b5a3c14dd14a374f93da767"
     }
   ]
 }

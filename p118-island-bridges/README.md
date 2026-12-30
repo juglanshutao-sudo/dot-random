@@ -6,3 +6,5 @@
 - [Simon Tatham Bridges manual](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/bridges.html)：配置、桥数与断开的分量提示。
 ## 迭代
 V0 邻接正交、交叉、连通验证及搜索测试；V1 SVG岛与桥状态；V2 度数、拒绝交叉、撤销、全局提示；V3 实浏览四关全解与撤销、双屏离线。node --test test.cjs；python build.py；CHROME_BIN=/usr/bin/chromium python browser_test.py。
+
+V0.1.1 作者复查：补拆桥模式，避免单桥达到度数后加第二座被规则挡住而无法直接拆除旧桥。减少一座后支持撤销；提示自动切回建桥模式。真实浏览器测试0→1→0和撤销并重跑各关。

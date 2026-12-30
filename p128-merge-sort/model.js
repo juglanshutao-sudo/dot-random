@@ -1,0 +1,6 @@
+(function(g){
+const valid=x=>Number.isInteger(x)&&x>=-999&&x<=999;
+function parse(s){if(typeof s!=='string'||!s.trim())throw Error('请输入记录');let a=s.split(',');if(a.length>48)throw Error('最多48条记录');return a.map((x,id)=>{let m=x.trim().match(/^(-?\d+)\s*:\s*(-?\d+)$/);if(!m||!valid(+m[1])||!valid(+m[2]))throw Error('每条格式 A:B（整数−999..999）');return{a:+m[1],b:+m[2],id}})}
+const cmp=(x,y)=>x.a-y.a||x.b-y.b;
+function sort(input){if(!Array.isArray(input)||input.length>48||input.some((x,i)=>!x||!valid(x.a)||!valid(x.b)||x.id!==i))throw Error('非法记录');let a=input.map(x=>({...x})),n=a.length,inversions=0,trace=[];for(let width=1;width<n;width*=2){for(let start=0;start<n;start+=2*width){let mid=Math.min(start+width,n),end=Math.min(start+2*width,n);if(mid===end)continue;let left=a.slice(start,mid),right=a.slice(mid,end),out=[],i=0,j=0,added=0;while(i<left.length&&j<right.length){if(cmp(left[i],right[j])<=0)out.push(left[i++]);else{out.push(right[j++]);added+=left.length-i}}out.push(...left.slice(i),...right.slice(j));a.splice(start,end-start,...out);inversions+=added;trace.push({width,start,mid,end,left,right,out,added,total:inversions,state:a.slice()})}}return{sorted:a,inversions,trace}}
+const api={parse,sort};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

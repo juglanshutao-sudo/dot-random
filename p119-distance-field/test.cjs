@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),c=require('./core');
+t('single source exact and chamfer known non-axial',()=>{let m=Array(c.N*c.N).fill(0);m[0]=1;let e=c.exact(m).d,b=c.chamfer(m,4/3).d,o=c.chamfer(m,Math.SQRT2).d,i=c.N+2;a.equal(e[i],Math.sqrt(5));a.ok(Math.abs(b[i]-7/3)<1e-12);a.ok(Math.abs(o[i]-(1+Math.SQRT2))<1e-12)});
+t('two pass vs independent octile min',()=>{for(let kind=0;kind<3;kind++)for(let s=0;s<10;s++){let m=c.mask(kind,s),src=m.flatMap((v,i)=>v?[i]:[]);for(let w of [4/3,Math.SQRT2]){let b=c.chamfer(m,w).d;b.forEach((q,i)=>{let ref=Math.min(...src.map(j=>{let x=Math.abs(i%c.N-j%c.N),y=Math.abs((i/c.N|0)-(j/c.N|0));return Math.max(x,y)+(w-1)*Math.min(x,y)}));a.ok(Math.abs(q-ref)<1e-9)})}}});
+t('fixed experiment full count & no octile underestimation',()=>{let {rows,pixels}=c.experiment(),s=c.summarize(rows);a.equal(rows.length,36);a.equal(pixels.length,36*c.N*c.N);a.equal(s.underOct,0);a.ok(s.under34>0)});
