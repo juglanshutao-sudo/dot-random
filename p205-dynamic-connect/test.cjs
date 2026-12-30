@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('delete reconnect answered correctly',()=>{let o=M.parse('+ 0 1\n+ 1 2\n? 0 2\n- 1 2\n? 0 2\n+ 0 2\n? 1 2',3);a.deepEqual(M.offline(3,o).answers.map(x=>x.connected),[true,false,true]);a.deepEqual(M.bfs(3,o).answers,M.offline(3,o).answers)});
+test('100 generated sequences independent BFS and answer timestamps',()=>{for(let s=0;s<100;s++){let o=M.generate(10,120,s),r=M.offline(10,o),b=M.bfs(10,o);a.deepEqual(r.answers,b.answers);a.equal(r.answers.length,o.filter(x=>x.op==='?').length);a.equal(r.restored,r.success)}});
+test('invalid duplicate remove missing and empty',()=>{a.throws(()=>M.parse('+ 0 1\n+ 1 0',3));a.throws(()=>M.parse('- 0 1',3));a.throws(()=>M.parse('+ 1 1',3));a.throws(()=>M.parse('? 0 3',3));a.deepEqual(M.offline(3,[]).answers,[]);a.equal(M.offline(2,M.parse('? 0 0',2)).answers[0].connected,true)});

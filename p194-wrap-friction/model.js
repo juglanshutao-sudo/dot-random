@@ -1,0 +1,2 @@
+(function(g){function solve(A,B,mu,deg){let inRange=(x,a,b)=>Number.isFinite(x)&&x>=a&&x<=b;if(!inRange(A,.1,10000)||!inRange(B,.1,10000)||!inRange(mu,0,1)||!inRange(deg,0,360))throw Error('两端正张力0.1–10000 N，μ=0–1，接触角0–360°');let theta=deg*Math.PI/180,lo=Math.min(A,B),hi=Math.max(A,B),ratio=Math.exp(mu*theta),limit=lo*ratio,tight=A===B?'equal':A>B?'A':'B',feasible=hi<=limit+8*Number.EPSILON*Math.max(hi,limit);return {A,B,mu,deg,theta,lo,hi,ratio,limit,tight,feasible}}
+let api={solve};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

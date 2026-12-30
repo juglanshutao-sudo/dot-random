@@ -1,0 +1,3 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('4 original unique levels, no value limit below board area',()=>{for(let i=0;i<4;i++){let p=m.level(i),s=m.solve(p);a.equal(s.length,1);a.ok(m.check(p,s[0]).done);a.deepEqual(m.level(i),p);a.ok(p.givens.filter(v=>!v).length>=6)}let p={n:3,givens:Array(9).fill(0)};a.ok(m.check(p,Array(9).fill(9)).done)})
+t('reject oversized and closed undersized region, accept incomplete possible',()=>{let p={n:3,givens:Array(9).fill(0)};a.equal(m.check(p,[1,1,0,0,0,0,0,0,0]).valid,false);a.equal(m.check(p,[2,1,0,1,0,0,0,0,0]).valid,false);a.equal(m.check(p,[2,0,0,0,0,0,0,0,0]).valid,true)})

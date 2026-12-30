@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),m=require('./core.js');
+t('aligned and equal pitch analytic cases',()=>{a.equal(m.beat(10,10,0).period,Infinity);a.ok(Math.abs(m.beat(10,12,0).period-60)<1e-10);let theta=8,expected=10/(2*Math.sin(theta*Math.PI/360));a.ok(Math.abs(m.beat(10,10,theta).period-expected)<1e-10)})
+t('orthogonal difference vectors and symmetric magnitude',()=>{for(let p of [8,23,40])for(let q of [8,18,40])for(let a1 of [-30,-1,0,1,30]){let b=m.beat(p,q,a1);a.ok(Math.abs(b.u[0]*b.v[0]+b.u[1]*b.v[1])<1e-15);a.ok(Math.abs(Math.hypot(...b.u)-Math.hypot(...b.v))<1e-15);a.equal(b.period,m.beat(p,q,-a1).period)}})
+t('deterministic SVG and bounds',()=>{a.equal(m.svg(8,9,3,'both'),m.svg(8,9,3,'both'));a.match(m.svg(10,10,0,'beat'),/无有限拍频/);a.throws(()=>m.beat(0,10,0));a.throws(()=>m.beat(10,10,31));a.throws(()=>m.svg(10,10,0,'unknown'))})

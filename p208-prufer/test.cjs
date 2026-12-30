@@ -1,0 +1,5 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+const edgeKey=e=>e.map(([x,y])=>[Math.min(x,y),Math.max(x,y)].join(',')).sort();
+test('hand path/star/two',()=>{let e=[[0,1],[1,2],[2,3]];a.deepEqual(M.encode(4,e).seq,[1,2]);a.deepEqual(edgeKey(M.decode(4,[1,2]).edges),edgeKey(e));a.deepEqual(M.encode(2,[[0,1]]).seq,[]);a.deepEqual(M.decode(2,[]).edges,[[0,1]])});
+test('exhaustive all n≤5 sequences inverse and degree oracle',()=>{for(let n=2;n<=5;n++){for(let k=0;k<n**(n-2);k++){let x=k,s=Array.from({length:n-2},()=>{let j=x%n;x=Math.floor(x/n);return j}),r=M.decode(n,s),z=M.encode(n,r.edges);a.deepEqual(z.seq,s);a.equal(r.edges.length,n-1);for(let i=0;i<n;i++)a.equal(r.edges.filter(e=>e.includes(i)).length,1+s.filter(j=>j===i).length);a.equal(new Set(edgeKey(r.edges)).size,n-1)}}});
+test('invalid cycle disconnected duplicate sequence',()=>{a.throws(()=>M.encode(4,[[0,1],[1,2],[2,0]]));a.throws(()=>M.encode(3,[[0,1],[1,0]]));a.throws(()=>M.decode(4,[0]));a.throws(()=>M.decode(4,[0,4]));});
