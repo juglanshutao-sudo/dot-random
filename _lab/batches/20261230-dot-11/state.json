@@ -7,7 +7,9 @@
       "id": "P161",
       "candidate": "病态最小二乘 QR",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p161-vander-fit",
+      "entry_sha256": "f2c6acd13f05d9dc00a07611162c1540b50d51f50ae302851316694159d1983d"
     },
     {
       "id": "P162",
@@ -31,13 +33,17 @@
       "id": "P165",
       "candidate": "Futoshiki",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p165-unequal",
+      "entry_sha256": "5058a7194937d80f95d525f5ae2600c55abd02ed02d378358ff0e06d8abb501d"
     },
     {
       "id": "P166",
       "candidate": "Slant斜线",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p166-slant",
+      "entry_sha256": "48a9ff31cfc51fb7896571f793bdc01c1d585d49d9e1c220fc6fae707488b218"
     },
     {
       "id": "P167",
@@ -55,7 +61,9 @@
       "id": "P169",
       "candidate": "CSV方言诊断",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p169-csv-dialect",
+      "entry_sha256": "f4283cc488b14e0b48400197021aceef9f8723486dff2e0e02f5e3c88782bbe6"
     },
     {
       "id": "P170",
@@ -79,7 +87,9 @@
       "id": "P173",
       "candidate": "矩阵乘缓存模拟",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p173-cache-tiles",
+      "entry_sha256": "b24015a5a84a23ee61d86aae1815452c4cd4fcedd0ae09a40a5d1d681a8760a2"
     },
     {
       "id": "P174",
