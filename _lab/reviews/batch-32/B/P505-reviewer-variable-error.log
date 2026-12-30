@@ -1,0 +1,11 @@
+aabd80b28f723264b65e2117d07879623c9537f951f231cd584fe8ff46ecf3f8  index.html
+PASS 324 archived actual SVG color region bounds vs independent normalized/user-space rectangle intersection; empty and visible cases
+1440 PASS 8 fresh parameter states x4 actual SVG raster scenes, extent and empty correctness, invalid/clear/preset | zero page errors/external requests/whole-page overflow
+Traceback (most recent call last):
+  File "[reviews]/B/P505-ui.py", line 9, in <module>
+    p,e,r=open_page(b,w)
+          ^^^^^^^^^^^^^^
+  File "[reviews]/B/native.py", line 14, in open_page
+    p=b.new_page(viewport={'width':w,'height':844},offline=True)
+      ^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'new_page'

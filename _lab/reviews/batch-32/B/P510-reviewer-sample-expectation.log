@@ -1,0 +1,7 @@
+17b282dfaaa9dfcc97a879a9b61d98501005c74ecfeb2aeb833d444aa40a8e6f  index.html
+PASS 154 independent reachable product-automaton BFS pair distinguishability shortest witness, quotient equivalence/minimality, every refinement partition and language product proof, 4 invalid cases
+Traceback (most recent call last):
+  File "[reviews]/B/P510-ui.py", line 8, in <module>
+    assert f'可达 {reach} · 最小 {minimum}'in p.locator('#result').inner_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

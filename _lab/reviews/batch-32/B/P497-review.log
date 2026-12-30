@@ -1,0 +1,5 @@
+1326b448fe5426dd50e3c62ad4a54b9795dc402db8f6f5a1d8c091c5e90bace4  index.html
+PASS all 36 Bessel roots vs scipy jn_zeros, J_m residual, radial node ratios, asymptotic errors and 180 discrete-quadrature root checks with independent complex trapezoidal + brentq; max root delta 3.552713678800501e-15
+Summary corrected/plain 36 0 [{'N': 16, 'found': 10, 'maxErr': 0.0029583015116138862}, {'N': 32, 'found': 33, 'maxErr': 0.0010247469957284899}, {'N': 64, 'found': 36, 'maxErr': 4.3139985147212947e-16}, {'N': 128, 'found': 36, 'maxErr': 2.262849864442869e-16}, {'N': 256, 'found': 36, 'maxErr': 0}]
+1440 PASS four independent root modes, actual displayed radial node count and scipy root, stale/invalid/reset/SVG bounds | zero page errors/external requests/whole-page overflow
+320 PASS four independent root modes, actual displayed radial node count and scipy root, stale/invalid/reset/SVG bounds | zero page errors/external requests/whole-page overflow
