@@ -1,0 +1,2 @@
+# 找零不贪心（P302）
+双击 index.html。虚构面值不限数量，1–40个不同正整币≤10000，目标0–10000。DP与大面值优先贪心真实组合，默认1/3/4找6反例；无解区分贪心失败。63个小面值子集×41金额独立BFS检验最少枚数。需求/参考：Yale找零 https://zoo.cs.yale.edu/classes/cs201/topics/topic-making-change.pdf；UCSD算法课 https://cseweb.ucsd.edu/classes/fa02/cse202-b/c10greedy.pdf；UTDallas https://personal.utdallas.edu/~chandra/documents/6363/Lec-10.pdf。V0 BFS先红；V1DP与greedy；V2实际组合及DP表；V3双宽真实浏览器。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

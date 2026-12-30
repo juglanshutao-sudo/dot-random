@@ -1,0 +1,5 @@
+(function(g){function solve(Ix,Iy,Ixy,angle){let lim=(x,a,b)=>Number.isFinite(x)&&x>=a&&x<=b;if(!lim(Ix,1e-6,1e18)||!lim(Iy,1e-6,1e18)||!lim(Ixy,-1e18,1e18)||!lim(angle,-360,360))throw Error('Ix,Iy在1e−6–1e18 mm⁴，Ixy±1e18，角±360°');let scale=Math.max(Ix,Iy,Math.abs(Ixy)),a=Ix/scale,b=Iy/scale,c=Ixy/scale,det=a*b-c*c,mid=(a+b)/2,rad=Math.hypot((a-b)/2,c),max=(mid+rad)*scale,min=det/(mid+rad)*scale;if(!(det>0&&min/max>=1e-12))throw Error('需要正定面积惯性张量，主值比≥1e−12（数值边界）');let theta=rad===0?null:.5*Math.atan2(-2*c,a-b)*180/Math.PI;
+function rotate(t){let q=(t-(theta===null?0:theta))*Math.PI/180,C=Math.cos(q),S=Math.sin(q);return {Ixr:max*C*C+min*S*S,Iyr:max*S*S+min*C*C,Ixyr:(max-min)*C*S}}
+let r=rotate(angle);return {Ix,Iy,Ixy,angle,max,min,theta,...r,rotate}}
+function rectangle(w,h,angle){if(!Number.isFinite(w)||!Number.isFinite(h)||w<.1||h<.1||w>10000||h>10000)throw Error('矩形宽高0.1–10000mm');return {...solve(w*h**3/12,h*w**3/12,0,angle),w,h}}
+let api={solve,rectangle};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

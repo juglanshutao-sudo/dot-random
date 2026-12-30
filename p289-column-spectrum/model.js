@@ -1,0 +1,7 @@
+(function(g){const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),norm=x=>Math.hypot(...x),unit=x=>{let n=norm(x);return x.map(y=>y/n)};
+function run(N,initial,cap=100,tol=1e-9){if(!Number.isInteger(N)||N<4||N>512||!['uniform','ramp'].includes(initial)||!Number.isInteger(cap)||cap<1||cap>200||!Number.isFinite(tol)||tol<1e-12||tol>1e-4)throw Error('分段4–512，初值模式、cap1–200，残差阈值1e−12–1e−4');let n=N-1,h2=1/(N*N),A=x=>x.map((v,i)=>(2*v-(x[i-1]||0)-(x[i+1]||0))/h2);
+function inverse(b){let c=Array(n).fill(0),d=Array(n).fill(0),den=2;c[0]=-1/den;d[0]=b[0]*h2/den;for(let i=1;i<n;i++){den=2+c[i-1];c[i]=i===n-1?0:-1/den;d[i]=(b[i]*h2+d[i-1])/den}let z=d.slice();for(let i=n-2;i>=0;i--)z[i]-=c[i]*z[i+1];return z}
+let x=unit(Array.from({length:n},(_,i)=>initial==='uniform'?1:i+1)),trace=[],status='cap';
+for(let k=0;k<=cap;k++){let y=A(x),lambda=dot(x,y),residual=norm(y.map((v,i)=>v-lambda*x[i]));trace.push({k,lambda,residual});if(residual<=tol){status='converged';break}if(k<cap)x=unit(inverse(x))}
+let last=trace.at(-1),exact=Math.PI**2,discrete=4*N*N*Math.sin(Math.PI/(2*N))**2,error=Math.abs(last.lambda-exact),peak=Math.max(...x.map(Math.abs));return {N,initial,cap,tol,status,lambda:last.lambda,residual:last.residual,exact,discrete,error,spectralError:Math.abs(last.lambda-discrete),steps:last.k,shape:[0,...x.map(v=>v/peak),0],unitVector:x,trace}}
+let api={run};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

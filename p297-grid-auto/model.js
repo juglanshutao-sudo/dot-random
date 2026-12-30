@@ -1,0 +1,1 @@
+const G={calc(w,m,g,k){if(![w,m,g,k].every(Number.isInteger)||w<40||w>1200||m<20||m>400||g<0||g>80||k<0||k>60)throw Error('整数范围不符');const n=Math.max(1,Math.floor((w+g)/(m+g)));let col=active=>({active,width:active?Math.max(m,(w-(active-1)*g)/active):0});return {n,fill:col(n),fit:col(Math.min(k,n))}}};if(typeof module!='undefined')module.exports=G;
