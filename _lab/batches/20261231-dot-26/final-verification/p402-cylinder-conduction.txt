@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ 同材等效 (3.14001ms)
+✔ 反向热流 (0.801801ms)
+✔ 等温 (1.886266ms)
+✔ 薄层不丢失 (1.32122ms)
+✔ 近邻温差 (2.465151ms)
+✔ 非法 (1.840505ms)
+✔ 非等温亚正规热流下溢 (1.639116ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 305.718745
+
+$ python browser_test.py
+PASS offline 1440/320 isothermal, thin layer, adjacent temperatures, invalid and stale clear

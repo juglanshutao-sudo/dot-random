@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ extended preferred (5.612985ms)
+✔ quotes semicolon and percent literal (3.322346ms)
+✔ duplicates (0.490124ms)
+✔ invalid encoding (4.79573ms)
+✔ unsafe advisory (1.408438ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 461.315822
+
+$ python browser_test.py
+PASS actual filename* precedence, safe advisory path, long wraps, invalid UTF8, offline dual widths

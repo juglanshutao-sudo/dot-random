@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 匹配 (1.779482ms)
+✔ 高阻抗透射压可大于入射 (0.280339ms)
+✔ 低阻抗反相 (0.145171ms)
+✔ 界面守恒 (0.811026ms)
+✔ 相邻阻抗 (0.734898ms)
+✔ 非法 (0.660226ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 271.240644
+
+$ python browser_test.py
+PASS offline 1440/320 inversion, adjacent impedance, extreme, invalid and stale clear

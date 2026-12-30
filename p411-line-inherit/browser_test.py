@@ -11,6 +11,7 @@ with sync_playwright() as s:
    row=q.evaluate('''v=>{for(let [i,k] of ['p','c','k'].entries())document.getElementById(k).value=v[i];document.getElementById('run').click();return window.measurement}''',v)
    assert row and all(m['error']<=.08 for m in row['measures']),row;row['viewport']=w;out.append(row)
   q.locator('#p').fill('16');q.locator('#c').fill('32');q.locator('#k').fill('1.5');q.locator('#run').click();assert q.evaluate('document.documentElement.scrollWidth<=innerWidth');q.screenshot(path=str(p/'evidence'/('desktop.png' if w==1440 else 'mobile.png')),full_page=True,timeout=120000)
+ q.locator('#p').fill('20.583');q.locator('#c').fill('27.756');q.locator('#k').fill('2.264');q.locator('#run').click();assert q.locator('#results').is_hidden() and '整数' in q.locator('#status').inner_text()
  q.locator('#p').fill('');assert q.locator('#results').is_hidden() and q.evaluate('window.measurement===null');q.locator('#run').click();assert q.locator('#results').is_hidden()
  assert not err and all(x.startswith('file:') for x in req);b.close()
 (p/'evidence/experiment.json').write_text(json.dumps(out,separators=(',',':')))

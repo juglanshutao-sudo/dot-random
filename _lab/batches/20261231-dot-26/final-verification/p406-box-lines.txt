@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ single closure retains turn and undo (7.254474ms)
+✔ double closure and complete (1.823255ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 829.025995
+
+$ python browser_test.py
+1440 double capture, undo, 3 board sizes endgame passed
+320 double capture, undo, 3 board sizes endgame passed

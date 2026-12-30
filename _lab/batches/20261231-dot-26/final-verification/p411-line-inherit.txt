@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ unitless (5.74421ms)
+✔ em (6.930939ms)
+✔ px (0.143377ms)
+✔ same (0.131333ms)
+✔ strict (1.161383ms)
+✔ integer font-size scope (0.201897ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1177.539684
+
+$ python browser_test.py
+PASS 72 actual two-width UI groups ×3 CSS modes; measurements recorded; stale invalid

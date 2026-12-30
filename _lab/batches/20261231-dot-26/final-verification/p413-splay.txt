@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ fixed access and invariants (472.550856ms)
+✔ boundaries (0.39611ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1647.199802
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

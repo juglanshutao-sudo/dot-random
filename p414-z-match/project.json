@@ -1,1 +1,32 @@
-{"id": "P414", "batch_id": "20261231-dot-26", "title": "前缀尺 Z", "summary": "模式与正文精确匹配，展示每一位置的最长公共前缀和真实Z盒。", "version": "0.1.0", "exploration": false, "demand_evidence": true, "gallery_category": "算法与系统", "entry": "index.html", "author": "Dot / systems03", "path": "p414-z-match", "review": "independent_pending", "references": ["https://courses.cs.vt.edu/cs5124/Fall2004/handouts/fundamental_preprocessing.pdf", "https://users.csc.calpoly.edu/~dekhtyar/448-Fall2015/lectures/lec03.448.pdf", "https://web.cs.ucdavis.edu/~gusfield/cs122f10/videolist.html"]}
+{
+  "id": "P414",
+  "batch_id": "20261231-dot-26",
+  "title": "前缀尺 Z",
+  "summary": "模式与正文精确匹配，展示每一位置的最长公共前缀和真实Z盒。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p414-z-match",
+  "references": [
+    "https://courses.cs.vt.edu/cs5124/Fall2004/handouts/fundamental_preprocessing.pdf",
+    "https://users.csc.calpoly.edu/~dekhtyar/448-Fall2015/lectures/lec03.448.pdf",
+    "https://web.cs.ucdavis.edu/~gusfield/cs122f10/videolist.html"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "e5476de5a9919c35e1f17f17aa318b69fe94ca3d7b1533ffa3df9a86a23e788f",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-26/B/P414.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

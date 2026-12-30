@@ -9,3 +9,4 @@ V0红测；V1公式；V2三原生比较；V3真实浏览器72组（2 viewport×3
 PASS 72 actual DOM groups ×3 independently computed CSS reference; max abs error 0.03750000px; number vs em height difference range -165.000000..270.000000px; distinct 72/72
 
 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/to/chromium python browser_test.py; python oracle.py。作者自测。
+v0.1.1 独评报告分数字号P20.583 C27.756 k2.264导致浏览器内部量化使某组0.081252px误差超过0.08px容差。将父/子字号明确限制10–48px整数（与UI原step=1和原实验条件一致），因子仍允许.75–2.5；保留拒绝分数字号红测及实际浏览器同输入拒绝验证。

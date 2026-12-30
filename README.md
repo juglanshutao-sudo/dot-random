@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十六批 · 20261231-dot-26
+
+**16 个新项目独立评审通过；二十六批累计 416 个新项目，另有 1 个历史迁移作品。**
+
+[第二十六批账本](_lab/batches/20261231-dot-26/state.json) · [独立评审](_lab/reviews/batch-26/) · [最终回归](_lab/batches/20261231-dot-26/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P401 | [单缝衍射求积谱](p401-slit-quadrature/index.html) | 探索研发 | 0.1.0 | 3 |
+| P402 | [三层圆筒热流](p402-cylinder-conduction/index.html) | 普通 | 0.1.1 | 1 |
+| P403 | [声波阻抗界面](p403-acoustic-interface/index.html) | 普通 | 0.1.0 | 1 |
+| P404 | [自重悬链线反解](p404-catenary-sag/index.html) | 普通 | 0.1.0 | 1 |
+| P405 | [双极格阵](p405-pole-domino/index.html) | 普通 | 0.1.0 | 1 |
+| P406 | [围线双人局](p406-box-lines/index.html) | 普通 | 0.1.0 | 1 |
+| P407 | [三角像素面积实验室](p407-triangle-coverage/index.html) | 探索研发 | 0.1.0 | 3 |
+| P408 | [玫瑰周期谱](p408-rose-period/index.html) | 普通 | 0.1.0 | 1 |
+| P409 | [表宽内容探针](p409-table-layout/index.html) | 普通 | 0.1.0 | 1 |
+| P410 | [下载名解码纸](p410-disposition-parse/index.html) | 普通 | 0.1.0 | 1 |
+| P411 | [行距继承实验室](p411-line-inherit/index.html) | 探索研发 | 0.1.1 | 3 |
+| P412 | [数字口音图谱](p412-number-locale/index.html) | 普通 | 0.1.0 | 1 |
+| P413 | [热点树实验](p413-splay/index.html) | 探索研发 | 0.1.0 | 3 |
+| P414 | [前缀尺 Z](p414-z-match/index.html) | 普通 | 0.1.0 | 1 |
+| P415 | [祖先跃迁表](p415-lca/index.html) | 普通 | 0.1.0 | 1 |
+| P416 | [整数解轨道](p416-diophantine/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十五批 · 20261231-dot-25
 
 **16 个新项目独立评审通过；二十五批累计 400 个新项目，另有 1 个历史迁移作品。**

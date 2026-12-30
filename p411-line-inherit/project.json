@@ -1,1 +1,31 @@
-{"id":"P411","batch_id":"20261231-dot-26","path":"p411-line-inherit","title":"行距继承实验室","summary":"真实216个CSS继承行高DOM测量与独立公式比较","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P411",
+  "batch_id": "20261231-dot-26",
+  "path": "p411-line-inherit",
+  "title": "行距继承实验室",
+  "summary": "真实216个CSS继承行高DOM测量与独立公式比较",
+  "version": "0.1.1",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "2081dc41dd9b86ba250905e13709edea4cb0c5e2bd932eee52a79fb8833a2623",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-26/A/P411.md",
+    "_lab/reviews/batch-26/B/P411.md",
+    "_lab/reviews/batch-26/root/P411.md"
+  ]
+}

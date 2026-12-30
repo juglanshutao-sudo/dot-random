@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ exact area and sampling (5.13122ms)
+✔ all samples bounded (369.215369ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1371.706733
+
+$ python browser_test.py
+1440 48 selections, CSV equality, no overflow/errors
+320 48 selections, CSV equality, no overflow/errors

@@ -1,0 +1,34 @@
+✔ unitless (2.110586ms)
+✔ em (0.210663ms)
+✔ px (0.350535ms)
+✔ same (0.105068ms)
+✔ strict (0.301986ms)
+✖ integer font-size scope (0.712994ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 200.462875
+
+✖ failing tests:
+
+test at model.test.cjs:2:1
+✖ integer font-size scope (0.712994ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> ([project]/p411-line-inherit/model.test.cjs:2:36)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

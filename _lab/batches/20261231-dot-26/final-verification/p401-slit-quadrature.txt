@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ 中心全亮 (3.726836ms)
+✔ 整数暗纹 (2.469543ms)
+✔ 离散混叠 (0.123525ms)
+✔ 对称 (0.20416ms)
+✔ 细化精度 (3.469605ms)
+✔ 非法 (0.34799ms)
+✔ 极小归一角 (2.08415ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 573.257602
+
+$ python browser_test.py
+PASS offline 1440/320 central, alias, maximum N/angle, invalid and stale clear

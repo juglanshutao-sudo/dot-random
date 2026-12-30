@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ group and decimal (204.366297ms)
+✔ German decimal (9.891905ms)
+✔ Indian grouping (0.783171ms)
+✔ negative zero signed (9.515318ms)
+✔ invalid (9.322862ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2295.535675
+
+$ python browser_test.py
+PASS actual seven locale Intl formatToParts, Indian and German groups, signed zero, max decimal, offline dual widths

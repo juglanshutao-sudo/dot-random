@@ -1,0 +1,5 @@
+65a036b5b823d3961af70e30503b4e2f6463a7b8e361844b8b0e361c3c40e7bf  index.html
+1440 PASS 72 independently generated native fixed table cases, extreme auto/local scroll and ellipsis
+320 PASS 72 independently generated native fixed table cases, extreme auto/local scroll and ellipsis
+PASS actual fixed width formula, auto long token expands, mode/ellipsis/extremes, offline dual widths
+{"sha256": "65a036b5b823d3961af70e30503b4e2f6463a7b8e361844b8b0e361c3c40e7bf", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM / P409\n表宽内容探针\ntable-layout: fixed / auto · 同内容真实尺寸\n指定表宽(px)首列宽(px)文本长度/词数文本\n无空格长串\n可断行单词\n不换行省略布局测量\n\n已测量\n\nfixed"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM / P409\n表宽内容探针\ntable-layout: fixed / auto · 同内容真实尺寸\n指定表宽(px)首列宽(px)文本长度/词数文本\n无空格长串\n可断行单词\n不换行省略布局测量\n\n已测量\n\nfixed"}, "errors": [], "external_requests": []}]}

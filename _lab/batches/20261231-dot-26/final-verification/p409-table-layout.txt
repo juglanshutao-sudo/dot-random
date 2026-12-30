@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ fixed (5.735651ms)
+✔ odd residual (0.256441ms)
+✔ generated text (0.326812ms)
+✔ bounds reject (0.313262ms)
+✔ integer (0.152307ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1361.04022
+
+$ python browser_test.py
+PASS actual fixed width formula, auto long token expands, mode/ellipsis/extremes, offline dual widths

@@ -1,1 +1,27 @@
-{"id":"P410","batch_id":"20261231-dot-26","path":"p410-disposition-parse","title":"下载名解码纸","summary":"RFC6266/8187有限Content-Disposition安全文本解析与名称提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P410",
+  "batch_id": "20261231-dot-26",
+  "path": "p410-disposition-parse",
+  "title": "下载名解码纸",
+  "summary": "RFC6266/8187有限Content-Disposition安全文本解析与名称提示",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "d6931a2d15d192bb2388cee5e707fa5e4aa484812c1593f1bdfaeb49bbb08506",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-26/B/P410.md"
+  ]
+}
