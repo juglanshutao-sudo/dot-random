@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ Y resistance and line-phase magnitudes (6.829407ms)
+✔ delta line/phase and 30 degree reference (3.055968ms)
+✔ inductive and capacitive signs, phase and power (0.744037ms)
+✔ pure reactive balanced, delta 3x Y with same line voltage and Z (8.815679ms)
+✔ zero voltage yields zero powers and undefined zero angle (1.401808ms)
+✔ sum instantaneous three-phase load power constant (3.308878ms)
+✔ invalid impedance, type and blanks reject (2.674729ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 369.778422
+
+$ python browser_test.py
+PASS Y/D switching + line/phase ratio + capacitive/inductive + CSV + zero source + impedance invalidation + 390px + offline

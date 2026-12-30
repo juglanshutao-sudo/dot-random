@@ -1,0 +1,19 @@
+$ node --test model.test.cjs
+✔ 24-inch 1080p geometry (2.133907ms)
+✔ inverse via exact ppi (0.610637ms)
+✔ size known, differing physical ratio warns (2.300203ms)
+✔ ratio inverse rounding and portrait (0.236469ms)
+✔ scale distinct from physical panel PPI (0.195578ms)
+✔ manufacturer 27 inch 5K rounds to 218 PPI (0.167939ms)
+✔ empty, fractional native pixels, invalid scale rejected (1.308958ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 305.498439
+
+$ python browser_test.py
+P60 Chromium: 4K PPI, 5K sample, non-square warning, ratio inverse, JSON download, blank and narrow-screen PASS

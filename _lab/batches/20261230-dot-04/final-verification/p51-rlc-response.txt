@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ resonance: pure resistance and unity resistor gain (1.264958ms)
+✔ half power roots both equal 1/sqrt2 gain and bandwidth R/L (0.278836ms)
+✔ phase sign and component gains (0.156529ms)
+✔ zero source, transfer still defined and all power zero (0.167661ms)
+✔ critical and overdamped classification (0.171954ms)
+✔ narrow high-Q and broad low-Q sweep includes exact special points (9.656715ms)
+✔ invalid and blanks reject (0.701621ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.783353
+
+$ python browser_test.py
+PASS resonance + both half-power + phase + gain toggle + CSV + zero source + invalid input + high Q + 390px + offline

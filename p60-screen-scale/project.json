@@ -1,1 +1,26 @@
-{"id":"P60","title":"像素量尺","summary":"四种已知量反推面板几何和PPI，独立模拟缩放与同尺度画框","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"实用与创作"}
+{
+  "id": "P60",
+  "title": "像素量尺",
+  "summary": "四种已知量反推面板几何和PPI，独立模拟缩放与同尺度画框",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "batch_id": "20261230-dot-04",
+  "path": "p60-screen-scale",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "b28c6372e004981812fd3cfc25754d7a8216804dee6e6cf15bb39d6ab19bb6c3",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/B/P60.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

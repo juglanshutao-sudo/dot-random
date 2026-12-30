@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ RFC style quotes and multiline (9.700296ms)
+✔ decimal exact (2.45399ms)
+✔ aggregate and added removed matched (6.054602ms)
+✔ conflict never aggregates incompatible units or specs (6.972683ms)
+✔ large aggregates exact and dangerous part export prefixed (22.117134ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 556.173196
+
+$ python browser_test.py
+P57 Chromium: groups, conflict filter, full CSV download, invalid quantity and stale clearing, 390px PASS

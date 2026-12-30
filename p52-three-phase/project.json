@@ -1,0 +1,31 @@
+{
+  "id": "P52",
+  "batch_id": "20261230-dot-04",
+  "path": "p52-three-phase",
+  "title": "三相接线验算",
+  "summary": "平衡正序ABC的Y/Δ线相量、复功率与瞬时总功率恒定校验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "96ab006e4e7ba6737a70d4b6138b062108565d22df4dbf42371a25654d3db6ab",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/utility03/P52.md"
+  ]
+}

@@ -1,1 +1,30 @@
-{"id":"P55","path":"p55-line-simplify","title":"线迹减重试验","summary":"RDP与径向距离简化256配对实验，原始与细网误差界、采样偏差与压缩权衡","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P55",
+  "path": "p55-line-simplify",
+  "title": "线迹减重试验",
+  "summary": "RDP与径向距离简化256配对实验，原始与细网误差界、采样偏差与压缩权衡",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-04",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "aef81206e54105a3ec7e84a5d56faea90e10ab3310c2d71b98c8d60bc3cc7c6f",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/A/P55.md",
+    "_lab/reviews/batch-04/B/P55.md",
+    "_lab/reviews/batch-04/root/P55.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

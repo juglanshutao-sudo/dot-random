@@ -1,0 +1,14 @@
+SHA 96ab006e4e7ba6737a70d4b6138b062108565d22df4dbf42371a25654d3db6ab
+PASS sequence oracle {'Vll': 300, 'R': 30, 'X': 40, 'f': 50, 'mode': 'Y'}
+PASS sequence oracle {'Vll': 300, 'R': 30, 'X': 40, 'f': 50, 'mode': 'D'}
+PASS sequence oracle {'Vll': 400, 'R': 30, 'X': -40, 'f': 60, 'mode': 'Y'}
+PASS sequence oracle {'Vll': 400, 'R': 30, 'X': -40, 'f': 60, 'mode': 'D'}
+PASS sequence oracle {'Vll': 0, 'R': 3, 'X': 4, 'f': 10, 'mode': 'Y'}
+PASS sequence oracle {'Vll': 0, 'R': 3, 'X': 4, 'f': 10, 'mode': 'D'}
+PASS sequence oracle {'Vll': 10000, 'R': 0, 'X': 0.001, 'f': 1000, 'mode': 'Y'}
+PASS sequence oracle {'Vll': 10000, 'R': 0, 'X': 0.001, 'f': 1000, 'mode': 'D'}
+PASS sequence oracle {'Vll': 10000, 'R': 1000000.0, 'X': -1000000.0, 'f': 0.1, 'mode': 'Y'}
+PASS sequence oracle {'Vll': 10000, 'R': 1000000.0, 'X': -1000000.0, 'f': 0.1, 'mode': 'D'}
+PASS sequence oracle {'Vll': 100, 'R': 20, 'X': 0, 'f': 60, 'mode': 'Y'}
+PASS sequence oracle {'Vll': 100, 'R': 20, 'X': 0, 'f': 60, 'mode': 'D'}
+PASS offline browser / invalid / stale / CSV / mobile

@@ -9,11 +9,29 @@
   "entry": "index.html",
   "author": "Dot / systems03",
   "path": "p61-page-replacement",
-  "review": "independent_pending",
   "references": [
     "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf#page=5",
     "https://pages.cs.wisc.edu/~bart/537/lecturenotes/s19.html",
     "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf#page=18",
     "https://www.cs.cornell.edu/courses/cs414/2001SU/program2_update.htm"
+  ],
+  "batch_id": "20261230-dot-04",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "3134a1a56fad0da29a2ab8644a44e0bd627aa9cbca2b002ef0c923125ebae1f3",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/A/P61.md",
+    "_lab/reviews/batch-04/B/P61.md",
+    "_lab/reviews/batch-04/root/P61.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
   ]
 }

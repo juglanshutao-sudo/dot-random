@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ line constraints (1.227154ms)
+✔ four unique original puzzles and final rules (3.738193ms)
+✔ ambiguous empty board and contradictory clue (1.115595ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 363.302028
+
+$ python browser_test.py
+PASS all four unique levels, fixed cells, undo, touch modes and phone layout

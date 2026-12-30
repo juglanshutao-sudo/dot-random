@@ -2,165 +2,381 @@
   "batch_id": "20261230-dot-04",
   "mode": "create_batch",
   "target": 16,
-  "status": "in_progress_not_reviewed",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "a1a17e57d19805052c14828b19acda9fe9ef451e",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P49",
-      "title": "传感器标定鲁棒拟合",
-      "author": "mechanics03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p49-calibration-fit",
-      "entry_sha256": "e02f357d407fb86a5313b166b8eba089f849fbef1f9b247d5fd5824ea59f7703"
+      "author": "mechanics03",
+      "title": "标定双镜",
+      "summary": "OLS 与 Theil–Sen 鲁棒线性标定、观测残差和真实误差；192个固定种子配对实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e02f357d407fb86a5313b166b8eba089f849fbef1f9b247d5fd5824ea59f7703",
+      "entry_blob_sha": "d44fa18f0d3cf3fe68669ccd8d6b5231d610be67",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/A/P49.md",
+        "_lab/reviews/batch-04/B/P49.md",
+        "_lab/reviews/batch-04/root/P49.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P50",
-      "title": "开口带轮传动几何",
-      "author": "mechanics03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p50-open-belt",
-      "entry_sha256": "d07fcc14fdb7388c75081e412cfeaec858457468b794aec499c52d7f6b34b73d"
+      "author": "mechanics03",
+      "title": "带轮几何台",
+      "summary": "双带轮开口传动精确公切线、包角与速度比，目标带长二分反求中心距",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "d07fcc14fdb7388c75081e412cfeaec858457468b794aec499c52d7f6b34b73d",
+      "entry_blob_sha": "ffa652cd12fb812751bf143a83a0fc077bb1111d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/utility03/P50.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P51",
-      "title": "串联RLC频率响应",
+      "path": "p51-rlc-response",
       "author": "mechanics03",
+      "title": "RLC 谐振台",
+      "summary": "串联RLC三种电压输出频响、精确半功率根、自由阻尼区分、相量及功率校验",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ae8878178afb4c2b6fc7cea327c60708cd0178b467cc97bfaf1c114ca36b9c6e",
+      "entry_blob_sha": "d34919c8322e253f40049d7d582d4c3d04429499",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/utility03/P51.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P52",
-      "title": "三相Y/Δ功率验算",
+      "path": "p52-three-phase",
       "author": "mechanics03",
+      "title": "三相接线验算",
+      "summary": "平衡正序ABC的Y/Δ线相量、复功率与瞬时总功率恒定校验",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "96ab006e4e7ba6737a70d4b6138b062108565d22df4dbf42371a25654d3db6ab",
+      "entry_blob_sha": "032a571c7d8e1574cbdd01f17cdaf6d7f22e36d2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/utility03/P52.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P53",
-      "title": "数字滑块拼图",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p53-slide-number",
-      "entry_sha256": "48658308e80feb9b592bc47e2a707e0d5b9fe58bb840dba29e0db191b7f90818"
+      "author": "visual03",
+      "title": "序列车站",
+      "summary": "数字滑块三种尺寸、奇偶可解性验算、3阶最短路提示及自定义排列",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "48658308e80feb9b592bc47e2a707e0d5b9fe58bb840dba29e0db191b7f90818",
+      "entry_blob_sha": "ace087aadcc3e3d77f93f66228a5937da53b6f81",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/A/P53.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P54",
-      "title": "二进制逻辑谜题",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p54-binary-logic",
-      "entry_sha256": "9a7e3946f71a9a2c53476ce27c2b982e15128c61046c10e146ceaf84b191cc94"
+      "author": "visual03",
+      "title": "零壹棋局",
+      "summary": "四个经完整枚举唯一解的 Takuzu 关卡，三规则边框诊断与全局提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "9a7e3946f71a9a2c53476ce27c2b982e15128c61046c10e146ceaf84b191cc94",
+      "entry_blob_sha": "9d98acd9b56d8822713bdaeacb55def17d77a8f0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/A/P54.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P55",
-      "title": "线迹简化实验",
-      "author": "visual03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p55-line-simplify",
-      "entry_sha256": "aef81206e54105a3ec7e84a5d56faea90e10ab3310c2d71b98c8d60bc3cc7c6f"
+      "author": "visual03",
+      "title": "线迹减重试验",
+      "summary": "RDP与径向距离简化256配对实验，原始与细网误差界、采样偏差与压缩权衡",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "aef81206e54105a3ec7e84a5d56faea90e10ab3310c2d71b98c8d60bc3cc7c6f",
+      "entry_blob_sha": "69df153c4f32130fb72ac6266e3654e261d0fd41",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/A/P55.md",
+        "_lab/reviews/batch-04/B/P55.md",
+        "_lab/reviews/batch-04/root/P55.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P56",
-      "title": "贝塞尔曲线编辑器",
-      "author": "visual03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p56-bezier-drafting",
-      "entry_sha256": "10b619e391fae96599c1d04cfc18372a1d9d6e86c6f83ffbc25af135cc64ad8e"
+      "author": "visual03",
+      "title": "曲线手稿室",
+      "summary": "多段三次贝塞尔控制点编辑、局部导数曲率/近似弧长、精确切分、连续性诊断与SVG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "10b619e391fae96599c1d04cfc18372a1d9d6e86c6f83ffbc25af135cc64ad8e",
+      "entry_blob_sha": "6d4cf2a3fdc575f41f3277aa60e00ae087a1b209",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/A/P56.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P57",
-      "title": "BOM数量对账",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p57-bom-compare",
-      "entry_sha256": "f4de2dcb32395d1af500db3d87c9195059a91e557cb5133dceafb4cc1e387583"
+      "author": "utility03",
+      "title": "料账勘合",
+      "summary": "两版平面BOM按零件号精确汇总、冲突禁算和离线 CSV 报告",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "f4de2dcb32395d1af500db3d87c9195059a91e557cb5133dceafb4cc1e387583",
+      "entry_blob_sha": "f119fdb253384795922a9de244e363b269e7cd03",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/B/P57.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P58",
-      "title": "SVG尺寸预演",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p58-svg-viewport",
-      "entry_sha256": "e8ddaedf3c75bb62b646e6764451fd2c8479bf63a9d23b05b6c52f29c5a9e71f"
+      "author": "utility03",
+      "title": "视口透尺",
+      "summary": "SVG 视口与 viewBox 映射、meet/slice/none 与声明物理尺寸可视核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "e8ddaedf3c75bb62b646e6764451fd2c8479bf63a9d23b05b6c52f29c5a9e71f",
+      "entry_blob_sha": "625035e115b2898ee685dd00ec472b59ad6215c4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/B/P58.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P59",
-      "title": "学分课程规划模拟",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p59-credit-plan",
-      "entry_sha256": "765bb1f1be7c54eacdb9b8c8adbd72f13e5b091a7f65a3f1b4039bed9280ca2a"
+      "author": "utility03",
+      "title": "学程棋盘",
+      "summary": "自定义学分簿、先修图循环与传播约束、学期负担和缺口审核",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "765bb1f1be7c54eacdb9b8c8adbd72f13e5b091a7f65a3f1b4039bed9280ca2a",
+      "entry_blob_sha": "234e03e698114aa29900e08162a0772a2a32f82d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/B/P59.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P60",
-      "title": "屏幕物理尺寸PPI",
-      "author": "utility03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p60-screen-scale",
-      "entry_sha256": "b28c6372e004981812fd3cfc25754d7a8216804dee6e6cf15bb39d6ab19bb6c3"
+      "author": "utility03",
+      "title": "像素量尺",
+      "summary": "四种已知量反推面板几何和PPI，独立模拟缩放与同尺度画框",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "b28c6372e004981812fd3cfc25754d7a8216804dee6e6cf15bb39d6ab19bb6c3",
+      "entry_blob_sha": "731f71c02fe9d0bd46465be2898a08f3c0f971ea",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/B/P60.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P61",
-      "title": "缓存置换实验",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p61-page-replacement",
-      "entry_sha256": "3134a1a56fad0da29a2ab8644a44e0bd627aa9cbca2b002ef0c923125ebae1f3"
+      "author": "systems03",
+      "title": "缺页轨道",
+      "summary": "FIFO/LRU/OPT 页面置换逐步轨迹、Belady 反例和144组独立访问对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3134a1a56fad0da29a2ab8644a44e0bd627aa9cbca2b002ef0c923125ebae1f3",
+      "entry_blob_sha": "7d44a0120b7ced9f53421673fcd87b569e107b84",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/A/P61.md",
+        "_lab/reviews/batch-04/B/P61.md",
+        "_lab/reviews/batch-04/root/P61.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P62",
-      "title": "无损压缩对照实验",
-      "author": "systems03",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 3,
       "path": "p62-compression-lab",
-      "entry_sha256": "da0b330d0f3236da416ab5bfd4f8527526032d3a048e7ca68865d8351dafea70"
+      "author": "systems03",
+      "title": "字节折叠所",
+      "summary": "实际 RLE/Huffman 自定义文件编解码、头部载荷分解与72组字节实验",
+      "version": "0.1.1",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "da0b330d0f3236da416ab5bfd4f8527526032d3a048e7ca68865d8351dafea70",
+      "entry_blob_sha": "a6d1e0f2627d59e5b56e65c5c1c64f8ab50477ce",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/A/P62.md",
+        "_lab/reviews/batch-04/B/P62.md",
+        "_lab/reviews/batch-04/root/P62.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P63",
-      "title": "稳定匹配算法",
-      "author": "systems03",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
-      "review_minimum": 1,
       "path": "p63-stable-match",
-      "entry_sha256": "04861143b22011ec32acdd6bff02b658232024879b819e8641f2a14618e56911"
+      "author": "systems03",
+      "title": "双向配对演练",
+      "summary": "双提出方 Gale–Shapley 逐步暂存与任意匹配阻塞对检查",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "04861143b22011ec32acdd6bff02b658232024879b819e8641f2a14618e56911",
+      "entry_blob_sha": "eafcf4e40b6e9288c150d96a05359fde8025784f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/B/P63.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P64",
-      "title": "依赖图关键路径",
+      "path": "p64-critical-path",
       "author": "systems03",
+      "title": "依赖工序图",
+      "summary": "任务DAG动态拓扑排序、闭环见证、最早最晚时刻与关键路径计划导出",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "planned_not_accepted",
-      "review_minimum": 1
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "0119c9553f2424a8cc01940c518f1deac3ecbcd2aadb801fb5c3e1c912603e91",
+      "entry_blob_sha": "05d39d7effba5829e61b169f5865049340019987",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-04/B/P64.md"
+      ],
+      "historical_review_reports": []
     }
   ],
-  "accepted": 0,
-  "checkpoint_note": "保存13个作者源码/实测快照，未独立终验不计成品。"
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 15,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

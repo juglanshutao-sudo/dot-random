@@ -1,3 +1,37 @@
 {
- "id":"P49","batch_id":"20261230-dot-04","path":"p49-calibration-fit","title":"标定双镜","summary":"OLS 与 Theil–Sen 鲁棒线性标定、观测残差和真实误差；192个固定种子配对实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/grid.csv","evidence/experiment.json"]
+  "id": "P49",
+  "batch_id": "20261230-dot-04",
+  "path": "p49-calibration-fit",
+  "title": "标定双镜",
+  "summary": "OLS 与 Theil–Sen 鲁棒线性标定、观测残差和真实误差；192个固定种子配对实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/grid.csv",
+    "evidence/experiment.json"
+  ],
+  "entry_sha256": "e02f357d407fb86a5313b166b8eba089f849fbef1f9b247d5fd5824ea59f7703",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/A/P49.md",
+    "_lab/reviews/batch-04/B/P49.md",
+    "_lab/reviews/batch-04/root/P49.md"
+  ]
 }

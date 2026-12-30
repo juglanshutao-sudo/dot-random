@@ -7,4 +7,4 @@ V0 核心规则、奇偶检验、固定种子逆路径；Node实际打印三尺�
 - [Simon Tatham Fifteen](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/fifteen.html) 相邻滑块规则、光标交互。
 - [Princeton Algorithms BFS](https://algs4.cs.princeton.edu/41graph/) 无权状态图最短路。3阶至多181440可达状态，极难自定义盘求解短暂阻塞主线程。
 需求证据为实际课程作业中的判断可解性及求解，并非声称有人委托开发。
-复现：python build.py；node --test test.cjs；CHROME_BIN=/workspace/shared/dot-random-browser/chromium python browser_test.py。作者自测。
+复现：python build.py；node --test test.cjs；CHROME_BIN=<Chromium executable> python browser_test.py。作者自测。

@@ -1,3 +1,31 @@
 {
- "id":"P50","batch_id":"20261230-dot-04","path":"p50-open-belt","title":"带轮几何台","summary":"双带轮开口传动精确公切线、包角与速度比，目标带长二分反求中心距","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]
+  "id": "P50",
+  "batch_id": "20261230-dot-04",
+  "path": "p50-open-belt",
+  "title": "带轮几何台",
+  "summary": "双带轮开口传动精确公切线、包角与速度比，目标带长二分反求中心距",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "d07fcc14fdb7388c75081e412cfeaec858457468b794aec499c52d7f6b34b73d",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/utility03/P50.md"
+  ]
 }

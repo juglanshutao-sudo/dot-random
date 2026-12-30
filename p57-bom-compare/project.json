@@ -1,1 +1,26 @@
-{"id":"P57","title":"料账勘合","summary":"两版平面BOM按零件号精确汇总、冲突禁算和离线 CSV 报告","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"实用与创作"}
+{
+  "id": "P57",
+  "title": "料账勘合",
+  "summary": "两版平面BOM按零件号精确汇总、冲突禁算和离线 CSV 报告",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "batch_id": "20261230-dot-04",
+  "path": "p57-bom-compare",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "f4de2dcb32395d1af500db3d87c9195059a91e557cb5133dceafb4cc1e387583",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/B/P57.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "P64",
+  "title": "依赖工序图",
+  "summary": "任务DAG动态拓扑排序、闭环见证、最早最晚时刻与关键路径计划导出",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p64-critical-path",
+  "references": [
+    "https://networkx.org/nx-guides/content/algorithms/dag/index.html",
+    "https://docs.python.org/3/library/graphlib.html",
+    "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+    "https://ocw.mit.edu/courses/1-204-computer-algorithms-in-systems-engineering-spring-2010/b5a50a9181b97500e8d6d05bef481e24_MIT1_204S10_assn5.pdf#page=1"
+  ],
+  "batch_id": "20261230-dot-04",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "0119c9553f2424a8cc01940c518f1deac3ecbcd2aadb801fb5c3e1c912603e91",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/B/P64.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

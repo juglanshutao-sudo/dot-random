@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ Belady FIFO 3→4 anomaly; LRU OPT lower bound (4.380521ms)
+✔ OPT equals independent exhaustive search over future states (42.365021ms)
+✔ invariant and boundaries (63.46438ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 651.038872
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,0 +1,17 @@
+$ node --test test.cjs
+✔ equal diameters exact length and speed (1.904489ms)
+✔ unequal diameter tangent and wrap geometry (0.585453ms)
+✔ swapping diameters preserves length and swaps wrap (0.185013ms)
+✔ overlap and invalid dimensions rejected (0.408636ms)
+✔ inverse center distance reproduces exact length (1.063576ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 188.811266
+
+$ python browser_test.py
+PASS equal/unequal + inverse + infeasible length + ratio + CSV + touching geometry + stale/blank + 390px + offline

@@ -1,1 +1,26 @@
-{"id":"P58","title":"视口透尺","summary":"SVG 视口与 viewBox 映射、meet/slice/none 与声明物理尺寸可视核验","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"实用与创作"}
+{
+  "id": "P58",
+  "title": "视口透尺",
+  "summary": "SVG 视口与 viewBox 映射、meet/slice/none 与声明物理尺寸可视核验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "batch_id": "20261230-dot-04",
+  "path": "p58-svg-viewport",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "e8ddaedf3c75bb62b646e6764451fd2c8479bf63a9d23b05b6c52f29c5a9e71f",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/B/P58.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

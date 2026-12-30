@@ -1,1 +1,26 @@
-{"id":"P56","path":"p56-bezier-drafting","title":"曲线手稿室","summary":"多段三次贝塞尔控制点编辑、局部导数曲率/近似弧长、精确切分、连续性诊断与SVG导出","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P56",
+  "path": "p56-bezier-drafting",
+  "title": "曲线手稿室",
+  "summary": "多段三次贝塞尔控制点编辑、局部导数曲率/近似弧长、精确切分、连续性诊断与SVG导出",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-04",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "10b619e391fae96599c1d04cfc18372a1d9d6e86c6f83ffbc25af135cc64ad8e",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-04/A/P56.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

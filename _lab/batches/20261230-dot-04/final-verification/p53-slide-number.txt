@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ goal and swapped goal parity all modes (2.707985ms)
+✔ legal shuffle preserves parity and replay returns goal (38.412871ms)
+✔ 3x3 shortest and invalid inputs (1.758015ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 775.293088
+
+$ python browser_test.py
+PASS 3x3 shortest, 4/5 reversible route, odd swap parity rejected, import, mobile layout

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ CSS unit equivalences (3.839112ms)
+✔ meet/slice/none scale and offsets (3.821199ms)
+✔ nonzero origin and aligned scale (1.515606ms)
+✔ invalid dimensions and mode (2.707007ms)
+✔ safe generated SVG with numeric inputs, no script (1.465279ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 350.58347
+
+$ python browser_test.py
+P58 Chromium: native CTM meet/slice/none, units, SVG XML download, invalid blank, mobile PASS

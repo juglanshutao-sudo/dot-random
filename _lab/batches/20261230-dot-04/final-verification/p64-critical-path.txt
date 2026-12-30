@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ diamond hand example, disconnected task and slack (8.800734ms)
+✔ cycle path explicitly witnessed; invalid data (4.197213ms)
+✔ 100 random DAGs independent path enumeration (32.137603ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 370.62771
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

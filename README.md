@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四批 · 20261230-dot-04
+
+**16 个新项目独立评审通过；四批累计 64 个新项目，另有 1 个历史迁移作品。**
+
+[第四批账本](_lab/batches/20261230-dot-04/state.json) · [独立评审](_lab/reviews/batch-04/) · [最终回归](_lab/batches/20261230-dot-04/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P49 | [标定双镜](p49-calibration-fit/index.html) | 探索研发 | 0.1.0 | 3 |
+| P50 | [带轮几何台](p50-open-belt/index.html) | 普通 | 0.1.0 | 1 |
+| P51 | [RLC 谐振台](p51-rlc-response/index.html) | 普通 | 0.1.0 | 1 |
+| P52 | [三相接线验算](p52-three-phase/index.html) | 普通 | 0.1.0 | 1 |
+| P53 | [序列车站](p53-slide-number/index.html) | 普通 | 0.1.0 | 1 |
+| P54 | [零壹棋局](p54-binary-logic/index.html) | 普通 | 0.1.0 | 1 |
+| P55 | [线迹减重试验](p55-line-simplify/index.html) | 探索研发 | 0.1.0 | 3 |
+| P56 | [曲线手稿室](p56-bezier-drafting/index.html) | 普通 | 0.1.0 | 1 |
+| P57 | [料账勘合](p57-bom-compare/index.html) | 普通 | 0.1.0 | 1 |
+| P58 | [视口透尺](p58-svg-viewport/index.html) | 普通 | 0.1.0 | 1 |
+| P59 | [学程棋盘](p59-credit-plan/index.html) | 普通 | 0.1.0 | 1 |
+| P60 | [像素量尺](p60-screen-scale/index.html) | 普通 | 0.1.0 | 1 |
+| P61 | [缺页轨道](p61-page-replacement/index.html) | 探索研发 | 0.1.0 | 3 |
+| P62 | [字节折叠所](p62-compression-lab/index.html) | 探索研发 | 0.1.1 | 3 |
+| P63 | [双向配对演练](p63-stable-match/index.html) | 普通 | 0.1.0 | 1 |
+| P64 | [依赖工序图](p64-critical-path/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、15 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三批 · 20261230-dot-03
 
 **16 个新项目独立评审通过；三批累计 48 个新项目，另有 1 个历史迁移作品。**

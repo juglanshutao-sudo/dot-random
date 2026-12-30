@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ segment clamp and degenerate segment (3.533107ms)
+✔ line and endpoints (3.197818ms)
+✔ fixed 256 cases, sample bound, finer grid failure (2318.365756ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2722.433563
+
+$ python browser_test.py
+PASS paired curves, fine-grid witness, invalidation, explicit seed zero, actual 256-row CSV equals Node, mobile

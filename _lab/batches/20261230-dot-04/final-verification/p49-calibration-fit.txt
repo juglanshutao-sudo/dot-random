@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ exact known line both methods (4.52182ms)
+✔ one extreme endpoint leaves median slope stable (0.292061ms)
+✔ repeated x valid if other distinct readings (2.275247ms)
+✔ invalid or blank CSV and nonfinite reject (2.903711ms)
+✔ synthetic seeds reproducible and labels count exact (3.074699ms)
+✔ ground-truth errors approach zero on exact line (0.321295ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 359.951324
+
+$ python browser_test.py
+PASS seeded simulation + 192 paired cases + CSV + custom truth removal + invalidation + 390px + offline

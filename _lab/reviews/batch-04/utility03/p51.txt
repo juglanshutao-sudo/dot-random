@@ -1,0 +1,7 @@
+SHA ae8878178afb4c2b6fc7cea327c60708cd0178b467cc97bfaf1c114ca36b9c6e
+PASS complex oracle {'R': 10, 'Lm': 100, 'Cu': 10, 'V': 12} 300
+PASS complex oracle {'R': 20, 'Lm': 1, 'Cu': 10, 'V': 3} 20
+PASS complex oracle {'R': 1, 'Lm': 10, 'Cu': 100, 'V': 0} 100
+PASS complex oracle {'R': 100000.0, 'Lm': 0.001, 'Cu': 0.001, 'V': 1000} 100000000.0
+PASS complex oracle {'R': 0.01, 'Lm': 10000, 'Cu': 0.001, 'V': 50} 1999
+PASS browser/offline/invalid/download/mobile

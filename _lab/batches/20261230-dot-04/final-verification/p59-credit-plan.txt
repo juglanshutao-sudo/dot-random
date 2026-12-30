@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ precision and parse (5.827015ms)
+✔ valid chain credits (0.771148ms)
+✔ missing same-term and transitive invalid (0.480803ms)
+✔ Tarjan identifies full SCC and self loop; downstream blocked (3.438676ms)
+✔ term cap and unmet target (1.738036ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 354.711363
+
+$ python browser_test.py
+P59 Chromium: transitive prerequisites, feasible sample, cap, cycle, JSON download, stale cleared, mobile PASS

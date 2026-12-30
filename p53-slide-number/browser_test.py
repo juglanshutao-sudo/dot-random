@@ -3,7 +3,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 p=Path(__file__).parent
 with sync_playwright() as s:
- b=s.chromium.launch(executable_path=os.environ.get('CHROME_BIN','/workspace/shared/dot-random-browser/chromium'),args=['--no-sandbox'])
+ b=s.chromium.launch(executable_path=os.environ.get('CHROME_BIN','/usr/bin/chromium'),args=['--no-sandbox'])
  x=b.new_page(viewport={'width':1120,'height':900});errs=[];x.on('pageerror',lambda e:errs.append(str(e)));x.goto((p/'index.html').as_uri())
  x.locator('#hint').click();assert x.locator('.suggest').count()==1;x.screenshot(path=str(p/'evidence/desktop.png'),full_page=True)
  route=x.evaluate('shortest3(board)')
