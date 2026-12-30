@@ -1,0 +1,5 @@
+(function(g){const n=(x,l,h)=>typeof x==='number'&&Number.isFinite(x)&&x>=l&&x<=h;
+function solve(p){const {mode,Ri,Rf,lo,hi,offset,A}=p;if(!['inv','non'].includes(mode)||!n(Ri,.1,1000)||!n(Rf,.1,1000)||!n(lo,-30,-.1)||!n(hi,.1,30)||!n(offset,-30,30)||!n(A,0,30))throw Error('参数无效或超出范围');const k=Rf/Ri,gain=mode==='inv'?-k:1+k,lower=Math.min(lo/gain,hi/gain),upper=Math.max(lo/gain,hi/gain);
+function atVin(vin){if(!Number.isFinite(vin))throw Error('输入无效');let target=gain*vin,out=Math.max(lo,Math.min(hi,target)),plus=mode==='inv'?0:vin,minus=mode==='inv'?(Rf*vin+Ri*out)/(Rf+Ri):Ri*out/(Rf+Ri),tol=8*Number.EPSILON*Math.max(1,Math.abs(lo),Math.abs(hi),Math.abs(target)),state=target<lo-tol?'下限饱和':target>hi+tol?'上限饱和':Math.abs(target-lo)<=tol||Math.abs(target-hi)<=tol?'线性边界':'线性';return {vin,target,out,plus,minus,state}}
+function at(t){if(!n(t,0,1))throw Error('周期位置无效');return {t,...atVin(offset+A*Math.sin(2*Math.PI*(t===1?0:t)))}}return {p,gain,lower,upper,atVin,at,wave:Array.from({length:401},(_,i)=>at(i/400))}}
+const api={solve};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)

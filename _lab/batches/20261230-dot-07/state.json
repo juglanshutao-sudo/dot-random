@@ -1,6 +1,6 @@
 {
   "batch_id": "20261230-dot-07",
-  "status": "5_source_checkpoints_not_accepted",
+  "status": "14_source_checkpoints_not_accepted",
   "baseline": "d05ca26b9e8a6b51c7bce6b76d9d01cff05e292c",
   "target": 16,
   "runner": "Dot only",
@@ -17,13 +17,17 @@
       "id": "P98",
       "candidate": "薄透镜成像光线追迹",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p98-lens-rays",
+      "entry_sha256": "5b8218559af44f1527835dae8c75a90c359615d58301980e9f18359d35f7ef14"
     },
     {
       "id": "P99",
       "candidate": "理想运放增益与饱和",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p99-opamp-rails",
+      "entry_sha256": "eb340ed5953a4dbf2df33f392319c93bfb39ad753d80d45e11f298788f27e5f6"
     },
     {
       "id": "P100",
@@ -51,13 +55,17 @@
       "id": "P103",
       "candidate": "纹理噪声接缝导数实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p103-noise-seams",
+      "entry_sha256": "e6c93bd366a5fb62f83ccc3f8b915e6d0ed0150aa074236d6327acf579a5e288"
     },
     {
       "id": "P104",
       "candidate": "透视投影互动图册",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p104-perspective-atlas",
+      "entry_sha256": "41a7751d885d9b38ed374b10e841027445ce40c19645cc2f20965274a84471aa"
     },
     {
       "id": "P105",
@@ -65,19 +73,23 @@
       "exploration": false,
       "status": "source_checkpoint_not_accepted",
       "path": "p105-md-table",
-      "entry_sha256": "4d7cf6736e0d53f604fe5a475075f448d3bd7c17e03bb70392581326ea7921d7"
+      "entry_sha256": "c3f68f6123963b1146537f10910c90d51355f800ddf577e50620a51557bb644e"
     },
     {
       "id": "P106",
       "candidate": "JSON Pointer/Patch沙盒",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p106-json-patch",
+      "entry_sha256": "ee90380eda7dc9b8cc89eca800671306780be883ffe4857fbd42289ad70ad3b5"
     },
     {
       "id": "P107",
       "candidate": "公历日期间隔",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p107-date-span",
+      "entry_sha256": "ff9529649c379d57b7cc2ebe07e8bc8fbbb27157b7c9215879b11d3db290d357"
     },
     {
       "id": "P108",
@@ -97,19 +109,25 @@
       "id": "P110",
       "candidate": "优先队列操作量实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p110-priority-queue",
+      "entry_sha256": "65b670b28a4567b126322c5adb19229c86bac79220620c2b5da6f20866228e42"
     },
     {
       "id": "P111",
       "candidate": "并查集图解",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p111-union-forest",
+      "entry_sha256": "3b65974e5ffe76b41bcadb3eb00058a3b2ca3a775a80970a2e1ebff87e9dfc28"
     },
     {
       "id": "P112",
       "candidate": "AVL旋转图解",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p112-avl",
+      "entry_sha256": "cd0bfa969e32f3ef0493df706e179d0e8bf09ddc0e6b85cf5d8238bed47e043a"
     }
   ]
 }

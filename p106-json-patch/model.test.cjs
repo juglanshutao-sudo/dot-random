@@ -1,0 +1,6 @@
+const t=require('node:test'),a=require('node:assert/strict'),M=require('./model.js');
+t('pointer escapes and own keys',()=>{let x=M.parse('{"a/b":{"~x":3},"~1":7}');a.equal(M.get(x,'/a~1b/~0x'),3);a.equal(M.get(x,'/~01'),7);a.throws(()=>M.get(x,'/~2'));a.throws(()=>M.get(x,'/toString'))});
+t('array add insert, append, remove replace',()=>{let x=M.parse('{"a":[1,2]}');let p=M.parse('[{"op":"add","path":"/a/1","value":5},{"op":"add","path":"/a/-","value":6},{"op":"remove","path":"/a/0"},{"op":"replace","path":"/a/1","value":9}]');a.deepEqual(M.apply(x,p).a,[5,9,6]);a.deepEqual(x.a,[1,2])});
+t('atomic test and missing path',()=>{let x=M.parse('{"a":1}');a.throws(()=>M.apply(x,M.parse('[{"op":"replace","path":"/a","value":2},{"op":"test","path":"/a","value":1}]')));a.equal(x.a,1);a.throws(()=>M.apply(x,[{op:'remove',path:'/b'}]))});
+t('root and prototype data safe',()=>{let x=M.parse('{}');let y=M.apply(x,[{op:'add',path:'/__proto__',value:{safe:true}}]);a.equal(y.__proto__.safe,true);a.equal({}.safe,undefined);a.equal(M.apply(x,[{op:'replace',path:'',value:4}]),4)});
+t('strict parse and unsupported operation',()=>{for(let s of ['{"a":1,"a":2}','1e999','9007199254740993','[1,]'])a.throws(()=>M.parse(s));a.throws(()=>M.apply({},[{op:'move',from:'/a',path:'/b'}]));a.throws(()=>M.get([2],'/01'))});
