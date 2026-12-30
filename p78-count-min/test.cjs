@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('one column collision exact',()=>{let r=M.analyze([0,0,1],1,3,0);a.equal(r.rows[0].estimate,3);a.equal(r.rows[1].estimate,3);a.equal(r.rows[127].estimate,3);a.equal(r.rows[127].actual,0)});
+test('independent histogram & table sum and no underestimate',()=>{for(let s=0;s<50;s++){let stream=M.generate(500,s,s%2?'uniform':'skew'),r=M.analyze(stream,16,4,s);for(let row of r.rows){a.equal(row.actual,stream.filter(k=>k===row.key).length);a.ok(row.estimate>=row.actual);a.equal(row.estimate,Math.min(...row.buckets.map((x,i)=>r.table[i][x])))}for(let t of r.table)a.equal(t.reduce((x,y)=>x+y),500)}});
+test('validation and empty',()=>{a.throws(()=>M.analyze([128],8,3,1));a.throws(()=>M.analyze([0],0,3,1));a.throws(()=>M.analyze([0],8,3,-1));a.throws(()=>M.generate(2,0,'x'));a.equal(M.analyze([],8,2,0).rows[0].estimate,0)});

@@ -6,3 +6,5 @@
 - [geda minesweeper rules](https://github.com/geda/minesweeper/blob/main/minesweeper-rules.md) ：首揭安全、旗标和败局规则；独立实现，未复制代码。
 ## 迭代与复现
 V0 核心地图及提示测试，见 evidence/v0-test.txt。V1 土色网格与触屏模式。V2 加入种子、局部提示框、揭开扩展、结局。V3 node --test test.cjs、python build.py、CHROME_BIN=<Chromium executable> python browser_test.py；实际点击验证首揭、标雷、踩雷与推理，截图 evidence。作者测试待独立评审。
+
+V0.1.1 独审发现非法种子时切换级别会留下旧棋盘；现清空/禁用旧局直到合法重开，实际种子显示于状态栏。浏览器复验空种子、级别、模式切换及零种子。

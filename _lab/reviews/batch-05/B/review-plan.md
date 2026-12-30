@@ -1,0 +1,1 @@
+B independent review: reproduce each research experiment with independent oracle (not merely rerun author code); compare raw records and limits. Ordinary tools: generate boundary/reference cases; actual copied offline file Chromium, desktop/mobile and interactive author tests, current frozen entry hash/manifest version. Do not count author drafts or stale hashes.

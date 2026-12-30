@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),{rotate,project,scene,svg,initial,colors}=require('./core');
+t('four rotations and equal projected edges',()=>{let p=[2,5];for(let i=0;i<4;i++)p=rotate(...p,1);a.deepEqual(p,[2,5]);let o=project(0,0,0);for(let q of [project(1,0,0),project(0,1,0),project(0,0,1)])a.ok(Math.abs(Math.hypot(q[0]-o[0],q[1]-o[1])-44)<1e-8)});
+t('occluded internal faces, all rotations sorted',()=>{let b=[{x:1,y:1,z:0,color:colors[0]},{x:2,y:1,z:0,color:colors[1]},{x:1,y:1,z:1,color:colors[2]}];for(let r=0;r<4;r++){let f=scene(b,r);a.equal(f.length,7);a.ok(f.every((v,i)=>!i||v.depth>=f[i-1].depth))}});
+t('SVG unique cells and deterministic faces',()=>{let b=initial();a.equal(new Set(b.map(v=>[v.x,v.y,v.z].join())).size,b.length);a.equal(svg(b,0),svg(b,0));a.notEqual(svg(b,0),svg(b,1));a.ok(svg(b,0).includes('xmlns='))});

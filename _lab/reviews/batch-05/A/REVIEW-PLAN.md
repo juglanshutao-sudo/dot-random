@@ -1,0 +1,7 @@
+# Batch 05 reviewer A plan
+Independent acceptance: source read-only, temporary full copy, record frozen entry/model/app/evidence hashes and version; run author's Node tests then separately derive reference math and reproduce archival experiments from input seeds; test adversarial/zero/blank and stale state, real network-blocked Chromium wide/narrow UI, keyboard/user-visible effects and downloadable artifacts. Claims limited to actual tested boundaries. Findings/repairs retest before PASS.
+- P65: independently derive causal FIR SMA and EMA lfilter (initial sample), white-noise output variance sigma²/N for matching alpha=2/(N+1), group delay at DC=(N−1)/2 not constant at f>0; reproduce step crossings and sine fit independently via NumPy/SciPy and archived seeds.
+- P71: independent quantization and Floyd–Steinberg predecessor stencil; verify palettes, clipping, dimensions, pointwise/decorrelated error and known edge cases; compare same image/seed.
+- P77: independent weighted graph minimum spanning tree using scipy/NetworkX and exhaustive small edge subsets; disconnected, ties and negative/zero weight as applicable; check exact all vertices/no cycle/component count, separate operation/time interpretation.
+- P78: independent hash/counter sketch, true frequency oracle, collisions, repeated values, width/depth bounds and monotonic overestimate with nonnegative nonoverflow updates; explicit reproducibility and limits.
+- P69/P70/P72: exact independent rule/invariant or geometry checks; interactive action, undo/reset/export and responsive offline UI.

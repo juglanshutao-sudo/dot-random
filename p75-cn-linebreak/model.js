@@ -1,0 +1,11 @@
+(function(r,f){if(typeof module==='object')module.exports=f();else r.M=f()})(globalThis,()=>{
+const seg=new Intl.Segmenter('zh',{granularity:'grapheme'}),clusters=s=>Array.from(seg.segment(s),x=>x.segment),units=g=>/^[\x20-\x7e]/.test(g)?1:2,width=s=>clusters(s).reduce((n,g)=>n+units(g),0)/2,start=new Set(Array.from('，。、：；？！）》】〕〉」』”’）％！!?%)]}:,.;')),end=new Set(Array.from('（《【〔〈「『“‘([{')),pair=new Set(['……','——']);
+function boundary(a,b){return pair.has(a+b)}
+function bad(l){return Number(start.has(l[0]))+Number(end.has(l.at(-1)))}
+function wrap(c,cap,smart){if(!c.length)return [''];if(!smart){let l=[],line=[],n=0;for(let x of c){let u=units(x);if(n+u>cap){l.push(line.join(''));line=[];n=0}line.push(x);n+=u}l.push(line.join(''));return l}
+let n=c.length,dp=Array(n+1),next=Array(n);dp[n]=[0,0,0];let less=(a,b)=>!b||a[0]<b[0]||(a[0]===b[0]&&(a[1]<b[1]||(a[1]===b[1]&&a[2]<b[2])));for(let i=n-1;i>=0;i--){let used=0;for(let j=i+1;j<=n;j++){used+=units(c[j-1]);if(used>cap)break;let v=dp[j],cost=[v[0]+Number(start.has(c[i]))+Number(end.has(c[j-1]))+Number(j<n&&boundary(c[j-1],c[j])),v[1]+1,v[2]+(j<n?(cap-used)**2:0)];if(less(cost,dp[i])){dp[i]=cost;next[i]=j}}}
+let out=[];for(let i=0;i<n;){let j=next[i];out.push(c.slice(i,j).join(''));i=j}return out}
+function audit(paragraphs){let issues=[],lines=[];for(let p=0;p<paragraphs.length;p++){let ls=paragraphs[p];for(let i=0;i<ls.length;i++){let c=clusters(ls[i]),line=lines.length+1;lines.push(ls[i]);if(start.has(c[0]))issues.push({line,type:'行首禁字',char:c[0]});if(end.has(c.at(-1)))issues.push({line,type:'行末禁字',char:c.at(-1)});if(i+1<ls.length&&boundary(c.at(-1),clusters(ls[i+1])[0]))issues.push({line,type:'成对标点拆开',char:c.at(-1)})}}return{paragraphs,lines,issues}}
+function compare(text,cols){if(typeof cols!=='number'||!Number.isInteger(cols)||cols<1||cols>80)throw Error('列宽必须为1–80整数');if(typeof text!=='string'||text.length>10000||/[\x00-\x09\x0b\x0c\x0e-\x1f\x7f]/.test(text))throw Error('最多10000字符，不接受制表/控制符');let p=text.replace(/\r\n/g,'\n').split('\n');if(p.some(x=>x.includes('\r')))throw Error('仅支持LF或CRLF换行');let cs=p.map(clusters);return{naive:audit(cs.map(c=>wrap(c,cols*2,false))),smart:audit(cs.map(c=>wrap(c,cols*2,true)))}}
+return{compare,width}
+});

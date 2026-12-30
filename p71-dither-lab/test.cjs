@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),{W,H,palettes,original,nearest,quantize,metrics,experiment,summarize}=require('./core')
+t('palette enforcement and nearest error bound',()=>{for(let p of palettes)for(let k=0;k<3;k++){let src=original(k,11),nn=quantize(src,p,false),fs=quantize(src,p,true),set=new Set(p.map(x=>x.join(',')));for(let i=0;i<src.length;i+=3){a.ok(set.has(nn.slice(i,i+3).join(',')));a.ok(set.has(fs.slice(i,i+3).join(',')))}a.ok(metrics(src,nn).pixel<=metrics(src,fs).pixel+1e-8)}})
+t('known constant MSE',()=>{let o=Array(W*H*3).fill(10),p=Array(W*H*3).fill(20);a.deepEqual(metrics(o,p),{pixel:100,block:100})})
+t('repeatability and experimental size',()=>{let a1=experiment(),a2=experiment();a.deepEqual(a1,a2);a.equal(a1.length,144);a.equal(summarize(a1).n,144)})
