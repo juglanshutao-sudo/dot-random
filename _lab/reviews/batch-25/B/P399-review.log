@@ -1,0 +1,5 @@
+1916c8c512451ddb1dc32f719df61d65f009039d73c63dadb4e8bf48f8fcde74  index.html
+PASS 163 independent Floyd-Warshall all-pairs graphs 29 negative cycles and 15215 valid path certificates, max magnitude chain
+desktop PASS
+mobile PASS
+{"sha256": "1916c8c512451ddb1dc32f719df61d65f009039d73c63dadb4e8bf48f8fcde74", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 2, "text": "DOT RANDOM 399 / JOHNSON APSP\n重标道路\n\n先消除负边权，再从每个源运行Dijkstra，恢复原始最短距离。\n\n节点数 每行 起点,终点,权重计算\n\n无负环；势函数 0, 0, -3, 0, 0\n\n原边权与重标权"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 2, "text": "DOT RANDOM 399 / JOHNSON APSP\n重标道路\n\n先消除负边权，再从每个源运行Dijkstra，恢复原始最短距离。\n\n节点数 每行 起点,终点,权重计算\n\n无负环；势函数 0, 0, -3, 0, 0\n\n原边权与重标权"}, "errors": [], "external_requests": []}]}

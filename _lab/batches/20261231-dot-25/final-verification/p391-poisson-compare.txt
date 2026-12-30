@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ 24 cases exact pair distance and accounted budget (410.561539ms)
+✔ one-point budget and invalid radius (0.886054ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 842.952879
+
+$ python browser_test.py
+1440 PASS 24 sample choices and CSV
+320 PASS 24 sample choices and CSV

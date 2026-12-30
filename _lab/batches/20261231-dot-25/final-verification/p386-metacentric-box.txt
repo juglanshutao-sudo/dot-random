@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 基准几何 (4.746867ms)
+✔ 精确中性及近邻 (0.374901ms)
+✔ 低重心 (1.725093ms)
+✔ 纵向稳心不同 (0.229592ms)
+✔ 体积与隐含质量 (0.146555ms)
+✔ 非法吃水 (0.291089ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 522.025326
+
+$ python browser_test.py
+PASS offline 1440/320 exact neutral, adjacent, large BM, invalid and stale clear

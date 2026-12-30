@@ -3,4 +3,4 @@
 - [Bridson 2007原始论文](https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf#page=1)
 - [SciPy PoissonDisk公开接口和候选边界](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.PoissonDisk.html)
 - [Wolfram公开网格+活动列表演示](https://demonstrations.wolfram.com/PoissonDiskSampling/)
-V0红；V1两算法及独立Python全部点对/覆盖；V2图和CSV；V3共享锁双宽24实际操作及下载。node --test test.cjs；python build.py；flock /workspace/shared/dot-random-b25-author-chrome.lock env CHROME_BIN=实际 Chromium python browser_test.py。
+V0红；V1两算法及独立Python全部点对/覆盖；V2图和CSV；V3共享锁双宽24实际操作及下载。node --test test.cjs；python build.py；flock /tmp/dot-random-b25-author-chrome.lock env CHROME_BIN=实际 Chromium python browser_test.py。

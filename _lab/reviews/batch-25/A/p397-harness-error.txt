@@ -1,0 +1,21 @@
+21412aa4cc2417ab5ef1555cec174f07ff0611efc845664c49b6cfb5e3488aac  index.html
+Traceback (most recent call last):
+  File "[workspace]/P397-independent.py", line 56, in <module>
+    assert e==r['e'];check(r)
+                     ^^^^^^^^
+  File "[workspace]/P397-independent.py", line 48, in check
+    added=sum(step(a)for a in range(L)if a not in lm);ph.append(dict(cut=cut,added=added))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[workspace]/P397-independent.py", line 48, in <genexpr>
+    added=sum(step(a)for a in range(L)if a not in lm);ph.append(dict(cut=cut,added=added))
+              ^^^^^^^
+  File "[workspace]/P397-independent.py", line 45, in step
+    if (b not in rm and D[a]+1==cut)or(b in rm and D[rm[b]]==D[a]+1 and step(rm[b])):
+                                                                        ^^^^^^^^^^^
+  File "[workspace]/P397-independent.py", line 45, in step
+    if (b not in rm and D[a]+1==cut)or(b in rm and D[rm[b]]==D[a]+1 and step(rm[b])):
+                                                                        ^^^^^^^^^^^
+  File "[workspace]/P397-independent.py", line 45, in step
+    if (b not in rm and D[a]+1==cut)or(b in rm and D[rm[b]]==D[a]+1 and step(rm[b])):
+                                                   ~^^^^^^^
+KeyError: 21

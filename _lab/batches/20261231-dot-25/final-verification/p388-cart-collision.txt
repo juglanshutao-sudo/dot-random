@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 等质量弹性交换 (3.341948ms)
+✔ 完全非弹 (1.196046ms)
+✔ 未接近 (0.218729ms)
+✔ 动量与恢复 (0.238061ms)
+✔ 相邻速度 (0.968366ms)
+✔ 非法 (0.281304ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 735.451779
+
+$ python browser_test.py
+PASS offline 1440/320 no collision, extreme mass ratio, e0, invalid and stale clear

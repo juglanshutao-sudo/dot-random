@@ -1,1 +1,36 @@
-{"id":"P397","batch_id":"20261231-dot-25","title":"增广成对","summary":"Hopcroft–Karp与DFS最大二分匹配实际扫描和顶点覆盖证书","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p397-bipartite-matching","review":"independent_pending","references":["https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/HopcroftKarp.html","https://web.cs.dal.ca/~nzeh/Teaching/4113/book/matching/bipartite_maximum_matching/hopcroft_karp.html","https://doi.org/10.1137/0202019"]}
+{
+  "id": "P397",
+  "batch_id": "20261231-dot-25",
+  "title": "增广成对",
+  "summary": "Hopcroft–Karp与DFS最大二分匹配实际扫描和顶点覆盖证书",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p397-bipartite-matching",
+  "references": [
+    "https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/HopcroftKarp.html",
+    "https://web.cs.dal.ca/~nzeh/Teaching/4113/book/matching/bipartite_maximum_matching/hopcroft_karp.html",
+    "https://doi.org/10.1137/0202019"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "21412aa4cc2417ab5ef1555cec174f07ff0611efc845664c49b6cfb5e3488aac",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-25/A/P397.md",
+    "_lab/reviews/batch-25/B/P397.md",
+    "_lab/reviews/batch-25/root/P397.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

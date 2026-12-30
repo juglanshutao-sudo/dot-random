@@ -1,1 +1,27 @@
-{"id":"P394","batch_id":"20261231-dot-25","path":"p394-form-entries","title":"成功控件验收台","summary":"原生FormData成功控件/submitter与URLSearchParams离线验证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P394",
+  "batch_id": "20261231-dot-25",
+  "path": "p394-form-entries",
+  "title": "成功控件验收台",
+  "summary": "原生FormData成功控件/submitter与URLSearchParams离线验证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "96eda4dc022ae394516355f3d4687cd3c27e71dc24721f01c8b43166f64ed8d0",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-25/B/P394.md"
+  ]
+}

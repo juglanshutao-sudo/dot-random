@@ -1,135 +1,385 @@
 {
   "batch_id": "20261231-dot-25",
-  "baseline_sha": "9b0a24c31455290ff1cb8e4b23fb5ce62175e48b",
-  "status": "in_progress",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "9b0a24c31455290ff1cb8e4b23fb5ce62175e48b",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P385",
-      "title": "球面折射实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p385-spherical-interface",
-      "entry_sha256": "2b344da1a2c88bfe5c6ad64449d379850d04bc60c6fc7449c709c6a374df1410"
+      "author": "mechanics03",
+      "title": "球面折射偏差谱",
+      "summary": "单球面Snell精确光线与近轴截距、临界与全反射真实实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2b344da1a2c88bfe5c6ad64449d379850d04bc60c6fc7449c709c6a374df1410",
+      "entry_blob_sha": "29179df209d30774485ece5db0f04fcb3943d21b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/A/P385.md",
+        "_lab/reviews/batch-25/B/P385.md",
+        "_lab/reviews/batch-25/root/P385.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P386",
-      "title": "矩形浮体稳性",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p386-metacentric-box",
-      "entry_sha256": "2a1b1c8af06aec30e8987a151730c765dcd27b72aca282cd7930fb22bfd903c1"
+      "author": "mechanics03",
+      "title": "矩形浮体初稳性",
+      "summary": "直立矩形浮体初稳性、浮心稳心与精确GM分类",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2a1b1c8af06aec30e8987a151730c765dcd27b72aca282cd7930fb22bfd903c1",
+      "entry_blob_sha": "b21034445c7c789f9c926dd3eb05594abc1218fc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/visual03/P386.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P387",
-      "title": "二瓦特表图解",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p387-two-wattmeters",
-      "entry_sha256": "418a2ac9ecc13d43a059989bed3542a087f353aad9ecb32ebc61b7f9fc028b90"
+      "author": "mechanics03",
+      "title": "三相二瓦特表",
+      "summary": "平衡正序三相二瓦特表数学读数、有符号功率与功率因数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "418a2ac9ecc13d43a059989bed3542a087f353aad9ecb32ebc61b7f9fc028b90",
+      "entry_blob_sha": "1b9941ea5d0be1dd59a376c089ba474540f9d4ff",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/visual03/P387.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P388",
-      "title": "小车碰撞恢复",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p388-cart-collision",
-      "entry_sha256": "49fd718c8785166d18f0d72c1c68df47d1987b152ae3ed5ec06725683d23d153"
+      "author": "mechanics03",
+      "title": "一维小车碰撞",
+      "summary": "理想小车一维恢复系数、动量守恒、能量损失及接近条件",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "49fd718c8785166d18f0d72c1c68df47d1987b152ae3ed5ec06725683d23d153",
+      "entry_blob_sha": "0f1f7199f0a35f9622e5f6ab270b1adda45e7bba",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/utility03/P388.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P389",
-      "title": "区域数阵",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p389-suguru-regions",
-      "entry_sha256": "17c4e434cd106187e0d4feacaa47dc53d1e4ec0c14629cf26e24f0a633903d4b"
+      "author": "visual03",
+      "title": "区域相邻",
+      "summary": "四原创Suguru八邻不重复区域数谜，独立唯一枚举和提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "17c4e434cd106187e0d4feacaa47dc53d1e4ec0c14629cf26e24f0a633903d4b",
+      "entry_blob_sha": "8c14d80c055a6ae7575b76069b684f707ff397fa",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/A/P389.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P390",
-      "title": "四属性棋",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p390-attribute-grid",
-      "entry_sha256": "89179dab3fe690e0787cfcf176163164b947b4bdff19446fc2080b9c9aa69965"
+      "author": "visual03",
+      "title": "四象接力",
+      "summary": "原创4×4四二元属性双人棋，给对手挑棋子，共享属性成线自动验胜",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "89179dab3fe690e0787cfcf176163164b947b4bdff19446fc2080b9c9aa69965",
+      "entry_blob_sha": "de056729ab2cea8455494c8cef2f318d12791baf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/A/P390.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P391",
-      "title": "蓝噪声采样实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p391-poisson-compare",
-      "entry_sha256": "46632457c8a1a2a9626f7f7e4aaa0cba8ba535ebdaaf9bb5da3dc513f15c92a3"
+      "author": "visual03",
+      "title": "蓝噪点阵实验",
+      "summary": "24成对同半径候选预算Bridson与dart throwing，实际接受和覆盖/操作指标",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "46632457c8a1a2a9626f7f7e4aaa0cba8ba535ebdaaf9bb5da3dc513f15c92a3",
+      "entry_blob_sha": "4803d46aa922790ecc3275cd0b2b9de41c30df80",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/A/P391.md",
+        "_lab/reviews/batch-25/B/P391.md",
+        "_lab/reviews/batch-25/root/P391.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P392",
-      "title": "有理圆弧",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p392-rational-arc",
-      "entry_sha256": "7ef6571a0e24a8e431e7088c0230961b3ee3cce3ee59852cc859852df75cef26"
+      "author": "visual03",
+      "title": "有理圆弧",
+      "summary": "有理二次Bézier精确圆弧、中间权重变化及径向误差课堂SVG",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "7ef6571a0e24a8e431e7088c0230961b3ee3cce3ee59852cc859852df75cef26",
+      "entry_blob_sha": "fa45109ae2c47efe2125a1ba2e05cabb7919adc1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/A/P392.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P393",
-      "title": "粘性定位观察",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p393-sticky-scroll",
-      "entry_sha256": "1ce10012ff1b5b9da9507f397da07d464772253ed28f55ff6a4eff2715fd5098"
+      "author": "utility03",
+      "title": "粘性滚动实验台",
+      "summary": "CSS sticky含overflow机制与包含块限制真实滚动DOM",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "1ce10012ff1b5b9da9507f397da07d464772253ed28f55ff6a4eff2715fd5098",
+      "entry_blob_sha": "76f2f2044e098dd54988a6e468c4aac622e7ad1b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/B/P393.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P394",
-      "title": "表单序列化",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p394-form-entries",
-      "entry_sha256": "96eda4dc022ae394516355f3d4687cd3c27e71dc24721f01c8b43166f64ed8d0"
+      "author": "utility03",
+      "title": "成功控件验收台",
+      "summary": "原生FormData成功控件/submitter与URLSearchParams离线验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "96eda4dc022ae394516355f3d4687cd3c27e71dc24721f01c8b43166f64ed8d0",
+      "entry_blob_sha": "7ff51ab348d6bd4ac7517150d742222f865e53e0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/B/P394.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P395",
-      "title": "二进制对象编码实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p395-cbor-study",
-      "entry_sha256": "b91e30598bd9886ff63a8eda220b64fcfa055fd40c178e301dbd3500e66097f7"
+      "author": "utility03",
+      "title": "二进制装箱对照",
+      "summary": "RFC8949有限CBOR子集与紧凑JSON真实108组字节和回环",
+      "version": "0.1.1",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b91e30598bd9886ff63a8eda220b64fcfa055fd40c178e301dbd3500e66097f7",
+      "entry_blob_sha": "79f6050793f34bb188c5c67513d076af6e5fb9cf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/A/P395.md",
+        "_lab/reviews/batch-25/B/P395.md",
+        "_lab/reviews/batch-25/root/P395.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-25/B/P395-v0.1.0.md",
+        "_lab/reviews/batch-25/A/P395-v0.1.0.md"
+      ]
     },
     {
       "id": "P396",
-      "title": "规范JSON校对",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p396-jcs-check",
-      "entry_sha256": "c4bb586365c78f09e7906d879608a7999e770a8740a30a4c405fbccd10eb52c6"
+      "author": "utility03",
+      "title": "JSON定形印鉴",
+      "summary": "RFC8785安全整数有限规范化、UTF16精确排序与真实SHA256校对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "c4bb586365c78f09e7906d879608a7999e770a8740a30a4c405fbccd10eb52c6",
+      "entry_blob_sha": "e94c126c006e3d07fe49f222b5e7a22c13783115",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/B/P396.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P397",
-      "title": "二部匹配实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p397-bipartite-matching",
-      "entry_sha256": "21412aa4cc2417ab5ef1555cec174f07ff0611efc845664c49b6cfb5e3488aac"
+      "author": "systems03",
+      "title": "增广成对",
+      "summary": "Hopcroft–Karp与DFS最大二分匹配实际扫描和顶点覆盖证书",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "21412aa4cc2417ab5ef1555cec174f07ff0611efc845664c49b6cfb5e3488aac",
+      "entry_blob_sha": "eb81ad91e23676e17049f3399c178fcb445d0f9a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/A/P397.md",
+        "_lab/reviews/batch-25/B/P397.md",
+        "_lab/reviews/batch-25/root/P397.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P398",
-      "title": "后缀自动机",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p398-suffix-automaton",
-      "entry_sha256": "9f4e16a0d4a0ff6982de1c4e4f4409a3683dfc6f590c7051af5060527c2ce9f4"
+      "author": "systems03",
+      "title": "后缀状态馆",
+      "summary": "Suffix automaton真实状态克隆、子串查询和不同子串数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "9f4e16a0d4a0ff6982de1c4e4f4409a3683dfc6f590c7051af5060527c2ce9f4",
+      "entry_blob_sha": "bb082a339bb16e537aac1f101cb78919d6a62c81",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/B/P398.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P399",
-      "title": "Johnson最短路",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p399-johnson",
-      "entry_sha256": "1916c8c512451ddb1dc32f719df61d65f009039d73c63dadb4e8bf48f8fcde74"
+      "author": "systems03",
+      "title": "重标道路",
+      "summary": "Johnson全点最短路Bellman-Ford势函数重标与逐源Dijkstra",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "1916c8c512451ddb1dc32f719df61d65f009039d73c63dadb4e8bf48f8fcde74",
+      "entry_blob_sha": "e2533d0f4d0ba6054759e516e1d951a4a05983f1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/B/P399.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P400",
-      "title": "整数Haar提升",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p400-haar-lifting",
-      "entry_sha256": "d93513175bce1bcf25d9d6efaa09ef370fa48c7870f9b808fcb15490406470cf"
+      "author": "systems03",
+      "title": "整数折叠尺",
+      "summary": "整数Haar lifting多层精确可逆平均与细节",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d93513175bce1bcf25d9d6efaa09ef370fa48c7870f9b808fcb15490406470cf",
+      "entry_blob_sha": "3d7e9dcabbeb02d9997289e4672b5b7251882df2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-25/B/P400.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

@@ -3,4 +3,4 @@
 - [Wolfram公开Suguru解法需求](https://community.wolfram.com/t/solving-suguru-tectonic-puzzles/10440)
 - [Ujem规则及在线互动](https://ujem.games/games/suguru/en/)
 - [OK Games Tectonic规则](https://okgames.site/blog/suguru-tectonic-rules/)
-V0红；V1独立房排列和八邻唯一；V2房框数字界面；V3共享锁双宽四关实解。node --test test.cjs；python build.py；flock /workspace/shared/dot-random-b25-author-chrome.lock env CHROME_BIN=实际Chromium python browser_test.py。
+V0红；V1独立房排列和八邻唯一；V2房框数字界面；V3共享锁双宽四关实解。node --test test.cjs；python build.py；flock /tmp/dot-random-b25-author-chrome.lock env CHROME_BIN=实际Chromium python browser_test.py。

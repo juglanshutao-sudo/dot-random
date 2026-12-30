@@ -1,1 +1,32 @@
-{"id":"P400","batch_id":"20261231-dot-25","title":"整数折叠尺","summary":"整数Haar lifting多层精确可逆平均与细节","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p400-haar-lifting","review":"independent_pending","references":["https://www.sciencedirect.com/science/article/pii/S1063520397902384","https://thames.cs.rhul.ac.uk/~multires/doc/doc_mra.pdf","https://www.mathworks.com/help/wavelet/ug/lifting-method-for-constructing-wavelets.html"]}
+{
+  "id": "P400",
+  "batch_id": "20261231-dot-25",
+  "title": "整数折叠尺",
+  "summary": "整数Haar lifting多层精确可逆平均与细节",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p400-haar-lifting",
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S1063520397902384",
+    "https://thames.cs.rhul.ac.uk/~multires/doc/doc_mra.pdf",
+    "https://www.mathworks.com/help/wavelet/ug/lifting-method-for-constructing-wavelets.html"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "d93513175bce1bcf25d9d6efaa09ef370fa48c7870f9b808fcb15490406470cf",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-25/B/P400.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

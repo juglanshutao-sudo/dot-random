@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 功率因数1 (5.137628ms)
+✔ 临界负读数 (0.309869ms)
+✔ 容性互换 (3.198282ms)
+✔ 纯无功 (0.160239ms)
+✔ 功率校验 (0.135485ms)
+✔ 非法 (0.272746ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 560.769533
+
+$ python browser_test.py
+PASS offline 1440/320 60 boundary, signed negative, pure reactive extreme, invalid and stale clear

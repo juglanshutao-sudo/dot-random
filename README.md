@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十五批 · 20261231-dot-25
+
+**16 个新项目独立评审通过；二十五批累计 400 个新项目，另有 1 个历史迁移作品。**
+
+[第二十五批账本](_lab/batches/20261231-dot-25/state.json) · [独立评审](_lab/reviews/batch-25/) · [最终回归](_lab/batches/20261231-dot-25/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P385 | [球面折射偏差谱](p385-spherical-interface/index.html) | 探索研发 | 0.1.0 | 3 |
+| P386 | [矩形浮体初稳性](p386-metacentric-box/index.html) | 普通 | 0.1.0 | 1 |
+| P387 | [三相二瓦特表](p387-two-wattmeters/index.html) | 普通 | 0.1.0 | 1 |
+| P388 | [一维小车碰撞](p388-cart-collision/index.html) | 普通 | 0.1.0 | 1 |
+| P389 | [区域相邻](p389-suguru-regions/index.html) | 普通 | 0.1.0 | 1 |
+| P390 | [四象接力](p390-attribute-grid/index.html) | 普通 | 0.1.0 | 1 |
+| P391 | [蓝噪点阵实验](p391-poisson-compare/index.html) | 探索研发 | 0.1.0 | 3 |
+| P392 | [有理圆弧](p392-rational-arc/index.html) | 普通 | 0.1.0 | 1 |
+| P393 | [粘性滚动实验台](p393-sticky-scroll/index.html) | 普通 | 0.1.0 | 1 |
+| P394 | [成功控件验收台](p394-form-entries/index.html) | 普通 | 0.1.0 | 1 |
+| P395 | [二进制装箱对照](p395-cbor-study/index.html) | 探索研发 | 0.1.1 | 3 |
+| P396 | [JSON定形印鉴](p396-jcs-check/index.html) | 普通 | 0.1.0 | 1 |
+| P397 | [增广成对](p397-bipartite-matching/index.html) | 探索研发 | 0.1.0 | 3 |
+| P398 | [后缀状态馆](p398-suffix-automaton/index.html) | 普通 | 0.1.0 | 1 |
+| P399 | [重标道路](p399-johnson/index.html) | 普通 | 0.1.0 | 1 |
+| P400 | [整数折叠尺](p400-haar-lifting/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十四批 · 20261231-dot-24
 
 **16 个新项目独立评审通过；二十四批累计 384 个新项目，另有 1 个历史迁移作品。**

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ normal (8.963082ms)
+✔ disabled and no radio (0.283854ms)
+✔ tags ordered (0.119522ms)
+✔ submitter (0.095185ms)
+✔ url encoding (5.784138ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 413.155125
+
+$ python browser_test.py
+PASS actual FormData submitter, disabled, repeated names, multiple select, UTF8 URL encoding, stale, no submission offline dual widths

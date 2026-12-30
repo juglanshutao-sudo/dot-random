@@ -1,1 +1,32 @@
-{"id":"P398","batch_id":"20261231-dot-25","title":"后缀状态馆","summary":"Suffix automaton真实状态克隆、子串查询和不同子串数","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p398-suffix-automaton","review":"independent_pending","references":["https://www.sciencedirect.com/science/article/pii/S0304397509002370","https://maratona.ic.unicamp.br/BrazilianICPCSummerSchool2018/documents/2018-01-27-cheatsheet.pdf","https://github.com/cp-algorithms/cp-algorithms/blob/main/string/suffix-automaton.md"]}
+{
+  "id": "P398",
+  "batch_id": "20261231-dot-25",
+  "title": "后缀状态馆",
+  "summary": "Suffix automaton真实状态克隆、子串查询和不同子串数",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p398-suffix-automaton",
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S0304397509002370",
+    "https://maratona.ic.unicamp.br/BrazilianICPCSummerSchool2018/documents/2018-01-27-cheatsheet.pdf",
+    "https://github.com/cp-algorithms/cp-algorithms/blob/main/string/suffix-automaton.md"
+  ],
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "9f4e16a0d4a0ff6982de1c4e4f4409a3683dfc6f590c7051af5060527c2ce9f4",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-25/B/P398.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

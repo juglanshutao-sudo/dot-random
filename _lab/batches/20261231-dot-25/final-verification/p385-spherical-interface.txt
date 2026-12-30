@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ 近轴会聚 (2.911344ms)
+✔ 发散 (0.275084ms)
+✔ 全反射 (0.306301ms)
+✔ 临界及相邻 (0.569001ms)
+✔ 同折射率 (0.201778ms)
+✔ 方向单位 (0.377599ms)
+✔ 非法 (0.479547ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 286.186329
+
+$ python browser_test.py
+PASS offline 1440/320 critical/TIR adjacent, tiny index contrast, invalid and stale clear

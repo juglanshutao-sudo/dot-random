@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ integer boundaries (11.044137ms)
+✔ RFC examples (0.429653ms)
+✔ Unicode/limits (5.25057ms)
+✔ reject outside subset (0.522777ms)
+✔ synthetic reversible (14.710409ms)
+✔ same 300000-byte encode decode budget (560.07935ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1324.398063
+
+$ python browser_test.py
+PASS actual CBOR roundtrip, max256 export bytes, stale/invalid, offline dual widths

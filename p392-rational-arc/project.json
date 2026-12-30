@@ -1,1 +1,26 @@
-{"id":"P392","batch_id":"20261231-dot-25","path":"p392-rational-arc","title":"有理圆弧","summary":"有理二次Bézier精确圆弧、中间权重变化及径向误差课堂SVG","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P392",
+  "batch_id": "20261231-dot-25",
+  "path": "p392-rational-arc",
+  "title": "有理圆弧",
+  "summary": "有理二次Bézier精确圆弧、中间权重变化及径向误差课堂SVG",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "7ef6571a0e24a8e431e7088c0230961b3ee3cce3ee59852cc859852df75cef26",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-25/A/P392.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

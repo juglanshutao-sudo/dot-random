@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all 3x3 graphs independent matching and cover certificate (55.345868ms)
+✔ rectangular graph empty, invalid (0.662422ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 280.042399
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

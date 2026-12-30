@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all binary strings length <=9 and exhaustive query set (81.495905ms)
+✔ codepoints, empty, validation (0.649522ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 598.340114
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

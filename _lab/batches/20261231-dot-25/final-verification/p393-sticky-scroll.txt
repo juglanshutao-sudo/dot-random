@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ initial (7.050428ms)
+✔ sticky (0.230608ms)
+✔ containing block end (0.148224ms)
+✔ hidden scroll ancestor (0.112705ms)
+✔ invalid (3.338168ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 502.247243
+
+$ python browser_test.py
+PASS actual 36 sticky scrolled DOM rectangles, hidden/clip/visible and boundary, offline dual widths

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ sort recursively and numeric keys lex (14.618364ms)
+✔ utf16 not code point (2.111137ms)
+✔ dup decoded names (3.882485ms)
+✔ strict numbers/strings (0.782911ms)
+✔ array order and escapes (0.255801ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 801.227143
+
+$ python browser_test.py
+PASS real WebCrypto digest compared Python SHA256, UTF16 order, long values, duplicates, async stale, offline dual widths

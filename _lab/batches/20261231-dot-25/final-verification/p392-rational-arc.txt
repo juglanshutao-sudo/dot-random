@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ exact radius for symmetric positive arc, endpoints and tangency (21.467446ms)
+✔ quarter circle exact midpoint and nonexact weight (4.726942ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.5809
+
+$ python browser_test.py
+1440 PASS 54 exact arc values, altered weight and SVG
+320 PASS 54 exact arc values, altered weight and SVG
