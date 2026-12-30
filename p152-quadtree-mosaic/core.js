@@ -1,0 +1,11 @@
+const N=64;
+function source(kind){let a=[];for(let y=0;y<N;y++)for(let x=0;x<N;x++){let u=x/(N-1),v=y/(N-1),c;if(kind===0)c=[34+190*u,95+100*v,170-90*u];else if(kind===1){c=[48+70*v,100+85*v,116+78*v];if((x-42)**2+(y-18)**2<100)c=[249,205,125];if(y>29+9*Math.sin(x*.12))c=[58,109,95];if(y>43+5*Math.cos(x*.15))c=[189,137,99]}else{let s=((x>>3)+(y>>3))%2;c=s?[235,203,142]:[66,119,124];if((x-32)**2+(y-32)**2<150)c=[190,95,104]}a.push(...c.map(Math.round))}return a}
+function region(a,x,y,size,path=''){let sum=[0,0,0],sq=[0,0,0],n=size*size;for(let j=y;j<y+size;j++)for(let i=x;i<x+size;i++)for(let k=0;k<3;k++){let v=a[(j*N+i)*3+k];sum[k]+=v;sq[k]+=v*v}let mean=sum.map(v=>v/n),color=mean.map(Math.round),variance=mean.reduce((s,m,k)=>s+Math.max(0,sq[k]/n-m*m),0)/3,mse=variance+mean.reduce((s,v,k)=>s+(v-color[k])**2,0)/3;return {x,y,size,path,mean,color,variance,mse,children:null}}
+function split(a,node){if(node.size<2||node.children)return false;let s=node.size/2;node.children=[[0,0],[s,0],[0,s],[s,s]].map(([dx,dy],i)=>region(a,node.x+dx,node.y+dy,s,node.path+i));return true}
+function build(a,threshold,depth){let root=region(a,0,0,N);function go(n,d){if(d<depth&&n.size>1&&n.variance>threshold){split(a,n);n.children.forEach(c=>go(c,d+1))}}go(root,0);return root}
+function leaves(n){return n.children?n.children.flatMap(leaves):[n]}
+function find(n,path){if(!path.startsWith(n.path))return null;if(path===n.path)return n;return n.children?find(n.children[+path[n.path.length]],path):null}
+function merge(root,path){if(!path.length)return false;let p=find(root,path.slice(0,-1));if(!p?.children)return false;p.children=null;return true}
+function stats(root){let l=leaves(root);return {leaves:l.length,area:l.reduce((s,v)=>s+v.size*v.size,0),mse:l.reduce((s,v)=>s+v.mse*v.size*v.size,0)/(N*N)}}
+function svg(root,edges=false){return '<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64"><title>Quadtree mosaic</title>'+leaves(root).map(v=>'<rect x="'+v.x+'" y="'+v.y+'" width="'+v.size+'" height="'+v.size+'" fill="rgb('+v.color.join(',')+')"'+(edges?' stroke="#324b50" stroke-width=".12"':'')+'/>').join('')+'</svg>'}
+if(typeof module!=='undefined')module.exports={N,source,region,split,merge,build,leaves,find,stats,svg}

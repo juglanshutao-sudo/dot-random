@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p147-transformer-phasor/browser_test.py", line 9, in <module>
+    pg.goto((r/'index.html').as_uri());assert float(pg.locator('#stats b').nth(1).inner_text())==50;assert pg.locator('#circuit path[marker-end]').count()==2
+                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
