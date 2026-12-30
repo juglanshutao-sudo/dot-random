@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four fixed unique full Hamiltonian paths (38.540367ms)
+✔ reject diagonals, duplicates and changed givens (0.506467ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1075.969368
+
+$ python browser_test.py
+1440 PASS 4 puzzles, complete orthogonal path, immutable givens, hint undo offline
+320 PASS 4 puzzles, complete orthogonal path, immutable givens, hint undo offline

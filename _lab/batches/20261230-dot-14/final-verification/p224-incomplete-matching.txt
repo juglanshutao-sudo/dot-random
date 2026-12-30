@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ stable not maximum counterexample (2.243573ms)
+✔ random independent blocking pair oracle (55.770793ms)
+✔ reject bad lists and accept empty preferences (1.536425ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 722.569108
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

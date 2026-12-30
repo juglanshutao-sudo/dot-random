@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十四批 · 20261230-dot-14
+
+**16 个新项目独立评审通过；十四批累计 224 个新项目，另有 1 个历史迁移作品。**
+
+[第十四批账本](_lab/batches/20261230-dot-14/state.json) · [独立评审](_lab/reviews/batch-14/) · [最终回归](_lab/batches/20261230-dot-14/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P209 | [特征路径实验](p209-eigen-path/index.html) | 探索研发 | 0.1.0 | 3 |
+| P210 | [平面约束双像](p210-plane-constraint/index.html) | 普通 | 0.1.0 | 1 |
+| P211 | [双T频率凹口](p211-twin-t-notch/index.html) | 普通 | 0.1.0 | 1 |
+| P212 | [水线与排液](p212-floating-block/index.html) | 普通 | 0.1.0 | 1 |
+| P213 | [数字漫游线](p213-number-walk/index.html) | 普通 | 0.1.0 | 1 |
+| P214 | [环语筑墙](p214-wall-rings/index.html) | 普通 | 0.1.0 | 1 |
+| P215 | [深度纹理验算台](p215-perspective-texture/index.html) | 探索研发 | 0.1.0 | 3 |
+| P216 | [焦准曲线册](p216-focus-directrix/index.html) | 普通 | 0.1.0 | 1 |
+| P217 | [伸缩余量分配台](p217-flex-allocation/index.html) | 普通 | 0.1.0 | 1 |
+| P218 | [矩阵顺序调试台](p218-transform-order/index.html) | 普通 | 0.1.0 | 1 |
+| P219 | [循环小数试验室](p219-radix-rational/index.html) | 探索研发 | 0.1.2 | 3 |
+| P220 | [ISO 周历桥](p220-iso-week/index.html) | 普通 | 0.1.0 | 1 |
+| P221 | [流中抽签](p221-reservoir/index.html) | 探索研发 | 0.1.0 | 3 |
+| P222 | [连续能量窗](p222-kadane/index.html) | 普通 | 0.1.0 | 1 |
+| P223 | [依赖去冗余](p223-dag-reduction/index.html) | 普通 | 0.1.0 | 1 |
+| P224 | [偏好与数量](p224-incomplete-matching/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十三批 · 20261230-dot-13
 
 **16 个新项目独立评审通过；十三批累计 208 个新项目，另有 1 个历史迁移作品。**

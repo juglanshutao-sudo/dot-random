@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ year cross (2.940964ms)
+✔ week 53 (2.229381ms)
+✔ leap dates (0.913335ms)
+✔ roundtrip (43.59266ms)
+✔ invalid (4.274247ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 533.390205
+
+$ python browser_test.py
+PASS week year both directions, invalid week53, leap, date cross-year, offline dual widths

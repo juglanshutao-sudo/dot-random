@@ -1,1 +1,30 @@
-{"id":"P215","path":"p215-perspective-texture","title":"深度纹理验算台","summary":"24投影三角仿射与透视UV误差实验和独立射线参考","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P215",
+  "path": "p215-perspective-texture",
+  "title": "深度纹理验算台",
+  "summary": "24投影三角仿射与透视UV误差实验和独立射线参考",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-14",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "e860efb21a35ef38ac97bc17bd7e1719760b216a0ee6c00302490835c5214580",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-14/A/P215.md",
+    "_lab/reviews/batch-14/B/P215.md",
+    "_lab/reviews/batch-14/root/P215.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

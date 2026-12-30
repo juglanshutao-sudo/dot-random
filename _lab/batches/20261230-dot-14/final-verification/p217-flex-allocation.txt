@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ grow (5.445346ms)
+✔ partial grow (0.244786ms)
+✔ weighted shrink (0.149461ms)
+✔ partial shrink and zero (0.300492ms)
+✔ limits (1.766088ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 484.52533
+
+$ python browser_test.py
+PASS real DOM grow/shrink and partial sums both signs, invalid, offline dual widths

@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ finite (2.956095ms)
+✔ repeating (0.923863ms)
+✔ signed and base36 (0.300373ms)
+✔ precision counterexample (0.27374ms)
+✔ invalid (0.488716ms)
+✔ represented large integer comparison not shortest display (0.33477ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 313.325009
+
+$ python browser_test.py
+PASS finite-cap, counterexample, invalid, exact full JSON export, binary cycle, long integer both widths no overflow, offline dual widths

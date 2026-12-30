@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS known spectrum
+PASS power dominant
+PASS RQI may target middle
+PASS zero dominant exact diagonal
+PASS singular honest
+PASS invalid and cap
+6 passed
+✔ test.cjs (250.471699ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 293.980765
+
+$ python browser_test.py
+PASS offline 1440/320 traces, cap, stale clear, zero initial rejection, reset

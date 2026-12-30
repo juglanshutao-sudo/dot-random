@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ 24 projected triangles × 153 samples independent ray oracle (138.191629ms)
+✔ edge/vertex, nondegenerate and near-face rejection (3.649724ms)
+✔ near-degenerate accepted narrow projection independent oracle remains stable (7.592024ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1026.653893
+
+$ python browser_test.py
+1440 PASS independent raw stats UI, raster, sample seek, exact CSV offline
+320 PASS independent raw stats UI, raster, sample seek, exact CSV offline

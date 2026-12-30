@@ -1,1 +1,31 @@
-{"id": "P219", "batch_id": "20261230-dot-14", "path": "p219-radix-rational", "title": "循环小数试验室", "summary": "BigInt有理数进制转换与Number逐位算法真实504组分布实验", "version": "0.1.2", "exploration": true, "demand_evidence": true, "gallery_category": "算法与系统", "entry": "index.html", "readme": "README.md", "status": "author_verified_review_pending", "review_status": "pending", "tests_passed": 6, "screenshots": ["evidence/desktop.png", "evidence/mobile.png"]}
+{
+  "id": "P219",
+  "batch_id": "20261230-dot-14",
+  "path": "p219-radix-rational",
+  "title": "循环小数试验室",
+  "summary": "BigInt有理数进制转换与Number逐位算法真实504组分布实验",
+  "version": "0.1.2",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "a484ffe8ff262fbb7aa7a6885c307e70b2c631c596f2db22259af1d572ad1da7",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-14/A/P219.md",
+    "_lab/reviews/batch-14/B/P219.md",
+    "_lab/reviews/batch-14/root/P219.md"
+  ]
+}

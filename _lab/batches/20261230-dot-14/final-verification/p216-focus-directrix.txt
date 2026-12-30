@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ focus/directrix ratio for both branches across eccentricities (15.203099ms)
+✔ parabola and ellipse vertices, hyperbola branches (5.692196ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 859.188425
+
+$ python browser_test.py
+1440 PASS three conics, both branches, distance ratio, zoom, SVG export offline
+320 PASS three conics, both branches, distance ratio, zoom, SVG export offline

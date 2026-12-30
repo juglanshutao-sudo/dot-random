@@ -1,135 +1,391 @@
 {
   "batch_id": "20261230-dot-14",
-  "base_commit": "b8b5ce0fd8df2d990e98b570c3d072e91074bc19",
-  "status": "developing",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "b8b5ce0fd8df2d990e98b570c3d072e91074bc19",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P209",
-      "topic": "对称矩阵幂迭代与Rayleigh商迭代",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p209-eigen-path",
-      "entry_sha256": "03293aa2190706c1107a9d4c4b3afdb2fcec1eb0541d23f81f3c4806f1136524"
+      "author": "mechanics03",
+      "title": "特征路径实验",
+      "summary": "已知谱对称矩阵幂法与Rayleigh商迭代轨迹及失败边界探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "03293aa2190706c1107a9d4c4b3afdb2fcec1eb0541d23f81f3c4806f1136524",
+      "entry_blob_sha": "2fff0ec60fb80df0751c04a9cea890b7cbba5fe9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/A/P209.md",
+        "_lab/reviews/batch-14/B/P209.md",
+        "_lab/reviews/batch-14/root/P209.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P210",
-      "topic": "平面应力与平面应变",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p210-plane-constraint",
-      "entry_sha256": "7ae32b6cc8d8d72890de27c567baf1fbf72d07d6bdef6c8f73abdd11492d9d4e"
+      "author": "mechanics03",
+      "title": "平面约束双像",
+      "summary": "相同面内应变的平面应力与平面应变本构/面外约束比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7ae32b6cc8d8d72890de27c567baf1fbf72d07d6bdef6c8f73abdd11492d9d4e",
+      "entry_blob_sha": "37ddb4217a77e3b7756c45d6b01efcf03812dc91",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/visual03/P210.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P211",
-      "topic": "双T陷波滤波器",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p211-twin-t-notch",
-      "entry_sha256": "63316d7b1dfcb2d7b4bb2027612d13a1803f0c42a67a1c697229f1002f208ec1"
+      "author": "mechanics03",
+      "title": "双T频率凹口",
+      "summary": "理想匹配双T被动陷波器幅相与无定义相位教学",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "63316d7b1dfcb2d7b4bb2027612d13a1803f0c42a67a1c697229f1002f208ec1",
+      "entry_blob_sha": "4abd09d5fd1432ad4c66a467d87315f0b766b551",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/visual03/P211.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P212",
-      "topic": "静水浮力与浮体平衡",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p212-floating-block",
-      "entry_sha256": "3fac873b0a6c2a45324d2a73f18832224c07a233d704ba99d4829ea3cee20037"
+      "author": "mechanics03",
+      "title": "水线与排液",
+      "summary": "理想直立浮体排液浮力、吃水、容器深度及溢出限制",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "3fac873b0a6c2a45324d2a73f18832224c07a233d704ba99d4829ea3cee20037",
+      "entry_blob_sha": "9287f00df8b0cf4fdc887ab183a4cf179dac7f59",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/utility03/P212.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P213",
-      "topic": "Numbrix连续路径",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p213-number-walk",
-      "entry_sha256": "7bf7a52ffd329938e46058b850728f6b6e3d12ece902dca81cfb16d7fa3898d9"
+      "author": "visual03",
+      "title": "数字漫游线",
+      "summary": "四原创唯一Numbrix连续正交数字路径谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "7bf7a52ffd329938e46058b850728f6b6e3d12ece902dca81cfb16d7fa3898d9",
+      "entry_blob_sha": "2edd54f91a9b8bc13dff7242d12795447978a1f4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/A/P213.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P214",
-      "topic": "Tapa墙格",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p214-wall-rings",
-      "entry_sha256": "543c4420c696114aa443f7742a5dd510341594566f632837628b945510ba526d"
+      "author": "visual03",
+      "title": "环语筑墙",
+      "summary": "四原创唯一Tapa黑墙八邻环形段逻辑谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "543c4420c696114aa443f7742a5dd510341594566f632837628b945510ba526d",
+      "entry_blob_sha": "8fe535ed12c5d7aa0f959c92f82b2f7f008007f7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/A/P214.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P215",
-      "topic": "透视校正纹理插值",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p215-perspective-texture",
-      "entry_sha256": "e860efb21a35ef38ac97bc17bd7e1719760b216a0ee6c00302490835c5214580"
+      "author": "visual03",
+      "title": "深度纹理验算台",
+      "summary": "24投影三角仿射与透视UV误差实验和独立射线参考",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e860efb21a35ef38ac97bc17bd7e1719760b216a0ee6c00302490835c5214580",
+      "entry_blob_sha": "5d94d37fc5a1771312b5ab7a30bb708910e2f9a7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/A/P215.md",
+        "_lab/reviews/batch-14/B/P215.md",
+        "_lab/reviews/batch-14/root/P215.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-14/A/P215-pre-freeze.md"
+      ]
     },
     {
       "id": "P216",
-      "topic": "焦点准线圆锥曲线",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p216-focus-directrix",
-      "entry_sha256": "9839c92c88d98b355a3e35ef177b4db6390e94659dfba5ed9f6de03268cac09a"
+      "author": "visual03",
+      "title": "焦准曲线册",
+      "summary": "焦点准线椭圆抛物线双曲线距离比交互图册与SVG",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "9839c92c88d98b355a3e35ef177b4db6390e94659dfba5ed9f6de03268cac09a",
+      "entry_blob_sha": "769661fd20bfa433001989ca0806b5abf798ddde",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/A/P216.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P217",
-      "topic": "Flex分配",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p217-flex-allocation",
-      "entry_sha256": "889c220bbf280e07278c01ed51c17c03ab320ac5e399e5c951ea4a63cd47520b"
+      "author": "utility03",
+      "title": "伸缩余量分配台",
+      "summary": "简化Flex basis/grow/shrink余量与真实DOM尺寸对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "889c220bbf280e07278c01ed51c17c03ab320ac5e399e5c951ea4a63cd47520b",
+      "entry_blob_sha": "357f8b7a5b16ce3bc799adc929f0538f9dda62c9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/B/P217.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P218",
-      "topic": "CSS变换顺序",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p218-transform-order",
-      "entry_sha256": "e8c2006e264d8e8d4f7a326402bf328de357c37038bfd16ba89615c8a6fd2ec7"
+      "author": "utility03",
+      "title": "矩阵顺序调试台",
+      "summary": "CSS二维transform列表顺序与变换原点计算，DOMMatrix对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e8c2006e264d8e8d4f7a326402bf328de357c37038bfd16ba89615c8a6fd2ec7",
+      "entry_blob_sha": "7159367ad20e908ab5ba054ebd79be463e812021",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/B/P218.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P219",
-      "topic": "精确进制转换",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p219-radix-rational",
-      "entry_sha256": "a484ffe8ff262fbb7aa7a6885c307e70b2c631c596f2db22259af1d572ad1da7"
+      "author": "utility03",
+      "title": "循环小数试验室",
+      "summary": "BigInt有理数进制转换与Number逐位算法真实504组分布实验",
+      "version": "0.1.2",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a484ffe8ff262fbb7aa7a6885c307e70b2c631c596f2db22259af1d572ad1da7",
+      "entry_blob_sha": "437de1d5d4004cce89bf8bcda3bdbc81f1885711",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/A/P219.md",
+        "_lab/reviews/batch-14/B/P219.md",
+        "_lab/reviews/batch-14/root/P219.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-14/B/P219-v0.1.1.md",
+        "_lab/reviews/batch-14/B/P219-v0.1.0.md",
+        "_lab/reviews/batch-14/A/P219-v0.1.1.md",
+        "_lab/reviews/batch-14/A/P219-v0.1.0.md",
+        "_lab/reviews/batch-14/root/P219-v0.1.1.md",
+        "_lab/reviews/batch-14/root/P219-v0.1.0.md"
+      ]
     },
     {
       "id": "P220",
-      "topic": "ISO周数",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p220-iso-week",
-      "entry_sha256": "77a5e4d22b5de5367b0b6b7f4fe1b35285c4e0e8f62bfa35bd97d3a1c8d6d488"
+      "author": "utility03",
+      "title": "ISO 周历桥",
+      "summary": "公历和ISO周日期双向UTC转换，52/53周及跨年验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "77a5e4d22b5de5367b0b6b7f4fe1b35285c4e0e8f62bfa35bd97d3a1c8d6d488",
+      "entry_blob_sha": "36b20fb720c45b2b974b475edd764ae29ea94200",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/B/P220.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P221",
-      "topic": "Reservoir抽样",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p221-reservoir",
-      "entry_sha256": "c21e74550ee776c3295ca2b17f65fe81c28e6db095a7961be69871785b8782f3"
+      "author": "systems03",
+      "title": "流中抽签",
+      "summary": "蓄水池与固定/随机起点系统采样真实误差实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c21e74550ee776c3295ca2b17f65fe81c28e6db095a7961be69871785b8782f3",
+      "entry_blob_sha": "af14a38d6a5b11643c7c92792df0a9fb3990a3be",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/A/P221.md",
+        "_lab/reviews/batch-14/B/P221.md",
+        "_lab/reviews/batch-14/root/P221.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P222",
-      "topic": "最大连续子数组",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p222-kadane",
-      "entry_sha256": "acb484bb068ae799adbf93f7671abd41e18eeeb9a8522ebf9a60707b4293287b"
+      "author": "systems03",
+      "title": "连续能量窗",
+      "summary": "Kadane非空连续最大和与真实逐项DP、全负及并列规则",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "acb484bb068ae799adbf93f7671abd41e18eeeb9a8522ebf9a60707b4293287b",
+      "entry_blob_sha": "2c7934a30171636d040d1fb3b555131b8dd49ec8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/B/P222.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P223",
-      "topic": "DAG传递约简",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p223-dag-reduction",
-      "entry_sha256": "0d4c3520d09e5cffdf927a0eb86006e3eb2b0efa0ea96616f3abfb535eec1cf3"
+      "author": "systems03",
+      "title": "依赖去冗余",
+      "summary": "DAG传递约简、可达性及最终替代路径证书",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "0d4c3520d09e5cffdf927a0eb86006e3eb2b0efa0ea96616f3abfb535eec1cf3",
+      "entry_blob_sha": "641ec98c7ecf0a85ea9d75c0258673192162f6de",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/B/P223.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P224",
-      "topic": "稳定匹配",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p224-incomplete-matching",
-      "entry_sha256": "69c705454a56395fa150f9e30b16b1ef703246243ac1262f2f87c5a42d5fd395"
+      "author": "systems03",
+      "title": "偏好与数量",
+      "summary": "不完整偏好的稳定匹配与最大基数反例教具",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "69c705454a56395fa150f9e30b16b1ef703246243ac1262f2f87c5a42d5fd395",
+      "entry_blob_sha": "147d70fa73369c43e39475a32053ca93388c6b1f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-14/B/P224.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

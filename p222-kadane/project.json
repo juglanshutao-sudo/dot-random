@@ -1,1 +1,32 @@
-{"id":"P222","title":"连续能量窗","summary":"Kadane非空连续最大和与真实逐项DP、全负及并列规则","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p222-kadane","review":"independent_pending","references":["https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/487dc976eabd0f9bcd6a3c385203ea27_MIT6_006S20_r16.pdf","https://math.umd.edu/~immortal/CMSC351/notes/maxcontiguoussum.pdf","https://www.cse.iitb.ac.in/~cs601/Lectures/lec6.pdf"]}
+{
+  "id": "P222",
+  "title": "连续能量窗",
+  "summary": "Kadane非空连续最大和与真实逐项DP、全负及并列规则",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p222-kadane",
+  "references": [
+    "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/487dc976eabd0f9bcd6a3c385203ea27_MIT6_006S20_r16.pdf",
+    "https://math.umd.edu/~immortal/CMSC351/notes/maxcontiguoussum.pdf",
+    "https://www.cse.iitb.ac.in/~cs601/Lectures/lec6.pdf"
+  ],
+  "batch_id": "20261230-dot-14",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "acb484bb068ae799adbf93f7671abd41e18eeeb9a8522ebf9a60707b4293287b",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-14/B/P222.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

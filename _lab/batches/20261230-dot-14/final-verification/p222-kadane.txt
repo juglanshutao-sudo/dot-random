@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ exhaustive comparison (129.618154ms)
+✔ empty, all negative, invalid (4.307756ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 897.421884
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

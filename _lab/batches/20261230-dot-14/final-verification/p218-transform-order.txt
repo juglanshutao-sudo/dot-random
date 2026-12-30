@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ TRS (5.20246ms)
+✔ SRT (0.207376ms)
+✔ origin (0.173964ms)
+✔ zero/reflection (0.119696ms)
+✔ reject (1.175636ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 386.132905
+
+$ python browser_test.py
+PASS all six orders, shifted origin, zero/reflection, invalid, DOMMatrix, offline dual widths

@@ -1,1 +1,27 @@
-{"id":"P220","batch_id":"20261230-dot-14","path":"p220-iso-week","title":"ISO 周历桥","summary":"公历和ISO周日期双向UTC转换，52/53周及跨年验证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P220",
+  "batch_id": "20261230-dot-14",
+  "path": "p220-iso-week",
+  "title": "ISO 周历桥",
+  "summary": "公历和ISO周日期双向UTC转换，52/53周及跨年验证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "77a5e4d22b5de5367b0b6b7f4fe1b35285c4e0e8f62bfa35bd97d3a1c8d6d488",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-14/B/P220.md"
+  ]
+}

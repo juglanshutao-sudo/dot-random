@@ -1,1 +1,31 @@
-{"id":"P212","batch_id":"20261230-dot-14","path":"p212-floating-block","title":"水线与排液","summary":"理想直立浮体排液浮力、吃水、容器深度及溢出限制","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P212",
+  "batch_id": "20261230-dot-14",
+  "path": "p212-floating-block",
+  "title": "水线与排液",
+  "summary": "理想直立浮体排液浮力、吃水、容器深度及溢出限制",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "3fac873b0a6c2a45324d2a73f18832224c07a233d704ba99d4829ea3cee20037",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-14/utility03/P212.md"
+  ]
+}

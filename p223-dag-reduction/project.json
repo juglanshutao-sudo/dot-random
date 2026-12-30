@@ -1,1 +1,32 @@
-{"id":"P223","title":"依赖去冗余","summary":"DAG传递约简、可达性及最终替代路径证书","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p223-dag-reduction","review":"independent_pending","references":["https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.dag.transitive_reduction.html","https://epubs.siam.org/doi/abs/10.1137/0201008","https://drops.dagstuhl.de/storage/00lipics/lipics-vol334-icalp2025/html/LIPIcs.ICALP.2025.92/LIPIcs.ICALP.2025.92.html"]}
+{
+  "id": "P223",
+  "title": "依赖去冗余",
+  "summary": "DAG传递约简、可达性及最终替代路径证书",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p223-dag-reduction",
+  "references": [
+    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.dag.transitive_reduction.html",
+    "https://epubs.siam.org/doi/abs/10.1137/0201008",
+    "https://drops.dagstuhl.de/storage/00lipics/lipics-vol334-icalp2025/html/LIPIcs.ICALP.2025.92/LIPIcs.ICALP.2025.92.html"
+  ],
+  "batch_id": "20261230-dot-14",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "0d4c3520d09e5cffdf927a0eb86006e3eb2b0efa0ea96616f3abfb535eec1cf3",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-14/B/P223.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
