@@ -1,0 +1,15 @@
+$ node --test test.cjs
+600 independent rotating-list order, recurrence survivor, permutations and invalid bounds PASS
+✔ test.cjs (265.973354ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 277.021642
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

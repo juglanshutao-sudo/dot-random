@@ -1,136 +1,382 @@
 {
   "batch_id": "20261231-dot-37",
-  "base_sha": "40779135533e6dea78be1bdc9cb361bcbf69dc3a",
-  "status": "planned_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "40779135533e6dea78be1bdc9cb361bcbf69dc3a",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P577",
-      "title": "隐式热方程模态阻尼",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p577-heat-implicit-modes",
-      "entry_sha256": "cf532b0c790ff72254ba7075698c596a66ddaf58bcd9ff4aa3fc953f0b2995cd"
+      "author": "engineering28",
+      "title": "隐式热方程的模态阻尼",
+      "summary": "Backward Euler 与 Crank–Nicolson 的数值阻尼、离散半群与符号翻转",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cf532b0c790ff72254ba7075698c596a66ddaf58bcd9ff4aa3fc953f0b2995cd",
+      "entry_blob_sha": "e0851881cea23e6e27e011b1ee64fa9a8bee7540",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/A/P577.md",
+        "_lab/reviews/batch-37/B/P577.md",
+        "_lab/reviews/batch-37/root/P577.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P578",
-      "title": "平面刚体瞬心",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p578-instantaneous-center-vectors",
-      "entry_sha256": "0d3f0dbee2b2ef4e1646bb75914a7d814b89a9fb9d9328609f21c1f6ade10c6f"
+      "author": "engineering28",
+      "title": "瞬心：由两点速度构造",
+      "summary": "平面刚体两点速度的相容性、瞬心、平行速度退化与纯平移",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "0d3f0dbee2b2ef4e1646bb75914a7d814b89a9fb9d9328609f21c1f6ade10c6f",
+      "entry_blob_sha": "2ea92b81949f16b4977bd26061493ece8e7499cc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/systems28/P578.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P579",
-      "title": "离散LC梯形色散",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p579-lc-ladder-dispersion",
-      "entry_sha256": "34416b83619734b715237b544e61d5e290d3dd1206cfdb1730c332966d4d7f9f"
+      "author": "engineering28",
+      "title": "LC 离散链色散",
+      "summary": "理想无限周期 LC 链离散色散与连续近似，相速度、群速度和频带边缘",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "34416b83619734b715237b544e61d5e290d3dd1206cfdb1730c332966d4d7f9f",
+      "entry_blob_sha": "4aca4b2d4e9905ac2b09c75ed8b7f0d9ea6d87be",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/systems28/P579.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P580",
-      "title": "体热源圆柱传导",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p580-heated-cylinder-radial",
-      "entry_sha256": "4affaf16f98dfc83bb66f74bfc6fc095b72f392eecb12d7cdf639297fb107217"
+      "author": "engineering28",
+      "title": "均匀内热源圆柱温度场",
+      "summary": "理想长实心圆柱稳态径向导热与外表面对流，解析温升和能量守恒",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "4affaf16f98dfc83bb66f74bfc6fc095b72f392eecb12d7cdf639297fb107217",
+      "entry_blob_sha": "dbc4a0e20b17804b900e0964368ea3dca6671a70",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/root/P580.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P581",
-      "title": "Four Winds",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p581-four-winds",
-      "entry_sha256": "19fa3d9fdcfaecb461ed422fbd43e6d40487dce5fe1481c5fe91c74d48ea4a3d"
+      "author": "visual28",
+      "title": "四风引路",
+      "summary": "四向箭头全覆盖与数字长度约束的原创唯一谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "19fa3d9fdcfaecb461ed422fbd43e6d40487dce5fe1481c5fe91c74d48ea4a3d",
+      "entry_blob_sha": "6898fe01fcb0aab00052b34f7d47d884af027fb8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/A/P581.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P582",
-      "title": "Seega",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p582-seega",
-      "entry_sha256": "637bd90d8d02ca634379fdf5952494cdcb459a32594668f315133200c15fc800"
+      "author": "visual28",
+      "title": "沙盘夹击",
+      "summary": "Seega 双人5×5布子与正交夹捕、可选连续捕捉",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "637bd90d8d02ca634379fdf5952494cdcb459a32594668f315133200c15fc800",
+      "entry_blob_sha": "0b7ba44e92466290ff1fd70392607326380eb88c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/A/P582.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P583",
-      "title": "Marching tetrahedra等值面",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p583-sphere-tetra",
-      "entry_sha256": "71d4bc00bf7731ede60fa95ddaf27cc8456ce48d99cadfaccb63681aa9e8ba0b"
+      "author": "visual28",
+      "title": "四面体球面实验",
+      "summary": "球体等值面提取的有限三角网格体积与独立截交求积",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "71d4bc00bf7731ede60fa95ddaf27cc8456ce48d99cadfaccb63681aa9e8ba0b",
+      "entry_blob_sha": "31508f79eb606d17fcac8bd96706d7bf0a29e429",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/A/P583.md",
+        "_lab/reviews/batch-37/B/P583.md",
+        "_lab/reviews/batch-37/root/P583.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P584",
-      "title": "Soddy外切圆",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p584-soddy-circles",
-      "entry_sha256": "dc3f2433d66814fae417c7f8efb84f837fa936fb3623f0a390c436a942336f4c"
+      "author": "visual28",
+      "title": "索迪双圆",
+      "summary": "Descartes 相切圆有符号两解和切线退化几何交互",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "dc3f2433d66814fae417c7f8efb84f837fa936fb3623f0a390c436a942336f4c",
+      "entry_blob_sha": "c881b0710cc216c061ca8673a7ecf81228977bdd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/A/P584.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P585",
-      "title": "CSS跨栏",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p585-column-spanner",
-      "entry_sha256": "ccb668f5c2f4f24f7776e3d3cbea0208ce670ef8e1b606202073994b9f1e4f7a"
+      "author": "utility28",
+      "title": "分栏跨列显影台",
+      "summary": "原生column-span all跨列标题前后分段平衡与原生rect",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ccb668f5c2f4f24f7776e3d3cbea0208ce670ef8e1b606202073994b9f1e4f7a",
+      "entry_blob_sha": "176ee1330553420bcb5b7314b778d92f92ddde72",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/B/P585.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P586",
-      "title": "SVG textLength",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p586-svg-text-length",
-      "entry_sha256": "26f2d42b87acfd7de461b63382981c3c090ed92fa51497bd39a13df3228497ab"
+      "author": "utility28",
+      "title": "SVG文长调节观察台",
+      "summary": "SVG textLength spacing及spacingAndGlyphs原生字符位置与长度",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "26f2d42b87acfd7de461b63382981c3c090ed92fa51497bd39a13df3228497ab",
+      "entry_blob_sha": "091e0d9fa7e1fcd0253b727a39c6e952518180b8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/B/P586.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P587",
-      "title": "CSS mask-mode",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p587-mask-luminance",
-      "entry_sha256": "c524e4c08f4e8cde893707e20eb4f22b9767081d1f038d0b0fe7ff3974b7077e"
+      "author": "utility28",
+      "title": "遮罩亮度实验室",
+      "summary": "原生CSS mask-mode alpha/luminance彩色遮罩像素合成定量实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "c524e4c08f4e8cde893707e20eb4f22b9767081d1f038d0b0fe7ff3974b7077e",
+      "entry_blob_sha": "62f9e88c8f5129b3d6468bf1b90c0069cb7aadb8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/A/P587.md",
+        "_lab/reviews/batch-37/B/P587.md",
+        "_lab/reviews/batch-37/root/P587.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P588",
-      "title": "原生range",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p588-range-sanitize",
-      "entry_sha256": "0100241e94872e71741ee8ae05b5cb887a4f92d0226113ec6e38fe1671910cec"
+      "author": "utility28",
+      "title": "原生滑条取值观察台",
+      "summary": "原生HTML range min/max/step净化与键盘操作真实取值",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "0100241e94872e71741ee8ae05b5cb887a4f92d0226113ec6e38fe1671910cec",
+      "entry_blob_sha": "7e65876aeb54be2032bd02cfd0d30edc344d65ea",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/B/P588.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P589",
-      "title": "加权集合覆盖",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p589-weighted-cover",
-      "entry_sha256": "a4d1045c734f63378cd9ed613a6f1a8ac42fd26f4a0c5a52da8c907b64720790"
+      "author": "systems28",
+      "title": "加权覆盖实验",
+      "summary": "加权集合覆盖贪心性价比、精确枚举及独立覆盖DP合成探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a4d1045c734f63378cd9ed613a6f1a8ac42fd26f4a0c5a52da8c907b64720790",
+      "entry_blob_sha": "8a2efec9ee76883e7080af83bd028d4ade27a6ca",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/A/P589.md",
+        "_lab/reviews/batch-37/B/P589.md",
+        "_lab/reviews/batch-37/root/P589.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P590",
-      "title": "Josephus Fenwick",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p590-josephus-rank",
-      "entry_sha256": "eb5c280775714122a8d037ae54b81bafd2e73297bf712a2f76c2033267065dda"
+      "author": "systems28",
+      "title": "环序取签",
+      "summary": "Josephus完整取签顺序Fenwick排名与旋转队列对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "eb5c280775714122a8d037ae54b81bafd2e73297bf712a2f76c2033267065dda",
+      "entry_blob_sha": "c6138bd75f09e719e031aed0a0a877fa8d2179a8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/B/P590.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P591",
-      "title": "双有序数组中位数",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p591-two-array-median",
-      "entry_sha256": "cd1e9d48e7320762e8587848275a7fa0180ed2eedb28b1b12d62c99b6cb43aba"
+      "author": "systems28",
+      "title": "双序列切口",
+      "summary": "双排序数组二分切口中位数、合并与独立排序核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "cd1e9d48e7320762e8587848275a7fa0180ed2eedb28b1b12d62c99b6cb43aba",
+      "entry_blob_sha": "3d1e8a97f33f2f1a56fb16068c71edd7b8f96fd7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/B/P591.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P592",
-      "title": "Chinese postman",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p592-postman-route",
-      "entry_sha256": "63fc9cf7192af1d35cee1d6b25cb4617ab674bfcb1134b3829248863db6887ca"
+      "author": "systems28",
+      "title": "街巷闭环巡检",
+      "summary": "无向中国邮差闭环、奇点最短路配对及独立边奇偶枚举",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "63fc9cf7192af1d35cee1d6b25cb4617ab674bfcb1134b3829248863db6887ca",
+      "entry_blob_sha": "9d84e5a660d19bd41c40805703a206323071d669",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-37/B/P592.md"
+      ],
+      "historical_review_reports": []
     }
   ],
-  "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

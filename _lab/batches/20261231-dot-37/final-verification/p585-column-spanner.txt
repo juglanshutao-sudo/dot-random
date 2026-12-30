@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ span geometry (1.964304ms)
+✔ invalid (0.411135ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 192.793688
+
+$ python browser_test.py
+72 actual native multicol spanner and normal states, balanced-segment rects, dual viewport PASS

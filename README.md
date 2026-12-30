@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三十七批 · 20261231-dot-37
+
+**16 个新项目独立评审通过；三十七批累计 592 个新项目，另有 1 个历史迁移作品。**
+
+[第三十七批账本](_lab/batches/20261231-dot-37/state.json) · [独立评审](_lab/reviews/batch-37/) · [最终回归](_lab/batches/20261231-dot-37/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P577 | [隐式热方程的模态阻尼](p577-heat-implicit-modes/index.html) | 探索研发 | 0.1.0 | 3 |
+| P578 | [瞬心：由两点速度构造](p578-instantaneous-center-vectors/index.html) | 普通 | 0.1.0 | 1 |
+| P579 | [LC 离散链色散](p579-lc-ladder-dispersion/index.html) | 普通 | 0.1.0 | 1 |
+| P580 | [均匀内热源圆柱温度场](p580-heated-cylinder-radial/index.html) | 普通 | 0.1.0 | 1 |
+| P581 | [四风引路](p581-four-winds/index.html) | 普通 | 0.1.0 | 1 |
+| P582 | [沙盘夹击](p582-seega/index.html) | 普通 | 0.1.0 | 1 |
+| P583 | [四面体球面实验](p583-sphere-tetra/index.html) | 探索研发 | 0.1.0 | 3 |
+| P584 | [索迪双圆](p584-soddy-circles/index.html) | 普通 | 0.1.0 | 1 |
+| P585 | [分栏跨列显影台](p585-column-spanner/index.html) | 普通 | 0.1.0 | 1 |
+| P586 | [SVG文长调节观察台](p586-svg-text-length/index.html) | 普通 | 0.1.0 | 1 |
+| P587 | [遮罩亮度实验室](p587-mask-luminance/index.html) | 探索研发 | 0.1.0 | 3 |
+| P588 | [原生滑条取值观察台](p588-range-sanitize/index.html) | 普通 | 0.1.0 | 1 |
+| P589 | [加权覆盖实验](p589-weighted-cover/index.html) | 探索研发 | 0.1.0 | 3 |
+| P590 | [环序取签](p590-josephus-rank/index.html) | 普通 | 0.1.0 | 1 |
+| P591 | [双序列切口](p591-two-array-median/index.html) | 普通 | 0.1.0 | 1 |
+| P592 | [街巷闭环巡检](p592-postman-route/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三十六批 · 20261231-dot-36
 
 **16 个新项目独立评审通过；三十六批累计 576 个新项目，另有 1 个历史迁移作品。**

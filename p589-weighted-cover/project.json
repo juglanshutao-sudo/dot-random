@@ -15,10 +15,22 @@
     "https://www.cs.cmu.edu/~15850/hws/h4.pdf",
     "https://www.arl.wustl.edu/~jon.turner/gads/approxAlgorithms/setCover/setCover.html"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "a4d1045c734f63378cd9ed613a6f1a8ac42fd26f4a0c5a52da8c907b64720790",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-37/A/P589.md",
+    "_lab/reviews/batch-37/B/P589.md",
+    "_lab/reviews/batch-37/root/P589.md"
   ]
 }

@@ -1,0 +1,14 @@
+$ node --test test.cjs
+PASS 1156 assertions
+✔ test.cjs (226.407756ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 243.390101
+
+$ python browser_test.py
+PASS actual offline 1440/320, alternate input, invalid data, stale clear, reset, SVG bounds

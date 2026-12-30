@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS positive outward mesh volume; refined volume closer to sphere
+✔ test.cjs (571.919259ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 582.241557
+
+$ python browser_test.py
+PASS 1440 12 configs/rotate/OBJ/stale/no overflow
+PASS 320 12 configs/rotate/OBJ/stale/no overflow

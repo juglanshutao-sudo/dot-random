@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ alpha (3.326636ms)
+✔ domain (1.048298ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 303.440582
+
+$ python browser_test.py
+192 native mask-mode center pixels, same-origin screenshots and prediction tolerance 3, dual viewport PASS
