@@ -1,0 +1,3 @@
+const Model=(()=>{function solve(L,c,mode,n,phase){if(!Number.isFinite(L)||L<.01||L>100||!Number.isFinite(c)||c<10||c>2000||!['oo','cc','co'].includes(mode)||!Number.isInteger(n)||n<1||n>8||!Number.isFinite(phase)||phase<0||phase>360)throw Error('L=.01–100 m；c=10–2000 m/s；模态1–8；相位0–360°');let kL=mode==='co'?(2*n-1)*Math.PI/2:n*Math.PI,lambda=2*Math.PI*L/kL;return {L,c,mode,n,phase,kL,lambda,f:c/lambda,harmonic:mode==='co'?2*n-1:n}}
+function shape(z,x){let a=z.kL*x,p=z.mode==='oo'?Math.sin(a):Math.cos(a),u=z.mode==='oo'?Math.cos(a):-Math.sin(a);if(x===0){if(z.mode==='oo')p=0;else u=0}if(x===1){if(z.mode==='cc')u=0;else p=0}return {p,u}}
+return {solve,shape}})();if(typeof module!=='undefined')module.exports=Model;

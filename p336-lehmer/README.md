@@ -1,0 +1,2 @@
+# 阶乘密码尺（P336）
+双击 index.html。字典序0起rank，0..n−1各一次，n0–100（0空排列唯一rank0），BigInt精确阶乘权重，Lehmer位＝剩余比当前小的元素数，反排名商作为剩余列表索引。拒非法排列、非十进制/超界rank。独立递归逐字典序枚举所有n0..7排列5914次，n100最大rank往返。参考需求：Ottawa组合对象课程 https://www.site.uottawa.ca/~lucia/courses/5165-10/GenCombObj.pdf；Luxembourg博士论文Lehmer码 https://publications.uni.lu/bitstream/10993/15456/1/Mehdi%20-%20Thesis.pdf；排列编号研究 https://webhome.cs.uvic.ca/~ruskey/Publications/RankPerm/MyrvoldRuskey.pdf（其中线性算法非本字典序实现）。V0独立枚举先红；V1精确rank/unrank；V2实际权重表；V3双宽真实浏览器n100极大排名。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

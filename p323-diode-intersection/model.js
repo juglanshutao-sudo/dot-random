@@ -1,0 +1,3 @@
+const Model=(()=>{function current(v,is,a){return is*Math.expm1(v/a)}
+function solve(s,R,is,a){if(![s,R,is,a].every(Number.isFinite)||s< -20||s>20||R<.1||R>1e6||is<1e-15||is>1e-3||a<.01||a>.2||s!==0&&Math.abs(s)<1e-9)throw Error('Vs=±20V；非零幅值至少1e−9V；R=.1–1e6Ω；IS=1e−15–1e−3 A；a=.01–.2V');let lo=Math.min(0,s),hi=Math.max(0,s),v=0;if(s!==0){for(let n=0;n<180;n++){v=(lo+hi)/2;if(v===lo||v===hi)break;let f=v+R*current(v,is,a)-s;if(f>0)hi=v;else if(f<0)lo=v;else{lo=hi=v;break}}v=(lo+hi)/2}let i=current(v,is,a),residual=v+R*i-s;return {s,R,is,a,v,i,residual,lo,hi}}
+return {solve,current}})();if(typeof module!=='undefined')module.exports=Model;

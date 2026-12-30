@@ -1,0 +1,1 @@
+let fs=require('fs'),M=require('./core.js'),rows=M.data(),raw=JSON.stringify(rows,null,2)+'\n';fs.writeFileSync('evidence/raw.json',raw);fs.writeFileSync('evidence/experiment.csv',M.csv(rows));let wins=rows.filter(r=>r.kmeans.sse<r.median.sse).length,loss=rows.filter(r=>r.kmeans.sse>r.median.sse).length;console.log({n:rows.length,wins,loss,tie:rows.length-wins-loss})

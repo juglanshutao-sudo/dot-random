@@ -1,0 +1,2 @@
+# 三乘分解（P335）
+双击 index.html。常数项起系数各1–128项，至多30位有符号整数。逐项法 vs 补零至共同2幂的Karatsuba递归，精确BigInt，保留输出长度和零系数。实际系数乘和加减次数包含零槽累加，非时间或BigInt位复杂度。300固定随机多项式独立输出下标oracle和代入3乘积核对，三递归乘计数。需求/参考：MIT Karatsuba课程 https://math.mit.edu/classes/18.783/2017/LectureNotes3.pdf；Berkeley多项式算法 https://people.eecs.berkeley.edu/~venkatg/teaching/15252-sp21/notes/FFT.pdf；INRIA高效多项式算法 https://algo.inria.fr/seminars/sem99-00/zimmermann.html。V0独立oracle先红；V1 BigInt递归；V2实际计数和系数表；V3双宽实际浏览器含30位输入。node build.cjs；node --test test.cjs；CHROME_BIN 指定浏览器 python browser_test.py。

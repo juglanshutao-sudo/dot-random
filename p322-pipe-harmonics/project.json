@@ -1,0 +1,24 @@
+{
+  "id": "P322",
+  "batch_id": "20261230-dot-21",
+  "path": "p322-pipe-harmonics",
+  "title": "声管模态光谱",
+  "summary": "理想开闭声管共振模态及声压与粒子位移驻波对照",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_verified_review_pending",
+  "review_status": "pending",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

@@ -14,44 +14,58 @@
     {
       "id": "P322",
       "concept": "开闭声管驻波",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p322-pipe-harmonics",
+      "entry_sha256": "6561f49d50d8e4199798c52382c25a63f0ac9c0e25bb39e91188778933decf87"
     },
     {
       "id": "P323",
       "concept": "二极管负载线",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p323-diode-intersection",
+      "entry_sha256": "622bd6e6b7a2272714824d23017c7bf541f772da77600161f34da4f16b5d59ad"
     },
     {
       "id": "P324",
       "concept": "滑块曲柄运动学",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p324-crank-kinematics",
+      "entry_sha256": "6e5efc29cd2bcce099c0f6e37fa3986753999a3b430f16f83628ea4238d538fb"
     },
     {
       "id": "P325",
       "concept": "点阵数独",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p325-dot-sudoku",
+      "entry_sha256": "98faff52ab6381ac747474210adf7ef51dec03e8f03ae8d808f2f91fd7a14c11"
     },
     {
       "id": "P326",
       "concept": "双堆棋局",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p326-two-heaps",
+      "entry_sha256": "61a1264b0e391dadd40a6a0b1d7e16fdd00e7e81b8a2d80c2e15f7251bcfc936"
     },
     {
       "id": "P327",
       "concept": "调色板量化实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p327-palette-clusters",
+      "entry_sha256": "6f2f32d0160648b7240ccfff3da87d6a9129ef7f2a77723885039b6896122596"
     },
     {
       "id": "P328",
       "concept": "球面大圆",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p328-great-circle",
+      "entry_sha256": "4d9f409fe1dda2f504f7ec7f47d93f4451e0cd6862da83a9daa5496fb29b1502"
     },
     {
       "id": "P329",
@@ -72,14 +86,18 @@
     {
       "id": "P331",
       "concept": "有序分片归并实验",
-      "status": "planned",
-      "exploration": true
+      "status": "source_checkpoint_not_accepted",
+      "exploration": true,
+      "path": "p331-stream-merge",
+      "entry_sha256": "a37cc97b5f20f2db53a9bf989b7ff0c627ad1721c5a9d281f6bc99f8f2d148b8"
     },
     {
       "id": "P332",
       "concept": "A1引用平移",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p332-a1-copy",
+      "entry_sha256": "82a58d4b62fb6e9dbca26f7f08714a6676e6037292c209e5adc055e4756180c4"
     },
     {
       "id": "P333",
@@ -100,14 +118,18 @@
     {
       "id": "P335",
       "concept": "Karatsuba多项式乘法",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p335-karatsuba-poly",
+      "entry_sha256": "b2a1e2df0858c0a578c0e223d6ffe3a82e1eb82a92a9209275287e2edba60bac"
     },
     {
       "id": "P336",
       "concept": "Lehmer排列排名",
-      "status": "planned",
-      "exploration": false
+      "status": "source_checkpoint_not_accepted",
+      "exploration": false,
+      "path": "p336-lehmer",
+      "entry_sha256": "7b8249fb46011a52a130805ed64b3ac1424fcd1c298ee37a64a4419984d8ec94"
     }
   ]
 }

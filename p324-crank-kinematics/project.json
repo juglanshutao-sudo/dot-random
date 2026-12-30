@@ -1,0 +1,25 @@
+{
+  "id": "P324",
+  "batch_id": "20261230-dot-21",
+  "path": "p324-crank-kinematics",
+  "title": "曲柄滑块运动尺",
+  "summary": "理想同轴曲柄滑块右装配几何及精确速度加速度曲线",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_verified_review_pending",
+  "review_status": "pending",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/v1-signedzero-red.txt"
+  ]
+}
