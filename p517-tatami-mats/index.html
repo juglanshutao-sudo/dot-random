@@ -1,0 +1,150 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>畳形拼域</title><style>
+*{box-sizing:border-box}body{margin:0;background:#e7e9dd;color:#314331;font-family:system-ui,sans-serif}main{max-width:960px;margin:auto;padding:18px}header{border-bottom:2px solid #455d40}h1{font-size:clamp(31px,5vw,52px);margin:4px 0}.tag{font-size:12px;font-weight:800;letter-spacing:.14em;color:#aa733b}p{line-height:1.65}.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:14px;margin-top:14px}.panel{background:#fcfaf0;border:1px solid #c5cbb6;padding:13px;border-radius:11px}button,select{font:inherit;padding:8px;border:1px solid #b2bfa8;border-radius:5px;background:#fcfaf0;color:#344a31;cursor:pointer}.controls{display:flex;gap:7px;flex-wrap:wrap}#board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:390px;margin:14px auto;border:3px solid #5b7151;background:#e7e4d1}.cell{padding:0;aspect-ratio:1;border:1px solid #c6c6ad;border-radius:0;background:#e7e4d1;color:#425c39;display:grid;place-items:center;font-size:clamp(20px,5vw,32px);font-weight:800;min-width:0;position:relative}.cell.assigned{background:var(--tile)}.cell.selected{outline:3px solid #da8b43;outline-offset:-4px;z-index:1}.cell.corner{box-shadow:inset 0 0 0 3px #6a9a71}.clues{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.clues button{font-size:13px}.clues button.active{background:#365a3d;color:#fff}.small{font-size:13px;color:#687660}#status{font-weight:700;min-height:2.5em}@media(max-width:660px){main{padding:10px}.layout{grid-template-columns:1fr}}
+</style><main><header><div class="tag">P517 · TATAMIBARI / 畳铺拼矩形</div><h1>畳形拼域</h1><p>每块榻榻米必须是矩形且只包含一个符号；+等宽高，−宽大于高，│高大于宽。任何内部格点不能四块角相遇。</p></header><div class="layout"><section class="panel"><label>关卡 <select id="level"></select></label><div class="clues" id="clues"></div><div id="board" aria-label="4×4 畳拼矩形"></div><div class="controls"><button id="remove">移除选中块</button><button id="undo">撤销</button><button id="reset">重开</button><button id="hint">提示一块</button><button id="check">核对</button></div><p id="status" role="status"></p></section><aside class="panel"><h2>三步铺块</h2><p>先点击棋盘上方的符号坐标按钮选择一块，再在板上点击该矩形的任意一对对角格（同一个格点击两次代表单格）。包含所选线索、形状正确才落块，格色表示不同块，粗边标出分界。</p><p>放置新位置会替换此前该符号块，但不覆盖其他块；可专门移除选中块。提示会清除已放错的区域并加一块正确块，支持撤销。</p><p class="small">四道原创4×4，由独立穷举证实唯一。每格都归一块后核对，不能让任一内部顶点的四个邻格分属四个不同矩形。</p></aside></div></main><script>(function(root,f){if(typeof module==='object')module.exports=f();else root.M=f()})(globalThis,()=>{
+const shape=(s,w,h)=>s==='+'?w===h:s==='-'?w>h:h>w;
+function cornerOK(b,W,H){for(let y=0;y<H-1;y++)for(let x=0;x<W-1;x++){let i=y*W+x,a=[b[i],b[i+1],b[i+W],b[i+W+1]];if(a.every(v=>v>=0)&&new Set(a).size===4)return false}return true}
+function rectangle(p,i,j){let x=Math.min(i%p.w,j%p.w),u=Math.max(i%p.w,j%p.w),y=Math.min(i/p.w|0,j/p.w|0),v=Math.max(i/p.w|0,j/p.w|0),cells=[];for(let r=y;r<=v;r++)for(let c=x;c<=u;c++)cells.push(r*p.w+c);return {cells,w:u-x+1,h:v-y+1}}
+function place(p,b,k,i,j){if(!(k in p.clues))return null;let r=rectangle(p,i,j);if(!r.cells.includes(k)||!shape(p.clues[k],r.w,r.h)||r.cells.some(c=>c in p.clues&&c!==k))return null;let a=b.map(v=>v===k?-1:v);if(r.cells.some(c=>a[c]>=0))return null;for(let c of r.cells)a[c]=k;return cornerOK(a,p.w,p.h)?a:null}
+function valid(p,b){if(b.length!==p.w*p.h||b.some(v=>!(v in p.clues))||!cornerOK(b,p.w,p.h))return false;for(let [i,s]of Object.entries(p.clues)){let k=+i,c=b.flatMap((v,j)=>v===k?[j]:[]);if(!c.includes(k))return false;let X=c.map(j=>j%p.w),Y=c.map(j=>j/p.w|0),w=Math.max(...X)-Math.min(...X)+1,h=Math.max(...Y)-Math.min(...Y)+1;if(c.length!==w*h||!shape(s,w,h)||c.some(x=>x in p.clues&&x!==k))return false}return true}
+function solve(p){let K=Object.keys(p.clues).map(Number),choices=K.map(k=>{let out=[]; 
+ for(let i=0;i<p.w*p.h;i++)for(let j=i;j<p.w*p.h;j++){if(i%p.w>j%p.w)continue;let r=rectangle(p,i,j);if(r.cells.includes(k)&&shape(p.clues[k],r.w,r.h)&&!r.cells.some(c=>c in p.clues&&c!==k))out.push([i,j])}return out});let r=[];
+ function dfs(i,b){if(i===K.length){if(valid(p,b))r.push(b);return}for(let[a,c]of choices[i]){let q=place(p,b,K[i],a,c);if(q)dfs(i+1,q)}}dfs(0,Array(p.w*p.h).fill(-1));return r}
+return {shape,cornerOK,rectangle,place,valid,solve}
+})
+</script><script>const P=[
+  {
+    "w": 4,
+    "h": 4,
+    "clues": {
+      "4": "|",
+      "11": "|",
+      "12": "+",
+      "14": "-",
+      "15": "+"
+    },
+    "solution": [
+      4,
+      4,
+      11,
+      11,
+      4,
+      4,
+      11,
+      11,
+      4,
+      4,
+      11,
+      11,
+      12,
+      14,
+      14,
+      15
+    ]
+  },
+  {
+    "w": 4,
+    "h": 4,
+    "clues": {
+      "5": "-",
+      "7": "|",
+      "8": "|",
+      "10": "-",
+      "13": "+",
+      "14": "+",
+      "15": "+"
+    },
+    "solution": [
+      5,
+      5,
+      5,
+      7,
+      5,
+      5,
+      5,
+      7,
+      8,
+      10,
+      10,
+      10,
+      8,
+      13,
+      14,
+      15
+    ]
+  },
+  {
+    "w": 4,
+    "h": 4,
+    "clues": {
+      "0": "|",
+      "1": "|",
+      "2": "+",
+      "3": "+",
+      "11": "|",
+      "9": "+",
+      "12": "-"
+    },
+    "solution": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      11,
+      11,
+      0,
+      9,
+      11,
+      11,
+      12,
+      12,
+      11,
+      11
+    ]
+  },
+  {
+    "w": 4,
+    "h": 4,
+    "clues": {
+      "5": "+",
+      "7": "+",
+      "8": "-",
+      "15": "|",
+      "12": "+",
+      "13": "+",
+      "14": "+"
+    },
+    "solution": [
+      5,
+      5,
+      7,
+      7,
+      5,
+      5,
+      7,
+      7,
+      8,
+      8,
+      8,
+      15,
+      12,
+      13,
+      14,
+      15
+    ]
+  }
+]
+,$=s=>document.querySelector(s),sym=s=>s==='|'?'│':s==='-'?'−':s;let p,b,history,k,first=null,done;
+$('#level').innerHTML=P.map((_,i)=>`<option value="${i}">关卡 ${i+1}</option>`).join('');
+const coord=i=>String.fromCharCode(65+i%4)+((i/4|0)+1);
+function reset(){p=P[+$('#level').value];b=Array(16).fill(-1);history=[];k=+Object.keys(p.clues)[0];first=null;done=false;$('#status').textContent='选择符号，再点击区域两对角格。';draw()}
+function select(i){k=i;first=null;$('#status').textContent='已选 '+sym(p.clues[k])+' · '+coord(k)+'，点击第一角。';draw()}
+function click(i){if(done)return;if(first===null){first=i;$('#status').textContent='点击第二角。';draw();return}let q=M.place(p,b,k,first,i);first=null;if(!q){$('#status').textContent='无法放置：检查线索、形状、重叠与四角规则。';draw();return}history.push(b.slice());b=q;$('#status').textContent='已铺一块；选择下一符号。';draw()}
+function draw(){$('#clues').replaceChildren(...Object.keys(p.clues).map(s=>{let i=+s,x=document.createElement('button');x.dataset.clue=i;x.className=k===i?'active':'';x.textContent=sym(p.clues[i])+' '+coord(i);x.onclick=()=>select(i);return x}));let box=$('#board');box.replaceChildren();
+ for(let i=0;i<16;i++){let x=document.createElement('button');x.className='cell';x.dataset.i=i;x.classList.toggle('assigned',b[i]>=0);x.classList.toggle('selected',i===k);x.classList.toggle('corner',i===first);x.textContent=i in p.clues?sym(p.clues[i]):'';x.setAttribute('aria-label',coord(i)+(i in p.clues?' '+sym(p.clues[i]):''));
+ if(b[i]>=0){x.style.setProperty('--tile',`hsl(${(b[i]*137.5)%360},32%,76%)`);for(let [name,j]of [['Top',i>=4?i-4:-1],['Bottom',i<12?i+4:-1],['Left',i%4?i-1:-1],['Right',i%4<3?i+1:-1]])if(j<0||b[i]!==b[j])x.style['border'+name]='2px solid #4c6548'}
+ x.onclick=()=>click(i);box.append(x)}}
+$('#level').onchange=reset;$('#reset').onclick=reset;$('#undo').onclick=()=>{if(history.length){b=history.pop();done=false;first=null;$('#status').textContent='撤销。';draw()}};$('#remove').onclick=()=>{if(done)return;if(b.includes(k)){history.push(b.slice());b=b.map(v=>v===k?-1:v);first=null;$('#status').textContent='已移除选中块。';draw()}};
+$('#hint').onclick=()=>{if(done)return;let i=b.findIndex((v,i)=>v!==p.solution[i]);if(i<0){$('#status').textContent='已符合答案，请核对。';return}history.push(b.slice());let wrong=new Set(b.filter((v,i)=>v>=0&&v!==p.solution[i]));b=b.map(v=>wrong.has(v)?-1:v);let target=p.solution[i];for(let j=0;j<b.length;j++)if(p.solution[j]===target)b[j]=target;k=target;first=null;$('#status').textContent='已清除错块并提示一个正确块。';draw()};$('#check').onclick=()=>{if(M.valid(p,b)){done=true;$('#status').textContent='正确！每块形状、符号和四角规则都满足。'}else $('#status').textContent='尚未完成：检查未覆盖格及所有规则。'};reset()
+</script></html>

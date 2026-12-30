@@ -1,0 +1,5 @@
+const Model=(()=>{
+const modes=['normal','pre','pre-wrap','break-spaces'],cases=[{label:'多个空格',text:'A   B'},{label:'LF换行',text:'A\nB'},{label:'单词换行',text:'AAAA AAAA BBB'},{label:'Tab',text:'A\tB  C\tD'},{label:'尾部空格',text:'A          '},{label:'首尾空格/空行',text:'  AA   \n\n B  '},{label:'长词',text:'verylongwordwithoutspaces X'}];
+function config(s,w){if(typeof s!=='string'||!s.length||s.length>160||!/^[ -~\t\n]+$/.test(s)||!/[!-~]/.test(s))throw Error('1–160 ASCII可打印字符、空格、TAB、LF，至少一个非空白字符；无CR');if(typeof w!=='string'||!/^[1-9]\d*$/.test(w)||+w<80||+w>320)throw Error('父宽80–320整数px');return{s,w:+w}}
+function summarize(s,chars,height,w){let lines=Math.round(height/30),spacePositive=0,visibleRects=0,right=0,left=0;for(let i=0;i<chars.length;i++){let q=chars[i],positive=q.some(z=>z.w>.01);if(positive&&(s[i]===' '||s[i]==='\t'))spacePositive++;for(let z of q)if(z.w>.01){visibleRects++;right=Math.max(right,z.x+z.w);left=Math.min(left,z.x)}}return{lines,spacePositive,visibleRects,right,left,overflow:Math.max(0,right-w,-left)}}
+return{modes,cases,config,summarize}})();if(typeof module!=='undefined')module.exports=Model

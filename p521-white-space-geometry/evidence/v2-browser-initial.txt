@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p521-white-space-geometry/browser_test.py", line 19, in <module>
+    z=page.evaluate('preset(0,320)');normal,pre,pw,bs=z['rows'];char=pre['chars'][0][0]['w'];assert abs(normal['chars'][-1][0]['x']-2*char)<.03;assert all(abs(r['chars'][-1][0]['x']-4*char)<.03 for r in [pre,pw,bs])
+                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

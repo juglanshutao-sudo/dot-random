@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),M=require('./model.js'),test=require('node:test');
+test('metric counts and extents',()=>{let r=M.summarize('A B\n',[[{x:0,y:1,w:12,h:20}],[{x:12,y:1,w:12,h:20}],[{x:24,y:1,w:12,h:20}],[{x:36,y:1,w:0,h:20}]],30,25);assert.equal(r.lines,1);assert.equal(r.spacePositive,1);assert.equal(r.right,36);assert.equal(r.overflow,11);assert.equal(r.visibleRects,3)});
+test('bounded text and width',()=>{assert.deepEqual(M.config('A\tB\n','100'),{s:'A\tB\n',w:100});for(let a of [['','100'],['A\rB','100'],['汉','100'],['A','79'],['A','321'],['A'.repeat(161),'100']])assert.throws(()=>M.config(...a))});

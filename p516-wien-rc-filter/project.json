@@ -1,0 +1,24 @@
+{
+  "id": "P516",
+  "batch_id": "20261231-dot-33",
+  "path": "p516-wien-rc-filter",
+  "title": "文氏RC选频双谱",
+  "summary": "理想无源文氏串并RC网络的幅相响应、峰值频率与相对半功率点",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 1952,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}
