@@ -1,0 +1,27 @@
+{
+  "id": "P577",
+  "batch_id": "20261231-dot-37",
+  "path": "p577-heat-implicit-modes",
+  "title": "隐式热方程的模态阻尼",
+  "summary": "Backward Euler 与 Crank–Nicolson 的数值阻尼、离散半群与符号翻转",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 16921,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.json",
+    "evidence/reference.csv",
+    "evidence/oracle-tests.txt"
+  ]
+}

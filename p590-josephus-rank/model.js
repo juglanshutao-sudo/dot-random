@@ -1,0 +1,5 @@
+function parse(ns,ks){if(!/^\d+$/.test(ns.trim())||Number(ns)<1||Number(ns)>150)throw Error('编号数量1–150');if(!/^\d{1,30}$/.test(ks.trim())||BigInt(ks)<=0n)throw Error('步长为1–30位正整数');return [Number(ns),BigInt(ks)]}
+function solve(n,k){let tree=Array(n+1).fill(0),order=[],steps=[],pos=0;function add(i,v){let ops=0;for(;i<=n;i+=i&-i){tree[i]+=v;ops++}return ops}for(let i=1;i<=n;i++)add(i,1);let highest=1;while(highest*2<=n)highest*=2;
+for(let size=n;size>0;size--){let rank=(pos+Number((k-1n)%BigInt(size)))%size+1,idx=0,target=rank,probes=0;for(let bit=highest;bit;bit>>=1){let nxt=idx+bit;if(nxt<=n){probes++;if(tree[nxt]<target){idx=nxt;target-=tree[nxt]}}}let item=idx+1;order.push(item);let writes=add(item,-1);steps.push({size,rank,item,probes,writes});pos=rank-1}return {order,steps}}
+function simulate(n,k){let q=Array.from({length:n},(_,i)=>i+1),r=[];while(q.length){let rotate=Number((k-1n)%BigInt(q.length));for(let i=0;i<rotate;i++)q.push(q.shift());r.push(q.shift())}return r}
+if(typeof module!=='undefined')module.exports={parse,solve,simulate}

@@ -1,0 +1,24 @@
+{
+  "id": "P589",
+  "batch_id": "20261231-dot-37",
+  "title": "加权覆盖实验",
+  "summary": "加权集合覆盖贪心性价比、精确枚举及独立覆盖DP合成探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p589-weighted-cover",
+  "references": [
+    "https://www.cs.cornell.edu/courses/cs6820/2012fa/handouts/approx_algs.pdf",
+    "https://www.cs.cmu.edu/~15850/hws/h4.pdf",
+    "https://www.arl.wustl.edu/~jon.turner/gads/approxAlgorithms/setCover/setCover.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,6584 @@
+[
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 17,
+        "cost": 16
+      },
+      {
+        "mask": 2,
+        "cost": 17
+      },
+      {
+        "mask": 6,
+        "cost": 3
+      },
+      {
+        "mask": 13,
+        "cost": 6
+      },
+      {
+        "mask": 24,
+        "cost": 10
+      },
+      {
+        "mask": 36,
+        "cost": 14
+      },
+      {
+        "mask": 1,
+        "cost": 20
+      },
+      {
+        "mask": 20,
+        "cost": 3
+      },
+      {
+        "mask": 4,
+        "cost": 1
+      },
+      {
+        "mask": 1,
+        "cost": 20
+      },
+      {
+        "mask": 8,
+        "cost": 13
+      },
+      {
+        "mask": 4,
+        "cost": 7
+      }
+    ],
+    "greedy": [
+      8,
+      2,
+      3,
+      7,
+      5
+    ],
+    "greedyCost": 27,
+    "opt": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "optCost": 26,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 4,
+        "gain": 1,
+        "cost": 1
+      },
+      {
+        "j": 2,
+        "added": 2,
+        "gain": 1,
+        "cost": 4
+      },
+      {
+        "j": 3,
+        "added": 9,
+        "gain": 2,
+        "cost": 10
+      },
+      {
+        "j": 7,
+        "added": 16,
+        "gain": 1,
+        "cost": 13
+      },
+      {
+        "j": 5,
+        "added": 32,
+        "gain": 1,
+        "cost": 27
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.0384615384615385
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 33,
+        "cost": 5
+      },
+      {
+        "mask": 18,
+        "cost": 16
+      },
+      {
+        "mask": 4,
+        "cost": 19
+      },
+      {
+        "mask": 24,
+        "cost": 3
+      },
+      {
+        "mask": 17,
+        "cost": 16
+      },
+      {
+        "mask": 32,
+        "cost": 15
+      },
+      {
+        "mask": 2,
+        "cost": 11
+      },
+      {
+        "mask": 6,
+        "cost": 13
+      },
+      {
+        "mask": 16,
+        "cost": 3
+      },
+      {
+        "mask": 32,
+        "cost": 19
+      },
+      {
+        "mask": 41,
+        "cost": 19
+      },
+      {
+        "mask": 8,
+        "cost": 15
+      }
+    ],
+    "greedy": [
+      3,
+      0,
+      7
+    ],
+    "greedyCost": 21,
+    "opt": [
+      0,
+      3,
+      7
+    ],
+    "optCost": 21,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 24,
+        "gain": 2,
+        "cost": 3
+      },
+      {
+        "j": 0,
+        "added": 33,
+        "gain": 2,
+        "cost": 8
+      },
+      {
+        "j": 7,
+        "added": 6,
+        "gain": 2,
+        "cost": 21
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 9,
+        "cost": 8
+      },
+      {
+        "mask": 3,
+        "cost": 14
+      },
+      {
+        "mask": 6,
+        "cost": 9
+      },
+      {
+        "mask": 40,
+        "cost": 3
+      },
+      {
+        "mask": 24,
+        "cost": 14
+      },
+      {
+        "mask": 33,
+        "cost": 4
+      },
+      {
+        "mask": 1,
+        "cost": 16
+      },
+      {
+        "mask": 1,
+        "cost": 11
+      },
+      {
+        "mask": 1,
+        "cost": 11
+      },
+      {
+        "mask": 1,
+        "cost": 13
+      },
+      {
+        "mask": 16,
+        "cost": 7
+      },
+      {
+        "mask": 1,
+        "cost": 1
+      }
+    ],
+    "greedy": [
+      11,
+      3,
+      2,
+      10
+    ],
+    "greedyCost": 20,
+    "opt": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "optCost": 20,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 11,
+        "added": 1,
+        "gain": 1,
+        "cost": 1
+      },
+      {
+        "j": 3,
+        "added": 40,
+        "gain": 2,
+        "cost": 4
+      },
+      {
+        "j": 2,
+        "added": 6,
+        "gain": 2,
+        "cost": 13
+      },
+      {
+        "j": 10,
+        "added": 16,
+        "gain": 1,
+        "cost": 20
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 17,
+        "cost": 2
+      },
+      {
+        "mask": 18,
+        "cost": 19
+      },
+      {
+        "mask": 20,
+        "cost": 2
+      },
+      {
+        "mask": 12,
+        "cost": 13
+      },
+      {
+        "mask": 17,
+        "cost": 10
+      },
+      {
+        "mask": 32,
+        "cost": 10
+      },
+      {
+        "mask": 8,
+        "cost": 3
+      },
+      {
+        "mask": 1,
+        "cost": 16
+      },
+      {
+        "mask": 7,
+        "cost": 15
+      },
+      {
+        "mask": 8,
+        "cost": 4
+      },
+      {
+        "mask": 32,
+        "cost": 19
+      },
+      {
+        "mask": 8,
+        "cost": 2
+      }
+    ],
+    "greedy": [
+      0,
+      2,
+      11,
+      5,
+      8
+    ],
+    "greedyCost": 31,
+    "opt": [
+      0,
+      5,
+      8,
+      11
+    ],
+    "optCost": 29,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 17,
+        "gain": 2,
+        "cost": 2
+      },
+      {
+        "j": 2,
+        "added": 4,
+        "gain": 1,
+        "cost": 4
+      },
+      {
+        "j": 11,
+        "added": 8,
+        "gain": 1,
+        "cost": 6
+      },
+      {
+        "j": 5,
+        "added": 32,
+        "gain": 1,
+        "cost": 16
+      },
+      {
+        "j": 8,
+        "added": 2,
+        "gain": 1,
+        "cost": 31
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.0689655172413792
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 5,
+        "cost": 5
+      },
+      {
+        "mask": 7,
+        "cost": 3
+      },
+      {
+        "mask": 20,
+        "cost": 8
+      },
+      {
+        "mask": 8,
+        "cost": 5
+      },
+      {
+        "mask": 48,
+        "cost": 6
+      },
+      {
+        "mask": 33,
+        "cost": 4
+      },
+      {
+        "mask": 19,
+        "cost": 4
+      },
+      {
+        "mask": 2,
+        "cost": 15
+      },
+      {
+        "mask": 20,
+        "cost": 19
+      },
+      {
+        "mask": 34,
+        "cost": 13
+      },
+      {
+        "mask": 32,
+        "cost": 14
+      },
+      {
+        "mask": 2,
+        "cost": 6
+      }
+    ],
+    "greedy": [
+      1,
+      4,
+      3
+    ],
+    "greedyCost": 14,
+    "opt": [
+      1,
+      3,
+      4
+    ],
+    "optCost": 14,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 7,
+        "gain": 3,
+        "cost": 3
+      },
+      {
+        "j": 4,
+        "added": 48,
+        "gain": 2,
+        "cost": 9
+      },
+      {
+        "j": 3,
+        "added": 8,
+        "gain": 1,
+        "cost": 14
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 33,
+        "cost": 19
+      },
+      {
+        "mask": 3,
+        "cost": 12
+      },
+      {
+        "mask": 20,
+        "cost": 19
+      },
+      {
+        "mask": 10,
+        "cost": 17
+      },
+      {
+        "mask": 24,
+        "cost": 15
+      },
+      {
+        "mask": 33,
+        "cost": 4
+      },
+      {
+        "mask": 16,
+        "cost": 6
+      },
+      {
+        "mask": 20,
+        "cost": 18
+      },
+      {
+        "mask": 20,
+        "cost": 9
+      },
+      {
+        "mask": 32,
+        "cost": 9
+      },
+      {
+        "mask": 2,
+        "cost": 18
+      },
+      {
+        "mask": 16,
+        "cost": 1
+      }
+    ],
+    "greedy": [
+      11,
+      5,
+      3,
+      8
+    ],
+    "greedyCost": 31,
+    "opt": [
+      3,
+      5,
+      8
+    ],
+    "optCost": 30,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 11,
+        "added": 16,
+        "gain": 1,
+        "cost": 1
+      },
+      {
+        "j": 5,
+        "added": 33,
+        "gain": 2,
+        "cost": 5
+      },
+      {
+        "j": 3,
+        "added": 10,
+        "gain": 2,
+        "cost": 22
+      },
+      {
+        "j": 8,
+        "added": 4,
+        "gain": 1,
+        "cost": 31
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.0333333333333334
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 17,
+        "cost": 8
+      },
+      {
+        "mask": 3,
+        "cost": 11
+      },
+      {
+        "mask": 4,
+        "cost": 10
+      },
+      {
+        "mask": 9,
+        "cost": 3
+      },
+      {
+        "mask": 28,
+        "cost": 2
+      },
+      {
+        "mask": 40,
+        "cost": 15
+      },
+      {
+        "mask": 4,
+        "cost": 4
+      },
+      {
+        "mask": 2,
+        "cost": 1
+      },
+      {
+        "mask": 4,
+        "cost": 8
+      },
+      {
+        "mask": 32,
+        "cost": 7
+      },
+      {
+        "mask": 1,
+        "cost": 6
+      },
+      {
+        "mask": 2,
+        "cost": 8
+      }
+    ],
+    "greedy": [
+      4,
+      7,
+      3,
+      9
+    ],
+    "greedyCost": 13,
+    "opt": [
+      3,
+      4,
+      7,
+      9
+    ],
+    "optCost": 13,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 4,
+        "added": 28,
+        "gain": 3,
+        "cost": 2
+      },
+      {
+        "j": 7,
+        "added": 2,
+        "gain": 1,
+        "cost": 3
+      },
+      {
+        "j": 3,
+        "added": 1,
+        "gain": 1,
+        "cost": 6
+      },
+      {
+        "j": 9,
+        "added": 32,
+        "gain": 1,
+        "cost": 13
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 15,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 3,
+        "cost": 16
+      },
+      {
+        "mask": 6,
+        "cost": 10
+      },
+      {
+        "mask": 5,
+        "cost": 1
+      },
+      {
+        "mask": 40,
+        "cost": 2
+      },
+      {
+        "mask": 53,
+        "cost": 10
+      },
+      {
+        "mask": 40,
+        "cost": 6
+      },
+      {
+        "mask": 16,
+        "cost": 1
+      },
+      {
+        "mask": 16,
+        "cost": 10
+      },
+      {
+        "mask": 40,
+        "cost": 11
+      },
+      {
+        "mask": 1,
+        "cost": 3
+      },
+      {
+        "mask": 16,
+        "cost": 11
+      },
+      {
+        "mask": 18,
+        "cost": 6
+      }
+    ],
+    "greedy": [
+      2,
+      3,
+      6,
+      11
+    ],
+    "greedyCost": 10,
+    "opt": [
+      2,
+      3,
+      11
+    ],
+    "optCost": 9,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 2,
+        "added": 5,
+        "gain": 2,
+        "cost": 1
+      },
+      {
+        "j": 3,
+        "added": 40,
+        "gain": 2,
+        "cost": 3
+      },
+      {
+        "j": 6,
+        "added": 16,
+        "gain": 1,
+        "cost": 4
+      },
+      {
+        "j": 11,
+        "added": 2,
+        "gain": 1,
+        "cost": 10
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.1111111111111112
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 51,
+        "cost": 16
+      },
+      {
+        "mask": 26,
+        "cost": 17
+      },
+      {
+        "mask": 13,
+        "cost": 5
+      },
+      {
+        "mask": 15,
+        "cost": 8
+      },
+      {
+        "mask": 25,
+        "cost": 8
+      },
+      {
+        "mask": 34,
+        "cost": 20
+      },
+      {
+        "mask": 59,
+        "cost": 12
+      },
+      {
+        "mask": 22,
+        "cost": 1
+      },
+      {
+        "mask": 47,
+        "cost": 3
+      },
+      {
+        "mask": 24,
+        "cost": 17
+      },
+      {
+        "mask": 35,
+        "cost": 9
+      },
+      {
+        "mask": 1,
+        "cost": 2
+      }
+    ],
+    "greedy": [
+      7,
+      8
+    ],
+    "greedyCost": 4,
+    "opt": [
+      7,
+      8
+    ],
+    "optCost": 4,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 22,
+        "gain": 3,
+        "cost": 1
+      },
+      {
+        "j": 8,
+        "added": 41,
+        "gain": 3,
+        "cost": 4
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 39,
+        "cost": 5
+      },
+      {
+        "mask": 19,
+        "cost": 16
+      },
+      {
+        "mask": 47,
+        "cost": 19
+      },
+      {
+        "mask": 60,
+        "cost": 3
+      },
+      {
+        "mask": 27,
+        "cost": 16
+      },
+      {
+        "mask": 35,
+        "cost": 18
+      },
+      {
+        "mask": 12,
+        "cost": 18
+      },
+      {
+        "mask": 25,
+        "cost": 9
+      },
+      {
+        "mask": 17,
+        "cost": 3
+      },
+      {
+        "mask": 18,
+        "cost": 10
+      },
+      {
+        "mask": 37,
+        "cost": 18
+      },
+      {
+        "mask": 9,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      3,
+      0
+    ],
+    "greedyCost": 8,
+    "opt": [
+      0,
+      3
+    ],
+    "optCost": 8,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 60,
+        "gain": 4,
+        "cost": 3
+      },
+      {
+        "j": 0,
+        "added": 3,
+        "gain": 2,
+        "cost": 8
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 17,
+        "cost": 13
+      },
+      {
+        "mask": 11,
+        "cost": 15
+      },
+      {
+        "mask": 60,
+        "cost": 12
+      },
+      {
+        "mask": 15,
+        "cost": 19
+      },
+      {
+        "mask": 60,
+        "cost": 4
+      },
+      {
+        "mask": 51,
+        "cost": 16
+      },
+      {
+        "mask": 27,
+        "cost": 4
+      },
+      {
+        "mask": 40,
+        "cost": 17
+      },
+      {
+        "mask": 27,
+        "cost": 3
+      },
+      {
+        "mask": 30,
+        "cost": 3
+      },
+      {
+        "mask": 30,
+        "cost": 7
+      },
+      {
+        "mask": 12,
+        "cost": 7
+      }
+    ],
+    "greedy": [
+      8,
+      4
+    ],
+    "greedyCost": 7,
+    "opt": [
+      4,
+      8
+    ],
+    "optCost": 7,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 27,
+        "gain": 4,
+        "cost": 3
+      },
+      {
+        "j": 4,
+        "added": 36,
+        "gain": 2,
+        "cost": 7
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 17,
+        "cost": 2
+      },
+      {
+        "mask": 19,
+        "cost": 14
+      },
+      {
+        "mask": 46,
+        "cost": 6
+      },
+      {
+        "mask": 58,
+        "cost": 14
+      },
+      {
+        "mask": 16,
+        "cost": 12
+      },
+      {
+        "mask": 55,
+        "cost": 13
+      },
+      {
+        "mask": 46,
+        "cost": 10
+      },
+      {
+        "mask": 40,
+        "cost": 6
+      },
+      {
+        "mask": 45,
+        "cost": 3
+      },
+      {
+        "mask": 41,
+        "cost": 17
+      },
+      {
+        "mask": 33,
+        "cost": 17
+      },
+      {
+        "mask": 4,
+        "cost": 19
+      }
+    ],
+    "greedy": [
+      8,
+      0,
+      2
+    ],
+    "greedyCost": 11,
+    "opt": [
+      0,
+      2
+    ],
+    "optCost": 8,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 45,
+        "gain": 4,
+        "cost": 3
+      },
+      {
+        "j": 0,
+        "added": 16,
+        "gain": 1,
+        "cost": 5
+      },
+      {
+        "j": 2,
+        "added": 2,
+        "gain": 1,
+        "cost": 11
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.375
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 37,
+        "cost": 10
+      },
+      {
+        "mask": 59,
+        "cost": 13
+      },
+      {
+        "mask": 45,
+        "cost": 20
+      },
+      {
+        "mask": 25,
+        "cost": 9
+      },
+      {
+        "mask": 54,
+        "cost": 20
+      },
+      {
+        "mask": 61,
+        "cost": 11
+      },
+      {
+        "mask": 61,
+        "cost": 16
+      },
+      {
+        "mask": 63,
+        "cost": 14
+      },
+      {
+        "mask": 19,
+        "cost": 3
+      },
+      {
+        "mask": 35,
+        "cost": 10
+      },
+      {
+        "mask": 7,
+        "cost": 6
+      },
+      {
+        "mask": 36,
+        "cost": 12
+      }
+    ],
+    "greedy": [
+      8,
+      5
+    ],
+    "greedyCost": 14,
+    "opt": [
+      7
+    ],
+    "optCost": 14,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 19,
+        "gain": 3,
+        "cost": 3
+      },
+      {
+        "j": 5,
+        "added": 44,
+        "gain": 3,
+        "cost": 14
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 49,
+        "cost": 19
+      },
+      {
+        "mask": 35,
+        "cost": 12
+      },
+      {
+        "mask": 31,
+        "cost": 14
+      },
+      {
+        "mask": 10,
+        "cost": 5
+      },
+      {
+        "mask": 49,
+        "cost": 8
+      },
+      {
+        "mask": 61,
+        "cost": 9
+      },
+      {
+        "mask": 26,
+        "cost": 2
+      },
+      {
+        "mask": 30,
+        "cost": 2
+      },
+      {
+        "mask": 57,
+        "cost": 3
+      },
+      {
+        "mask": 23,
+        "cost": 4
+      },
+      {
+        "mask": 60,
+        "cost": 15
+      },
+      {
+        "mask": 41,
+        "cost": 4
+      }
+    ],
+    "greedy": [
+      7,
+      8
+    ],
+    "greedyCost": 5,
+    "opt": [
+      7,
+      8
+    ],
+    "optCost": 5,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 30,
+        "gain": 4,
+        "cost": 2
+      },
+      {
+        "j": 8,
+        "added": 33,
+        "gain": 2,
+        "cost": 5
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 17,
+        "cost": 8
+      },
+      {
+        "mask": 35,
+        "cost": 11
+      },
+      {
+        "mask": 28,
+        "cost": 8
+      },
+      {
+        "mask": 59,
+        "cost": 20
+      },
+      {
+        "mask": 31,
+        "cost": 16
+      },
+      {
+        "mask": 41,
+        "cost": 7
+      },
+      {
+        "mask": 12,
+        "cost": 8
+      },
+      {
+        "mask": 14,
+        "cost": 10
+      },
+      {
+        "mask": 15,
+        "cost": 3
+      },
+      {
+        "mask": 24,
+        "cost": 17
+      },
+      {
+        "mask": 18,
+        "cost": 5
+      },
+      {
+        "mask": 57,
+        "cost": 17
+      }
+    ],
+    "greedy": [
+      8,
+      10,
+      5
+    ],
+    "greedyCost": 15,
+    "opt": [
+      5,
+      8,
+      10
+    ],
+    "optCost": 15,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 15,
+        "gain": 4,
+        "cost": 3
+      },
+      {
+        "j": 10,
+        "added": 16,
+        "gain": 1,
+        "cost": 8
+      },
+      {
+        "j": 5,
+        "added": 32,
+        "gain": 1,
+        "cost": 15
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 50,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 7,
+        "cost": 16
+      },
+      {
+        "mask": 62,
+        "cost": 10
+      },
+      {
+        "mask": 14,
+        "cost": 2
+      },
+      {
+        "mask": 9,
+        "cost": 15
+      },
+      {
+        "mask": 62,
+        "cost": 4
+      },
+      {
+        "mask": 43,
+        "cost": 5
+      },
+      {
+        "mask": 59,
+        "cost": 14
+      },
+      {
+        "mask": 45,
+        "cost": 19
+      },
+      {
+        "mask": 53,
+        "cost": 3
+      },
+      {
+        "mask": 42,
+        "cost": 10
+      },
+      {
+        "mask": 37,
+        "cost": 14
+      },
+      {
+        "mask": 49,
+        "cost": 10
+      }
+    ],
+    "greedy": [
+      2,
+      8
+    ],
+    "greedyCost": 5,
+    "opt": [
+      2,
+      8
+    ],
+    "optCost": 5,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 2,
+        "added": 14,
+        "gain": 3,
+        "cost": 2
+      },
+      {
+        "j": 8,
+        "added": 49,
+        "gain": 3,
+        "cost": 5
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 63,
+        "cost": 16
+      },
+      {
+        "mask": 63,
+        "cost": 17
+      },
+      {
+        "mask": 61,
+        "cost": 5
+      },
+      {
+        "mask": 63,
+        "cost": 8
+      },
+      {
+        "mask": 27,
+        "cost": 8
+      },
+      {
+        "mask": 51,
+        "cost": 20
+      },
+      {
+        "mask": 63,
+        "cost": 12
+      },
+      {
+        "mask": 54,
+        "cost": 1
+      },
+      {
+        "mask": 63,
+        "cost": 3
+      },
+      {
+        "mask": 27,
+        "cost": 17
+      },
+      {
+        "mask": 55,
+        "cost": 9
+      },
+      {
+        "mask": 61,
+        "cost": 2
+      }
+    ],
+    "greedy": [
+      7,
+      11
+    ],
+    "greedyCost": 3,
+    "opt": [
+      8
+    ],
+    "optCost": 3,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 54,
+        "gain": 4,
+        "cost": 1
+      },
+      {
+        "j": 11,
+        "added": 9,
+        "gain": 2,
+        "cost": 3
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 63,
+        "cost": 5
+      },
+      {
+        "mask": 63,
+        "cost": 16
+      },
+      {
+        "mask": 47,
+        "cost": 19
+      },
+      {
+        "mask": 63,
+        "cost": 3
+      },
+      {
+        "mask": 63,
+        "cost": 16
+      },
+      {
+        "mask": 47,
+        "cost": 18
+      },
+      {
+        "mask": 13,
+        "cost": 18
+      },
+      {
+        "mask": 59,
+        "cost": 9
+      },
+      {
+        "mask": 31,
+        "cost": 3
+      },
+      {
+        "mask": 63,
+        "cost": 10
+      },
+      {
+        "mask": 45,
+        "cost": 18
+      },
+      {
+        "mask": 61,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      3
+    ],
+    "greedyCost": 3,
+    "opt": [
+      3
+    ],
+    "optCost": 3,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 63,
+        "gain": 6,
+        "cost": 3
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 27,
+        "cost": 13
+      },
+      {
+        "mask": 63,
+        "cost": 15
+      },
+      {
+        "mask": 61,
+        "cost": 12
+      },
+      {
+        "mask": 63,
+        "cost": 19
+      },
+      {
+        "mask": 60,
+        "cost": 4
+      },
+      {
+        "mask": 63,
+        "cost": 16
+      },
+      {
+        "mask": 59,
+        "cost": 4
+      },
+      {
+        "mask": 63,
+        "cost": 17
+      },
+      {
+        "mask": 59,
+        "cost": 3
+      },
+      {
+        "mask": 62,
+        "cost": 3
+      },
+      {
+        "mask": 63,
+        "cost": 7
+      },
+      {
+        "mask": 60,
+        "cost": 7
+      }
+    ],
+    "greedy": [
+      8,
+      9
+    ],
+    "greedyCost": 6,
+    "opt": [
+      8,
+      9
+    ],
+    "optCost": 6,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 59,
+        "gain": 5,
+        "cost": 3
+      },
+      {
+        "j": 9,
+        "added": 4,
+        "gain": 1,
+        "cost": 6
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 63,
+        "cost": 2
+      },
+      {
+        "mask": 63,
+        "cost": 14
+      },
+      {
+        "mask": 62,
+        "cost": 6
+      },
+      {
+        "mask": 63,
+        "cost": 14
+      },
+      {
+        "mask": 63,
+        "cost": 12
+      },
+      {
+        "mask": 63,
+        "cost": 13
+      },
+      {
+        "mask": 63,
+        "cost": 10
+      },
+      {
+        "mask": 60,
+        "cost": 6
+      },
+      {
+        "mask": 63,
+        "cost": 3
+      },
+      {
+        "mask": 59,
+        "cost": 17
+      },
+      {
+        "mask": 53,
+        "cost": 17
+      },
+      {
+        "mask": 21,
+        "cost": 19
+      }
+    ],
+    "greedy": [
+      0
+    ],
+    "greedyCost": 2,
+    "opt": [
+      0
+    ],
+    "optCost": 2,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 63,
+        "gain": 6,
+        "cost": 2
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 55,
+        "cost": 10
+      },
+      {
+        "mask": 59,
+        "cost": 13
+      },
+      {
+        "mask": 47,
+        "cost": 20
+      },
+      {
+        "mask": 31,
+        "cost": 9
+      },
+      {
+        "mask": 63,
+        "cost": 20
+      },
+      {
+        "mask": 61,
+        "cost": 11
+      },
+      {
+        "mask": 63,
+        "cost": 16
+      },
+      {
+        "mask": 63,
+        "cost": 14
+      },
+      {
+        "mask": 63,
+        "cost": 3
+      },
+      {
+        "mask": 39,
+        "cost": 10
+      },
+      {
+        "mask": 63,
+        "cost": 6
+      },
+      {
+        "mask": 45,
+        "cost": 12
+      }
+    ],
+    "greedy": [
+      8
+    ],
+    "greedyCost": 3,
+    "opt": [
+      8
+    ],
+    "optCost": 3,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 63,
+        "gain": 6,
+        "cost": 3
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 51,
+        "cost": 19
+      },
+      {
+        "mask": 59,
+        "cost": 12
+      },
+      {
+        "mask": 31,
+        "cost": 14
+      },
+      {
+        "mask": 46,
+        "cost": 5
+      },
+      {
+        "mask": 51,
+        "cost": 8
+      },
+      {
+        "mask": 63,
+        "cost": 9
+      },
+      {
+        "mask": 30,
+        "cost": 2
+      },
+      {
+        "mask": 63,
+        "cost": 2
+      },
+      {
+        "mask": 57,
+        "cost": 3
+      },
+      {
+        "mask": 31,
+        "cost": 4
+      },
+      {
+        "mask": 61,
+        "cost": 15
+      },
+      {
+        "mask": 41,
+        "cost": 4
+      }
+    ],
+    "greedy": [
+      7
+    ],
+    "greedyCost": 2,
+    "opt": [
+      7
+    ],
+    "optCost": 2,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 63,
+        "gain": 6,
+        "cost": 2
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 21,
+        "cost": 8
+      },
+      {
+        "mask": 51,
+        "cost": 11
+      },
+      {
+        "mask": 31,
+        "cost": 8
+      },
+      {
+        "mask": 63,
+        "cost": 20
+      },
+      {
+        "mask": 63,
+        "cost": 16
+      },
+      {
+        "mask": 59,
+        "cost": 7
+      },
+      {
+        "mask": 47,
+        "cost": 8
+      },
+      {
+        "mask": 46,
+        "cost": 10
+      },
+      {
+        "mask": 63,
+        "cost": 3
+      },
+      {
+        "mask": 59,
+        "cost": 17
+      },
+      {
+        "mask": 23,
+        "cost": 5
+      },
+      {
+        "mask": 61,
+        "cost": 17
+      }
+    ],
+    "greedy": [
+      8
+    ],
+    "greedyCost": 3,
+    "opt": [
+      8
+    ],
+    "optCost": 3,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 63,
+        "gain": 6,
+        "cost": 3
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 6,
+    "m": 12,
+    "d": 85,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 55,
+        "cost": 16
+      },
+      {
+        "mask": 62,
+        "cost": 10
+      },
+      {
+        "mask": 63,
+        "cost": 2
+      },
+      {
+        "mask": 63,
+        "cost": 15
+      },
+      {
+        "mask": 62,
+        "cost": 4
+      },
+      {
+        "mask": 63,
+        "cost": 5
+      },
+      {
+        "mask": 59,
+        "cost": 14
+      },
+      {
+        "mask": 63,
+        "cost": 19
+      },
+      {
+        "mask": 61,
+        "cost": 3
+      },
+      {
+        "mask": 63,
+        "cost": 10
+      },
+      {
+        "mask": 61,
+        "cost": 14
+      },
+      {
+        "mask": 53,
+        "cost": 10
+      }
+    ],
+    "greedy": [
+      2
+    ],
+    "greedyCost": 2,
+    "opt": [
+      2
+    ],
+    "optCost": 2,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 2,
+        "added": 63,
+        "gain": 6,
+        "cost": 2
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 17,
+        "cost": 1
+      },
+      {
+        "mask": 6,
+        "cost": 14
+      },
+      {
+        "mask": 44,
+        "cost": 8
+      },
+      {
+        "mask": 8,
+        "cost": 20
+      },
+      {
+        "mask": 24,
+        "cost": 4
+      },
+      {
+        "mask": 168,
+        "cost": 8
+      },
+      {
+        "mask": 101,
+        "cost": 19
+      },
+      {
+        "mask": 131,
+        "cost": 15
+      },
+      {
+        "mask": 4,
+        "cost": 2
+      },
+      {
+        "mask": 8,
+        "cost": 9
+      },
+      {
+        "mask": 2,
+        "cost": 1
+      },
+      {
+        "mask": 4,
+        "cost": 13
+      }
+    ],
+    "greedy": [
+      0,
+      10,
+      8,
+      5,
+      6
+    ],
+    "greedyCost": 31,
+    "opt": [
+      0,
+      5,
+      6,
+      10
+    ],
+    "optCost": 29,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 17,
+        "gain": 2,
+        "cost": 1
+      },
+      {
+        "j": 10,
+        "added": 2,
+        "gain": 1,
+        "cost": 2
+      },
+      {
+        "j": 8,
+        "added": 4,
+        "gain": 1,
+        "cost": 4
+      },
+      {
+        "j": 5,
+        "added": 168,
+        "gain": 3,
+        "cost": 12
+      },
+      {
+        "j": 6,
+        "added": 64,
+        "gain": 1,
+        "cost": 31
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.0689655172413792
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 33,
+        "cost": 11
+      },
+      {
+        "mask": 134,
+        "cost": 7
+      },
+      {
+        "mask": 132,
+        "cost": 4
+      },
+      {
+        "mask": 11,
+        "cost": 10
+      },
+      {
+        "mask": 20,
+        "cost": 4
+      },
+      {
+        "mask": 224,
+        "cost": 13
+      },
+      {
+        "mask": 192,
+        "cost": 16
+      },
+      {
+        "mask": 193,
+        "cost": 1
+      },
+      {
+        "mask": 20,
+        "cost": 14
+      },
+      {
+        "mask": 32,
+        "cost": 10
+      },
+      {
+        "mask": 8,
+        "cost": 5
+      },
+      {
+        "mask": 32,
+        "cost": 1
+      }
+    ],
+    "greedy": [
+      7,
+      11,
+      4,
+      3
+    ],
+    "greedyCost": 16,
+    "opt": [
+      3,
+      4,
+      7,
+      11
+    ],
+    "optCost": 16,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 193,
+        "gain": 3,
+        "cost": 1
+      },
+      {
+        "j": 11,
+        "added": 32,
+        "gain": 1,
+        "cost": 2
+      },
+      {
+        "j": 4,
+        "added": 20,
+        "gain": 2,
+        "cost": 6
+      },
+      {
+        "j": 3,
+        "added": 10,
+        "gain": 2,
+        "cost": 16
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 1,
+        "cost": 16
+      },
+      {
+        "mask": 6,
+        "cost": 7
+      },
+      {
+        "mask": 132,
+        "cost": 20
+      },
+      {
+        "mask": 9,
+        "cost": 14
+      },
+      {
+        "mask": 17,
+        "cost": 14
+      },
+      {
+        "mask": 48,
+        "cost": 7
+      },
+      {
+        "mask": 104,
+        "cost": 5
+      },
+      {
+        "mask": 136,
+        "cost": 6
+      },
+      {
+        "mask": 4,
+        "cost": 5
+      },
+      {
+        "mask": 96,
+        "cost": 1
+      },
+      {
+        "mask": 16,
+        "cost": 17
+      },
+      {
+        "mask": 1,
+        "cost": 12
+      }
+    ],
+    "greedy": [
+      9,
+      7,
+      1,
+      4
+    ],
+    "greedyCost": 28,
+    "opt": [
+      1,
+      4,
+      7,
+      9
+    ],
+    "optCost": 28,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 9,
+        "added": 96,
+        "gain": 2,
+        "cost": 1
+      },
+      {
+        "j": 7,
+        "added": 136,
+        "gain": 2,
+        "cost": 7
+      },
+      {
+        "j": 1,
+        "added": 6,
+        "gain": 2,
+        "cost": 14
+      },
+      {
+        "j": 4,
+        "added": 17,
+        "gain": 2,
+        "cost": 28
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 81,
+        "cost": 11
+      },
+      {
+        "mask": 6,
+        "cost": 12
+      },
+      {
+        "mask": 76,
+        "cost": 14
+      },
+      {
+        "mask": 9,
+        "cost": 10
+      },
+      {
+        "mask": 48,
+        "cost": 14
+      },
+      {
+        "mask": 32,
+        "cost": 6
+      },
+      {
+        "mask": 232,
+        "cost": 16
+      },
+      {
+        "mask": 128,
+        "cost": 11
+      },
+      {
+        "mask": 128,
+        "cost": 12
+      },
+      {
+        "mask": 64,
+        "cost": 17
+      },
+      {
+        "mask": 5,
+        "cost": 5
+      },
+      {
+        "mask": 129,
+        "cost": 15
+      }
+    ],
+    "greedy": [
+      10,
+      6,
+      0,
+      1
+    ],
+    "greedyCost": 44,
+    "opt": [
+      0,
+      1,
+      6
+    ],
+    "optCost": 39,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 10,
+        "added": 5,
+        "gain": 2,
+        "cost": 5
+      },
+      {
+        "j": 6,
+        "added": 232,
+        "gain": 4,
+        "cost": 21
+      },
+      {
+        "j": 0,
+        "added": 16,
+        "gain": 1,
+        "cost": 32
+      },
+      {
+        "j": 1,
+        "added": 2,
+        "gain": 1,
+        "cost": 44
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.1282051282051282
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 1,
+        "cost": 18
+      },
+      {
+        "mask": 19,
+        "cost": 18
+      },
+      {
+        "mask": 5,
+        "cost": 9
+      },
+      {
+        "mask": 136,
+        "cost": 6
+      },
+      {
+        "mask": 80,
+        "cost": 2
+      },
+      {
+        "mask": 169,
+        "cost": 14
+      },
+      {
+        "mask": 64,
+        "cost": 2
+      },
+      {
+        "mask": 136,
+        "cost": 13
+      },
+      {
+        "mask": 32,
+        "cost": 1
+      },
+      {
+        "mask": 1,
+        "cost": 15
+      },
+      {
+        "mask": 16,
+        "cost": 8
+      },
+      {
+        "mask": 68,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      4,
+      8,
+      3,
+      2,
+      1
+    ],
+    "greedyCost": 36,
+    "opt": [
+      1,
+      2,
+      3,
+      4,
+      8
+    ],
+    "optCost": 36,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 4,
+        "added": 80,
+        "gain": 2,
+        "cost": 2
+      },
+      {
+        "j": 8,
+        "added": 32,
+        "gain": 1,
+        "cost": 3
+      },
+      {
+        "j": 3,
+        "added": 136,
+        "gain": 2,
+        "cost": 9
+      },
+      {
+        "j": 2,
+        "added": 5,
+        "gain": 2,
+        "cost": 18
+      },
+      {
+        "j": 1,
+        "added": 2,
+        "gain": 1,
+        "cost": 36
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 161,
+        "cost": 12
+      },
+      {
+        "mask": 10,
+        "cost": 4
+      },
+      {
+        "mask": 6,
+        "cost": 7
+      },
+      {
+        "mask": 24,
+        "cost": 3
+      },
+      {
+        "mask": 24,
+        "cost": 18
+      },
+      {
+        "mask": 161,
+        "cost": 5
+      },
+      {
+        "mask": 104,
+        "cost": 5
+      },
+      {
+        "mask": 129,
+        "cost": 7
+      },
+      {
+        "mask": 4,
+        "cost": 6
+      },
+      {
+        "mask": 2,
+        "cost": 3
+      },
+      {
+        "mask": 128,
+        "cost": 11
+      },
+      {
+        "mask": 128,
+        "cost": 12
+      }
+    ],
+    "greedy": [
+      3,
+      5,
+      9,
+      6,
+      8
+    ],
+    "greedyCost": 22,
+    "opt": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "optCost": 20,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 24,
+        "gain": 2,
+        "cost": 3
+      },
+      {
+        "j": 5,
+        "added": 161,
+        "gain": 3,
+        "cost": 8
+      },
+      {
+        "j": 9,
+        "added": 2,
+        "gain": 1,
+        "cost": 11
+      },
+      {
+        "j": 6,
+        "added": 64,
+        "gain": 1,
+        "cost": 16
+      },
+      {
+        "j": 8,
+        "added": 4,
+        "gain": 1,
+        "cost": 22
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 145,
+        "cost": 2
+      },
+      {
+        "mask": 10,
+        "cost": 10
+      },
+      {
+        "mask": 12,
+        "cost": 20
+      },
+      {
+        "mask": 153,
+        "cost": 13
+      },
+      {
+        "mask": 18,
+        "cost": 18
+      },
+      {
+        "mask": 40,
+        "cost": 4
+      },
+      {
+        "mask": 100,
+        "cost": 18
+      },
+      {
+        "mask": 132,
+        "cost": 18
+      },
+      {
+        "mask": 32,
+        "cost": 16
+      },
+      {
+        "mask": 2,
+        "cost": 14
+      },
+      {
+        "mask": 32,
+        "cost": 16
+      },
+      {
+        "mask": 32,
+        "cost": 12
+      }
+    ],
+    "greedy": [
+      0,
+      5,
+      6,
+      1
+    ],
+    "greedyCost": 34,
+    "opt": [
+      0,
+      1,
+      6
+    ],
+    "optCost": 30,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 145,
+        "gain": 3,
+        "cost": 2
+      },
+      {
+        "j": 5,
+        "added": 40,
+        "gain": 2,
+        "cost": 6
+      },
+      {
+        "j": 6,
+        "added": 68,
+        "gain": 2,
+        "cost": 24
+      },
+      {
+        "j": 1,
+        "added": 2,
+        "gain": 1,
+        "cost": 34
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.1333333333333333
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 15,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 3,
+        "cost": 12
+      },
+      {
+        "mask": 3,
+        "cost": 9
+      },
+      {
+        "mask": 12,
+        "cost": 16
+      },
+      {
+        "mask": 44,
+        "cost": 1
+      },
+      {
+        "mask": 80,
+        "cost": 19
+      },
+      {
+        "mask": 96,
+        "cost": 15
+      },
+      {
+        "mask": 68,
+        "cost": 3
+      },
+      {
+        "mask": 138,
+        "cost": 20
+      },
+      {
+        "mask": 33,
+        "cost": 20
+      },
+      {
+        "mask": 137,
+        "cost": 1
+      },
+      {
+        "mask": 4,
+        "cost": 7
+      },
+      {
+        "mask": 64,
+        "cost": 20
+      }
+    ],
+    "greedy": [
+      3,
+      9,
+      6,
+      1,
+      4
+    ],
+    "greedyCost": 33,
+    "opt": [
+      1,
+      3,
+      4,
+      9
+    ],
+    "optCost": 30,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 44,
+        "gain": 3,
+        "cost": 1
+      },
+      {
+        "j": 9,
+        "added": 129,
+        "gain": 2,
+        "cost": 2
+      },
+      {
+        "j": 6,
+        "added": 64,
+        "gain": 1,
+        "cost": 5
+      },
+      {
+        "j": 1,
+        "added": 2,
+        "gain": 1,
+        "cost": 14
+      },
+      {
+        "j": 4,
+        "added": 16,
+        "gain": 1,
+        "cost": 33
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 51,
+        "cost": 1
+      },
+      {
+        "mask": 38,
+        "cost": 7
+      },
+      {
+        "mask": 124,
+        "cost": 12
+      },
+      {
+        "mask": 187,
+        "cost": 11
+      },
+      {
+        "mask": 209,
+        "cost": 14
+      },
+      {
+        "mask": 103,
+        "cost": 5
+      },
+      {
+        "mask": 254,
+        "cost": 3
+      },
+      {
+        "mask": 152,
+        "cost": 8
+      },
+      {
+        "mask": 56,
+        "cost": 13
+      },
+      {
+        "mask": 76,
+        "cost": 6
+      },
+      {
+        "mask": 60,
+        "cost": 9
+      },
+      {
+        "mask": 221,
+        "cost": 5
+      }
+    ],
+    "greedy": [
+      0,
+      6
+    ],
+    "greedyCost": 4,
+    "opt": [
+      0,
+      6
+    ],
+    "optCost": 4,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 51,
+        "gain": 4,
+        "cost": 1
+      },
+      {
+        "j": 6,
+        "added": 204,
+        "gain": 4,
+        "cost": 4
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 231,
+        "cost": 11
+      },
+      {
+        "mask": 230,
+        "cost": 7
+      },
+      {
+        "mask": 230,
+        "cost": 4
+      },
+      {
+        "mask": 63,
+        "cost": 10
+      },
+      {
+        "mask": 17,
+        "cost": 6
+      },
+      {
+        "mask": 177,
+        "cost": 1
+      },
+      {
+        "mask": 70,
+        "cost": 3
+      },
+      {
+        "mask": 210,
+        "cost": 19
+      },
+      {
+        "mask": 41,
+        "cost": 8
+      },
+      {
+        "mask": 192,
+        "cost": 20
+      },
+      {
+        "mask": 137,
+        "cost": 6
+      },
+      {
+        "mask": 11,
+        "cost": 10
+      }
+    ],
+    "greedy": [
+      5,
+      6,
+      10
+    ],
+    "greedyCost": 10,
+    "opt": [
+      5,
+      6,
+      10
+    ],
+    "optCost": 10,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 5,
+        "added": 177,
+        "gain": 4,
+        "cost": 1
+      },
+      {
+        "j": 6,
+        "added": 70,
+        "gain": 3,
+        "cost": 4
+      },
+      {
+        "j": 10,
+        "added": 8,
+        "gain": 1,
+        "cost": 10
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 145,
+        "cost": 1
+      },
+      {
+        "mask": 130,
+        "cost": 8
+      },
+      {
+        "mask": 127,
+        "cost": 16
+      },
+      {
+        "mask": 248,
+        "cost": 8
+      },
+      {
+        "mask": 217,
+        "cost": 18
+      },
+      {
+        "mask": 171,
+        "cost": 16
+      },
+      {
+        "mask": 109,
+        "cost": 3
+      },
+      {
+        "mask": 222,
+        "cost": 9
+      },
+      {
+        "mask": 151,
+        "cost": 4
+      },
+      {
+        "mask": 60,
+        "cost": 13
+      },
+      {
+        "mask": 27,
+        "cost": 3
+      },
+      {
+        "mask": 101,
+        "cost": 15
+      }
+    ],
+    "greedy": [
+      0,
+      6,
+      10
+    ],
+    "greedyCost": 7,
+    "opt": [
+      6,
+      8
+    ],
+    "optCost": 7,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 145,
+        "gain": 3,
+        "cost": 1
+      },
+      {
+        "j": 6,
+        "added": 108,
+        "gain": 4,
+        "cost": 4
+      },
+      {
+        "j": 10,
+        "added": 2,
+        "gain": 1,
+        "cost": 7
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 209,
+        "cost": 11
+      },
+      {
+        "mask": 198,
+        "cost": 8
+      },
+      {
+        "mask": 214,
+        "cost": 8
+      },
+      {
+        "mask": 40,
+        "cost": 7
+      },
+      {
+        "mask": 155,
+        "cost": 10
+      },
+      {
+        "mask": 173,
+        "cost": 12
+      },
+      {
+        "mask": 247,
+        "cost": 3
+      },
+      {
+        "mask": 169,
+        "cost": 19
+      },
+      {
+        "mask": 136,
+        "cost": 19
+      },
+      {
+        "mask": 48,
+        "cost": 7
+      },
+      {
+        "mask": 82,
+        "cost": 20
+      },
+      {
+        "mask": 185,
+        "cost": 20
+      }
+    ],
+    "greedy": [
+      6,
+      3
+    ],
+    "greedyCost": 10,
+    "opt": [
+      3,
+      6
+    ],
+    "optCost": 10,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 6,
+        "added": 247,
+        "gain": 7,
+        "cost": 3
+      },
+      {
+        "j": 3,
+        "added": 8,
+        "gain": 1,
+        "cost": 10
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 229,
+        "cost": 2
+      },
+      {
+        "mask": 174,
+        "cost": 8
+      },
+      {
+        "mask": 142,
+        "cost": 20
+      },
+      {
+        "mask": 109,
+        "cost": 5
+      },
+      {
+        "mask": 94,
+        "cost": 3
+      },
+      {
+        "mask": 247,
+        "cost": 8
+      },
+      {
+        "mask": 77,
+        "cost": 3
+      },
+      {
+        "mask": 227,
+        "cost": 10
+      },
+      {
+        "mask": 145,
+        "cost": 14
+      },
+      {
+        "mask": 210,
+        "cost": 20
+      },
+      {
+        "mask": 195,
+        "cost": 17
+      },
+      {
+        "mask": 55,
+        "cost": 4
+      }
+    ],
+    "greedy": [
+      0,
+      4
+    ],
+    "greedyCost": 5,
+    "opt": [
+      0,
+      4
+    ],
+    "optCost": 5,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 229,
+        "gain": 5,
+        "cost": 2
+      },
+      {
+        "j": 4,
+        "added": 26,
+        "gain": 3,
+        "cost": 5
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 177,
+        "cost": 12
+      },
+      {
+        "mask": 106,
+        "cost": 9
+      },
+      {
+        "mask": 21,
+        "cost": 12
+      },
+      {
+        "mask": 235,
+        "cost": 4
+      },
+      {
+        "mask": 190,
+        "cost": 15
+      },
+      {
+        "mask": 235,
+        "cost": 3
+      },
+      {
+        "mask": 230,
+        "cost": 3
+      },
+      {
+        "mask": 215,
+        "cost": 20
+      },
+      {
+        "mask": 47,
+        "cost": 9
+      },
+      {
+        "mask": 94,
+        "cost": 14
+      },
+      {
+        "mask": 90,
+        "cost": 14
+      },
+      {
+        "mask": 73,
+        "cost": 9
+      }
+    ],
+    "greedy": [
+      5,
+      6,
+      0
+    ],
+    "greedyCost": 18,
+    "opt": [
+      2,
+      5
+    ],
+    "optCost": 15,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 5,
+        "added": 235,
+        "gain": 6,
+        "cost": 3
+      },
+      {
+        "j": 6,
+        "added": 4,
+        "gain": 1,
+        "cost": 6
+      },
+      {
+        "j": 0,
+        "added": 16,
+        "gain": 1,
+        "cost": 18
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.2
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 209,
+        "cost": 2
+      },
+      {
+        "mask": 10,
+        "cost": 9
+      },
+      {
+        "mask": 157,
+        "cost": 4
+      },
+      {
+        "mask": 62,
+        "cost": 2
+      },
+      {
+        "mask": 52,
+        "cost": 7
+      },
+      {
+        "mask": 233,
+        "cost": 19
+      },
+      {
+        "mask": 126,
+        "cost": 3
+      },
+      {
+        "mask": 152,
+        "cost": 10
+      },
+      {
+        "mask": 52,
+        "cost": 5
+      },
+      {
+        "mask": 147,
+        "cost": 7
+      },
+      {
+        "mask": 203,
+        "cost": 11
+      },
+      {
+        "mask": 143,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      3,
+      0
+    ],
+    "greedyCost": 4,
+    "opt": [
+      0,
+      3
+    ],
+    "optCost": 4,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 62,
+        "gain": 5,
+        "cost": 2
+      },
+      {
+        "j": 0,
+        "added": 193,
+        "gain": 3,
+        "cost": 4
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 50,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 7,
+        "cost": 12
+      },
+      {
+        "mask": 95,
+        "cost": 9
+      },
+      {
+        "mask": 12,
+        "cost": 16
+      },
+      {
+        "mask": 252,
+        "cost": 1
+      },
+      {
+        "mask": 245,
+        "cost": 19
+      },
+      {
+        "mask": 247,
+        "cost": 15
+      },
+      {
+        "mask": 213,
+        "cost": 3
+      },
+      {
+        "mask": 234,
+        "cost": 20
+      },
+      {
+        "mask": 41,
+        "cost": 20
+      },
+      {
+        "mask": 255,
+        "cost": 1
+      },
+      {
+        "mask": 18,
+        "cost": 8
+      },
+      {
+        "mask": 67,
+        "cost": 19
+      }
+    ],
+    "greedy": [
+      9
+    ],
+    "greedyCost": 1,
+    "opt": [
+      9
+    ],
+    "optCost": 1,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 9,
+        "added": 255,
+        "gain": 8,
+        "cost": 1
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 255,
+        "cost": 1
+      },
+      {
+        "mask": 63,
+        "cost": 7
+      },
+      {
+        "mask": 255,
+        "cost": 12
+      },
+      {
+        "mask": 191,
+        "cost": 11
+      },
+      {
+        "mask": 217,
+        "cost": 14
+      },
+      {
+        "mask": 111,
+        "cost": 5
+      },
+      {
+        "mask": 255,
+        "cost": 3
+      },
+      {
+        "mask": 219,
+        "cost": 8
+      },
+      {
+        "mask": 189,
+        "cost": 13
+      },
+      {
+        "mask": 223,
+        "cost": 6
+      },
+      {
+        "mask": 252,
+        "cost": 9
+      },
+      {
+        "mask": 255,
+        "cost": 5
+      }
+    ],
+    "greedy": [
+      0
+    ],
+    "greedyCost": 1,
+    "opt": [
+      0
+    ],
+    "optCost": 1,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 255,
+        "gain": 8,
+        "cost": 1
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 255,
+        "cost": 11
+      },
+      {
+        "mask": 255,
+        "cost": 7
+      },
+      {
+        "mask": 254,
+        "cost": 4
+      },
+      {
+        "mask": 255,
+        "cost": 10
+      },
+      {
+        "mask": 87,
+        "cost": 6
+      },
+      {
+        "mask": 177,
+        "cost": 1
+      },
+      {
+        "mask": 127,
+        "cost": 3
+      },
+      {
+        "mask": 255,
+        "cost": 19
+      },
+      {
+        "mask": 171,
+        "cost": 8
+      },
+      {
+        "mask": 255,
+        "cost": 20
+      },
+      {
+        "mask": 205,
+        "cost": 6
+      },
+      {
+        "mask": 255,
+        "cost": 10
+      }
+    ],
+    "greedy": [
+      5,
+      6
+    ],
+    "greedyCost": 4,
+    "opt": [
+      5,
+      6
+    ],
+    "optCost": 4,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 5,
+        "added": 177,
+        "gain": 4,
+        "cost": 1
+      },
+      {
+        "j": 6,
+        "added": 78,
+        "gain": 4,
+        "cost": 4
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 219,
+        "cost": 1
+      },
+      {
+        "mask": 191,
+        "cost": 8
+      },
+      {
+        "mask": 255,
+        "cost": 16
+      },
+      {
+        "mask": 248,
+        "cost": 8
+      },
+      {
+        "mask": 255,
+        "cost": 18
+      },
+      {
+        "mask": 255,
+        "cost": 16
+      },
+      {
+        "mask": 239,
+        "cost": 3
+      },
+      {
+        "mask": 254,
+        "cost": 9
+      },
+      {
+        "mask": 159,
+        "cost": 4
+      },
+      {
+        "mask": 127,
+        "cost": 13
+      },
+      {
+        "mask": 31,
+        "cost": 3
+      },
+      {
+        "mask": 127,
+        "cost": 15
+      }
+    ],
+    "greedy": [
+      0,
+      6
+    ],
+    "greedyCost": 4,
+    "opt": [
+      0,
+      6
+    ],
+    "optCost": 4,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 219,
+        "gain": 6,
+        "cost": 1
+      },
+      {
+        "j": 6,
+        "added": 36,
+        "gain": 2,
+        "cost": 4
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 255,
+        "cost": 11
+      },
+      {
+        "mask": 223,
+        "cost": 8
+      },
+      {
+        "mask": 255,
+        "cost": 8
+      },
+      {
+        "mask": 255,
+        "cost": 7
+      },
+      {
+        "mask": 255,
+        "cost": 10
+      },
+      {
+        "mask": 239,
+        "cost": 12
+      },
+      {
+        "mask": 255,
+        "cost": 3
+      },
+      {
+        "mask": 251,
+        "cost": 19
+      },
+      {
+        "mask": 189,
+        "cost": 19
+      },
+      {
+        "mask": 249,
+        "cost": 7
+      },
+      {
+        "mask": 223,
+        "cost": 20
+      },
+      {
+        "mask": 189,
+        "cost": 20
+      }
+    ],
+    "greedy": [
+      6
+    ],
+    "greedyCost": 3,
+    "opt": [
+      6
+    ],
+    "optCost": 3,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 6,
+        "added": 255,
+        "gain": 8,
+        "cost": 3
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 247,
+        "cost": 2
+      },
+      {
+        "mask": 254,
+        "cost": 8
+      },
+      {
+        "mask": 254,
+        "cost": 20
+      },
+      {
+        "mask": 127,
+        "cost": 5
+      },
+      {
+        "mask": 254,
+        "cost": 3
+      },
+      {
+        "mask": 255,
+        "cost": 8
+      },
+      {
+        "mask": 255,
+        "cost": 3
+      },
+      {
+        "mask": 231,
+        "cost": 10
+      },
+      {
+        "mask": 191,
+        "cost": 14
+      },
+      {
+        "mask": 214,
+        "cost": 20
+      },
+      {
+        "mask": 255,
+        "cost": 17
+      },
+      {
+        "mask": 255,
+        "cost": 4
+      }
+    ],
+    "greedy": [
+      0,
+      4
+    ],
+    "greedyCost": 5,
+    "opt": [
+      6
+    ],
+    "optCost": 3,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 247,
+        "gain": 7,
+        "cost": 2
+      },
+      {
+        "j": 4,
+        "added": 8,
+        "gain": 1,
+        "cost": 5
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.6666666666666667
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 179,
+        "cost": 12
+      },
+      {
+        "mask": 254,
+        "cost": 9
+      },
+      {
+        "mask": 117,
+        "cost": 12
+      },
+      {
+        "mask": 239,
+        "cost": 4
+      },
+      {
+        "mask": 191,
+        "cost": 15
+      },
+      {
+        "mask": 251,
+        "cost": 3
+      },
+      {
+        "mask": 231,
+        "cost": 3
+      },
+      {
+        "mask": 223,
+        "cost": 20
+      },
+      {
+        "mask": 63,
+        "cost": 9
+      },
+      {
+        "mask": 254,
+        "cost": 14
+      },
+      {
+        "mask": 255,
+        "cost": 14
+      },
+      {
+        "mask": 91,
+        "cost": 9
+      }
+    ],
+    "greedy": [
+      5,
+      6
+    ],
+    "greedyCost": 6,
+    "opt": [
+      5,
+      6
+    ],
+    "optCost": 6,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 5,
+        "added": 251,
+        "gain": 7,
+        "cost": 3
+      },
+      {
+        "j": 6,
+        "added": 4,
+        "gain": 1,
+        "cost": 6
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 213,
+        "cost": 2
+      },
+      {
+        "mask": 254,
+        "cost": 9
+      },
+      {
+        "mask": 253,
+        "cost": 4
+      },
+      {
+        "mask": 254,
+        "cost": 2
+      },
+      {
+        "mask": 253,
+        "cost": 7
+      },
+      {
+        "mask": 237,
+        "cost": 19
+      },
+      {
+        "mask": 255,
+        "cost": 3
+      },
+      {
+        "mask": 251,
+        "cost": 10
+      },
+      {
+        "mask": 181,
+        "cost": 5
+      },
+      {
+        "mask": 255,
+        "cost": 7
+      },
+      {
+        "mask": 251,
+        "cost": 11
+      },
+      {
+        "mask": 223,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      3,
+      0
+    ],
+    "greedyCost": 4,
+    "opt": [
+      6
+    ],
+    "optCost": 3,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 254,
+        "gain": 7,
+        "cost": 2
+      },
+      {
+        "j": 0,
+        "added": 1,
+        "gain": 1,
+        "cost": 4
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.3333333333333333
+  },
+  {
+    "n": 8,
+    "m": 12,
+    "d": 85,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 119,
+        "cost": 12
+      },
+      {
+        "mask": 127,
+        "cost": 9
+      },
+      {
+        "mask": 191,
+        "cost": 16
+      },
+      {
+        "mask": 253,
+        "cost": 1
+      },
+      {
+        "mask": 255,
+        "cost": 19
+      },
+      {
+        "mask": 255,
+        "cost": 15
+      },
+      {
+        "mask": 245,
+        "cost": 3
+      },
+      {
+        "mask": 255,
+        "cost": 20
+      },
+      {
+        "mask": 191,
+        "cost": 20
+      },
+      {
+        "mask": 255,
+        "cost": 1
+      },
+      {
+        "mask": 114,
+        "cost": 8
+      },
+      {
+        "mask": 227,
+        "cost": 19
+      }
+    ],
+    "greedy": [
+      9
+    ],
+    "greedyCost": 1,
+    "opt": [
+      9
+    ],
+    "optCost": 1,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 9,
+        "added": 255,
+        "gain": 8,
+        "cost": 1
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 273,
+        "cost": 6
+      },
+      {
+        "mask": 2,
+        "cost": 2
+      },
+      {
+        "mask": 6,
+        "cost": 20
+      },
+      {
+        "mask": 72,
+        "cost": 4
+      },
+      {
+        "mask": 560,
+        "cost": 8
+      },
+      {
+        "mask": 549,
+        "cost": 1
+      },
+      {
+        "mask": 576,
+        "cost": 19
+      },
+      {
+        "mask": 144,
+        "cost": 6
+      },
+      {
+        "mask": 288,
+        "cost": 17
+      },
+      {
+        "mask": 530,
+        "cost": 13
+      },
+      {
+        "mask": 512,
+        "cost": 19
+      },
+      {
+        "mask": 530,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      5,
+      1,
+      3,
+      0,
+      7
+    ],
+    "greedyCost": 19,
+    "opt": [
+      0,
+      1,
+      3,
+      5,
+      7
+    ],
+    "optCost": 19,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 5,
+        "added": 549,
+        "gain": 4,
+        "cost": 1
+      },
+      {
+        "j": 1,
+        "added": 2,
+        "gain": 1,
+        "cost": 3
+      },
+      {
+        "j": 3,
+        "added": 72,
+        "gain": 2,
+        "cost": 7
+      },
+      {
+        "j": 0,
+        "added": 272,
+        "gain": 2,
+        "cost": 13
+      },
+      {
+        "j": 7,
+        "added": 128,
+        "gain": 1,
+        "cost": 19
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 33,
+        "cost": 15
+      },
+      {
+        "mask": 35,
+        "cost": 14
+      },
+      {
+        "mask": 108,
+        "cost": 6
+      },
+      {
+        "mask": 520,
+        "cost": 6
+      },
+      {
+        "mask": 400,
+        "cost": 9
+      },
+      {
+        "mask": 352,
+        "cost": 15
+      },
+      {
+        "mask": 360,
+        "cost": 1
+      },
+      {
+        "mask": 640,
+        "cost": 8
+      },
+      {
+        "mask": 272,
+        "cost": 5
+      },
+      {
+        "mask": 512,
+        "cost": 7
+      },
+      {
+        "mask": 72,
+        "cost": 16
+      },
+      {
+        "mask": 256,
+        "cost": 1
+      }
+    ],
+    "greedy": [
+      6,
+      7,
+      8,
+      2,
+      1
+    ],
+    "greedyCost": 34,
+    "opt": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "optCost": 33,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 6,
+        "added": 360,
+        "gain": 4,
+        "cost": 1
+      },
+      {
+        "j": 7,
+        "added": 640,
+        "gain": 2,
+        "cost": 9
+      },
+      {
+        "j": 8,
+        "added": 16,
+        "gain": 1,
+        "cost": 14
+      },
+      {
+        "j": 2,
+        "added": 4,
+        "gain": 1,
+        "cost": 20
+      },
+      {
+        "j": 1,
+        "added": 3,
+        "gain": 2,
+        "cost": 34
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.0303030303030303
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 257,
+        "cost": 4
+      },
+      {
+        "mask": 6,
+        "cost": 9
+      },
+      {
+        "mask": 132,
+        "cost": 4
+      },
+      {
+        "mask": 40,
+        "cost": 18
+      },
+      {
+        "mask": 144,
+        "cost": 17
+      },
+      {
+        "mask": 112,
+        "cost": 10
+      },
+      {
+        "mask": 68,
+        "cost": 18
+      },
+      {
+        "mask": 640,
+        "cost": 13
+      },
+      {
+        "mask": 267,
+        "cost": 12
+      },
+      {
+        "mask": 513,
+        "cost": 12
+      },
+      {
+        "mask": 72,
+        "cost": 18
+      },
+      {
+        "mask": 58,
+        "cost": 2
+      }
+    ],
+    "greedy": [
+      11,
+      0,
+      2,
+      5,
+      9
+    ],
+    "greedyCost": 32,
+    "opt": [
+      0,
+      2,
+      5,
+      9,
+      11
+    ],
+    "optCost": 32,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 11,
+        "added": 58,
+        "gain": 4,
+        "cost": 2
+      },
+      {
+        "j": 0,
+        "added": 257,
+        "gain": 2,
+        "cost": 6
+      },
+      {
+        "j": 2,
+        "added": 132,
+        "gain": 2,
+        "cost": 10
+      },
+      {
+        "j": 5,
+        "added": 64,
+        "gain": 1,
+        "cost": 20
+      },
+      {
+        "j": 9,
+        "added": 512,
+        "gain": 1,
+        "cost": 32
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 81,
+        "cost": 13
+      },
+      {
+        "mask": 130,
+        "cost": 2
+      },
+      {
+        "mask": 4,
+        "cost": 17
+      },
+      {
+        "mask": 524,
+        "cost": 10
+      },
+      {
+        "mask": 144,
+        "cost": 6
+      },
+      {
+        "mask": 232,
+        "cost": 4
+      },
+      {
+        "mask": 192,
+        "cost": 19
+      },
+      {
+        "mask": 136,
+        "cost": 13
+      },
+      {
+        "mask": 297,
+        "cost": 17
+      },
+      {
+        "mask": 770,
+        "cost": 12
+      },
+      {
+        "mask": 512,
+        "cost": 20
+      },
+      {
+        "mask": 320,
+        "cost": 10
+      }
+    ],
+    "greedy": [
+      1,
+      5,
+      3,
+      4,
+      8
+    ],
+    "greedyCost": 39,
+    "opt": [
+      1,
+      3,
+      4,
+      5,
+      8
+    ],
+    "optCost": 39,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 130,
+        "gain": 2,
+        "cost": 2
+      },
+      {
+        "j": 5,
+        "added": 104,
+        "gain": 3,
+        "cost": 6
+      },
+      {
+        "j": 3,
+        "added": 516,
+        "gain": 2,
+        "cost": 16
+      },
+      {
+        "j": 4,
+        "added": 16,
+        "gain": 1,
+        "cost": 22
+      },
+      {
+        "j": 8,
+        "added": 257,
+        "gain": 2,
+        "cost": 39
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 257,
+        "cost": 2
+      },
+      {
+        "mask": 266,
+        "cost": 8
+      },
+      {
+        "mask": 6,
+        "cost": 9
+      },
+      {
+        "mask": 10,
+        "cost": 4
+      },
+      {
+        "mask": 275,
+        "cost": 5
+      },
+      {
+        "mask": 160,
+        "cost": 19
+      },
+      {
+        "mask": 81,
+        "cost": 19
+      },
+      {
+        "mask": 137,
+        "cost": 20
+      },
+      {
+        "mask": 386,
+        "cost": 7
+      },
+      {
+        "mask": 648,
+        "cost": 9
+      },
+      {
+        "mask": 64,
+        "cost": 4
+      },
+      {
+        "mask": 12,
+        "cost": 6
+      }
+    ],
+    "greedy": [
+      0,
+      3,
+      10,
+      9,
+      4,
+      11,
+      5
+    ],
+    "greedyCost": 49,
+    "opt": [
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "optCost": 43,
+    "checks": 84,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 0,
+        "added": 257,
+        "gain": 2,
+        "cost": 2
+      },
+      {
+        "j": 3,
+        "added": 10,
+        "gain": 2,
+        "cost": 6
+      },
+      {
+        "j": 10,
+        "added": 64,
+        "gain": 1,
+        "cost": 10
+      },
+      {
+        "j": 9,
+        "added": 640,
+        "gain": 2,
+        "cost": 19
+      },
+      {
+        "j": 4,
+        "added": 16,
+        "gain": 1,
+        "cost": 24
+      },
+      {
+        "j": 11,
+        "added": 4,
+        "gain": 1,
+        "cost": 30
+      },
+      {
+        "j": 5,
+        "added": 32,
+        "gain": 1,
+        "cost": 49
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.1395348837209303
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 161,
+        "cost": 11
+      },
+      {
+        "mask": 514,
+        "cost": 9
+      },
+      {
+        "mask": 5,
+        "cost": 8
+      },
+      {
+        "mask": 12,
+        "cost": 4
+      },
+      {
+        "mask": 660,
+        "cost": 5
+      },
+      {
+        "mask": 40,
+        "cost": 4
+      },
+      {
+        "mask": 64,
+        "cost": 19
+      },
+      {
+        "mask": 384,
+        "cost": 14
+      },
+      {
+        "mask": 272,
+        "cost": 15
+      },
+      {
+        "mask": 514,
+        "cost": 3
+      },
+      {
+        "mask": 14,
+        "cost": 20
+      },
+      {
+        "mask": 16,
+        "cost": 7
+      }
+    ],
+    "greedy": [
+      4,
+      5,
+      9,
+      2,
+      7,
+      6
+    ],
+    "greedyCost": 53,
+    "opt": [
+      0,
+      3,
+      6,
+      8,
+      9
+    ],
+    "optCost": 52,
+    "checks": 72,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 4,
+        "added": 660,
+        "gain": 4,
+        "cost": 5
+      },
+      {
+        "j": 5,
+        "added": 40,
+        "gain": 2,
+        "cost": 9
+      },
+      {
+        "j": 9,
+        "added": 2,
+        "gain": 1,
+        "cost": 12
+      },
+      {
+        "j": 2,
+        "added": 1,
+        "gain": 1,
+        "cost": 20
+      },
+      {
+        "j": 7,
+        "added": 256,
+        "gain": 1,
+        "cost": 34
+      },
+      {
+        "j": 6,
+        "added": 64,
+        "gain": 1,
+        "cost": 53
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.0192307692307692
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 401,
+        "cost": 20
+      },
+      {
+        "mask": 18,
+        "cost": 2
+      },
+      {
+        "mask": 804,
+        "cost": 13
+      },
+      {
+        "mask": 10,
+        "cost": 7
+      },
+      {
+        "mask": 16,
+        "cost": 4
+      },
+      {
+        "mask": 36,
+        "cost": 9
+      },
+      {
+        "mask": 576,
+        "cost": 15
+      },
+      {
+        "mask": 130,
+        "cost": 8
+      },
+      {
+        "mask": 768,
+        "cost": 8
+      },
+      {
+        "mask": 640,
+        "cost": 12
+      },
+      {
+        "mask": 2,
+        "cost": 20
+      },
+      {
+        "mask": 2,
+        "cost": 8
+      }
+    ],
+    "greedy": [
+      1,
+      2,
+      3,
+      7,
+      6,
+      0
+    ],
+    "greedyCost": 65,
+    "opt": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "optCost": 51,
+    "checks": 72,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 18,
+        "gain": 2,
+        "cost": 2
+      },
+      {
+        "j": 2,
+        "added": 804,
+        "gain": 4,
+        "cost": 15
+      },
+      {
+        "j": 3,
+        "added": 8,
+        "gain": 1,
+        "cost": 22
+      },
+      {
+        "j": 7,
+        "added": 128,
+        "gain": 1,
+        "cost": 30
+      },
+      {
+        "j": 6,
+        "added": 64,
+        "gain": 1,
+        "cost": 45
+      },
+      {
+        "j": 0,
+        "added": 1,
+        "gain": 1,
+        "cost": 65
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.2745098039215685
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 15,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 515,
+        "cost": 9
+      },
+      {
+        "mask": 514,
+        "cost": 1
+      },
+      {
+        "mask": 388,
+        "cost": 2
+      },
+      {
+        "mask": 652,
+        "cost": 6
+      },
+      {
+        "mask": 144,
+        "cost": 8
+      },
+      {
+        "mask": 674,
+        "cost": 11
+      },
+      {
+        "mask": 65,
+        "cost": 14
+      },
+      {
+        "mask": 145,
+        "cost": 10
+      },
+      {
+        "mask": 259,
+        "cost": 8
+      },
+      {
+        "mask": 512,
+        "cost": 6
+      },
+      {
+        "mask": 96,
+        "cost": 3
+      },
+      {
+        "mask": 514,
+        "cost": 2
+      }
+    ],
+    "greedy": [
+      1,
+      2,
+      10,
+      7,
+      3
+    ],
+    "greedyCost": 22,
+    "opt": [
+      1,
+      2,
+      3,
+      7,
+      10
+    ],
+    "optCost": 22,
+    "checks": 60,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 514,
+        "gain": 2,
+        "cost": 1
+      },
+      {
+        "j": 2,
+        "added": 388,
+        "gain": 3,
+        "cost": 3
+      },
+      {
+        "j": 10,
+        "added": 96,
+        "gain": 2,
+        "cost": 6
+      },
+      {
+        "j": 7,
+        "added": 17,
+        "gain": 2,
+        "cost": 16
+      },
+      {
+        "j": 3,
+        "added": 8,
+        "gain": 1,
+        "cost": 22
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 307,
+        "cost": 6
+      },
+      {
+        "mask": 587,
+        "cost": 3
+      },
+      {
+        "mask": 615,
+        "cost": 7
+      },
+      {
+        "mask": 522,
+        "cost": 8
+      },
+      {
+        "mask": 734,
+        "cost": 17
+      },
+      {
+        "mask": 255,
+        "cost": 19
+      },
+      {
+        "mask": 627,
+        "cost": 9
+      },
+      {
+        "mask": 193,
+        "cost": 7
+      },
+      {
+        "mask": 498,
+        "cost": 9
+      },
+      {
+        "mask": 989,
+        "cost": 16
+      },
+      {
+        "mask": 560,
+        "cost": 13
+      },
+      {
+        "mask": 857,
+        "cost": 9
+      }
+    ],
+    "greedy": [
+      1,
+      0,
+      2,
+      7
+    ],
+    "greedyCost": 23,
+    "opt": [
+      1,
+      2,
+      8
+    ],
+    "optCost": 19,
+    "checks": 48,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 587,
+        "gain": 5,
+        "cost": 3
+      },
+      {
+        "j": 0,
+        "added": 304,
+        "gain": 3,
+        "cost": 9
+      },
+      {
+        "j": 2,
+        "added": 4,
+        "gain": 1,
+        "cost": 16
+      },
+      {
+        "j": 7,
+        "added": 128,
+        "gain": 1,
+        "cost": 23
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.2105263157894737
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 231,
+        "cost": 15
+      },
+      {
+        "mask": 379,
+        "cost": 14
+      },
+      {
+        "mask": 766,
+        "cost": 6
+      },
+      {
+        "mask": 12,
+        "cost": 19
+      },
+      {
+        "mask": 819,
+        "cost": 13
+      },
+      {
+        "mask": 675,
+        "cost": 12
+      },
+      {
+        "mask": 602,
+        "cost": 18
+      },
+      {
+        "mask": 137,
+        "cost": 2
+      },
+      {
+        "mask": 805,
+        "cost": 6
+      },
+      {
+        "mask": 779,
+        "cost": 14
+      },
+      {
+        "mask": 307,
+        "cost": 11
+      },
+      {
+        "mask": 33,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      7,
+      2,
+      8
+    ],
+    "greedyCost": 14,
+    "opt": [
+      2,
+      8
+    ],
+    "optCost": 12,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 137,
+        "gain": 3,
+        "cost": 2
+      },
+      {
+        "j": 2,
+        "added": 630,
+        "gain": 6,
+        "cost": 8
+      },
+      {
+        "j": 8,
+        "added": 256,
+        "gain": 1,
+        "cost": 14
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.1666666666666667
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 401,
+        "cost": 4
+      },
+      {
+        "mask": 482,
+        "cost": 5
+      },
+      {
+        "mask": 775,
+        "cost": 6
+      },
+      {
+        "mask": 719,
+        "cost": 10
+      },
+      {
+        "mask": 278,
+        "cost": 9
+      },
+      {
+        "mask": 694,
+        "cost": 5
+      },
+      {
+        "mask": 491,
+        "cost": 7
+      },
+      {
+        "mask": 972,
+        "cost": 17
+      },
+      {
+        "mask": 364,
+        "cost": 3
+      },
+      {
+        "mask": 613,
+        "cost": 11
+      },
+      {
+        "mask": 850,
+        "cost": 10
+      },
+      {
+        "mask": 504,
+        "cost": 19
+      }
+    ],
+    "greedy": [
+      8,
+      5,
+      0
+    ],
+    "greedyCost": 12,
+    "opt": [
+      5,
+      6
+    ],
+    "optCost": 12,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 364,
+        "gain": 5,
+        "cost": 3
+      },
+      {
+        "j": 5,
+        "added": 658,
+        "gain": 4,
+        "cost": 8
+      },
+      {
+        "j": 0,
+        "added": 1,
+        "gain": 1,
+        "cost": 12
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 209,
+        "cost": 13
+      },
+      {
+        "mask": 883,
+        "cost": 16
+      },
+      {
+        "mask": 29,
+        "cost": 5
+      },
+      {
+        "mask": 220,
+        "cost": 1
+      },
+      {
+        "mask": 283,
+        "cost": 5
+      },
+      {
+        "mask": 507,
+        "cost": 19
+      },
+      {
+        "mask": 597,
+        "cost": 17
+      },
+      {
+        "mask": 900,
+        "cost": 11
+      },
+      {
+        "mask": 330,
+        "cost": 20
+      },
+      {
+        "mask": 697,
+        "cost": 9
+      },
+      {
+        "mask": 537,
+        "cost": 9
+      },
+      {
+        "mask": 930,
+        "cost": 3
+      }
+    ],
+    "greedy": [
+      3,
+      11,
+      2
+    ],
+    "greedyCost": 9,
+    "opt": [
+      2,
+      3,
+      11
+    ],
+    "optCost": 9,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 220,
+        "gain": 5,
+        "cost": 1
+      },
+      {
+        "j": 11,
+        "added": 802,
+        "gain": 4,
+        "cost": 4
+      },
+      {
+        "j": 2,
+        "added": 1,
+        "gain": 1,
+        "cost": 9
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 485,
+        "cost": 2
+      },
+      {
+        "mask": 363,
+        "cost": 8
+      },
+      {
+        "mask": 428,
+        "cost": 4
+      },
+      {
+        "mask": 637,
+        "cost": 12
+      },
+      {
+        "mask": 1023,
+        "cost": 1
+      },
+      {
+        "mask": 934,
+        "cost": 12
+      },
+      {
+        "mask": 124,
+        "cost": 6
+      },
+      {
+        "mask": 420,
+        "cost": 6
+      },
+      {
+        "mask": 781,
+        "cost": 17
+      },
+      {
+        "mask": 823,
+        "cost": 7
+      },
+      {
+        "mask": 378,
+        "cost": 8
+      },
+      {
+        "mask": 627,
+        "cost": 8
+      }
+    ],
+    "greedy": [
+      4
+    ],
+    "greedyCost": 1,
+    "opt": [
+      4
+    ],
+    "optCost": 1,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 4,
+        "added": 1023,
+        "gain": 10,
+        "cost": 1
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 177,
+        "cost": 11
+      },
+      {
+        "mask": 218,
+        "cost": 19
+      },
+      {
+        "mask": 101,
+        "cost": 4
+      },
+      {
+        "mask": 383,
+        "cost": 4
+      },
+      {
+        "mask": 982,
+        "cost": 16
+      },
+      {
+        "mask": 1011,
+        "cost": 5
+      },
+      {
+        "mask": 970,
+        "cost": 15
+      },
+      {
+        "mask": 489,
+        "cost": 1
+      },
+      {
+        "mask": 360,
+        "cost": 14
+      },
+      {
+        "mask": 841,
+        "cost": 4
+      },
+      {
+        "mask": 59,
+        "cost": 7
+      },
+      {
+        "mask": 8,
+        "cost": 13
+      }
+    ],
+    "greedy": [
+      7,
+      3,
+      9
+    ],
+    "greedyCost": 9,
+    "opt": [
+      3,
+      5
+    ],
+    "optCost": 9,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 489,
+        "gain": 6,
+        "cost": 1
+      },
+      {
+        "j": 3,
+        "added": 22,
+        "gain": 3,
+        "cost": 5
+      },
+      {
+        "j": 9,
+        "added": 512,
+        "gain": 1,
+        "cost": 9
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 465,
+        "cost": 20
+      },
+      {
+        "mask": 706,
+        "cost": 10
+      },
+      {
+        "mask": 989,
+        "cost": 3
+      },
+      {
+        "mask": 428,
+        "cost": 15
+      },
+      {
+        "mask": 467,
+        "cost": 12
+      },
+      {
+        "mask": 191,
+        "cost": 18
+      },
+      {
+        "mask": 355,
+        "cost": 5
+      },
+      {
+        "mask": 441,
+        "cost": 16
+      },
+      {
+        "mask": 815,
+        "cost": 11
+      },
+      {
+        "mask": 655,
+        "cost": 2
+      },
+      {
+        "mask": 592,
+        "cost": 6
+      },
+      {
+        "mask": 336,
+        "cost": 17
+      }
+    ],
+    "greedy": [
+      9,
+      2,
+      6
+    ],
+    "greedyCost": 10,
+    "opt": [
+      2,
+      6
+    ],
+    "optCost": 8,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 9,
+        "added": 655,
+        "gain": 6,
+        "cost": 2
+      },
+      {
+        "j": 2,
+        "added": 336,
+        "gain": 3,
+        "cost": 5
+      },
+      {
+        "j": 6,
+        "added": 32,
+        "gain": 1,
+        "cost": 10
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.25
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 50,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 519,
+        "cost": 9
+      },
+      {
+        "mask": 599,
+        "cost": 1
+      },
+      {
+        "mask": 900,
+        "cost": 2
+      },
+      {
+        "mask": 943,
+        "cost": 6
+      },
+      {
+        "mask": 446,
+        "cost": 8
+      },
+      {
+        "mask": 746,
+        "cost": 11
+      },
+      {
+        "mask": 605,
+        "cost": 14
+      },
+      {
+        "mask": 1009,
+        "cost": 10
+      },
+      {
+        "mask": 331,
+        "cost": 8
+      },
+      {
+        "mask": 579,
+        "cost": 20
+      },
+      {
+        "mask": 993,
+        "cost": 5
+      },
+      {
+        "mask": 645,
+        "cost": 2
+      }
+    ],
+    "greedy": [
+      1,
+      2,
+      3
+    ],
+    "greedyCost": 9,
+    "opt": [
+      1,
+      3
+    ],
+    "optCost": 7,
+    "checks": 36,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 599,
+        "gain": 6,
+        "cost": 1
+      },
+      {
+        "j": 2,
+        "added": 384,
+        "gain": 2,
+        "cost": 3
+      },
+      {
+        "j": 3,
+        "added": 40,
+        "gain": 2,
+        "cost": 9
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.2857142857142858
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 1,
+    "a": [
+      {
+        "mask": 1023,
+        "cost": 6
+      },
+      {
+        "mask": 975,
+        "cost": 3
+      },
+      {
+        "mask": 767,
+        "cost": 7
+      },
+      {
+        "mask": 590,
+        "cost": 8
+      },
+      {
+        "mask": 735,
+        "cost": 17
+      },
+      {
+        "mask": 1023,
+        "cost": 19
+      },
+      {
+        "mask": 891,
+        "cost": 9
+      },
+      {
+        "mask": 509,
+        "cost": 7
+      },
+      {
+        "mask": 1011,
+        "cost": 9
+      },
+      {
+        "mask": 1023,
+        "cost": 16
+      },
+      {
+        "mask": 951,
+        "cost": 13
+      },
+      {
+        "mask": 1021,
+        "cost": 9
+      }
+    ],
+    "greedy": [
+      1,
+      0
+    ],
+    "greedyCost": 9,
+    "opt": [
+      0
+    ],
+    "optCost": 6,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 975,
+        "gain": 8,
+        "cost": 3
+      },
+      {
+        "j": 0,
+        "added": 48,
+        "gain": 2,
+        "cost": 9
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.5
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 2,
+    "a": [
+      {
+        "mask": 1023,
+        "cost": 15
+      },
+      {
+        "mask": 383,
+        "cost": 14
+      },
+      {
+        "mask": 1023,
+        "cost": 6
+      },
+      {
+        "mask": 703,
+        "cost": 19
+      },
+      {
+        "mask": 883,
+        "cost": 13
+      },
+      {
+        "mask": 959,
+        "cost": 12
+      },
+      {
+        "mask": 735,
+        "cost": 18
+      },
+      {
+        "mask": 1021,
+        "cost": 2
+      },
+      {
+        "mask": 821,
+        "cost": 6
+      },
+      {
+        "mask": 1023,
+        "cost": 14
+      },
+      {
+        "mask": 1023,
+        "cost": 11
+      },
+      {
+        "mask": 1019,
+        "cost": 14
+      }
+    ],
+    "greedy": [
+      7,
+      2
+    ],
+    "greedyCost": 8,
+    "opt": [
+      2
+    ],
+    "optCost": 6,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 1021,
+        "gain": 9,
+        "cost": 2
+      },
+      {
+        "j": 2,
+        "added": 2,
+        "gain": 1,
+        "cost": 8
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.3333333333333333
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 3,
+    "a": [
+      {
+        "mask": 987,
+        "cost": 4
+      },
+      {
+        "mask": 1007,
+        "cost": 5
+      },
+      {
+        "mask": 799,
+        "cost": 6
+      },
+      {
+        "mask": 1023,
+        "cost": 10
+      },
+      {
+        "mask": 1022,
+        "cost": 9
+      },
+      {
+        "mask": 759,
+        "cost": 5
+      },
+      {
+        "mask": 1023,
+        "cost": 7
+      },
+      {
+        "mask": 1020,
+        "cost": 17
+      },
+      {
+        "mask": 382,
+        "cost": 3
+      },
+      {
+        "mask": 895,
+        "cost": 11
+      },
+      {
+        "mask": 1023,
+        "cost": 10
+      },
+      {
+        "mask": 507,
+        "cost": 19
+      }
+    ],
+    "greedy": [
+      8,
+      0
+    ],
+    "greedyCost": 7,
+    "opt": [
+      6
+    ],
+    "optCost": 7,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 8,
+        "added": 382,
+        "gain": 7,
+        "cost": 3
+      },
+      {
+        "j": 0,
+        "added": 641,
+        "gain": 3,
+        "cost": 7
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 4,
+    "a": [
+      {
+        "mask": 1023,
+        "cost": 13
+      },
+      {
+        "mask": 1015,
+        "cost": 16
+      },
+      {
+        "mask": 1023,
+        "cost": 5
+      },
+      {
+        "mask": 1023,
+        "cost": 1
+      },
+      {
+        "mask": 927,
+        "cost": 5
+      },
+      {
+        "mask": 1023,
+        "cost": 19
+      },
+      {
+        "mask": 863,
+        "cost": 17
+      },
+      {
+        "mask": 917,
+        "cost": 11
+      },
+      {
+        "mask": 895,
+        "cost": 20
+      },
+      {
+        "mask": 701,
+        "cost": 9
+      },
+      {
+        "mask": 895,
+        "cost": 9
+      },
+      {
+        "mask": 1010,
+        "cost": 3
+      }
+    ],
+    "greedy": [
+      3
+    ],
+    "greedyCost": 1,
+    "opt": [
+      3
+    ],
+    "optCost": 1,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 3,
+        "added": 1023,
+        "gain": 10,
+        "cost": 1
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 5,
+    "a": [
+      {
+        "mask": 503,
+        "cost": 2
+      },
+      {
+        "mask": 383,
+        "cost": 8
+      },
+      {
+        "mask": 1007,
+        "cost": 4
+      },
+      {
+        "mask": 893,
+        "cost": 12
+      },
+      {
+        "mask": 1023,
+        "cost": 1
+      },
+      {
+        "mask": 1023,
+        "cost": 12
+      },
+      {
+        "mask": 1020,
+        "cost": 6
+      },
+      {
+        "mask": 493,
+        "cost": 6
+      },
+      {
+        "mask": 1021,
+        "cost": 17
+      },
+      {
+        "mask": 1023,
+        "cost": 7
+      },
+      {
+        "mask": 895,
+        "cost": 8
+      },
+      {
+        "mask": 1019,
+        "cost": 8
+      }
+    ],
+    "greedy": [
+      4
+    ],
+    "greedyCost": 1,
+    "opt": [
+      4
+    ],
+    "optCost": 1,
+    "checks": 12,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 4,
+        "added": 1023,
+        "gain": 10,
+        "cost": 1
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 6,
+    "a": [
+      {
+        "mask": 435,
+        "cost": 11
+      },
+      {
+        "mask": 767,
+        "cost": 19
+      },
+      {
+        "mask": 247,
+        "cost": 4
+      },
+      {
+        "mask": 511,
+        "cost": 4
+      },
+      {
+        "mask": 1015,
+        "cost": 16
+      },
+      {
+        "mask": 1011,
+        "cost": 5
+      },
+      {
+        "mask": 987,
+        "cost": 15
+      },
+      {
+        "mask": 1001,
+        "cost": 1
+      },
+      {
+        "mask": 1023,
+        "cost": 14
+      },
+      {
+        "mask": 859,
+        "cost": 4
+      },
+      {
+        "mask": 319,
+        "cost": 7
+      },
+      {
+        "mask": 729,
+        "cost": 13
+      }
+    ],
+    "greedy": [
+      7,
+      2
+    ],
+    "greedyCost": 5,
+    "opt": [
+      2,
+      7
+    ],
+    "optCost": 5,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 7,
+        "added": 1001,
+        "gain": 7,
+        "cost": 1
+      },
+      {
+        "j": 2,
+        "added": 22,
+        "gain": 3,
+        "cost": 5
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 7,
+    "a": [
+      {
+        "mask": 469,
+        "cost": 20
+      },
+      {
+        "mask": 767,
+        "cost": 10
+      },
+      {
+        "mask": 991,
+        "cost": 3
+      },
+      {
+        "mask": 1007,
+        "cost": 15
+      },
+      {
+        "mask": 475,
+        "cost": 12
+      },
+      {
+        "mask": 1023,
+        "cost": 18
+      },
+      {
+        "mask": 383,
+        "cost": 5
+      },
+      {
+        "mask": 1021,
+        "cost": 16
+      },
+      {
+        "mask": 1007,
+        "cost": 11
+      },
+      {
+        "mask": 991,
+        "cost": 2
+      },
+      {
+        "mask": 631,
+        "cost": 6
+      },
+      {
+        "mask": 339,
+        "cost": 17
+      }
+    ],
+    "greedy": [
+      9,
+      6
+    ],
+    "greedyCost": 7,
+    "opt": [
+      6,
+      9
+    ],
+    "optCost": 7,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 9,
+        "added": 991,
+        "gain": 9,
+        "cost": 2
+      },
+      {
+        "j": 6,
+        "added": 32,
+        "gain": 1,
+        "cost": 7
+      }
+    ],
+    "missing": 0,
+    "ratio": 1
+  },
+  {
+    "n": 10,
+    "m": 12,
+    "d": 85,
+    "seed": 8,
+    "a": [
+      {
+        "mask": 887,
+        "cost": 9
+      },
+      {
+        "mask": 991,
+        "cost": 1
+      },
+      {
+        "mask": 959,
+        "cost": 2
+      },
+      {
+        "mask": 1023,
+        "cost": 6
+      },
+      {
+        "mask": 1022,
+        "cost": 8
+      },
+      {
+        "mask": 1018,
+        "cost": 11
+      },
+      {
+        "mask": 991,
+        "cost": 14
+      },
+      {
+        "mask": 1013,
+        "cost": 10
+      },
+      {
+        "mask": 459,
+        "cost": 8
+      },
+      {
+        "mask": 739,
+        "cost": 20
+      },
+      {
+        "mask": 1007,
+        "cost": 5
+      },
+      {
+        "mask": 1023,
+        "cost": 2
+      }
+    ],
+    "greedy": [
+      1,
+      2
+    ],
+    "greedyCost": 3,
+    "opt": [
+      11
+    ],
+    "optCost": 2,
+    "checks": 24,
+    "subsets": 4096,
+    "steps": [
+      {
+        "j": 1,
+        "added": 991,
+        "gain": 9,
+        "cost": 1
+      },
+      {
+        "j": 2,
+        "added": 32,
+        "gain": 1,
+        "cost": 3
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.5
+  },
+  {
+    "n": 6,
+    "m": 3,
+    "a": [
+      {
+        "cost": 4,
+        "mask": 27
+      },
+      {
+        "cost": 4,
+        "mask": 7
+      },
+      {
+        "cost": 4,
+        "mask": 56
+      }
+    ],
+    "greedy": [
+      0,
+      1,
+      2
+    ],
+    "greedyCost": 12,
+    "opt": [
+      1,
+      2
+    ],
+    "optCost": 8,
+    "checks": 9,
+    "subsets": 8,
+    "steps": [
+      {
+        "j": 0,
+        "added": 27,
+        "gain": 4,
+        "cost": 4
+      },
+      {
+        "j": 1,
+        "added": 4,
+        "gain": 1,
+        "cost": 8
+      },
+      {
+        "j": 2,
+        "added": 32,
+        "gain": 1,
+        "cost": 12
+      }
+    ],
+    "missing": 0,
+    "ratio": 1.5,
+    "example": true
+  }
+]
