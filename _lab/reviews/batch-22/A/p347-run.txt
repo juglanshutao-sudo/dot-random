@@ -1,0 +1,5 @@
+2a53eb931119c27f8d5f3558c7b1dae3061434841ed7b93960fb29dc08c3c232  index.html
+108 raw cases exact UTF8 row/col and gzip bytes, independent decode, records 21024 col raw wins 108 col gzip wins 85 row gzip wins 22 PASS
+3 extra edges: empty, escaped unicode/control and max1024 rows PASS
+Chrome 320 3 actual gzip exports decoded independently, UTF8 bytes and 1024 Unicode/maxseed, stale race/invalid/offline PASS
+Chrome 1440 3 actual gzip exports decoded independently, UTF8 bytes and 1024 Unicode/maxseed, stale race/invalid/offline PASS

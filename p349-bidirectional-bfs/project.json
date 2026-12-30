@@ -1,1 +1,36 @@
-{"id":"P349","title":"双端寻路","summary":"无权网格单向与完整层双向BFS真实扩展及峰值探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p349-bidirectional-bfs","review":"independent_pending","references":["https://networkx.org/documentation/stable/reference/algorithms/shortest_paths.html","https://courses.grainger.illinois.edu/cs440/fa2024/lectures/search.html","https://www.students.cs.ubc.ca/~cs-490/Spring05/notes/bt3.pdf"]}
+{
+  "id": "P349",
+  "title": "双端寻路",
+  "summary": "无权网格单向与完整层双向BFS真实扩展及峰值探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p349-bidirectional-bfs",
+  "references": [
+    "https://networkx.org/documentation/stable/reference/algorithms/shortest_paths.html",
+    "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/search.html",
+    "https://www.students.cs.ubc.ca/~cs-490/Spring05/notes/bt3.pdf"
+  ],
+  "batch_id": "20261230-dot-22",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "a8bd5393b2088bc285091ce7a3f2e5a25674124fc61f2ea3d1057b10fffdaf02",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/A/P349.md",
+    "_lab/reviews/batch-22/B/P349.md",
+    "_lab/reviews/batch-22/root/P349.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

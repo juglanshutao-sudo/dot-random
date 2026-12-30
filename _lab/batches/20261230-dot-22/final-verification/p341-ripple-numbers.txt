@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four unique solved by independent per-room permutation enumeration (111.453327ms)
+✔ forbids adjacent 1 and close repeated 2 (0.467753ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2912.212102
+
+$ python browser_test.py
+1440 PASS four original ripple puzzles
+320 PASS four original ripple puzzles

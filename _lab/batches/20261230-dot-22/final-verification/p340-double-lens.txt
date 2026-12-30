@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ 接触双透镜 (48.362046ms)
+✔ 无焦双透镜 (11.18938ms)
+✔ 虚实判定 (1.050526ms)
+✔ 无限远物像 (0.347539ms)
+✔ 十进制无焦与微偏差 (5.046739ms)
+✔ 光线相符 (3.658752ms)
+✔ 非法输入 (0.696507ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1160.960467
+
+$ python browser_test.py
+PASS offline 1440/320 afocal exact/near, diverging extreme, invalid, labels, stale clear, reset

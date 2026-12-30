@@ -1,0 +1,5 @@
+a8bd5393b2088bc285091ce7a3f2e5a25674124fc61f2ea3d1057b10fffdaf02  index.html
+PASS 150 exact seeded grids and SciPy sparse shortest-path truth, all paths, layer counts; expanded wins/loss/ties 89 6 55
+desktop PASS
+mobile PASS
+{"sha256": "a8bd5393b2088bc285091ce7a3f2e5a25674124fc61f2ea3d1057b10fffdaf02", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 349 / BIDIRECTIONAL BFS\n双端寻路\n\n无权四邻网格，单向和双向BFS的真实最短路与操作对比。\n\n宽 高 障碍率 种子 寻路\n\n单向 不可达；双向 不可达\n\n双向所得路径 · 绿\n节点扩展与待处理队"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 349 / BIDIRECTIONAL BFS\n双端寻路\n\n无权四邻网格，单向和双向BFS的真实最短路与操作对比。\n\n宽 高 障碍率 种子 寻路\n\n单向 不可达；双向 不可达\n\n双向所得路径 · 绿\n节点扩展与待处理队"}, "errors": [], "external_requests": []}]}

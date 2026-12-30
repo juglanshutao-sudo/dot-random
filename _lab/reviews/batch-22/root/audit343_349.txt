@@ -1,0 +1,8 @@
+P343 all 48 images: scipy nearest-border median & uniform, signed edge gradients and MSE; wins/loss/tie [33, 12, 3] max MSE delta 4.547473508864641e-12
+P349 all 150 graphs 96000 cells, reachable 68 independent scipy sparse graph distance/path; bi fewer/more/tie expansions [89, 6, 55]
+p343-impulse-cleaning 320 offline UI PASS
+p349-bidirectional-bfs 320 offline UI PASS
+p343-impulse-cleaning 1440 offline UI PASS
+p349-bidirectional-bfs 1440 offline UI PASS
+p343-impulse-cleaning SHA256 77ca95ac4f3131ac2b125b222f8414e098d2b8361c8d1bca27f196fbe2a950b4
+p349-bidirectional-bfs SHA256 a8bd5393b2088bc285091ce7a3f2e5a25674124fc61f2ea3d1057b10fffdaf02

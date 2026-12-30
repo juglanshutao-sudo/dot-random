@@ -1,1 +1,32 @@
-{"id":"P350","title":"无分数消元","summary":"Bareiss精确BigInt整数行列式及主元交换","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p350-bareiss","review":"independent_pending","references":["https://www.cecm.sfu.ca/personal/monaganm/teaching/TopicsinCA21/lec5/FractionFree.pdf","https://fredrikj.net/fdoc/html/algorithms/linear-algebra/fraction-free.html","https://ochicken.net/library/Mathematics/Abstract_Algebra/Polynomial%20Algorithms%20in%20Computer%20Algebra%20by%20Dipl.-Ing.%20Dr.%20Franz%20Winkler%20%28auth.%29.pdf"]}
+{
+  "id": "P350",
+  "title": "无分数消元",
+  "summary": "Bareiss精确BigInt整数行列式及主元交换",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p350-bareiss",
+  "references": [
+    "https://www.cecm.sfu.ca/personal/monaganm/teaching/TopicsinCA21/lec5/FractionFree.pdf",
+    "https://fredrikj.net/fdoc/html/algorithms/linear-algebra/fraction-free.html",
+    "https://ochicken.net/library/Mathematics/Abstract_Algebra/Polynomial%20Algorithms%20in%20Computer%20Algebra%20by%20Dipl.-Ing.%20Dr.%20Franz%20Winkler%20%28auth.%29.pdf"
+  ],
+  "batch_id": "20261230-dot-22",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "0a3e9a875a67cf67f09a683ac90967dc84498fee72aa24e40167c648cad447b4",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/B/P350.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

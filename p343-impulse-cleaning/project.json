@@ -1,1 +1,30 @@
-{"id":"P343","path":"p343-impulse-cleaning","title":"脉冲噪声净化","summary":"48组原始合成盐椒噪声3×3中值与均值比较，真值MSE及边缘误差","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P343",
+  "path": "p343-impulse-cleaning",
+  "title": "脉冲噪声净化",
+  "summary": "48组原始合成盐椒噪声3×3中值与均值比较，真值MSE及边缘误差",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-22",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "77ca95ac4f3131ac2b125b222f8414e098d2b8361c8d1bca27f196fbe2a950b4",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/A/P343.md",
+    "_lab/reviews/batch-22/B/P343.md",
+    "_lab/reviews/batch-22/root/P343.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,1 +1,27 @@
-{"id":"P346","batch_id":"20261230-dot-22","path":"p346-conditional-request","title":"缓存再验证岔路","summary":"RFC9110 GET/HEAD弱ETag与日期条件优先级离线模拟","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P346",
+  "batch_id": "20261230-dot-22",
+  "path": "p346-conditional-request",
+  "title": "缓存再验证岔路",
+  "summary": "RFC9110 GET/HEAD弱ETag与日期条件优先级离线模拟",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "ee85bd7851160b9ea2349bb1cb6a327e39bf8b6c66fce0ced979871c3067e909",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/B/P346.md"
+  ]
+}

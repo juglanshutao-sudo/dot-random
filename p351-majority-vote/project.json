@@ -1,1 +1,32 @@
-{"id":"P351","title":"多数候选证","summary":"Boyer–Moore多数候选抵消与严格过半二遍认证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p351-majority-vote","review":"independent_pending","references":["https://www.cs.utexas.edu/~moore/best-ideas/mjrty/index.html","https://www.cs.rug.nl/~wim/pub/whh348.pdf","https://learning.tlapl.us/specs/Majority/"]}
+{
+  "id": "P351",
+  "title": "多数候选证",
+  "summary": "Boyer–Moore多数候选抵消与严格过半二遍认证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p351-majority-vote",
+  "references": [
+    "https://www.cs.utexas.edu/~moore/best-ideas/mjrty/index.html",
+    "https://www.cs.rug.nl/~wim/pub/whh348.pdf",
+    "https://learning.tlapl.us/specs/Majority/"
+  ],
+  "batch_id": "20261230-dot-22",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "e3db72581ac46f1c5f97179bb8b0acf813ddbffea8a764dcf24d209402470d84",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/B/P351.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

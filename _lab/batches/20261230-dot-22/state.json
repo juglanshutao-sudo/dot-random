@@ -1,135 +1,384 @@
 {
   "batch_id": "20261230-dot-22",
-  "base_commit": "5bd3f76332bb7cd36791150290606b240e1e774f",
-  "status": "in_progress",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "5bd3f76332bb7cd36791150290606b240e1e774f",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P337",
-      "concept": "水箱排液事件积分实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p337-drain-event",
-      "entry_sha256": "2b6a045111b895ed0573f656ac40c7d2de455ad3a6038c6ef13b9675e930a178"
+      "author": "mechanics03",
+      "title": "排液事件实验台",
+      "summary": "Torricelli恒截面ODE中Euler与中点法、排空事件检测及解析误差",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2b6a045111b895ed0573f656ac40c7d2de455ad3a6038c6ef13b9675e930a178",
+      "entry_blob_sha": "654efe03a150c8e88041e4f5ffd2767f1759d27b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/A/P337.md",
+        "_lab/reviews/batch-22/B/P337.md",
+        "_lab/reviews/batch-22/root/P337.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P338",
-      "concept": "双材料杆热应力",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p338-bonded-thermal",
-      "entry_sha256": "660a6cc25063d94f6fb0218e52c4e95cdbc0b8887c83b3f0cfeb52aae0eb3f9f"
+      "author": "mechanics03",
+      "title": "共伸长热应力",
+      "summary": "自由轴向整体伸长双材料完全粘结的共同应变、温差内应力及平衡",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "660a6cc25063d94f6fb0218e52c4e95cdbc0b8887c83b3f0cfeb52aae0eb3f9f",
+      "entry_blob_sha": "bac2ce1963c7d77e6f3b38f9a15ff32121101477",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/visual03/P338.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-22/visual03/P338-v0.1.0.md"
+      ]
     },
     {
       "id": "P339",
-      "concept": "两级RC梯形网络",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p339-rc-ladder",
-      "entry_sha256": "c6f21daa0f027af70dc4719ba2779332baaa86bf69af05983edfeb3220508e6d"
+      "author": "mechanics03",
+      "title": "双阶RC梯形谱",
+      "summary": "理想无源两级RC梯形网络加载耦合、频率响应与双极点",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c6f21daa0f027af70dc4719ba2779332baaa86bf69af05983edfeb3220508e6d",
+      "entry_blob_sha": "633147f293c00cb7189e5d1c44aafc0d60cdf394",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/visual03/P339.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P340",
-      "concept": "双透镜矩阵",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p340-double-lens",
-      "entry_sha256": "3259854e1dc2fb64c9af29836948e62e0d6e11763a07fcfaa7b4a9fb89c958df"
+      "author": "mechanics03",
+      "title": "双透镜光线矩阵",
+      "summary": "理想近轴双透镜ABCD矩阵、平行光后焦距、有限物像与退化判定",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "3259854e1dc2fb64c9af29836948e62e0d6e11763a07fcfaa7b4a9fb89c958df",
+      "entry_blob_sha": "db353a62ddf0d1d62e2952f4d330b1a2a8e29511",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/utility03/P340.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P341",
-      "concept": "涟漪数阵",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p341-ripple-numbers",
-      "entry_sha256": "a4e01a86c5421a10de1e7c87d7dfe15903a53ac770002170f5e888b3512aab62"
+      "author": "visual03",
+      "title": "涟漪数阵",
+      "summary": "四原创唯一Ripple Effect房间数阵，同行列距离约束与提示撤销",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a4e01a86c5421a10de1e7c87d7dfe15903a53ac770002170f5e888b3512aab62",
+      "entry_blob_sha": "27022a792a85c51736eb6ab159a6c5e31d92a8e5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/A/P341.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P342",
-      "concept": "Hex连接棋",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p342-hex-connection",
-      "entry_sha256": "efb1360307cd541075f3f643ddd775e2d00d1ea4a76d7ee1fa97b7c34b152acd"
+      "author": "visual03",
+      "title": "六角通路",
+      "summary": "3×3/4×4 Hex连接双人及3×3完整AI，独立全状态判胜",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "efb1360307cd541075f3f643ddd775e2d00d1ea4a76d7ee1fa97b7c34b152acd",
+      "entry_blob_sha": "0bb9e828219d61b9189a221b05e740558e5aad5c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/A/P342.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P343",
-      "concept": "脉冲噪声滤波实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p343-impulse-cleaning",
-      "entry_sha256": "77ca95ac4f3131ac2b125b222f8414e098d2b8361c8d1bca27f196fbe2a950b4"
+      "author": "visual03",
+      "title": "脉冲噪声净化",
+      "summary": "48组原始合成盐椒噪声3×3中值与均值比较，真值MSE及边缘误差",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "77ca95ac4f3131ac2b125b222f8414e098d2b8361c8d1bca27f196fbe2a950b4",
+      "entry_blob_sha": "a0cfa438864ca21919239d9fefc50b33bd1e12a2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/A/P343.md",
+        "_lab/reviews/batch-22/B/P343.md",
+        "_lab/reviews/batch-22/root/P343.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P344",
-      "concept": "椭圆双焦点反射",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p344-ellipse-reflect",
-      "entry_sha256": "1bfe8a3912326679e7215eb2eae8396f61930b58efe809d1269734a25ef3a180"
+      "author": "visual03",
+      "title": "双焦回声",
+      "summary": "椭圆双焦反射与切线镜像圆轨迹，圆特例，SVG课堂图",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "1bfe8a3912326679e7215eb2eae8396f61930b58efe809d1269734a25ef3a180",
+      "entry_blob_sha": "f4e6261db83110d266f6e9873effe890d2595123",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/A/P344.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P345",
-      "concept": "变换原点",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p345-pivot-coordinates",
-      "entry_sha256": "4f7f132c855f4ac0ec081db85b106eace143c4199528019c544ae03ea499e9f8"
+      "author": "utility03",
+      "title": "旋转原点标尺",
+      "summary": "CSS transform-origin百分比原点及矩阵角点包围盒真实DOM测量",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "4f7f132c855f4ac0ec081db85b106eace143c4199528019c544ae03ea499e9f8",
+      "entry_blob_sha": "c46e3d3cfd4b7e0db64e8324f6f7f293478fe8cf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/B/P345.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P346",
-      "concept": "HTTP条件请求",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p346-conditional-request",
-      "entry_sha256": "ee85bd7851160b9ea2349bb1cb6a327e39bf8b6c66fce0ced979871c3067e909"
+      "author": "utility03",
+      "title": "缓存再验证岔路",
+      "summary": "RFC9110 GET/HEAD弱ETag与日期条件优先级离线模拟",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ee85bd7851160b9ea2349bb1cb6a327e39bf8b6c66fce0ced979871c3067e909",
+      "entry_blob_sha": "d51c18c7afeda76802cbf747bc6c9818e297d54b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/B/P346.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P347",
-      "concept": "行列JSON编码实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p347-json-storage",
-      "entry_sha256": "2a53eb931119c27f8d5f3558c7b1dae3061434841ed7b93960fb29dc08c3c232"
+      "author": "utility03",
+      "title": "JSON列装实验",
+      "summary": "108组合行式与列式JSON实际UTF8/gzip可逆编码字节实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2a53eb931119c27f8d5f3558c7b1dae3061434841ed7b93960fb29dc08c3c232",
+      "entry_blob_sha": "381a2c16a80f180e844a6dfaa0598b567a80fd92",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/A/P347.md",
+        "_lab/reviews/batch-22/B/P347.md",
+        "_lab/reviews/batch-22/root/P347.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P348",
-      "concept": "SQL集合多重集",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p348-set-bags",
-      "entry_sha256": "bd38519d1367cba1c1aae3ecdc84c0bc583c92cfa8da8d0aa772ce765d2bd425"
+      "author": "utility03",
+      "title": "多重集差分台",
+      "summary": "SQL集合与ALL多重集六运算、NULL及实际SQLite occurrence oracle",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "bd38519d1367cba1c1aae3ecdc84c0bc583c92cfa8da8d0aa772ce765d2bd425",
+      "entry_blob_sha": "7db8f7a14ebddebc0fa5d1235956d9af0e182b8e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/B/P348.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P349",
-      "concept": "双向最短路实验",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p349-bidirectional-bfs",
-      "entry_sha256": "a8bd5393b2088bc285091ce7a3f2e5a25674124fc61f2ea3d1057b10fffdaf02"
+      "author": "systems03",
+      "title": "双端寻路",
+      "summary": "无权网格单向与完整层双向BFS真实扩展及峰值探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a8bd5393b2088bc285091ce7a3f2e5a25674124fc61f2ea3d1057b10fffdaf02",
+      "entry_blob_sha": "d97e2a64e3d8ed644914642f4b2b009ad8268344",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/A/P349.md",
+        "_lab/reviews/batch-22/B/P349.md",
+        "_lab/reviews/batch-22/root/P349.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P350",
-      "concept": "Bareiss行列式",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p350-bareiss",
-      "entry_sha256": "0a3e9a875a67cf67f09a683ac90967dc84498fee72aa24e40167c648cad447b4"
+      "author": "systems03",
+      "title": "无分数消元",
+      "summary": "Bareiss精确BigInt整数行列式及主元交换",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "0a3e9a875a67cf67f09a683ac90967dc84498fee72aa24e40167c648cad447b4",
+      "entry_blob_sha": "e083ba0e4397af900ca44a85fbfecc5ece422dbf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/B/P350.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P351",
-      "concept": "多数投票",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p351-majority-vote",
-      "entry_sha256": "e3db72581ac46f1c5f97179bb8b0acf813ddbffea8a764dcf24d209402470d84"
+      "author": "systems03",
+      "title": "多数候选证",
+      "summary": "Boyer–Moore多数候选抵消与严格过半二遍认证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e3db72581ac46f1c5f97179bb8b0acf813ddbffea8a764dcf24d209402470d84",
+      "entry_blob_sha": "c4eaf97930f455200ef005aeb0885e71c9cbb4f3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/B/P351.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P352",
-      "concept": "Wavelet树秩查询",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p352-wavelet-tree",
-      "entry_sha256": "fbf7adf16f8419584cf7cc50259a7ec359571bf570f2e8d34e46792fafd74e9f"
+      "author": "systems03",
+      "title": "波树索引",
+      "summary": "Wavelet tree静态区间rank频数与kth顺序统计真实路径",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "fbf7adf16f8419584cf7cc50259a7ec359571bf570f2e8d34e46792fafd74e9f",
+      "entry_blob_sha": "8f7732e274504c64d3e3127b5d65915dc12f0403",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-22/B/P352.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

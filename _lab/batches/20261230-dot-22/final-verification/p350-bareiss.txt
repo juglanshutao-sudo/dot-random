@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ permutation expansion random small matrices (134.645257ms)
+✔ row swap singular big exact and invalid (3.882474ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 593.903564
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

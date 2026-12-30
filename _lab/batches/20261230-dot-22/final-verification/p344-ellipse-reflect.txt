@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ focus distance sum, reflection vectors and mirror locus (37.570958ms)
+✔ circle coincidence valid, collapsed ellipse invalid (1.678205ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 780.307019
+
+$ python browser_test.py
+1440 PASS 36 locus inputs, coincident foci, SVG export
+320 PASS 36 locus inputs, coincident foci, SVG export

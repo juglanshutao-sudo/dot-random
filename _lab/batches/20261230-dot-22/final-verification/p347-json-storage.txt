@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ exact reverse (8.216666ms)
+✔ empty (1.635435ms)
+✔ null and unicode (0.347329ms)
+✔ gzip actual roundtrip (102.017537ms)
+✔ invalid (3.75593ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 607.204272
+
+$ python browser_test.py
+PASS actual browser CompressionStream and Python decompression of exported max 1024 rows, dual width, stale blank

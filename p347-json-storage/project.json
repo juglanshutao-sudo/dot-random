@@ -1,1 +1,31 @@
-{"id":"P347","batch_id":"20261230-dot-22","path":"p347-json-storage","title":"JSON列装实验","summary":"108组合行式与列式JSON实际UTF8/gzip可逆编码字节实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P347",
+  "batch_id": "20261230-dot-22",
+  "path": "p347-json-storage",
+  "title": "JSON列装实验",
+  "summary": "108组合行式与列式JSON实际UTF8/gzip可逆编码字节实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "2a53eb931119c27f8d5f3558c7b1dae3061434841ed7b93960fb29dc08c3c232",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/A/P347.md",
+    "_lab/reviews/batch-22/B/P347.md",
+    "_lab/reviews/batch-22/root/P347.md"
+  ]
+}

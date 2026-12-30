@@ -1,1 +1,27 @@
-{"id":"P348","batch_id":"20261230-dot-22","path":"p348-set-bags","title":"多重集差分台","summary":"SQL集合与ALL多重集六运算、NULL及实际SQLite occurrence oracle","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P348",
+  "batch_id": "20261230-dot-22",
+  "path": "p348-set-bags",
+  "title": "多重集差分台",
+  "summary": "SQL集合与ALL多重集六运算、NULL及实际SQLite occurrence oracle",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "bd38519d1367cba1c1aae3ecdc84c0bc583c92cfa8da8d0aa772ce765d2bd425",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/B/P348.md"
+  ]
+}

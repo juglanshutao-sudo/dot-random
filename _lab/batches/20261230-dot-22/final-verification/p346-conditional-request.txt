@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ weak (10.89427ms)
+✔ precedence (0.230146ms)
+✔ date (12.761194ms)
+✔ list and wildcard (2.638726ms)
+✔ strict rejection (4.689998ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 891.99911
+
+$ python browser_test.py
+PASS actual weak match, priority over date, date-only, HEAD no body, malformed, offline dual widths

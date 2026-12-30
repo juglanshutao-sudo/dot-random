@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 相同RC系数 (2.654121ms)
+✔ 极点乘积 (1.856298ms)
+✔ 复数验证 (0.640668ms)
+✔ 分离极点 (0.326174ms)
+✔ 单调衰减 (0.799356ms)
+✔ 非法输入 (1.55793ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 418.048005
+
+$ python browser_test.py
+PASS offline 1440/320 DC, separated poles, invalid, labels, stale clear, reset

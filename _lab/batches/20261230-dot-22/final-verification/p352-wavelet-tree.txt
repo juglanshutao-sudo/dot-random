@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all subranges sort/filter oracle (114.852555ms)
+✔ empty rank, repeats, extreme, invalid (0.488681ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 902.98327
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

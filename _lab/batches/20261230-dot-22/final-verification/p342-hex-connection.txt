@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all ternary 3x3 and full-board non-draw (701.016737ms)
+✔ deterministic minimax and legal moves (26.477828ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1552.59972
+
+$ python browser_test.py
+1440 PASS dual human, AI and 4x4 win
+320 PASS dual human, AI and 4x4 win

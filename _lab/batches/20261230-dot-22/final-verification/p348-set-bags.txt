@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ all basics (25.245794ms)
+✔ set (2.921902ms)
+✔ null equality (5.398282ms)
+✔ empty (10.185739ms)
+✔ invalid (1.481095ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2078.850276
+
+$ python browser_test.py
+PASS actual DISTINCT/ALL duplicates NULL, empty, max400 outputs wrapping, invalid stale, offline two widths

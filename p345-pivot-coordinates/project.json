@@ -1,1 +1,27 @@
-{"id":"P345","batch_id":"20261230-dot-22","path":"p345-pivot-coordinates","title":"旋转原点标尺","summary":"CSS transform-origin百分比原点及矩阵角点包围盒真实DOM测量","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P345",
+  "batch_id": "20261230-dot-22",
+  "path": "p345-pivot-coordinates",
+  "title": "旋转原点标尺",
+  "summary": "CSS transform-origin百分比原点及矩阵角点包围盒真实DOM测量",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "4f7f132c855f4ac0ec081db85b106eace143c4199528019c544ae03ea499e9f8",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-22/B/P345.md"
+  ]
+}

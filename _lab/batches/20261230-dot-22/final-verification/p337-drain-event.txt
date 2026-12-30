@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ 解析式 (6.021433ms)
+✔ 不负液位 (5.876648ms)
+✔ 事件在步内 (1.216704ms)
+✔ Euler提前 (1.951273ms)
+✔ 细化降低早期误差 (4.122755ms)
+✔ 拒绝输入 (3.260499ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 884.847718
+
+$ python browser_test.py
+PASS offline 1440/320 event, coarse, extreme, invalid, labels, stale clear, reset

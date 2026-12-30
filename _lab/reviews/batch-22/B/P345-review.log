@@ -1,0 +1,4 @@
+4f7f132c855f4ac0ec081db85b106eace143c4199528019c544ae03ea499e9f8  index.html
+PASS 252 complex-coordinate independent rotation/scale including outside origin, extrema, all vertices and bbox
+PASS 5 native DOM marker/bbox cases incl external origin, non-uniform scaling and translation; offline dual widths
+{"sha256": "4f7f132c855f4ac0ec081db85b106eace143c4199528019c544ae03ea499e9f8", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM / P345\n旋转原点标尺\n固定盒子 · 原点包裹矩阵与逐角点实测\norigin X%origin Y%旋转°scale xscale ytx pxty px推导并测量\n\n模型与原生吻合\n\n灰色原矩形；蓝色转换矩形；红"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM / P345\n旋转原点标尺\n固定盒子 · 原点包裹矩阵与逐角点实测\norigin X%origin Y%旋转°scale xscale ytx pxty px推导并测量\n\n模型与原生吻合\n\n灰色原矩形；蓝色转换矩形；红"}, "errors": [], "external_requests": []}]}

@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第二十二批 · 20261230-dot-22
+
+**16 个新项目独立评审通过；二十二批累计 352 个新项目，另有 1 个历史迁移作品。**
+
+[第二十二批账本](_lab/batches/20261230-dot-22/state.json) · [独立评审](_lab/reviews/batch-22/) · [最终回归](_lab/batches/20261230-dot-22/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P337 | [排液事件实验台](p337-drain-event/index.html) | 探索研发 | 0.1.0 | 3 |
+| P338 | [共伸长热应力](p338-bonded-thermal/index.html) | 普通 | 0.1.1 | 1 |
+| P339 | [双阶RC梯形谱](p339-rc-ladder/index.html) | 普通 | 0.1.0 | 1 |
+| P340 | [双透镜光线矩阵](p340-double-lens/index.html) | 普通 | 0.1.0 | 1 |
+| P341 | [涟漪数阵](p341-ripple-numbers/index.html) | 普通 | 0.1.0 | 1 |
+| P342 | [六角通路](p342-hex-connection/index.html) | 普通 | 0.1.0 | 1 |
+| P343 | [脉冲噪声净化](p343-impulse-cleaning/index.html) | 探索研发 | 0.1.0 | 3 |
+| P344 | [双焦回声](p344-ellipse-reflect/index.html) | 普通 | 0.1.0 | 1 |
+| P345 | [旋转原点标尺](p345-pivot-coordinates/index.html) | 普通 | 0.1.0 | 1 |
+| P346 | [缓存再验证岔路](p346-conditional-request/index.html) | 普通 | 0.1.0 | 1 |
+| P347 | [JSON列装实验](p347-json-storage/index.html) | 探索研发 | 0.1.0 | 3 |
+| P348 | [多重集差分台](p348-set-bags/index.html) | 普通 | 0.1.0 | 1 |
+| P349 | [双端寻路](p349-bidirectional-bfs/index.html) | 探索研发 | 0.1.0 | 3 |
+| P350 | [无分数消元](p350-bareiss/index.html) | 普通 | 0.1.0 | 1 |
+| P351 | [多数候选证](p351-majority-vote/index.html) | 普通 | 0.1.0 | 1 |
+| P352 | [波树索引](p352-wavelet-tree/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第二十一批 · 20261230-dot-21
 
 **16 个新项目独立评审通过；二十一批累计 336 个新项目，另有 1 个历史迁移作品。**

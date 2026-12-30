@@ -1,0 +1,4 @@
+bd38519d1367cba1c1aae3ecdc84c0bc583c92cfa8da8d0aa772ce765d2bd425  index.html
+PASS 184 exact independent Counter/set inputs six operations, 58636 output rows incl NULL duplicates and maximum bounds
+PASS actual DISTINCT/ALL duplicates NULL, empty, max400 outputs wrapping, invalid stale, offline two widths
+{"sha256": "bd38519d1367cba1c1aae3ecdc84c0bc583c92cfa8da8d0aa772ce765d2bd425", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM / P348\n多重集差分台\nUNION / INTERSECT / EXCEPT · ALL 与 DISTINCT\n左查询A（每项一行值）\n右查询B\n对比六种输出\n\n4 个不同值（含NULL组）\n\n逐值重复次数\n值\tA"}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM / P348\n多重集差分台\nUNION / INTERSECT / EXCEPT · ALL 与 DISTINCT\n左查询A（每项一行值）\n右查询B\n对比六种输出\n\n4 个不同值（含NULL组）\n\n逐值重复次数\n值\tA"}, "errors": [], "external_requests": []}]}
