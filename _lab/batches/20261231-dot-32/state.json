@@ -1,7 +1,7 @@
 {
   "batch_id": "20261231-dot-32",
   "base_commit": "b2319bb895a753e351e5da71f35215c43c429c32",
-  "status": "planned_not_accepted",
+  "status": "all_sources_checkpointed_not_accepted",
   "projects": [
     {
       "id": "P497",
@@ -59,7 +59,9 @@
     },
     {
       "id": "P506",
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p506-srcset-choice",
+      "entry_sha256": "b3ab9ed74b90bbf1b9d01d693509f4f7a772f3a5dd9635608ce8087ac62ed67d"
     },
     {
       "id": "P507",
@@ -69,7 +71,9 @@
     },
     {
       "id": "P508",
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p508-svg-hit-test",
+      "entry_sha256": "5f329650abc70387db9305ab5f30247417b084dc57d758e1309d3a5ac7b4c4b6"
     },
     {
       "id": "P509",

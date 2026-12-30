@@ -1,0 +1,11 @@
+const $=id=>document.getElementById(id);let config=null;
+function stale(s){$('probeMark').setAttribute('visibility','hidden');$('hit').textContent=s;$('clickInfo').textContent=''}
+function apply(){try{config=Model.config($('mode').value,$('fill').checked,$('stroke').checked);let el=$('target');el.setAttribute('fill',config.fill?'#88af9e':'none');el.setAttribute('stroke',config.stroke?'#476d63':'none');el.style.pointerEvents=config.mode;$('status').textContent='实际 computed pointer-events: '+getComputedStyle(el).pointerEvents;stale('状态已修改，待重新探测');return config}catch(e){config=null;stale('无效设置：'+e.message)}}
+function screen(x,y){let p=new DOMPoint(x,y).matrixTransform($('scene').getScreenCTM());return {x:p.x,y:p.y}}
+function show(x,y,target,method){let hit=target?.id||'其他元素';$('probeMark').setAttribute('cx',x);$('probeMark').setAttribute('cy',y);$('probeMark').setAttribute('visibility','visible');$('hit').textContent='('+x.toFixed(1)+', '+y.toFixed(1)+') → '+(hit==='target'?'命中圆形目标':hit==='background'?'命中底层背景':hit);$('clickInfo').textContent='来源：'+method+' · 实际 target id '+hit;return {id:hit,x,y,method}}
+function probe(x,y){try{if(!config)throw Error('设置无效');let q=Model.point(String(x),String(y));$('scene').scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});let p=screen(...q);return show(q[0],q[1],document.elementFromPoint(p.x,p.y),'elementFromPoint')}catch(e){stale(e.message)}}
+function setPoint(x,y){$('x').value=x;$('y').value=y;return probe(x,y)}
+function preset(mode,fill,stroke){$('mode').value=mode;$('fill').checked=fill;$('stroke').checked=stroke;return apply()}
+$('probe').onclick=()=>probe($('x').value,$('y').value);$('center').onclick=()=>setPoint(170,105);$('ring').onclick=()=>setPoint(233,105);$('corner').onclick=()=>setPoint(225,160);
+for(let id of ['mode','fill','stroke'])$(id).addEventListener('input',apply);for(let id of ['x','y'])$(id).addEventListener('input',()=>stale('探点已修改，待探测'));
+$('scene').addEventListener('click',e=>{let p=new DOMPoint(e.clientX,e.clientY).matrixTransform($('scene').getScreenCTM().inverse());$('x').value=Math.max(1,Math.min(339,Math.round(p.x)));$('y').value=Math.max(1,Math.min(209,Math.round(p.y)));show(p.x,p.y,e.target,'原生 click event')});apply()

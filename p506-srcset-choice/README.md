@@ -1,0 +1,8 @@
+# 响应选图观察站 P506 v0.1.0
+打开 index.html，保留同目录 assets，无网络。实际响应式图片使用 srcset width descriptor 与 sizes 声明候选密度；若声明宽与CSS布局宽不符，或者误把密度修正后的naturalWidth视为原编码像素宽，容易误判选择。这个工具建立四张独立本地合成SVG，真实观察currentSrc、DPR、视口与DOM宽。
+已核实：[WHATWG HTML Images srcset/sizes](https://html.spec.whatwg.org/multipage/images.html#srcset-attributes)（由UA选择、环境变化）；[MDN Responsive images guide](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images)；[MDN currentSrc](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/currentSrc)；[MDN naturalWidth](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/naturalWidth)。四原创随目录提供SVG固有宽160/320/640/960、比例8:5，候选width descriptor一致，色块文字不同；不访问网络。限定5种 sizes（160px/220px/50vw/100vw/视口≤500px=220px否则440px），CSS请求宽120–480且max-width:100%，实际可小于请求。简单候选参考=预估slot×DPR，选≥目标最小宽、不足用最大；不是UA规范强制选择。实际currentSrc由浏览器选择并在加载后读取，显示其匹配资源相对名（避免暴露用户本机路径）；naturalWidth/Height为密度修正值，实际DOM宽高另列。每次新IMG实例，缓存仍影响；不宣称实际网络下载、带宽节约或真实图像质量/跨浏览器选择。
+V0 先写sizes阈值/参考/非法范围Node测试缺模型失败；V1限定尺寸控制/参考估算通过。V2初版真实内嵌 data URI 的40个独立离线页面全部选960w（保留data-uri-choices.json、v2-data-uri-browser.txt、v3-data-uri-oracle.txt；这是实测观察，并不证明所有浏览器对data URI如此）；为使选图差异可观测，改用同文件夹四个原创SVG资源而非data URI。仍保持真实width descriptor选图和本地离线体验。V2复测各独立页：2视口×4DPR(1,1.5,2,3)×5sizes=40页，实际currentSrc匹配已知文件并读取SVG固有尺寸，与独立Python slot/DPR公式、实际DOM比例、无外部网络交叉验证；编辑清空/非法宽/重新选图，两宽DPR2截图。V3读取40原始所选资源记录（相对路径）、独立解析其SVG尺寸并核对参考公式。作者测试非独评。
+    Observed source counts: {'same': 40, 'chosen 160': 3, 'chosen 320': 10, 'chosen 960': 15, 'chosen 640': 12}
+    40 recorded actual currentSrc values reconstructed from the encoded SVG intrinsic dimensions; independent sizes/DPR estimate PASS
+
+上述仅本次浏览器、离线合成资源及环境。复现：node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。
