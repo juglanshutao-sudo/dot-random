@@ -1,0 +1,3 @@
+const fs=require('fs'),R=require('./model.js');let rows=[];for(let base of [2,3,8,10,16,36]){for(let d=2;d<=40;d++){for(let n of [1,d-1])rows.push(R.compare(n+'/'+d,base))}for(let s of ['9007199254740993','0.1','1/97','1/7','9007199254740993/2','999999999999999999999999999999/3'])rows.push(R.compare(s,base))}
+fs.writeFileSync('evidence/experiment.json',JSON.stringify(rows));
+for(let b of [2,3,8,10,16,36]){let a=rows.filter(r=>r.base===b);console.log(b,a.length,...['finite','repeating','truncated'].map(k=>a.filter(r=>r.kind===k).length),a.filter(r=>r.integerMatch===false).length,a.filter(r=>r.firstMismatch!==null).length,a.filter(r=>r.bad).length)}

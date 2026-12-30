@@ -1,0 +1,24 @@
+03293aa2190706c1107a9d4c4b3afdb2fcec1eb0541d23f81f3c4806f1136524  index.html
+2fd5ad0470525fca0a612d3bedd4fc4cfaf9d7c593cb82079e7a0647d76f255d  model.js
+9d979dc91e945b4a84da679e9e9e568acb650a8680621b36dca5a80c855d3075  app.js
+846a6fa6ead28aeca234459a0da721bf7021433385040bb504b8d0cca8f7cad3  evidence/experiment.csv
+19347d6c8c64112bb587b9aca6b33ad8a150c3608318b971f8b21c399b10fe57  evidence/experiment.json
+PASS known spectrum
+PASS power dominant
+PASS RQI may target middle
+PASS zero dominant exact diagonal
+PASS singular honest
+PASS invalid and cap
+6 passed
+✔ test.cjs (504.242327ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 579.021656
+64 archived + 64 extra, 22329 trace steps; eigvalsh, Rayleigh/residual, normalized backward update; max update error 4.2276033262255756e-16 residual discrepancy 2.1846673775582914e-16
+320 exact non-dominant eigenvector zero-step, cap, all seven stale clear, zero/blank invalid
+1440 exact non-dominant eigenvector zero-step, cap, all seven stale clear, zero/blank invalid

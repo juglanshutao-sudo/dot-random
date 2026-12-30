@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[review]/root/independent-219.py", line 21, in <module>
+    assert int(r['approxInt'],b)==math.floor(float(n)/float(d))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+999999999999999999999999999999/3 3 21212022022211201002121200220000210000000000000000000000000000 actual binary64 integer 333333333333333316505293553664
+invalid integer representation 999999999999999999999999999999/3 10 3.333333333333333e+29
+999999999999999999999999999999/3 36 wbf3avuv0g000000000 actual binary64 integer 333333333333333316505293553664

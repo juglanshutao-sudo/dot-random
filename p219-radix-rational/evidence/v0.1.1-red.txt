@@ -1,0 +1,37 @@
+✔ finite (5.158869ms)
+✔ repeating (0.398501ms)
+✔ signed and base36 (0.251641ms)
+✔ precision counterexample (0.257739ms)
+✔ invalid (3.659627ms)
+✖ represented large integer comparison not shortest display (1.593638ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 610.981811
+
+✖ failing tests:
+
+test at model.test.cjs:7:1
+✖ represented large integer comparison not shortest display (1.593638ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> ([project]/p219-radix-rational/model.test.cjs:7:98)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

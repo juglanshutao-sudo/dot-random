@@ -1,0 +1,21 @@
+a484ffe8ff262fbb7aa7a6885c307e70b2c631c596f2db22259af1d572ad1da7  index.html
+b22fc6f5d9714f4f7e264ef3cd0c1214f7529cb1108a69183af711f0aa0ea7d6  model.js
+7670c0eaed018d500124072128b8e523c99e117ae5151957396da4683a5b9255  app.js
+469929e9a59dca058056fda234e282a8fd1d544d77c6a97870d9a54249111c46  evidence/experiment.json
+✔ finite (9.372444ms)
+✔ repeating (0.692723ms)
+✔ signed and base36 (3.312994ms)
+✔ precision counterexample (1.423919ms)
+✔ invalid (6.637879ms)
+✔ represented large integer comparison not shortest display (2.773456ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1077.36478
+504 original + 65 boundaries: Fraction inverse notation, modular cycle minimality/64-prefix interval, true IEEE integer and 32 float fractional digits all exact
+320 actual representable 10^21 and 2^60 vs unrepresentable 2^53+1, exact prefix/invalid/stale and full504 JSON download
+1440 actual representable 10^21 and 2^60 vs unrepresentable 2^53+1, exact prefix/invalid/stale and full504 JSON download

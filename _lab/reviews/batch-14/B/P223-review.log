@@ -1,0 +1,5 @@
+0d4c3520d09e5cffdf927a0eb86006e3eb2b0efa0ea96616f3abfb535eec1cf3  index.html
+PASS 155 independently generated DAGs, same transitive closure, every kept edge essential, path witnesses valid
+desktop PASS
+mobile PASS
+{"sha256": "0d4c3520d09e5cffdf927a0eb86006e3eb2b0efa0ea96616f3abfb535eec1cf3", "results": [{"viewport": [1440, 900], "size": {"viewport": 1440, "document": 1440, "body": 1440, "buttons": 1, "text": "DOT RANDOM 223 / TRANSITIVE REDUCTION\n依赖去冗余\n\n保留全部可达关系，删掉能由现有路径替代的有向边。\n\n节点数 每行 起点,终点（从0编号）约简\n\n原边 6，保留 4，删除 2；拓扑序 0 → 1 → "}, "errors": [], "external_requests": []}, {"viewport": [320, 844], "size": {"viewport": 320, "document": 320, "body": 320, "buttons": 1, "text": "DOT RANDOM 223 / TRANSITIVE REDUCTION\n依赖去冗余\n\n保留全部可达关系，删掉能由现有路径替代的有向边。\n\n节点数 每行 起点,终点（从0编号）约简\n\n原边 6，保留 4，删除 2；拓扑序 0 → 1 → "}, "errors": [], "external_requests": []}]}

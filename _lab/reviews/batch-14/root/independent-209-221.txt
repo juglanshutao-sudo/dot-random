@@ -1,0 +1,18 @@
+P209 03293aa2190706c1107a9d4c4b3afdb2fcec1eb0541d23f81f3c4806f1136524 21993 spectral states checked {'cap': 4, 'converged': 47, 'singular': 13}
+P221 c21e74550ee776c3295ca2b17f65fe81c28e6db095a7961be69871785b8782f3 1200 raw sample sets checked; independent analytic means/RMSE
+ramp 0 bias -0.775833 RMSE 9.57191
+ramp 1 bias -54.0 RMSE 54.0
+ramp 2 bias -4.5 RMSE 4.5
+ramp 3 bias 0.14 RMSE 2.93428
+periodic 0 bias 1.0 RMSE 8.045012
+periodic 1 bias 6.666667 RMSE 6.666667
+periodic 2 bias 90 RMSE 90.0
+periodic 3 bias 4 RMSE 34.928498
+step 0 bias 0.333333 RMSE 14.092945
+step 1 bias -50 RMSE 50.0
+step 2 bias 0 RMSE 0.0
+step 3 bias 0 RMSE 0.0
+P209 1440 幂法 / 收敛	0	0.9	1.6653e-16	0.9 | RQI / 收敛	0	0.9	1.6653e-16	0.9
+P221 1440 periodicity + out-of-range seed validation PASS
+P209 320 幂法 / 收敛	0	0.9	1.6653e-16	0.9 | RQI / 收敛	0	0.9	1.6653e-16	0.9
+P221 320 periodicity + out-of-range seed validation PASS

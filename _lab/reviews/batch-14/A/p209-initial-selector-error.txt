@@ -1,0 +1,51 @@
+03293aa2190706c1107a9d4c4b3afdb2fcec1eb0541d23f81f3c4806f1136524  index.html
+2fd5ad0470525fca0a612d3bedd4fc4cfaf9d7c593cb82079e7a0647d76f255d  model.js
+9d979dc91e945b4a84da679e9e9e568acb650a8680621b36dca5a80c855d3075  app.js
+846a6fa6ead28aeca234459a0da721bf7021433385040bb504b8d0cca8f7cad3  evidence/experiment.csv
+19347d6c8c64112bb587b9aca6b33ad8a150c3608318b971f8b21c399b10fe57  evidence/experiment.json
+PASS known spectrum
+PASS power dominant
+PASS RQI may target middle
+PASS zero dominant exact diagonal
+PASS singular honest
+PASS invalid and cap
+6 passed
+✔ test.cjs (475.714276ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 512.054095
+64 archived + 64 extra, 22329 trace steps; eigvalsh, Rayleigh/residual, normalized backward update; max update error 4.2276033262255756e-16 residual discrepancy 2.1846673775582914e-16
+Traceback (most recent call last):
+  File "[review]/A/P209-browser.py", line 10, in <module>
+    for id,v in [('gap',gap),('cap',cap),('tol',tol), *[(f'c{i+1}',v) for i,v in enumerate(coeff)]]:page.fill('#'+id,str(v))
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 11295, in fill
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_page.py", line 928, in fill
+    return await self._main_frame.fill(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 636, in fill
+    await self._fill(**locals_to_params(locals()))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 648, in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+  - waiting for locator("#tol")
+    - locator resolved to <select id="tol">…</select>
+    - fill("1e-14")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+

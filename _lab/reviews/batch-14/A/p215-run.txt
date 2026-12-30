@@ -1,0 +1,19 @@
+e860efb21a35ef38ac97bc17bd7e1719760b216a0ee6c00302490835c5214580  index.html
+dedcabd58c5790e163575ca477f265847268b1c190f990a231a2a06ab43c9cbb  core.js
+72482d33a1d1756f0296f78d5efb2a39bde3a840864a6a4a38b5dfed37bf35a2  ui.js
+c7046faec60817afd898826e1f15fd28c474b04328b954eee9807ef50bb81e52  evidence/experiment.csv
+fe61edea2ca29861ad38f40c61ab597ecef7552ffa67b288aea1e3f5037bdfab  evidence/experiment.json
+✔ 24 projected triangles × 153 samples independent ray oracle (156.951918ms)
+✔ edge/vertex, nondegenerate and near-face rejection (3.986086ms)
+✔ near-degenerate accepted narrow projection independent oracle remains stable (0.322175ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 666.057726
+24 archived x153 + 48 extra, independent 3x3 camera-plane intersection & screen solve; max UV discrepancy 1.297850715786808e-13 full CSV exact
+320 6 real triangle demos, 0/152 sample slider, independent canvas pixel colors 3568 actual full3672 CSV
+1440 6 real triangle demos, 0/152 sample slider, independent canvas pixel colors 3568 actual full3672 CSV

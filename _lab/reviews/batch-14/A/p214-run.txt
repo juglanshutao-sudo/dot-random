@@ -1,0 +1,21 @@
+543c4420c696114aa443f7742a5dd510341594566f632837628b945510ba526d  index.html
+b85836a29385a77b00a11ff764e34c06653c40b1f4d87ec65f8d3e1b33b99e80  core.js
+df3e929640e0cb9da74bc9aa64c93b3e80c23ed46481136c648c081e43cb78b9  ui.js
+✔ cyclic run counts including zero, wrap and full (2.856476ms)
+✔ four deterministic unique puzzle levels (603.933615ms)
+✔ reject 2x2 and disconnected and shaded clue (1.994065ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 992.852275
+4 exhaustive unconstrained assignments 2047 one exact ring/2x2/connectivity solution
+4 exhaustive unconstrained assignments 2047 one exact ring/2x2/connectivity solution
+5 exhaustive unconstrained assignments 65535 one exact ring/2x2/connectivity solution
+5 exhaustive unconstrained assignments 65535 one exact ring/2x2/connectivity solution
+[{"n": 4, "clues": [4, 8, 9, 13, 14], "solution": [1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1]}, {"n": 4, "clues": [5, 7, 11, 12, 15], "solution": [1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0]}, {"n": 5, "clues": [6, 9, 15, 16, 19, 20, 22, 23, 24], "solution": [1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]}, {"n": 5, "clues": [3, 10, 11, 15, 16, 17, 20, 21, 24], "solution": [1, 1, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0]}]
+320 all4 exhaustive ring puzzles, locked/contradictory/hint/undo/reset and independent actual solve
+1440 all4 exhaustive ring puzzles, locked/contradictory/hint/undo/reset and independent actual solve
