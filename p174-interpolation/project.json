@@ -1,1 +1,36 @@
-{"id":"P174","title":"猜位与折半","summary":"插值有界防退化与二分查找真实探针实验","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p174-interpolation","review":"independent_pending","references":["https://www.cs.uni.edu/~wallingf/teaching/cs3530/readings/interpolation-search.html","https://www.uvm.edu/~cbcafier/cs2240/content/09_hashing/01_searching.html","https://pages.cs.wisc.edu/~chronis/files/efficiently_searching_sorted_arrays.pdf"]}
+{
+  "id": "P174",
+  "title": "猜位与折半",
+  "summary": "插值有界防退化与二分查找真实探针实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": false,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p174-interpolation",
+  "references": [
+    "https://www.cs.uni.edu/~wallingf/teaching/cs3530/readings/interpolation-search.html",
+    "https://www.uvm.edu/~cbcafier/cs2240/content/09_hashing/01_searching.html",
+    "https://pages.cs.wisc.edu/~chronis/files/efficiently_searching_sorted_arrays.pdf"
+  ],
+  "batch_id": "20261230-dot-11",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "768b0fe8a5b32fa5bff377f80290a4bb4a5c4e2b4e6cc4bd97f1123effa7c747",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/A/P174.md",
+    "_lab/reviews/batch-11/B/P174.md",
+    "_lab/reviews/batch-11/root/P174.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

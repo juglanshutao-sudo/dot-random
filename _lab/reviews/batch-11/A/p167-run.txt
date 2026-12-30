@@ -1,0 +1,21 @@
+{"id":"P167","path":"p167-grid-broadphase","title":"格网交会试验","summary":"108组静态2D AABB闭边界均匀格网与暴力全对匹配列表、候选及试验计数","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+1be531ac5ca65115eb005785681bda1b9ada8855c3f57a22649b801a4b3ba0a9  index.html
+35e9c680dd60fe81668300bc685ac58ef80babdca6e2dad7e1c0dead2cb72500  core.js
+218ebaebf4eafba612329dbb02afe91bbf282e176effe112b965e15f97b38fb5  ui.js
+0786440465499a7815ff3786947c5b4bbf219732ef53e153fb55bc0aa347017c  evidence/experiment.json
+8be8440ecb02c5d596e76c4cf75dddcb259785ff04f53c2d1f4ec315e3b09c77  evidence/experiment.csv
+✔ touching at cell boundary, degenerate, duplicate keys (2.364265ms)
+✔ all fixed experiments exact full lists, <= all pair tests (164.396352ms)
+✔ closed overlap checks point and non-touch (0.89492ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 661.712488
+108 archived +11 extra zero/negative/touch/point/noninteger-cell configurations, independent vector closed intersections and grid-range overlap counts, all lists/metrics exact
+brute 254592 grid 108450 equal counts 36
+320 same point96 all4560 current pairs exact, normal shape and blank status, actual108 complete archive CSV, no errors/network/overflow
+1440 same point96 all4560 current pairs exact, normal shape and blank status, actual108 complete archive CSV, no errors/network/overflow

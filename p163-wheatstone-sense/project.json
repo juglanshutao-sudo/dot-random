@@ -1,0 +1,31 @@
+{
+  "id": "P163",
+  "batch_id": "20261230-dot-11",
+  "path": "p163-wheatstone-sense",
+  "title": "微差电桥台",
+  "summary": "惠斯通电桥分压平衡、精确微差与小信号灵敏度",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 7,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "1ee76a0fe7206eef57c38611d07c38487665a76472d003e771401f6f1b722df4",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/visual03/P163.md"
+  ]
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p163-wheatstone-sense/browser_test.py", line 18, in <module>
+    pg.get_by_role('button',name='默认').click();pg.locator('#pct').fill('0.03');pg.locator('#solve').click();assert abs(float(pg.locator('#slider').input_value())-.03)<1e-12
+                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

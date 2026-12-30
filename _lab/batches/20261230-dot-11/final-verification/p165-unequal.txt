@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four unique Latin inequality puzzles (88.766765ms)
+✔ row and inequality invalid (2.929357ms)
+✔ fixed clues cannot be changed (0.56626ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 398.784233
+
+$ python browser_test.py
+PASS four unique Futoshiki, wrong partial, undo, 1440/320 offline

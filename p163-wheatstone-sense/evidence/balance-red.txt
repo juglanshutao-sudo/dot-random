@@ -1,0 +1,40 @@
+✔ balanced symmetric baseline (2.927231ms)
+✔ positive R4 change negative output (0.775588ms)
+✔ general ratio balance (0.859499ms)
+✔ analytic derivative central check (0.338614ms)
+✔ zero supply no output (1.783902ms)
+✔ invalid values (2.419256ms)
+✖ balance status tolerates only machine-scale ratio error (1.573558ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 211.515417
+
+✖ failing tests:
+
+test at test.cjs:9:1
+✖ balance status tolerates only machine-scale ratio error (1.573558ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - true
+  
+      at TestContext.<anonymous> ([project]/p163-wheatstone-sense/test.cjs:9:109)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

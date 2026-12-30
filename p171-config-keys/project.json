@@ -1,1 +1,27 @@
-{"id":"P171","batch_id":"20261230-dot-11","path":"p171-config-keys","title":"配置路径核对台","summary":"INI/TOML有限语法重复键、重复表及标量/路径碰撞静态审计","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P171",
+  "batch_id": "20261230-dot-11",
+  "path": "p171-config-keys",
+  "title": "配置路径核对台",
+  "summary": "INI/TOML有限语法重复键、重复表及标量/路径碰撞静态审计",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "8d93416c74311b266d2e5901ccf4e8be7972d5265ad8d324f77be206ea70b56b",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/B/P171.md"
+  ]
+}

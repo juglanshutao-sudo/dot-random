@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ multiline escaped quote and CRLF (10.325361ms)
+✔ dialect inference and ambiguity (0.500413ms)
+✔ trailing delimiters and blank rows (0.161752ms)
+✔ strict quotes (0.32641ms)
+✔ empty source no records (0.343984ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 731.340404
+
+$ python browser_test.py
+PASS quoted multiline, ambiguity/manual, raw file CRLF, malformed, 1440/320 offline

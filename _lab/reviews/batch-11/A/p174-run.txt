@@ -1,0 +1,23 @@
+{"id":"P174","title":"猜位与折半","summary":"插值有界防退化与二分查找真实探针实验","version":"0.1.0","exploration":true,"demand_evidence":false,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p174-interpolation","review":"independent_pending","references":["https://www.cs.uni.edu/~wallingf/teaching/cs3530/readings/interpolation-search.html","https://www.uvm.edu/~cbcafier/cs2240/content/09_hashing/01_searching.html","https://pages.cs.wisc.edu/~chronis/files/efficiently_searching_sorted_arrays.pdf"]}
+768b0fe8a5b32fa5bff377f80290a4bb4a5c4e2b4e6cc4bd97f1123effa7c747  index.html
+c29e133280cc736b1d80f49f6c21d9aae967555c9b36e91d5d33824e47197195  model.js
+5ae4c69cc31a6cb97dcdff1574ed4312b1a82c8cede5d62055530b6779e87e28  app.js
+4946c4330995183866afc1f4813f72ad27ab715e238c4baa65dfb44a0a5677fd  evidence/experiment.json
+✔ duplicates, all equal, empty, missing, invalid (1.962564ms)
+✔ independent membership 100 seeds 4 distributions (29.698986ms)
+✔ extreme fallback and actual endpoint probes (0.241113ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 269.551577
+uniform 240 1960 856 0
+skew 240 1940 5160 40
+duplicates 240 1100 680 0
+extreme 240 1920 6900 120
+960 archived queries +128 edge cases, independent bisect presence + interval simulation exact every probe/path; negative, duplicate, empty, max, fallback
+320 extreme fallback actual trace and hit, missing/duplicates/one item, invalid clear, no errors/network/overflow
+1440 extreme fallback actual trace and hit, missing/duplicates/one item, invalid clear, no errors/network/overflow

@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ small overdetermined known solution (3.526816ms)
+✔ nonzero residual true least squares (0.734106ms)
+✔ duplicate rows rank deficiency detected (0.182797ms)
+✔ Vandermonde mild case both recover (0.605826ms)
+✔ ill-conditioned case QR still better (3.714262ms)
+✔ invalid parameters (0.342949ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 378.706268
+
+$ python browser_test.py
+PASS offline QR/normal, degradation/CSV, invalidation, 1440/320

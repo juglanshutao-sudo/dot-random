@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十一批 · 20261230-dot-11
+
+**16 个新项目独立评审通过；十一批累计 176 个新项目，另有 1 个历史迁移作品。**
+
+[第十一批账本](_lab/batches/20261230-dot-11/state.json) · [独立评审](_lab/reviews/batch-11/) · [最终回归](_lab/batches/20261230-dot-11/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P161 | [病态拟合实验](p161-vander-fit/index.html) | 探索研发 | 0.1.0 | 3 |
+| P162 | [阶梯行星轮系](p162-stepped-planet/index.html) | 普通 | 0.1.0 | 1 |
+| P163 | [微差电桥台](p163-wheatstone-sense/index.html) | 普通 | 0.1.1 | 1 |
+| P164 | [水头三站图](p164-bernoulli-head/index.html) | 普通 | 0.1.0 | 1 |
+| P165 | [阶序石板](p165-unequal/index.html) | 普通 | 0.1.0 | 1 |
+| P166 | [斜线织径](p166-slant/index.html) | 普通 | 0.1.0 | 1 |
+| P167 | [格网交会试验](p167-grid-broadphase/index.html) | 探索研发 | 0.1.0 | 3 |
+| P168 | [语法枝叶室](p168-lsystem-garden/index.html) | 普通 | 0.1.0 | 1 |
+| P169 | [分隔符侦察台](p169-csv-dialect/index.html) | 普通 | 0.1.0 | 1 |
+| P170 | [帧号节拍尺](p170-timecode/index.html) | 普通 | 0.1.0 | 1 |
+| P171 | [配置路径核对台](p171-config-keys/index.html) | 普通 | 0.1.0 | 1 |
+| P172 | [色环欧姆尺](p172-resistor-bands/index.html) | 普通 | 0.1.0 | 1 |
+| P173 | [分块缓存显影](p173-cache-tiles/index.html) | 探索研发 | 0.1.0 | 3 |
+| P174 | [猜位与折半](p174-interpolation/index.html) | 探索研发 | 0.1.0 | 3 |
+| P175 | [端点拼合尺](p175-interval-union/index.html) | 普通 | 0.1.0 | 1 |
+| P176 | [配对成本棋盘](p176-assignment/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、15 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十批 · 20261230-dot-10
 
 **16 个新项目独立评审通过；十批累计 160 个新项目，另有 1 个历史迁移作品。**

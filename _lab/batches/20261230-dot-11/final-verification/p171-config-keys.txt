@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ INI duplicate sections and keys separate scope (109.191157ms)
+✔ TOML dotted collisions (33.326108ms)
+✔ implicit parent may become explicit (0.888009ms)
+✔ scalar blocks child, quoted hash preserved (0.287055ms)
+✔ explicit table cannot reopened through dotted key; unsupported arrays (9.952475ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 651.6048
+
+$ python browser_test.py
+PASS TOML collision/implicit table, INI duplicates/JSON, unsupported/stale, 1440/320 offline

@@ -1,0 +1,21 @@
+{"id":"P165","path":"p165-unequal","title":"阶序石板","summary":"四原创唯一Futoshiki拉丁方相邻不等式数字谜题及冲突提示","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+5058a7194937d80f95d525f5ae2600c55abd02ed02d378358ff0e06d8abb501d  index.html
+236ae1d80f0304231da945074d314e99ce4a999e386531eb76af0c8a65aed96c  core.js
+0c2218a187469913cc7973af107342553ec94bfc21adfb1689b2ae2454ad72a6  ui.js
+✔ four unique Latin inequality puzzles (99.66644ms)
+✔ row and inequality invalid (4.456301ms)
+✔ fixed clues cannot be changed (0.29163ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 679.583017
+4 givens 2 inequalities 7 independent row candidates [12, 3, 6, 8] unique Latin solution
+4 givens 1 inequalities 7 independent row candidates [12, 1, 12, 24] unique Latin solution
+5 givens 4 inequalities 11 independent row candidates [3, 20, 12, 40, 24] unique Latin solution
+5 givens 6 inequalities 11 independent row candidates [24, 60, 12, 4, 2] unique Latin solution
+320 four actual Latin inequality puzzles, given locks/wrong deadend/hints/complete/undo/reset; no errors/network/overflow
+1440 four actual Latin inequality puzzles, given locks/wrong deadend/hints/complete/undo/reset; no errors/network/overflow

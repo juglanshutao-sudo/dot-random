@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ parallel rewriting and literal identity (6.014981ms)
+✔ balanced bracket turtle saves/restores orientation & position (0.696929ms)
+✔ grammar errors and growth bounds (49.616039ms)
+✔ all original presets bounded deterministic SVG (47.656002ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 956.463848
+
+$ python browser_test.py
+PASS three original presets, custom rules/9 paths SVG, invalid bracket, expansion cap, stale/blank inputs, 1440/320 offline

@@ -1,133 +1,384 @@
 {
   "batch_id": "20261230-dot-11",
-  "baseline_commit": "32899effffba6055d397d02b10f92b3b79742ee5",
-  "status": "研发中，尚无正式验收",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "32899effffba6055d397d02b10f92b3b79742ee5",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P161",
-      "candidate": "病态最小二乘 QR",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p161-vander-fit",
-      "entry_sha256": "f2c6acd13f05d9dc00a07611162c1540b50d51f50ae302851316694159d1983d"
+      "author": "mechanics03",
+      "title": "病态拟合实验",
+      "summary": "Vandermonde正规方程与Householder QR的已知系数误差、残差和退化实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f2c6acd13f05d9dc00a07611162c1540b50d51f50ae302851316694159d1983d",
+      "entry_blob_sha": "2b6790d22c991eba629fc65962c6c999e8af4628",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/A/P161.md",
+        "_lab/reviews/batch-11/B/P161.md",
+        "_lab/reviews/batch-11/root/P161.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P162",
-      "candidate": "复合行星轮系",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p162-stepped-planet",
-      "entry_sha256": "cc428315160563d103b2661b84ff94993228e5d31691899e40b0bf8c5480a068"
+      "author": "mechanics03",
+      "title": "阶梯行星轮系",
+      "summary": "阶梯复合行星轮两啮合平面、载架参考系和转速锁止约束",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cc428315160563d103b2661b84ff94993228e5d31691899e40b0bf8c5480a068",
+      "entry_blob_sha": "338271e1e1e0d5b548283b7b7eab910bfa2d7c0c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/root/P162.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P163",
-      "candidate": "惠斯通桥",
+      "path": "p163-wheatstone-sense",
+      "author": "mechanics03",
+      "title": "微差电桥台",
+      "summary": "惠斯通电桥分压平衡、精确微差与小信号灵敏度",
+      "version": "0.1.1",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "1ee76a0fe7206eef57c38611d07c38487665a76472d003e771401f6f1b722df4",
+      "entry_blob_sha": "ad75e47a15a6a40250f3c56ff3a6fdd7444ef019",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/visual03/P163.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-11/visual03/P163-v0.1.0.md"
+      ]
     },
     {
       "id": "P164",
-      "candidate": "Bernoulli能量线",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p164-bernoulli-head",
-      "entry_sha256": "2b254c5ddff0a0e58f843cc5948c0f400d1850756792b8efd8d05ea74a30375f"
+      "author": "mechanics03",
+      "title": "水头三站图",
+      "summary": "理想连续方程与Bernoulli三截面高程、绝压、HGL/EGL及能量校验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2b254c5ddff0a0e58f843cc5948c0f400d1850756792b8efd8d05ea74a30375f",
+      "entry_blob_sha": "048bc1e1d436142ff3835193b6a4731257bf7b6d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/systems03/P164.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P165",
-      "candidate": "Futoshiki",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p165-unequal",
-      "entry_sha256": "5058a7194937d80f95d525f5ae2600c55abd02ed02d378358ff0e06d8abb501d"
+      "author": "visual03",
+      "title": "阶序石板",
+      "summary": "四原创唯一Futoshiki拉丁方相邻不等式数字谜题及冲突提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "5058a7194937d80f95d525f5ae2600c55abd02ed02d378358ff0e06d8abb501d",
+      "entry_blob_sha": "06a376350fc7b46346718e18047355d0c0e54e20",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/A/P165.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P166",
-      "candidate": "Slant斜线",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p166-slant",
-      "entry_sha256": "48a9ff31cfc51fb7896571f793bdc01c1d585d49d9e1c220fc6fae707488b218"
+      "author": "visual03",
+      "title": "斜线织径",
+      "summary": "四原创唯一Slant逐格斜线、顶点度数及无环约束、撤销提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "48a9ff31cfc51fb7896571f793bdc01c1d585d49d9e1c220fc6fae707488b218",
+      "entry_blob_sha": "8c6e1488c4b4adef04f0c5ae21408d5c2a4ab3dc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/A/P166.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P167",
-      "candidate": "AABB网格",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p167-grid-broadphase",
-      "entry_sha256": "1be531ac5ca65115eb005785681bda1b9ada8855c3f57a22649b801a4b3ba0a9"
+      "author": "visual03",
+      "title": "格网交会试验",
+      "summary": "108组静态2D AABB闭边界均匀格网与暴力全对匹配列表、候选及试验计数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "1be531ac5ca65115eb005785681bda1b9ada8855c3f57a22649b801a4b3ba0a9",
+      "entry_blob_sha": "c2b52700c5d7aa41d616ee092d93b004b9dcfd97",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/A/P167.md",
+        "_lab/reviews/batch-11/B/P167.md",
+        "_lab/reviews/batch-11/root/P167.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P168",
-      "candidate": "L-system植物",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p168-lsystem-garden",
-      "entry_sha256": "3d7611ffb9ce918f59af1aaf6d11076f4f65c3311eac8cd84715753fe751b41e"
+      "author": "visual03",
+      "title": "语法枝叶室",
+      "summary": "原创确定性L-system并行规则、海龟分支栈、有界生长和自定义SVG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3d7611ffb9ce918f59af1aaf6d11076f4f65c3311eac8cd84715753fe751b41e",
+      "entry_blob_sha": "0049761a0debfb9e9a54a2ebbcac9e6aeb0c1d92",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/A/P168.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P169",
-      "candidate": "CSV方言诊断",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p169-csv-dialect",
-      "entry_sha256": "f4283cc488b14e0b48400197021aceef9f8723486dff2e0e02f5e3c88782bbe6"
+      "author": "utility03",
+      "title": "分隔符侦察台",
+      "summary": "有限CSV方言分隔符推断、引号、端行及歧义手选诊断",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f4283cc488b14e0b48400197021aceef9f8723486dff2e0e02f5e3c88782bbe6",
+      "entry_blob_sha": "44dd094fc8b61fa221992438cfb419e12a0de691",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/B/P169.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P170",
-      "candidate": "SMPTE帧码",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p170-timecode",
-      "entry_sha256": "4d8acc4a77043ae6be77c91b4cd048a7afcbac49ad752d7a1ba5ce50e41aee76"
+      "author": "utility03",
+      "title": "帧号节拍尺",
+      "summary": "29.97/59.94 DF/NDF时间码标签、真实帧索引及实际时长换算",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "4d8acc4a77043ae6be77c91b4cd048a7afcbac49ad752d7a1ba5ce50e41aee76",
+      "entry_blob_sha": "c711a6d0d6aae2138854e26a8527c80e653935b0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/B/P170.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P171",
-      "candidate": "INI/TOML键冲突",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p171-config-keys",
-      "entry_sha256": "8d93416c74311b266d2e5901ccf4e8be7972d5265ad8d324f77be206ea70b56b"
+      "author": "utility03",
+      "title": "配置路径核对台",
+      "summary": "INI/TOML有限语法重复键、重复表及标量/路径碰撞静态审计",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "8d93416c74311b266d2e5901ccf4e8be7972d5265ad8d324f77be206ea70b56b",
+      "entry_blob_sha": "fc835c1c1772c73943a639867fbc699fd3d2d110",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/B/P171.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P172",
-      "candidate": "电阻色环",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p172-resistor-bands",
-      "entry_sha256": "b86120cac50fca1a1fc574b0903b1f3cd338ee9f86f824e53699ad9cbe9cd867"
+      "author": "utility03",
+      "title": "色环欧姆尺",
+      "summary": "四/五环电阻经典颜色映射、精确标称与容差区间",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "b86120cac50fca1a1fc574b0903b1f3cd338ee9f86f824e53699ad9cbe9cd867",
+      "entry_blob_sha": "7b998d3e2375d249c9263a12e51c1037a92dd374",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/B/P172.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P173",
-      "candidate": "矩阵乘缓存模拟",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p173-cache-tiles",
-      "entry_sha256": "b24015a5a84a23ee61d86aae1815452c4cd4fcedd0ae09a40a5d1d681a8760a2"
+      "author": "systems03",
+      "title": "分块缓存显影",
+      "summary": "普通/分块矩阵乘法真实操作和LRU模拟访问缺失实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b24015a5a84a23ee61d86aae1815452c4cd4fcedd0ae09a40a5d1d681a8760a2",
+      "entry_blob_sha": "e9c4e311bd62041ef472f3cdd696d1488d5565d4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/A/P173.md",
+        "_lab/reviews/batch-11/B/P173.md",
+        "_lab/reviews/batch-11/root/P173.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P174",
-      "candidate": "插值检索",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p174-interpolation",
-      "entry_sha256": "768b0fe8a5b32fa5bff377f80290a4bb4a5c4e2b4e6cc4bd97f1123effa7c747"
+      "author": "systems03",
+      "title": "猜位与折半",
+      "summary": "插值有界防退化与二分查找真实探针实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": false,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "768b0fe8a5b32fa5bff377f80290a4bb4a5c4e2b4e6cc4bd97f1123effa7c747",
+      "entry_blob_sha": "ee4a0a08de90645bc96e491c0543d608c9e9f5b2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/A/P174.md",
+        "_lab/reviews/batch-11/B/P174.md",
+        "_lab/reviews/batch-11/root/P174.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P175",
-      "candidate": "区间并集",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p175-interval-union",
-      "entry_sha256": "2f8e9a2c742e3222cb650c3f8742fa68757966121566980d7286a02243e08cf5"
+      "author": "systems03",
+      "title": "端点拼合尺",
+      "summary": "开闭端点区间并集、扫描线长度和整数点计数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2f8e9a2c742e3222cb650c3f8742fa68757966121566980d7286a02243e08cf5",
+      "entry_blob_sha": "0b1559801730469d4fcfb119272d8937994b1a46",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/B/P175.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P176",
-      "candidate": "最小成本指派",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p176-assignment",
-      "entry_sha256": "c7895fe75535aa07be069f5b88980e153cea53148bdb5c10a544ece1f947baf2"
+      "author": "systems03",
+      "title": "配对成本棋盘",
+      "summary": "Hungarian最小成本方阵匹配及原始对偶证书与增广轨迹",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c7895fe75535aa07be069f5b88980e153cea53148bdb5c10a544ece1f947baf2",
+      "entry_blob_sha": "102d8223d3f22382ac7f05bf5b5a08038067ed4d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-11/B/P176.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 15,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

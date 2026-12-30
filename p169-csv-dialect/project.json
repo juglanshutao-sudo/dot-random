@@ -1,1 +1,27 @@
-{"id":"P169","batch_id":"20261230-dot-11","path":"p169-csv-dialect","title":"分隔符侦察台","summary":"有限CSV方言分隔符推断、引号、端行及歧义手选诊断","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P169",
+  "batch_id": "20261230-dot-11",
+  "path": "p169-csv-dialect",
+  "title": "分隔符侦察台",
+  "summary": "有限CSV方言分隔符推断、引号、端行及歧义手选诊断",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "f4283cc488b14e0b48400197021aceef9f8723486dff2e0e02f5e3c88782bbe6",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/B/P169.md"
+  ]
+}

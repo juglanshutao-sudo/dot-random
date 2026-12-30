@@ -1,1 +1,30 @@
-{"id":"P167","path":"p167-grid-broadphase","title":"格网交会试验","summary":"108组静态2D AABB闭边界均匀格网与暴力全对匹配列表、候选及试验计数","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P167",
+  "path": "p167-grid-broadphase",
+  "title": "格网交会试验",
+  "summary": "108组静态2D AABB闭边界均匀格网与暴力全对匹配列表、候选及试验计数",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-11",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "1be531ac5ca65115eb005785681bda1b9ada8855c3f57a22649b801a4b3ba0a9",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/A/P167.md",
+    "_lab/reviews/batch-11/B/P167.md",
+    "_lab/reviews/batch-11/root/P167.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

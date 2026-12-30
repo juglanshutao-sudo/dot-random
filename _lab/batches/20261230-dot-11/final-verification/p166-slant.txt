@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four unique acyclic solutions and vertex exact counts (356.458227ms)
+✔ closed diamond detected (2.665296ms)
+✔ contradictory vertex degree rejected (1.489042ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 998.259284
+
+$ python browser_test.py
+PASS four unique Slant levels, closed loop rejection, undo, 1440/320 offline

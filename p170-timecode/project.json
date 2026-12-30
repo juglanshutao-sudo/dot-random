@@ -1,1 +1,27 @@
-{"id":"P170","batch_id":"20261230-dot-11","path":"p170-timecode","title":"帧号节拍尺","summary":"29.97/59.94 DF/NDF时间码标签、真实帧索引及实际时长换算","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P170",
+  "batch_id": "20261230-dot-11",
+  "path": "p170-timecode",
+  "title": "帧号节拍尺",
+  "summary": "29.97/59.94 DF/NDF时间码标签、真实帧索引及实际时长换算",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "4d8acc4a77043ae6be77c91b4cd048a7afcbac49ad752d7a1ba5ce50e41aee76",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/B/P170.md"
+  ]
+}

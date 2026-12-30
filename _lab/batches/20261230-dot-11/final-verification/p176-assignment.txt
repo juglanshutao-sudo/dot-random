@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand optimum and negative/ties (6.527196ms)
+✔ 120 random size≤6 independent permutation and primal dual certificate (39.298452ms)
+✔ invalid matrices (1.192483ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 555.390476
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

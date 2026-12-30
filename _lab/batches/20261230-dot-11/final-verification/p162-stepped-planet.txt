@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ compound ring locked (2.803796ms)
+✔ carrier locked, sign reversal (0.274353ms)
+✔ solve all unknown modes consistent (0.215337ms)
+✔ rigid corotation when s=r (0.140542ms)
+✔ simple planet limit P=Q (0.116103ms)
+✔ invalid geometry, unknown, speed (2.389769ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 536.976667
+
+$ python browser_test.py
+PASS offline ring/carrier lock, rigid corotation, geometry reject, slider, 1440/320

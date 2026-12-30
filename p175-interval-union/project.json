@@ -1,1 +1,32 @@
-{"id":"P175","title":"端点拼合尺","summary":"开闭端点区间并集、扫描线长度和整数点计数","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p175-interval-union","review":"independent_pending","references":["https://jeffe.cs.illinois.edu/open/klee.html","https://algs4.cs.princeton.edu/93intersection/","https://www.ms.uky.edu/ma109/textbook/sec-intervalnotation.html"]}
+{
+  "id": "P175",
+  "title": "端点拼合尺",
+  "summary": "开闭端点区间并集、扫描线长度和整数点计数",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p175-interval-union",
+  "references": [
+    "https://jeffe.cs.illinois.edu/open/klee.html",
+    "https://algs4.cs.princeton.edu/93intersection/",
+    "https://www.ms.uky.edu/ma109/textbook/sec-intervalnotation.html"
+  ],
+  "batch_id": "20261230-dot-11",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "2f8e9a2c742e3222cb650c3f8742fa68757966121566980d7286a02243e08cf5",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/B/P175.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

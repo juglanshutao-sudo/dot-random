@@ -1,0 +1,21 @@
+{"id":"P173","title":"分块缓存显影","summary":"普通/分块矩阵乘法真实操作和LRU模拟访问缺失实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p173-cache-tiles","review":"independent_pending","references":["https://www.cs.cornell.edu/courses/cs3410/2024fa/assignments/cacheblock/instructions.html","https://www.cs.cmu.edu/afs/cs/academic/class/15745-s08/www/lectures/lect8-locality.pdf","https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/"]}
+b24015a5a84a23ee61d86aae1815452c4cd4fcedd0ae09a40a5d1d681a8760a2  index.html
+da07c391d11c4d05239619cc4fbe52e67b22d2692a4cc2602a0bce6ff8754482  model.js
+6e08b605333690a5b9a031c84f262cd3396edb18157c02c7f9f03044b1a43e1a  app.js
+48ada1b80dc80a92d46a3fbc8e619b6eed85ce7301005f84184791df37e77c86  evidence/experiment.json
+6f2fcf41d1166ad182fccb482c7023ca44b31c51e5159d6c511bd412d766eefc  evidence/trace-example.json
+✔ hand cache capacity1 and full fit (11.752255ms)
+✔ independent product & LRU list replay (104.868143ms)
+✔ invalid dimensions and modes (0.724016ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 950.74708
+27 archived paired experiments and actual trace, 16 extra modes incl cap1/4096 n48, independent NumPy matmul/OrderedDict LRU sorted iteration tuples exact
+blocked wins 20 losses 2 ties 5
+320 actual 24×24 DOM matrix independent product, cap1 access counts, n1/cap4096, invalid clear, no errors/network/overflow
+1440 actual 24×24 DOM matrix independent product, cap1 access counts, n1/cap4096, invalid clear, no errors/network/overflow

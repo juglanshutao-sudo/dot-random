@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ 29.97 DF minute and ten-minute boundaries (11.638713ms)
+✔ 59.94 DF four skipped labels (0.496052ms)
+✔ NDF and actual elapsed (0.253068ms)
+✔ all minute starts and ends roundtrip (121.568521ms)
+✔ day bounds and invalid labels (3.250254ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 790.856529
+
+$ python browser_test.py
+PASS DF/59.94 boundaries, skipped invalid labels, NDF actual seconds, 1440/320 offline

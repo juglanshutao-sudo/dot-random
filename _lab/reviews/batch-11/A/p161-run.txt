@@ -1,0 +1,42 @@
+{"id":"P161","batch_id":"20261230-dot-11","path":"p161-vander-fit","title":"病态拟合实验","summary":"Vandermonde正规方程与Householder QR的已知系数误差、残差和退化实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.txt"]}
+f2c6acd13f05d9dc00a07611162c1540b50d51f50ae302851316694159d1983d  index.html
+f99fa688cc881cb7a19fe5af41bcad9bfa8fd6a35f8e7601dc45dcc3c86336b7  model.js
+60b0adfb1b406f5c073b7eca8b3a9c6db4b1991415f4eeffe31b2a69311e0a1d  app.js
+466501383ed8fd753c06535aa51eb94426eab018b9bbdc1c1886ccd7f5313882  evidence/experiment.csv
+✔ small overdetermined known solution (4.37956ms)
+✔ nonzero residual true least squares (0.624929ms)
+✔ duplicate rows rank deficiency detected (0.305765ms)
+✔ Vandermonde mild case both recover (1.005596ms)
+✔ ill-conditioned case QR still better (1.400338ms)
+✔ invalid parameters (0.478948ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 337.902959
+3 0.8 cond 140 normal/qr [(True, 1.105459589023704e-13), (True, 2.862315428938956e-15)]
+3 0.2 cond 5.87e+03 normal/qr [(True, 9.90556793840447e-10), (True, 4.688444154761721e-13)]
+3 0.05 cond 3.65e+05 normal/qr [(True, 5.916677962132122e-06), (True, 1.8668099933433238e-11)]
+3 0.01 cond 4.55e+07 normal/qr [(False, None), (True, 1.881786052856859e-09)]
+3 0.001 cond 4.55e+10 normal/qr [(False, None), (True, 2.040667342408577e-06)]
+5 0.8 cond 7.64e+03 normal/qr [(True, 2.3894010255620113e-10), (True, 2.0858473188425766e-14)]
+5 0.2 cond 2.77e+06 normal/qr [(True, 6.247637375050128e-05), (True, 1.0612211626647374e-11)]
+5 0.05 cond 2.6e+09 normal/qr [(False, None), (True, 2.5927985931087287e-08)]
+5 0.01 cond 8.07e+12 normal/qr [(False, None), (True, 4.6254046083493834e-05)]
+5 0.001 cond 4.77e+16 normal/qr [(False, None), (False, None)]
+8 0.8 cond 4.56e+06 normal/qr [(True, 3.216246709692344e-05), (True, 3.4569921055521794e-11)]
+8 0.2 cond 3.56e+10 normal/qr [(False, None), (True, 3.4826860152710113e-07)]
+8 0.05 cond 1.81e+15 normal/qr [(False, None), (True, 0.00972869603501157)]
+8 0.01 cond 1.46e+17 normal/qr [(False, None), (False, None)]
+8 0.001 cond 2.98e+17 normal/qr [(False, None), (False, None)]
+10 0.8 cond 3.74e+08 normal/qr [(False, None), (True, 1.6806679517757067e-09)]
+10 0.2 cond 2.19e+13 normal/qr [(False, None), (True, 0.00014175107915192104)]
+10 0.05 cond 1.73e+17 normal/qr [(False, None), (False, None)]
+10 0.01 cond 5.18e+17 normal/qr [(False, None), (False, None)]
+10 0.001 cond 3.37e+17 normal/qr [(False, None), (False, None)]
+40 archived method cases +30 boundary cases; independent SVD condition, 85digit rounded-data QR reference, residual/coefficient metrics and archive verified; successful {'normal': 13, 'qr': 24} well conditioned max relative difference 1.3144136506186286e-07
+320 actual robust vs rejected ill-conditioned fits, independent input CSV, blank clear, no errors/network/overflow
+1440 actual robust vs rejected ill-conditioned fits, independent input CSV, blank clear, no errors/network/overflow

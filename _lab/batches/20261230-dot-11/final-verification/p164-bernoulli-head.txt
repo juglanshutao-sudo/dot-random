@@ -1,0 +1,18 @@
+$ node --test test.cjs
+✔ constriction doubles diameter ratio squared velocity (6.115397ms)
+✔ flow and energy head invariant (2.543504ms)
+✔ hydrostatic limit zero flow (2.216635ms)
+✔ pressure head plus velocity head equals EGL (5.635708ms)
+✔ unphysical absolute pressure flagged (2.129808ms)
+✔ invalid ranges (1.667444ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 590.329649
+
+$ python browser_test.py
+PASS offline throat acceleration, HGL/EGL, static, impossible pressure, invalidation, 1440/320

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ 4-band 560k ±5% (1.155822ms)
+✔ 5-band 237 ±1% (0.185248ms)
+✔ silver and gray tolerance exact (0.159996ms)
+✔ extreme multiplier precision (0.113849ms)
+✔ reject invalid bands / observed interval inclusive (0.590622ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 259.469228
+
+$ python browser_test.py
+PASS Vishay examples, silver multiplier/gray tolerance exact, measured endpoints, 1440/320 offline

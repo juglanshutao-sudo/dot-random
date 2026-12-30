@@ -1,0 +1,19 @@
+$ node --test test.cjs
+✔ balanced symmetric baseline (29.330744ms)
+✔ positive R4 change negative output (10.345206ms)
+✔ general ratio balance (6.396097ms)
+✔ analytic derivative central check (0.646149ms)
+✔ zero supply no output (7.388921ms)
+✔ invalid values (14.927255ms)
+✔ balance status tolerates only machine-scale ratio error (8.325875ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1209.720822
+
+$ python browser_test.py
+PASS offline bridge baseline, balance, slider, linear error, zero supply, invalidation, 1440/320

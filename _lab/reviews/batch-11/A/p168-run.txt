@@ -1,0 +1,19 @@
+{"id":"P168","path":"p168-lsystem-garden","title":"语法枝叶室","summary":"原创确定性L-system并行规则、海龟分支栈、有界生长和自定义SVG导出","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+3d7611ffb9ce918f59af1aaf6d11076f4f65c3311eac8cd84715753fe751b41e  index.html
+7ec927081d8c311645e4ccdbd434423afce3caff2d59eed4a957e5e1d88808b2  core.js
+2ad4fdc4ce693ff6ee326755b82f87caaadbce564c4466cd94fcfd5d08267630  ui.js
+✔ parallel rewriting and literal identity (5.378784ms)
+✔ balanced bracket turtle saves/restores orientation & position (0.584165ms)
+✔ grammar errors and growth bounds (104.267284ms)
+✔ all original presets bounded deterministic SVG (21.632388ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 861.37061
+25 grammar/angle/iteration configs; independent simultaneous translate, complex turtle stack, segment geometry/depth/bounds, SVG paths; max error 1.5631940186722204e-13
+320 actual 3 presets, manual four segments exact SVG coordinates, invalid brackets/growth/blank and recovery, no errors/network/overflow
+1440 actual 3 presets, manual four segments exact SVG coordinates, invalid brackets/growth/blank and recovery, no errors/network/overflow

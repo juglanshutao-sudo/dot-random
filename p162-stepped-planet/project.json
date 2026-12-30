@@ -1,1 +1,31 @@
-{"id":"P162","batch_id":"20261230-dot-11","path":"p162-stepped-planet","title":"阶梯行星轮系","summary":"阶梯复合行星轮两啮合平面、载架参考系和转速锁止约束","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P162",
+  "batch_id": "20261230-dot-11",
+  "path": "p162-stepped-planet",
+  "title": "阶梯行星轮系",
+  "summary": "阶梯复合行星轮两啮合平面、载架参考系和转速锁止约束",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "cc428315160563d103b2661b84ff94993228e5d31691899e40b0bf8c5480a068",
+  "reviewers": [
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-11/root/P162.md"
+  ]
+}

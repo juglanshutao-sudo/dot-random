@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ duplicates, all equal, empty, missing, invalid (8.74941ms)
+✔ independent membership 100 seeds 4 distributions (47.379768ms)
+✔ extreme fallback and actual endpoint probes (0.395915ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 562.081665
+
+$ python browser_test.py
+desktop PASS
+mobile PASS
