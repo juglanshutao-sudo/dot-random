@@ -1,1 +1,36 @@
-{"id":"P190","title":"距离桶与堆","summary":"有界非负整数Dijkstra Dial桶队列与二叉堆真实操作及全距离","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p190-dial","review":"independent_pending","references":["https://www.eecs.northwestern.edu/~dda902/336/hw5-sol.pdf","https://www.cs.cmu.edu/~15210-f26/notes/17-dijkstra.pdf","https://opendsa.cs.vt.edu/ODSA/Books/duke/cs201/spring-2025/MW/html/GraphShortest.html"]}
+{
+  "id": "P190",
+  "title": "距离桶与堆",
+  "summary": "有界非负整数Dijkstra Dial桶队列与二叉堆真实操作及全距离",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p190-dial",
+  "references": [
+    "https://www.eecs.northwestern.edu/~dda902/336/hw5-sol.pdf",
+    "https://www.cs.cmu.edu/~15210-f26/notes/17-dijkstra.pdf",
+    "https://opendsa.cs.vt.edu/ODSA/Books/duke/cs201/spring-2025/MW/html/GraphShortest.html"
+  ],
+  "batch_id": "20261230-dot-12",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "13128014cbd8e6749880d2fd893d1179926a3b833b85ba64f2f5c1f1e69d4213",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/A/P190.md",
+    "_lab/reviews/batch-12/B/P190.md",
+    "_lab/reviews/batch-12/utility03/P190.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,9 @@
+P183 all 6561 ordered endpoint pairs, four sequences exact rational nearest, endpoints/connectivity, JSON/CSV metric totals {'diff': 964, 'revD': 168, 'revB': 2000, 'ties': 2000, 'badD': 0, 'badB': 0}
+P189 all 120 exact math.gcd, Euclid and Stein operation traces replay, by-type counts {'random': Counter({'shift': 3222, 'subtract': 1592, 'mod': 1375, 'restore': 0}), 'fib': Counter({'mod': 1020, 'shift': 987, 'subtract': 527, 'restore': 0}), 'power': Counter({'shift': 1056, 'mod': 48, 'subtract': 48, 'restore': 23}), 'extreme': Counter({'shift': 3396, 'subtract': 3396, 'mod': 48, 'restore': 0}), 'zero': Counter({'mod': 24, 'shift': 0, 'subtract': 0, 'restore': 0})}
+P190 all 96 graphs independent Bellman-Ford, list queue replay, order/lazy statistics; heap comparison count aggregate from evidence {('sparse', 2): Counter({'heapCompare': 3584, 'bucketAdvance': 107}), ('sparse', 32): Counter({'heapCompare': 3305, 'bucketAdvance': 1884}), ('dense', 2): Counter({'heapCompare': 7909, 'bucketAdvance': 49}), ('dense', 32): Counter({'heapCompare': 10724, 'bucketAdvance': 836})}
+P183 actual offline Chromium 1440 PASS
+P183 actual offline Chromium 320 PASS
+P189 actual offline Chromium 1440 PASS
+P189 actual offline Chromium 320 PASS
+P190 actual offline Chromium 1440 PASS
+P190 actual offline Chromium 320 PASS

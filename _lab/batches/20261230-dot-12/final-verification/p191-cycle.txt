@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ known tail+cycle/self loop (19.905977ms)
+✔ 300 random functional graphs independent first occurrence oracle (49.063316ms)
+✔ invalid graph (21.2721ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1427.058483
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

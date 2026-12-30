@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ png complete (8.471539ms)
+✔ partial (0.423642ms)
+✔ zip family (0.133386ms)
+✔ riff subtype (0.14379ms)
+✔ unknown, empty (0.13325ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 811.566835
+
+$ python browser_test.py
+PASS mismatched extension, truncated, local read bounded64, clear, ZIP family, offline 1440/320

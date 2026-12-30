@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ orders1..7 Hamiltonian on lattice, adjacency and endpoints (199.439239ms)
+✔ canonical first second order and recursion quadrants (5.836746ms)
+✔ SVG exported exact limited vertices, zero/one edge and safe style (2.045487ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 924.921882
+
+$ python browser_test.py
+1440 PASS seven levels, partial SVG vertices export, play/pause/seek, first point, offline
+320 PASS seven levels, partial SVG vertices export, play/pause/seek, first point, offline

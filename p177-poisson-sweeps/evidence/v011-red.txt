@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p177-poisson-sweeps/browser_test.py", line 10, in <module>
+    pg.locator('#N').select_option('8');assert '待重算' in pg.locator('#status').inner_text();assert pg.locator('#result tr').count()==0;assert pg.locator('#j rect').count()==0
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

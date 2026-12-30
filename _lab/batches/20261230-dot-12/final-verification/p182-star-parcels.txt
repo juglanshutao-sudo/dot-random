@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four original unique levels with connected regions (4046.628578ms)
+✔ violations and excluded cells (13.316652ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6081.756265
+
+$ python browser_test.py
+1440 PASS 4 full levels hint, dots exclude, undo actual file
+320 PASS 4 full levels hint, dots exclude, undo actual file

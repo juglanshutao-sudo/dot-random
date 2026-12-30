@@ -1,133 +1,389 @@
 {
   "batch_id": "20261230-dot-12",
-  "baseline_commit": "b5171b527bf979192a81ad5f503c6ad4d9c79100",
-  "status": "研发中，尚无正式验收",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "b5171b527bf979192a81ad5f503c6ad4d9c79100",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P177",
-      "candidate": "Poisson Jacobi GS",
+      "path": "p177-poisson-sweeps",
+      "author": "mechanics03",
+      "title": "网格扫掠实验",
+      "summary": "二维Poisson制造解的Jacobi与Gauss-Seidel迭代实验",
+      "version": "0.1.1",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "b056d77fc7553868373277b7e296e10186dc3baf09b5d9b90752fceaa6cce521",
+      "entry_blob_sha": "e3ecf6b3cce9155d2dd2dfbbb88b7540d32cd84f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/A/P177.md",
+        "_lab/reviews/batch-12/B/P177.md",
+        "_lab/reviews/batch-12/root/P177.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-12/B/P177-v0.1.0.md",
+        "_lab/reviews/batch-12/A/P177-v0.1.0.md"
+      ]
     },
     {
       "id": "P178",
-      "candidate": "线性弹簧网络",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p178-spring-branches",
-      "entry_sha256": "95932d1d6eb9c27f7876ddf06b26f273157b1b496518cb9bb1fb50f85905700c"
+      "author": "mechanics03",
+      "title": "弹簧支路谱",
+      "summary": "四簧三拓扑等刚度、力与能量核对",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "95932d1d6eb9c27f7876ddf06b26f273157b1b496518cb9bb1fb50f85905700c",
+      "entry_blob_sha": "6c87ad1425574154bc5ada3ac177ffc1eff9a1d4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/visual03/P178.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-12/visual03/P178-v0.1.0.md"
+      ]
     },
     {
       "id": "P179",
-      "candidate": "反相求和",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p179-summing-node",
-      "entry_sha256": "7bed346955f401ec743b8b98992b5290e4f4942813ec5e40293d04bbd1851242"
+      "author": "mechanics03",
+      "title": "反相加权结点",
+      "summary": "理想反相求和运放三路贡献、KCL与输出",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7bed346955f401ec743b8b98992b5290e4f4942813ec5e40293d04bbd1851242",
+      "entry_blob_sha": "3c99fa1e9599e0940d0bd91e6d2b01b4b669b03e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/visual03/P179.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-12/visual03/P179-v0.1.0.md"
+      ]
     },
     {
       "id": "P180",
-      "candidate": "静力学梯子约束",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p180-contact-ladder",
-      "entry_sha256": "7058901beebe35ef2fd71d557f558bbd0a0839b4fdc29d65097cff77c3c1bf4d"
+      "author": "mechanics03",
+      "title": "梯杆接触力图",
+      "summary": "二维理想光滑墙梯杆静力与地面摩擦约束",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7058901beebe35ef2fd71d557f558bbd0a0839b4fdc29d65097cff77c3c1bf4d",
+      "entry_blob_sha": "5d12f5c4b4946d9f38df10db888e961730ff5499",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/systems03/P180.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P181",
-      "candidate": "Shikaku",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p181-rectangle-field",
-      "entry_sha256": "ee6782e806b162ed5134ca58be3ba1838c4c35aec5000fff7c42da070c38b77f"
+      "author": "visual03",
+      "title": "田域分格",
+      "summary": "四原创唯一解Shikaku矩形精确覆盖逻辑谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ee6782e806b162ed5134ca58be3ba1838c4c35aec5000fff7c42da070c38b77f",
+      "entry_blob_sha": "f22ccc0dc3b3c1fa30cd81fadd50ed8881081f30",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/A/P181.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P182",
-      "candidate": "Star Battle",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p182-star-parcels",
-      "entry_sha256": "4412ac8984477364ff7941f265ea1056723ceadd900d296809be0c76093c213e"
+      "author": "visual03",
+      "title": "星区观测站",
+      "summary": "四原创唯一解一星Star Battle星区逻辑谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "4412ac8984477364ff7941f265ea1056723ceadd900d296809be0c76093c213e",
+      "entry_blob_sha": "4578eb38979aaedb7eed861ff16b5356905497f5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/A/P182.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P183",
-      "candidate": "DDA vs Bresenham",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p183-raster-lines",
-      "entry_sha256": "64376a219802ff8df0311fcc5d6ad783fa594d747d311bdfad8c98e3623b3104"
+      "author": "visual03",
+      "title": "像素轨迹争议室",
+      "summary": "DDA与Bresenham全穷举6561线段的像素集合和精确距离实证",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "64376a219802ff8df0311fcc5d6ad783fa594d747d311bdfad8c98e3623b3104",
+      "entry_blob_sha": "af54cbaeeb6f4ec500624dd6c474655d05e913e8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/A/P183.md",
+        "_lab/reviews/batch-12/B/P183.md",
+        "_lab/reviews/batch-12/utility03/P183.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P184",
-      "candidate": "Hilbert曲线",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p184-hilbert-atlas",
-      "entry_sha256": "9d571c962e55f2a126cf46fa187559bbb4d8db5d24f3ab0978679e97597e4111"
+      "author": "visual03",
+      "title": "回纹空间图册",
+      "summary": "Hilbert递归路径格点探索、可调进度与有限SVG导出",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": false,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "9d571c962e55f2a126cf46fa187559bbb4d8db5d24f3ab0978679e97597e4111",
+      "entry_blob_sha": "91388e299801784be2a615bdfb1112e78b92036c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/A/P184.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P185",
-      "candidate": "ISO8601有限时长",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p185-duration",
-      "entry_sha256": "65675438f8640541be787cd086a3cf0702bacd1a91bf60e0e010ed2277d44193"
+      "author": "utility03",
+      "title": "时长规整台",
+      "summary": "ISO8601固定H/M/S纳秒精确规范化，拒绝无锚点日历时长",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "65675438f8640541be787cd086a3cf0702bacd1a91bf60e0e010ed2277d44193",
+      "entry_blob_sha": "68c4103f80ed892560a67ca28e1fbdb5d158842d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/B/P185.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P186",
-      "candidate": "CSS长度基数",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p186-css-length",
-      "entry_sha256": "5fca14f46dcee2db2f345491c9f3ae43aa3938dc738b48e78be2485fa0b8fc50"
+      "author": "utility03",
+      "title": "像素基准尺",
+      "summary": "CSS px/rem/em/%两种属性语境的明确基准换算",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "5fca14f46dcee2db2f345491c9f3ae43aa3938dc738b48e78be2485fa0b8fc50",
+      "entry_blob_sha": "d08d9da0661f6738250635ea3e6fe30a00e679c2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/B/P186.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P187",
-      "candidate": "sRGB Alpha合成",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p187-alpha-stack",
-      "entry_sha256": "f573e2547b60620b0d6515723d0e3d202eff90fc6147a110c78eeb5a14d6e215"
+      "author": "utility03",
+      "title": "叠色透镜",
+      "summary": "sRGB直通alpha source-over合成、顺序与黑白底对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f573e2547b60620b0d6515723d0e3d202eff90fc6147a110c78eeb5a14d6e215",
+      "entry_blob_sha": "0d484bea434773070f4f985c10c5ea0d03c4d406",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/B/P187.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P188",
-      "candidate": "文件签名",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p188-header-signature",
-      "entry_sha256": "6def90b79d216a36f157201dcbecaaaa6e27f644db941da503fdcdb85ea73d25"
+      "author": "utility03",
+      "title": "文件头部放大镜",
+      "summary": "本地64字节有限签名与扩展名差异线索，不打开文件内容",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "6def90b79d216a36f157201dcbecaaaa6e27f644db941da503fdcdb85ea73d25",
+      "entry_blob_sha": "bdf6b6acaf9b33bbb7007838211622de0a1b4db6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/B/P188.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P189",
-      "candidate": "Euclid vs Stein",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p189-gcd",
-      "entry_sha256": "7d6d6fc7345e4cb219ba3ab5d0ad482417286b52357ea2187698b1de2ac8a096"
+      "author": "systems03",
+      "title": "约数双轨",
+      "summary": "Euclid与Stein BigInt精确最大公约数及分类操作实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "7d6d6fc7345e4cb219ba3ab5d0ad482417286b52357ea2187698b1de2ac8a096",
+      "entry_blob_sha": "bad86c6139170384f570e0cc49004fdf39b4b3f8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/A/P189.md",
+        "_lab/reviews/batch-12/B/P189.md",
+        "_lab/reviews/batch-12/utility03/P189.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P190",
-      "candidate": "Dial vs heap",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p190-dial",
-      "entry_sha256": "13128014cbd8e6749880d2fd893d1179926a3b833b85ba64f2f5c1f1e69d4213"
+      "author": "systems03",
+      "title": "距离桶与堆",
+      "summary": "有界非负整数Dijkstra Dial桶队列与二叉堆真实操作及全距离",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "13128014cbd8e6749880d2fd893d1179926a3b833b85ba64f2f5c1f1e69d4213",
+      "entry_blob_sha": "5596f4e863168614b5a0194435257af5ddef4f49",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/A/P190.md",
+        "_lab/reviews/batch-12/B/P190.md",
+        "_lab/reviews/batch-12/utility03/P190.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P191",
-      "candidate": "Floyd环检测",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p191-cycle",
-      "entry_sha256": "1b63f2b19e58773f457c5a34d7a24efd192693bf7011eab6835041623cee7cf2"
+      "author": "systems03",
+      "title": "快慢指针环岛",
+      "summary": "Floyd函数图真实入环长度、环长、入口及三阶段指针轨迹",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "1b63f2b19e58773f457c5a34d7a24efd192693bf7011eab6835041623cee7cf2",
+      "entry_blob_sha": "e9ddc7278cf6e6bc32db0acd78a81ab8ad60308b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/B/P191.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P192",
-      "candidate": "Karnaugh最小SOP",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p192-kmap",
-      "entry_sha256": "0a7b09cc691d42402996f9934a71356b935514d47723377f612c1fd744e19547"
+      "author": "systems03",
+      "title": "四变量真值棋盘",
+      "summary": "四变量K-map真值表、dont care、精确最小SOP及全格验证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "0a7b09cc691d42402996f9934a71356b935514d47723377f612c1fd744e19547",
+      "entry_blob_sha": "77f45179c04933c563f2e4567ed8d1afc5da8e87",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-12/B/P192.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 15,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

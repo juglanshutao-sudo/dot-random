@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ constant, DC, hand implicant (12.371692ms)
+✔ 120 random ternary tables exhaustive independent minimum-cover DP (858.927308ms)
+✔ invalid (3.586713ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1949.602798
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

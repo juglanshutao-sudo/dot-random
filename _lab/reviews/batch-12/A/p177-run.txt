@@ -1,0 +1,25 @@
+b056d77fc7553868373277b7e296e10186dc3baf09b5d9b90752fceaa6cce521  index.html
+192a87955fe27206d86eabc1b6ed073dd489305f85a0876c230dd24cdd08a0da  model.js
+3211a488d876f586d92d54d7e734bbdb541a0c5695b7668eeafdb5f55f49a0d1  app.js
+6529e07883161d1f907abbed6cca5f015ce1b557227405aadd11cc150ca8b811  evidence/experiment.csv
+PASS boundary and manufactured error
+PASS GS work advantage fixed condition
+PASS grid convergence
+PASS cap explicit
+PASS invalid
+PASS different initial
+6 tests passed
+✔ test.cjs (350.714817ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 384.502414
+/workspace/shared/dot-random-batch-12-reviews/A/P177-independent.py:19: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  d=diags([-1,2,-1],[-1,0,1],shape=(n-1,n-1));A=kronsum(d,d)*n*n
+36 archived + 24 boundary runs; max grid delta 1.7763568394002505e-15 max sparse residual delta 9.094947017729282e-13
+320 all four param change stale clear/recompute, actual cap-limited one sweep, clear blank, reset converged, all cells and traces, no error/network/overflow
+1440 all four param change stale clear/recompute, actual cap-limited one sweep, clear blank, reset converged, all cells and traces, no error/network/overflow

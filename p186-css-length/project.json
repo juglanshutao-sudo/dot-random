@@ -1,1 +1,27 @@
-{"id":"P186","batch_id":"20261230-dot-12","path":"p186-css-length","title":"像素基准尺","summary":"CSS px/rem/em/%两种属性语境的明确基准换算","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P186",
+  "batch_id": "20261230-dot-12",
+  "path": "p186-css-length",
+  "title": "像素基准尺",
+  "summary": "CSS px/rem/em/%两种属性语境的明确基准换算",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "5fca14f46dcee2db2f345491c9f3ae43aa3938dc738b48e78be2485fa0b8fc50",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/B/P186.md"
+  ]
+}

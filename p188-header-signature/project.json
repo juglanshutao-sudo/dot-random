@@ -1,1 +1,27 @@
-{"id":"P188","batch_id":"20261230-dot-12","path":"p188-header-signature","title":"文件头部放大镜","summary":"本地64字节有限签名与扩展名差异线索，不打开文件内容","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P188",
+  "batch_id": "20261230-dot-12",
+  "path": "p188-header-signature",
+  "title": "文件头部放大镜",
+  "summary": "本地64字节有限签名与扩展名差异线索，不打开文件内容",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "6def90b79d216a36f157201dcbecaaaa6e27f644db941da503fdcdb85ea73d25",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/B/P188.md"
+  ]
+}

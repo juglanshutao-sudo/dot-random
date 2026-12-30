@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ font (6.840233ms)
+✔ width (0.216321ms)
+✔ em context (0.108456ms)
+✔ roundtrip (0.099285ms)
+✔ invalid/zero (3.411737ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 892.915295
+
+$ python browser_test.py
+PASS width/font percent/em bases, zero rejection, offline 1440/320

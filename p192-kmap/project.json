@@ -1,1 +1,32 @@
-{"id":"P192","title":"四变量真值棋盘","summary":"四变量K-map真值表、dont care、精确最小SOP及全格验证","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p192-kmap","review":"independent_pending","references":["https://ziyang.eecs.umich.edu/eecs203/lectures/print-eecs203-l6.pdf","https://web.mit.edu/6.111/www/s2007/LECTURES/l2.pdf","https://bob.cs.sonoma.edu/testing/sec-wkswalg.html"]}
+{
+  "id": "P192",
+  "title": "四变量真值棋盘",
+  "summary": "四变量K-map真值表、dont care、精确最小SOP及全格验证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p192-kmap",
+  "references": [
+    "https://ziyang.eecs.umich.edu/eecs203/lectures/print-eecs203-l6.pdf",
+    "https://web.mit.edu/6.111/www/s2007/LECTURES/l2.pdf",
+    "https://bob.cs.sonoma.edu/testing/sec-wkswalg.html"
+  ],
+  "batch_id": "20261230-dot-12",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "0a7b09cc691d42402996f9934a71356b935514d47723377f612c1fd744e19547",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/B/P192.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

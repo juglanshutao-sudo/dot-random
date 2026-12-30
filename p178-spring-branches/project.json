@@ -1,1 +1,31 @@
-{"id": "P178", "batch_id": "20261230-dot-12", "path": "p178-spring-branches", "title": "弹簧支路谱", "summary": "四簧三拓扑等刚度、力与能量核对", "version": "0.1.1", "exploration": false, "demand_evidence": true, "gallery_category": "工程与研究", "entry": "index.html", "readme": "README.md", "status": "author_verified_review_pending", "review_status": "pending", "tests_passed": 6, "screenshots": ["evidence/desktop.png", "evidence/mobile.png"], "evidence": ["evidence/unit-tests.txt", "evidence/browser-tests.txt"]}
+{
+  "id": "P178",
+  "batch_id": "20261230-dot-12",
+  "path": "p178-spring-branches",
+  "title": "弹簧支路谱",
+  "summary": "四簧三拓扑等刚度、力与能量核对",
+  "version": "0.1.1",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "95932d1d6eb9c27f7876ddf06b26f273157b1b496518cb9bb1fb50f85905700c",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/visual03/P178.md"
+  ]
+}

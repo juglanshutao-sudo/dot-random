@@ -1,0 +1,36 @@
+{
+  "id": "P177",
+  "batch_id": "20261230-dot-12",
+  "path": "p177-poisson-sweeps",
+  "title": "网格扫掠实验",
+  "summary": "二维Poisson制造解的Jacobi与Gauss-Seidel迭代实验",
+  "version": "0.1.1",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv"
+  ],
+  "entry_sha256": "b056d77fc7553868373277b7e296e10186dc3baf09b5d9b90752fceaa6cce521",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/A/P177.md",
+    "_lab/reviews/batch-12/B/P177.md",
+    "_lab/reviews/batch-12/root/P177.md"
+  ]
+}

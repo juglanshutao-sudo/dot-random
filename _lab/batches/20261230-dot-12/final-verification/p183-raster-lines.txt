@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ all routes preserve endpoints, length and 8-connectivity (147.319923ms)
+✔ exact nearest center tie accepted, opposite direction sets may differ (0.776143ms)
+✔ all 81x81 cases explicit (1933.304534ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2965.735522
+
+$ python browser_test.py
+1440 PASS independent CSV aggregate UI, endpoint reverse, negative/same-point, invalid, exact CSV
+320 PASS independent CSV aggregate UI, endpoint reverse, negative/same-point, invalid, exact CSV

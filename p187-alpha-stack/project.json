@@ -1,1 +1,27 @@
-{"id":"P187","batch_id":"20261230-dot-12","path":"p187-alpha-stack","title":"叠色透镜","summary":"sRGB直通alpha source-over合成、顺序与黑白底对照","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P187",
+  "batch_id": "20261230-dot-12",
+  "path": "p187-alpha-stack",
+  "title": "叠色透镜",
+  "summary": "sRGB直通alpha source-over合成、顺序与黑白底对照",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "f573e2547b60620b0d6515723d0e3d202eff90fc6147a110c78eeb5a14d6e215",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/B/P187.md"
+  ]
+}

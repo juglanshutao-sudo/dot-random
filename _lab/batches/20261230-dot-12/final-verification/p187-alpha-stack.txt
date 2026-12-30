@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ opaque (12.077008ms)
+✔ two alpha (0.573755ms)
+✔ order (0.127292ms)
+✔ zero (2.018512ms)
+✔ invalid (4.114849ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 807.922868
+
+$ python browser_test.py
+PASS alpha order, flatten, zero/illegal, offline 1440/320

@@ -1,1 +1,27 @@
-{"id":"P185","batch_id":"20261230-dot-12","path":"p185-duration","title":"时长规整台","summary":"ISO8601固定H/M/S纳秒精确规范化，拒绝无锚点日历时长","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P185",
+  "batch_id": "20261230-dot-12",
+  "path": "p185-duration",
+  "title": "时长规整台",
+  "summary": "ISO8601固定H/M/S纳秒精确规范化，拒绝无锚点日历时长",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "65675438f8640541be787cd086a3cf0702bacd1a91bf60e0e010ed2277d44193",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/B/P185.md"
+  ]
+}

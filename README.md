@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十二批 · 20261230-dot-12
+
+**16 个新项目独立评审通过；十二批累计 192 个新项目，另有 1 个历史迁移作品。**
+
+[第十二批账本](_lab/batches/20261230-dot-12/state.json) · [独立评审](_lab/reviews/batch-12/) · [最终回归](_lab/batches/20261230-dot-12/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P177 | [网格扫掠实验](p177-poisson-sweeps/index.html) | 探索研发 | 0.1.1 | 3 |
+| P178 | [弹簧支路谱](p178-spring-branches/index.html) | 普通 | 0.1.1 | 1 |
+| P179 | [反相加权结点](p179-summing-node/index.html) | 普通 | 0.1.1 | 1 |
+| P180 | [梯杆接触力图](p180-contact-ladder/index.html) | 普通 | 0.1.1 | 1 |
+| P181 | [田域分格](p181-rectangle-field/index.html) | 普通 | 0.1.0 | 1 |
+| P182 | [星区观测站](p182-star-parcels/index.html) | 普通 | 0.1.0 | 1 |
+| P183 | [像素轨迹争议室](p183-raster-lines/index.html) | 探索研发 | 0.1.0 | 3 |
+| P184 | [回纹空间图册](p184-hilbert-atlas/index.html) | 普通 | 0.1.0 | 1 |
+| P185 | [时长规整台](p185-duration/index.html) | 普通 | 0.1.0 | 1 |
+| P186 | [像素基准尺](p186-css-length/index.html) | 普通 | 0.1.0 | 1 |
+| P187 | [叠色透镜](p187-alpha-stack/index.html) | 普通 | 0.1.0 | 1 |
+| P188 | [文件头部放大镜](p188-header-signature/index.html) | 普通 | 0.1.0 | 1 |
+| P189 | [约数双轨](p189-gcd/index.html) | 探索研发 | 0.1.0 | 3 |
+| P190 | [距离桶与堆](p190-dial/index.html) | 探索研发 | 0.1.0 | 3 |
+| P191 | [快慢指针环岛](p191-cycle/index.html) | 普通 | 0.1.0 | 1 |
+| P192 | [四变量真值棋盘](p192-kmap/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、15 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十一批 · 20261230-dot-11
 
 **16 个新项目独立评审通过；十一批累计 176 个新项目，另有 1 个历史迁移作品。**

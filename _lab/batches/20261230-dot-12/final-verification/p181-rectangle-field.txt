@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four deterministic unique levels (47.99104ms)
+✔ reject overlap, wrong area, missing (1.452427ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 533.099112
+
+$ python browser_test.py
+1440 PASS four unique levels actual click solve, hint undo remove offline
+320 PASS four unique levels actual click solve, hint undo remove offline

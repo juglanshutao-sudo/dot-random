@@ -1,0 +1,20 @@
+ee6782e806b162ed5134ca58be3ba1838c4c35aec5000fff7c42da070c38b77f  index.html
+2b0250b4d44b381fd3bb06c7d1e7b11626cd8215adbb4d104ca603a5e80604e2  core.js
+810e02ebe6948d9c882fb739d9b63a439f750eb45586e5de19f07fdc16ff609e  ui.js
+✔ four deterministic unique levels (28.037603ms)
+✔ reject overlap, wrong area, missing (2.617165ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 609.345912
+4 unique exact-cover, candidate rows 12
+5 unique exact-cover, candidate rows 18
+6 unique exact-cover, candidate rows 15
+7 unique exact-cover, candidate rows 33
+[{"n": 4, "solution": [[0, 0, 0, 0], [1, 0, 1, 1], [2, 0, 3, 2], [0, 1, 0, 3], [1, 2, 1, 3], [2, 3, 3, 3]]}, {"n": 5, "solution": [[0, 0, 0, 2], [3, 0, 4, 2], [1, 1, 2, 2], [1, 0, 2, 0], [0, 3, 4, 3], [0, 4, 2, 4], [3, 4, 4, 4]]}, {"n": 6, "solution": [[0, 0, 0, 0], [1, 0, 5, 0], [0, 1, 0, 2], [1, 1, 5, 3], [3, 4, 5, 5], [1, 4, 2, 5], [0, 3, 0, 4], [0, 5, 0, 5]]}, {"n": 7, "solution": [[4, 0, 6, 2], [1, 0, 3, 0], [0, 0, 0, 1], [1, 1, 2, 4], [3, 1, 3, 4], [0, 2, 0, 6], [4, 3, 6, 6], [1, 5, 3, 5], [1, 6, 3, 6]]}]
+320 four unique boards manual exact-cover solve, reject whole board, remove/undo/reset/hint
+1440 four unique boards manual exact-cover solve, reject whole board, remove/undo/reset/hint

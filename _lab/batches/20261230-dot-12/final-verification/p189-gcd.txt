@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ hand signed zero, large powers (5.397552ms)
+✔ 200 small independent brute divisors (106.430259ms)
+✔ invalid input (12.419744ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 912.048908
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

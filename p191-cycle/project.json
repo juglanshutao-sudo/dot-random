@@ -1,1 +1,32 @@
-{"id":"P191","title":"快慢指针环岛","summary":"Floyd函数图真实入环长度、环长、入口及三阶段指针轨迹","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p191-cycle","review":"independent_pending","references":["https://people.math.sc.edu/burkardt/py_src/cycle_floyd/cycle_floyd.html","https://ac.cs.princeton.edu/home/AC.pdf","https://www.cs.cmu.edu/~15122/handouts/slides/review/10-linkedlist.pdf"]}
+{
+  "id": "P191",
+  "title": "快慢指针环岛",
+  "summary": "Floyd函数图真实入环长度、环长、入口及三阶段指针轨迹",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p191-cycle",
+  "references": [
+    "https://people.math.sc.edu/burkardt/py_src/cycle_floyd/cycle_floyd.html",
+    "https://ac.cs.princeton.edu/home/AC.pdf",
+    "https://www.cs.cmu.edu/~15122/handouts/slides/review/10-linkedlist.pdf"
+  ],
+  "batch_id": "20261230-dot-12",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "1b63f2b19e58773f457c5a34d7a24efd192693bf7011eab6835041623cee7cf2",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-12/B/P191.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

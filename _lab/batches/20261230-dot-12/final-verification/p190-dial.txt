@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ zero edge, unreachable, stale improvement (24.915108ms)
+✔ 120 generated graphs independent Bellman Ford (410.462917ms)
+✔ invalid weight and empty graph (22.325007ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1914.919474
+
+$ python browser_test.py
+desktop PASS
+mobile PASS
