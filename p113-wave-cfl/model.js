@@ -1,0 +1,7 @@
+(function(g){const n=(x,l,h)=>typeof x==='number'&&Number.isFinite(x)&&x>=l&&x<=h;
+function run(p){const {N,C:requested,T,k,eps}=p;if(!n(N,8,64)||!Number.isInteger(N)||!n(requested,.3,1.2)||!n(T,.02,4)||!n(k,1,N-2)||!Number.isInteger(k)||!n(eps,0,.01))throw Error('参数无效或超范围');let dx=1/N,steps=Math.ceil(T*N/requested-1e-12),dt=T/steps,C=dt*N,cc=C*C,limit=1/Math.cos(Math.PI/(2*N)),x=Array.from({length:N+1},(_,i)=>i/N),mode=x.map(y=>Math.sin(k*Math.PI*y)),high=x.map(y=>Math.sin((N-1)*Math.PI*y));
+const exact=t=>x.map((_,i)=>i===0||i===N?0:mode[i]*Math.cos(k*Math.PI*t)+eps*high[i]*Math.cos((N-1)*Math.PI*t));let prev=exact(0),u=prev.map((a,i)=>i===0||i===N?0:a+cc/2*(prev[i-1]-2*a+prev[i+1])),frames=[];
+function save(v,t){let e=exact(t),rmse=Math.hypot(...v.map((a,i)=>a-e[i]))/Math.sqrt(N-1),max=Math.max(...v.map(Math.abs));if(!Number.isFinite(rmse)||!Number.isFinite(max))throw Error('数值超过有限范围；请缩短终点/降低CFL');frames.push({u:v,e,t,rmse,max})}
+save(prev,0);save(u,steps===1?T:dt);for(let i=2;i<=steps;i++){const z=u.map((a,j)=>j===0||j===N?0:2*a-prev[j]+cc*(u[j-1]-2*a+u[j+1]));prev=u;u=z;save(u,i===steps?T:i*dt)}
+const omega=m=>{const a=C*Math.sin(m*Math.PI/(2*N));return a<=1?2*Math.asin(a)/dt:null};const w=omega(k);return {p,dt,C,limit,steps,x,frames,omega:w,ratio:w===null?null:w/(k*Math.PI),disp:Array.from({length:N-1},(_,i)=>{let m=i+1,v=omega(m);return {m,ratio:v===null?null:v/(m*Math.PI)}})}}
+const api={run};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)

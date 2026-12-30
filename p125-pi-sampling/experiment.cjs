@@ -1,0 +1,1 @@
+const fs=require('fs'),M=require('./model');let data=[8,16,32].map(m=>({m,...M.experiment(64,m),example:{uniform:M.sample(0,m,'uniform'),stratified:M.sample(0,m,'stratified')}}));fs.writeFileSync('evidence/experiment.json',JSON.stringify(data));for(let x of data)console.log(x.m,x.uniform,x.stratified,x.wins)

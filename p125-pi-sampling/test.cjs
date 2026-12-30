@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');
+test('actual budget, one sample per stratum and direct geometry',()=>{for(let s=0;s<30;s++)for(let mode of ['uniform','stratified']){let r=M.sample(s,16,mode);a.equal(r.points.length,256);a.equal(r.hits,r.points.filter(p=>p.x*p.x+p.y*p.y<=1).length);a.equal(r.estimate,4*r.hits/256);a.ok(r.points.every(p=>p.x>=0&&p.x<1&&p.y>=0&&p.y<1));if(mode==='stratified')a.equal(new Set(r.points.map(p=>Math.floor(p.x*16)+':'+Math.floor(p.y*16))).size,256)}});
+test('deterministic and exact sample counts',()=>{a.deepEqual(M.sample(0,4,'uniform'),M.sample(0,4,'uniform'));let r=M.experiment(10,8);a.equal(r.rows.length,10);a.equal(r.rows[0].uniform.n,64);a.equal(r.rows[0].stratified.n,64)});
+test('bad seeds sizes and mode',()=>{a.throws(()=>M.sample(-1,4,'uniform'));a.throws(()=>M.sample(0,0,'uniform'));a.throws(()=>M.sample(0,4,'constructor'));a.throws(()=>M.experiment(0,2))});

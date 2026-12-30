@@ -1,6 +1,6 @@
 {
   "batch_id": "20261230-dot-08",
-  "status": "development_in_progress_not_accepted",
+  "status": "6_source_checkpoints_not_accepted",
   "baseline": "f157b7dff28c0b9f3ebf5ca6ba94dd3e22507b98",
   "target": 16,
   "runner": "Dot only",
@@ -9,7 +9,9 @@
       "id": "P113",
       "candidate": "弦波数值色散实验",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p113-wave-cfl",
+      "entry_sha256": "31c727518aeb778e15039adba7963c3876a81b40f684f1636189ba27a0cc4089"
     },
     {
       "id": "P114",
@@ -33,13 +35,17 @@
       "id": "P117",
       "candidate": "Kakuro交叉求和",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p117-cross-sums",
+      "entry_sha256": "1a085c8dd6ffefe5de4195ea679bf53bf19614a7be4589109e2211bee5655f2d"
     },
     {
       "id": "P118",
       "candidate": "岛桥连通谜题",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p118-island-bridges",
+      "entry_sha256": "f72ef586c46bb8ba640bd585c2ecc9c8237cf2295d51728c2a48a46ed1e61c5b"
     },
     {
       "id": "P119",
@@ -57,13 +63,17 @@
       "id": "P121",
       "candidate": "日志跨度关联",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p121-event-log",
+      "entry_sha256": "5ede1890cbe40f0a19f10ac1e536d8374c7447ef39c99e3b02d8948470276116"
     },
     {
       "id": "P122",
       "candidate": "CIDR子网",
       "exploration": false,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p122-cidr-lab",
+      "entry_sha256": "5e57727d8cd57f6616e68788f0de8a02668c8c59ad1e43179dc87e875c4e4064"
     },
     {
       "id": "P123",
@@ -81,7 +91,9 @@
       "id": "P125",
       "candidate": "分层蒙特卡洛估计",
       "exploration": true,
-      "status": "planned"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p125-pi-sampling",
+      "entry_sha256": "9714f7e68efcd6fc3208ab185c94b120275ae766fd17267eebf25a4baa63997c"
     },
     {
       "id": "P126",

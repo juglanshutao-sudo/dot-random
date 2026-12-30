@@ -1,0 +1,4 @@
+const t=require('node:test'),a=require('node:assert/strict'),c=require('./core')
+t('four originals unique and legal',()=>{for(let i=0;i<c.layouts.length;i++){let p=c.generate(c.layouts[i],c.seeds[i]),s=c.solve(p);a.equal(s.length,1);a.ok(c.valid(p,s[0],true));a.deepEqual(c.degree(p,s[0]),p.target)}})
+t('crosses, island blocking and disconnected false solution',()=>{let p=c.layouts[2],e=c.edges(p);a.ok(e.some(a=>e.some(b=>c.crosses(p,a,b))));a.ok(!c.edges([[0,0],[1,0],[2,0]]).some(e=>e[0]===0&&e[1]===2));let q={points:c.layouts[0],edges:c.edges(c.layouts[0]),target:[1,1,1,1]},cnt=q.edges.map(e=>e[1]-e[0]===1?1:0);a.deepEqual(c.degree(q,cnt),q.target);a.equal(c.valid(q,cnt,true),false)})
+t('partial search and max bridge counts',()=>{let p=c.generate(c.layouts[0],7),s=c.solve(p)[0],m=s.map(v=>Math.min(v,1));a.deepEqual(c.solve(p,m)[0],s);m[0]=3;a.equal(c.valid(p,m),false)})
