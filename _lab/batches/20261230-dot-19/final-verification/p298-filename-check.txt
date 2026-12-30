@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ windows device and extensions (11.853428ms)
+✔ POSIX separators and controls (20.998729ms)
+✔ byte and unit (0.849509ms)
+✔ suffix and portable (0.339612ms)
+✔ invalid special (0.73677ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 956.728212
+
+$ python browser_test.py
+PASS reserved with extension, superscript, UTF8-length boundary, 255-char wrap, trailing space, stale, offline

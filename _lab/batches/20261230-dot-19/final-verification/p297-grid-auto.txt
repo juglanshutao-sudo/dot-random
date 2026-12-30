@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ capacity and collapsed gaps (15.782979ms)
+✔ rows and no items (4.078655ms)
+✔ overflow minimum (0.274679ms)
+✔ exact threshold (0.298161ms)
+✔ bad bounds (0.57416ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3392.824474
+
+$ python browser_test.py
+PASS six native CSS cases incl empty/overflow/large, both widths, stale and invalid

@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十九批 · 20261230-dot-19
+
+**16 个新项目独立评审通过；十九批累计 304 个新项目，另有 1 个历史迁移作品。**
+
+[第十九批账本](_lab/batches/20261230-dot-19/state.json) · [独立评审](_lab/reviews/batch-19/) · [最终回归](_lab/batches/20261230-dot-19/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P289 | [铰支谱收敛](p289-column-spectrum/index.html) | 探索研发 | 0.1.0 | 3 |
+| P290 | [面积惯性主轴谱](p290-principal-area/index.html) | 普通 | 0.1.0 | 1 |
+| P291 | [一端口三种面孔](p291-oneport-equivalent/index.html) | 普通 | 0.1.0 | 1 |
+| P292 | [滚轮轨迹三态](p292-rolling-curve/index.html) | 普通 | 0.1.0 | 1 |
+| P293 | [珠径成环](p293-pearl-loop/index.html) | 普通 | 0.1.0 | 1 |
+| P294 | [横竖争地](p294-domino-duel/index.html) | 普通 | 0.1.0 | 1 |
+| P295 | [散点密度实验](p295-point-dispersal/index.html) | 探索研发 | 0.1.0 | 3 |
+| P296 | [曲率丝带](p296-curvature-ribbon/index.html) | 普通 | 0.1.0 | 1 |
+| P297 | [网格伸缩试验台](p297-grid-auto/index.html) | 普通 | 0.1.0 | 1 |
+| P298 | [文件名通行证](p298-filename-check/index.html) | 普通 | 0.1.0 | 1 |
+| P299 | [柱宽选型实验室](p299-histogram-study/index.html) | 探索研发 | 0.1.0 | 3 |
+| P300 | [空值逻辑显微镜](p300-null-logic/index.html) | 普通 | 0.1.0 | 1 |
+| P301 | [分位数桶尺](p301-histogram-quantile/index.html) | 探索研发 | 0.1.0 | 3 |
+| P302 | [找零不贪心](p302-coin-change/index.html) | 普通 | 0.1.0 | 1 |
+| P303 | [卷积合成台](p303-convolution/index.html) | 普通 | 0.1.0 | 1 |
+| P304 | [算式调度场](p304-shunting-yard/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十八批 · 20261230-dot-18
 
 **16 个新项目独立评审通过；十八批累计 288 个新项目，另有 1 个历史迁移作品。**

@@ -1,1 +1,27 @@
-{"id":"P297","batch_id":"20261230-dot-19","path":"p297-grid-auto","title":"网格伸缩试验台","summary":"auto-fill与auto-fit轨道分配及原生CSS像素对照","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P297",
+  "batch_id": "20261230-dot-19",
+  "path": "p297-grid-auto",
+  "title": "网格伸缩试验台",
+  "summary": "auto-fill与auto-fit轨道分配及原生CSS像素对照",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "706e9162af863eb1063c63523907b303a139ca15172ad0755533c65f18a80fa1",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/B/P297.md"
+  ]
+}

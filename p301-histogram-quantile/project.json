@@ -1,1 +1,36 @@
-{"id":"P301","title":"分位数桶尺","summary":"排序精确分位与固定直方图流式近似误差探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p301-histogram-quantile","review":"independent_pending","references":["https://prometheus.io/docs/practices/histograms/","https://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm","https://prometheus.io/docs/specs/native_histograms/"]}
+{
+  "id": "P301",
+  "title": "分位数桶尺",
+  "summary": "排序精确分位与固定直方图流式近似误差探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p301-histogram-quantile",
+  "references": [
+    "https://prometheus.io/docs/practices/histograms/",
+    "https://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm",
+    "https://prometheus.io/docs/specs/native_histograms/"
+  ],
+  "batch_id": "20261230-dot-19",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "3128a16e3c5cca075b51bfc5c6f96ac723bee27643bdc60be0194823214fda88",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/A/P301.md",
+    "_lab/reviews/batch-19/B/P301.md",
+    "_lab/reviews/batch-19/root/P301.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

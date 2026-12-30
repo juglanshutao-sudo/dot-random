@@ -1,1 +1,27 @@
-{"id":"P298","batch_id":"20261230-dot-19","path":"p298-filename-check","title":"文件名通行证","summary":"跨平台单组件名称文本规则审核与UTF8/UTF16长度","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P298",
+  "batch_id": "20261230-dot-19",
+  "path": "p298-filename-check",
+  "title": "文件名通行证",
+  "summary": "跨平台单组件名称文本规则审核与UTF8/UTF16长度",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "e19748528d781cbf509ee0c05b46d20031867f7f3205906ea634cb09d0656a4f",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/B/P298.md"
+  ]
+}

@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ unknown and false (29.37553ms)
+✔ unknown or true (0.34456ms)
+✔ eq unknown including null null (0.201819ms)
+✔ unary (16.574917ms)
+✔ invalid and where (22.43045ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1841.505615
+
+$ python browser_test.py
+PASS selected AND/OR/=, unary disabled B, WHERE, dual width and offline

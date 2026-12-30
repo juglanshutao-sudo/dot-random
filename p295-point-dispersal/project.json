@@ -1,1 +1,30 @@
-{"id":"P295","path":"p295-point-dispersal","title":"散点密度实验","summary":"等N成对比较均匀随机和硬核最小距离散点，实际最近邻及网格覆盖误差","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P295",
+  "path": "p295-point-dispersal",
+  "title": "散点密度实验",
+  "summary": "等N成对比较均匀随机和硬核最小距离散点，实际最近邻及网格覆盖误差",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-19",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "f55ac96c43a8cfc7384a44a9b1c5015fa2c919fed81472465a2c279a44136835",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/A/P295.md",
+    "_lab/reviews/batch-19/B/P295.md",
+    "_lab/reviews/batch-19/root/P295.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

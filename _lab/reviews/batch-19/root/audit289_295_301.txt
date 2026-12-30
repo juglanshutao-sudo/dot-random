@@ -1,0 +1,9 @@
+P289 2a56e7fa74d6e3510f1253da2e659de96235e5ef977b180026a564507d5fc756 16 {'converged': 16} sine basis trace / final Rayleigh / residual; max discrete difference 1.3322676295501878e-13 max residual 9.895085934745177e-10 observed orders 1.9777725465140559 1.999994563921369
+P295 f55ac96c43a8cfc7384a44a9b1c5015fa2c919fed81472465a2c279a44136835 36 paired, exact LCG acceptance + vectorized nearest and 441 grid points per sample {'rejected': 5779, 'paired': 36, 'minBetter': 36, 'gridBetter': 28}
+P301 3128a16e3c5cca075b51bfc5c6f96ac723bee27643bdc60be0194823214fda88 240 actual streams, 720 quantile checks sorting + independent bisect bin counts {8: [240, 10.989034547070677, 0.446875], 32: [240, 2.429462302710639, 0.18921875], 128: [240, 0.585568116411254, 0.18921875]}
+p289-column-spectrum 320 actual offline PASS
+p295-point-dispersal 320 actual offline PASS
+p301-histogram-quantile 320 actual offline PASS
+p289-column-spectrum 1440 actual offline PASS
+p295-point-dispersal 1440 actual offline PASS
+p301-histogram-quantile 1440 actual offline PASS

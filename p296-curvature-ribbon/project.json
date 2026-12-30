@@ -1,1 +1,26 @@
-{"id":"P296","path":"p296-curvature-ribbon","title":"曲率丝带","summary":"Euler螺线归一化曲率线性变化，Simpson积分与独立高精度核验","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P296",
+  "path": "p296-curvature-ribbon",
+  "title": "曲率丝带",
+  "summary": "Euler螺线归一化曲率线性变化，Simpson积分与独立高精度核验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-19",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "b65767722624fb6c40c9cec40b13e301115a24ca68b5fb7298b7b04ba91c0636",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/A/P296.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ Simpson against independent integrated Taylor series (25.784847ms)
+✔ extremes and straight (5.696464ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 806.812036
+
+$ python browser_test.py
+1440 PASS 24 high precision integral cases, straight line and SVG
+320 PASS 24 high precision integral cases, straight line and SVG

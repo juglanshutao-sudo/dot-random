@@ -1,1 +1,31 @@
-{"id":"P299","batch_id":"20261230-dot-19","path":"p299-histogram-study","title":"柱宽选型实验室","summary":"Sturges与FD真实216组直方图密度ISE比较和独立积分核验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P299",
+  "batch_id": "20261230-dot-19",
+  "path": "p299-histogram-study",
+  "title": "柱宽选型实验室",
+  "summary": "Sturges与FD真实216组直方图密度ISE比较和独立积分核验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "f6e877704c122a29fb209765112d1c32e3be2ae4cc1c0c9d2677ff4512b5f453",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/A/P299.md",
+    "_lab/reviews/batch-19/B/P299.md",
+    "_lab/reviews/batch-19/root/P299.md"
+  ]
+}

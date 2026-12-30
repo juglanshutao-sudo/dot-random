@@ -1,0 +1,31 @@
+{
+  "id": "P292",
+  "batch_id": "20261230-dot-19",
+  "path": "p292-rolling-curve",
+  "title": "滚轮轨迹三态",
+  "summary": "纯滚动轮上描点的短幅、标准、长幅摆线及速度叠加",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "0889ffaa86ce7fbf7fa6c4974f3b4dcbd2a0e727f8271a83dff7c0d97ac3ffa1",
+  "reviewers": [
+    "utility03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/utility03/P292.md"
+  ]
+}

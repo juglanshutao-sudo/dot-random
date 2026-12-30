@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ rank convention, bin and error exact sorting (84.281596ms)
+✔ boundary, tie and rejection (4.035607ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 314.691677
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

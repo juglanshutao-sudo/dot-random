@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ independent BFS all small coin subsets (93.261916ms)
+✔ counterexample and impossible (0.507829ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 588.70815
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

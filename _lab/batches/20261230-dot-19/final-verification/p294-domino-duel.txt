@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ independent array oracle across four boards both players (35.402281ms)
+✔ no legal wrap or overlap (0.496243ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 805.349464
+
+$ python browser_test.py
+1440 PASS all four complete optimal duels
+320 PASS all four complete optimal duels

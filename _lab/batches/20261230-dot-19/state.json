@@ -1,131 +1,382 @@
 {
   "batch_id": "20261230-dot-19",
-  "status": "in_progress_not_accepted",
-  "base_commit": "12638b875b37db2fbd4bb0bf6220259826d2a2f1",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "12638b875b37db2fbd4bb0bf6220259826d2a2f1",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P289",
-      "concept": "Ideal column eigenvalue finite difference convergence",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p289-column-spectrum",
-      "entry_sha256": "2a56e7fa74d6e3510f1253da2e659de96235e5ef977b180026a564507d5fc756"
+      "author": "mechanics03",
+      "title": "铰支谱收敛",
+      "summary": "理想铰支柱无量纲Euler最低特征值的有限差分逆迭代与网格收敛探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2a56e7fa74d6e3510f1253da2e659de96235e5ef977b180026a564507d5fc756",
+      "entry_blob_sha": "4320407c51bea779647885c77ec1b74d4382c8c8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/A/P289.md",
+        "_lab/reviews/batch-19/B/P289.md",
+        "_lab/reviews/batch-19/root/P289.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P290",
-      "concept": "Area inertia principal axes",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p290-principal-area",
-      "entry_sha256": "905e7f9b911cccfed208afef5b6acc53ba68a7ddb46e117a3af6c44ca5581dfc"
+      "author": "mechanics03",
+      "title": "面积惯性主轴谱",
+      "summary": "平面面积惯性张量坐标旋转、主轴主值与各向同性退化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "905e7f9b911cccfed208afef5b6acc53ba68a7ddb46e117a3af6c44ca5581dfc",
+      "entry_blob_sha": "c5e74244b3a61cef0097c0045482651fca676c3f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/visual03/P290.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P291",
-      "concept": "Thevenin Norton one-port",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p291-oneport-equivalent",
-      "entry_sha256": "2c5e4bc164f4aa4369d9011d776105ef68e7eb926d3629e6ce1afa3d69ed0af6"
+      "author": "mechanics03",
+      "title": "一端口三种面孔",
+      "summary": "理想直流源一端口Thevenin/Norton与原节点法的负载、开短路核对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2c5e4bc164f4aa4369d9011d776105ef68e7eb926d3629e6ce1afa3d69ed0af6",
+      "entry_blob_sha": "9f51a1b81ce2da60882ae87a57ef4b70ad315a98",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/visual03/P291.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P292",
-      "concept": "Rolling wheel cycloid",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "path": "p292-rolling-curve",
+      "author": "mechanics03",
+      "title": "滚轮轨迹三态",
+      "summary": "纯滚动轮上描点的短幅、标准、长幅摆线及速度叠加",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "0889ffaa86ce7fbf7fa6c4974f3b4dcbd2a0e727f8271a83dff7c0d97ac3ffa1",
+      "entry_blob_sha": "249a3e47e11085c035e3742ff7d375576629ac4e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "utility03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/utility03/P292.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P293",
-      "concept": "Masyu",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p293-pearl-loop",
-      "entry_sha256": "c4556128eb538a5a22462e3757bbeacbde4a5b3cfbc1a26c08ca90187bcf50aa"
+      "author": "visual03",
+      "title": "珠径成环",
+      "summary": "黑白珠路径单闭环四原创唯一关卡，提示撤销",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c4556128eb538a5a22462e3757bbeacbde4a5b3cfbc1a26c08ca90187bcf50aa",
+      "entry_blob_sha": "f6b09867606bd98bce39fc2956a857ccf9b8bd64",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/A/P293.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P294",
-      "concept": "Domineering",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p294-domino-duel",
-      "entry_sha256": "be46e4cfc7458f7a4f5add28c6fc863d2e483bc4dba7efd81fa7215934866d95"
+      "author": "visual03",
+      "title": "横竖争地",
+      "summary": "四原创Domineering残局同屏对弈和完整minimax提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "be46e4cfc7458f7a4f5add28c6fc863d2e483bc4dba7efd81fa7215934866d95",
+      "entry_blob_sha": "e8658356553f248a1b97a7b60e1a6ff15f0b4379",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/A/P294.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P295",
-      "concept": "Poisson disk sampling dispersion",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p295-point-dispersal",
-      "entry_sha256": "f55ac96c43a8cfc7384a44a9b1c5015fa2c919fed81472465a2c279a44136835"
+      "author": "visual03",
+      "title": "散点密度实验",
+      "summary": "等N成对比较均匀随机和硬核最小距离散点，实际最近邻及网格覆盖误差",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f55ac96c43a8cfc7384a44a9b1c5015fa2c919fed81472465a2c279a44136835",
+      "entry_blob_sha": "d27c2d8702dad4b103b9d931461b1a75d8a46a3c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/A/P295.md",
+        "_lab/reviews/batch-19/B/P295.md",
+        "_lab/reviews/batch-19/root/P295.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P296",
-      "concept": "Clothoid curve",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p296-curvature-ribbon",
-      "entry_sha256": "b65767722624fb6c40c9cec40b13e301115a24ca68b5fb7298b7b04ba91c0636"
+      "author": "visual03",
+      "title": "曲率丝带",
+      "summary": "Euler螺线归一化曲率线性变化，Simpson积分与独立高精度核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "b65767722624fb6c40c9cec40b13e301115a24ca68b5fb7298b7b04ba91c0636",
+      "entry_blob_sha": "931cf297f2c8c4275ffe0f3488cfc0bde792ea11",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/A/P296.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P297",
-      "concept": "CSS grid auto-fit / auto-fill",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p297-grid-auto",
-      "entry_sha256": "706e9162af863eb1063c63523907b303a139ca15172ad0755533c65f18a80fa1"
+      "author": "utility03",
+      "title": "网格伸缩试验台",
+      "summary": "auto-fill与auto-fit轨道分配及原生CSS像素对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "706e9162af863eb1063c63523907b303a139ca15172ad0755533c65f18a80fa1",
+      "entry_blob_sha": "da11830a558609d27293f4847064f241896748dd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/B/P297.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P298",
-      "concept": "Portable filename validation",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p298-filename-check",
-      "entry_sha256": "e19748528d781cbf509ee0c05b46d20031867f7f3205906ea634cb09d0656a4f"
+      "author": "utility03",
+      "title": "文件名通行证",
+      "summary": "跨平台单组件名称文本规则审核与UTF8/UTF16长度",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e19748528d781cbf509ee0c05b46d20031867f7f3205906ea634cb09d0656a4f",
+      "entry_blob_sha": "970dce515007361eb73ac1b03522cef43c13b4a1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/B/P298.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P299",
-      "concept": "Histogram bin density experiment",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p299-histogram-study",
-      "entry_sha256": "f6e877704c122a29fb209765112d1c32e3be2ae4cc1c0c9d2677ff4512b5f453"
+      "author": "utility03",
+      "title": "柱宽选型实验室",
+      "summary": "Sturges与FD真实216组直方图密度ISE比较和独立积分核验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f6e877704c122a29fb209765112d1c32e3be2ae4cc1c0c9d2677ff4512b5f453",
+      "entry_blob_sha": "b84fbd73ed39aed75722207f131ad2414defc92b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/A/P299.md",
+        "_lab/reviews/batch-19/B/P299.md",
+        "_lab/reviews/batch-19/root/P299.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P300",
-      "concept": "SQL NULL logic",
-      "status": "planned_not_accepted",
-      "exploration": false
+      "path": "p300-null-logic",
+      "author": "utility03",
+      "title": "空值逻辑显微镜",
+      "summary": "SQL限定三值逻辑与WHERE真实SQLite oracle",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "0a8a3adcd71460bec1f8cd0d1254eeae9aa14ea58b6dbeff2e97a97fb1a0dc43",
+      "entry_blob_sha": "236c6382583d36be2e82cc0445d97ae518d326cf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/B/P300.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P301",
-      "concept": "Stream quantile histogram experiment",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p301-histogram-quantile",
-      "entry_sha256": "3128a16e3c5cca075b51bfc5c6f96ac723bee27643bdc60be0194823214fda88"
+      "author": "systems03",
+      "title": "分位数桶尺",
+      "summary": "排序精确分位与固定直方图流式近似误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3128a16e3c5cca075b51bfc5c6f96ac723bee27643bdc60be0194823214fda88",
+      "entry_blob_sha": "c7e15d9da9aca3b75fc4877ed83f8618ec83a94a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/A/P301.md",
+        "_lab/reviews/batch-19/B/P301.md",
+        "_lab/reviews/batch-19/root/P301.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P302",
-      "concept": "Minimum coin change",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p302-coin-change",
-      "entry_sha256": "5781bb9781bfbac368b584519efe08cc84493281421c36860add5e7267c25c36"
+      "author": "systems03",
+      "title": "找零不贪心",
+      "summary": "最少硬币找零DP与贪心反例真实组合",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5781bb9781bfbac368b584519efe08cc84493281421c36860add5e7267c25c36",
+      "entry_blob_sha": "842e8b32689c14254ad2b2cf01fae6f98a6b65e5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/B/P302.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P303",
-      "concept": "Linear FFT convolution",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p303-convolution",
-      "entry_sha256": "8f03c6b966532e8b80fcd3349f79a53793a82052c156305e17e7713dd0638848"
+      "author": "systems03",
+      "title": "卷积合成台",
+      "summary": "直接离散线性卷积与补零复数FFT真实对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "8f03c6b966532e8b80fcd3349f79a53793a82052c156305e17e7713dd0638848",
+      "entry_blob_sha": "98f4a2cc3a68c8291fbeb690c634c7b0815759d3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/B/P303.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P304",
-      "concept": "Shunting-yard expressions",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p304-shunting-yard",
-      "entry_sha256": "dfde151b2ec4f3f19ddde9c3ca56b748f8a0fedeec0106fe64f590d28bc12605"
+      "author": "systems03",
+      "title": "算式调度场",
+      "summary": "Shunting-yard显式算术子集与一元符号后缀栈解析",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "dfde151b2ec4f3f19ddde9c3ca56b748f8a0fedeec0106fe64f590d28bc12605",
+      "entry_blob_sha": "376cefe380139f64d2a735cdbf9d81682173ca01",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-19/B/P304.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

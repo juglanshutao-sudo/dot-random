@@ -1,1 +1,31 @@
-{"id":"P291","batch_id":"20261230-dot-19","path":"p291-oneport-equivalent","title":"一端口三种面孔","summary":"理想直流源一端口Thevenin/Norton与原节点法的负载、开短路核对","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P291",
+  "batch_id": "20261230-dot-19",
+  "path": "p291-oneport-equivalent",
+  "title": "一端口三种面孔",
+  "summary": "理想直流源一端口Thevenin/Norton与原节点法的负载、开短路核对",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "2c5e4bc164f4aa4369d9011d776105ef68e7eb926d3629e6ce1afa3d69ed0af6",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/visual03/P291.md"
+  ]
+}

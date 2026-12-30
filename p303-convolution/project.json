@@ -1,1 +1,32 @@
-{"id":"P303","title":"卷积合成台","summary":"直接离散线性卷积与补零复数FFT真实对照","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p303-convolution","review":"independent_pending","references":["https://cisp.ece.missouri.edu/teaching/teaching/ee307/ECE4830Ch6.pdf","https://spinlab.wpi.edu/courses/ece503_2012/3transforms.pdf","https://ocw.tau.edu.ng/resources/res-6-008-digital-signal-processing-spring-2011/video-lectures/lecture-10-circular-convolution/"]}
+{
+  "id": "P303",
+  "title": "卷积合成台",
+  "summary": "直接离散线性卷积与补零复数FFT真实对照",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p303-convolution",
+  "references": [
+    "https://cisp.ece.missouri.edu/teaching/teaching/ee307/ECE4830Ch6.pdf",
+    "https://spinlab.wpi.edu/courses/ece503_2012/3transforms.pdf",
+    "https://ocw.tau.edu.ng/resources/res-6-008-digital-signal-processing-spring-2011/video-lectures/lecture-10-circular-convolution/"
+  ],
+  "batch_id": "20261230-dot-19",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "8f03c6b966532e8b80fcd3349f79a53793a82052c156305e17e7713dd0638848",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/B/P303.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

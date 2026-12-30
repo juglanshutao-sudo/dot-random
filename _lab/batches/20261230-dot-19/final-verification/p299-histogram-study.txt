@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ uniform perfect bin counts (8.754104ms)
+✔ triangle single bin (0.267976ms)
+✔ mixture single bin (2.975965ms)
+✔ zero IQR fallback (0.44998ms)
+✔ edge and strict seed (1.178277ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1005.96282
+
+$ python browser_test.py
+PASS true charts and common scale, JSON export 512 samples, stale/blank, offline dual widths

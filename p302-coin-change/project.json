@@ -1,1 +1,32 @@
-{"id":"P302","title":"找零不贪心","summary":"最少硬币找零DP与贪心反例真实组合","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p302-coin-change","review":"independent_pending","references":["https://zoo.cs.yale.edu/classes/cs201/topics/topic-making-change.pdf","https://cseweb.ucsd.edu/classes/fa02/cse202-b/c10greedy.pdf","https://personal.utdallas.edu/~chandra/documents/6363/Lec-10.pdf"]}
+{
+  "id": "P302",
+  "title": "找零不贪心",
+  "summary": "最少硬币找零DP与贪心反例真实组合",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p302-coin-change",
+  "references": [
+    "https://zoo.cs.yale.edu/classes/cs201/topics/topic-making-change.pdf",
+    "https://cseweb.ucsd.edu/classes/fa02/cse202-b/c10greedy.pdf",
+    "https://personal.utdallas.edu/~chandra/documents/6363/Lec-10.pdf"
+  ],
+  "batch_id": "20261230-dot-19",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "5781bb9781bfbac368b584519efe08cc84493281421c36860add5e7267c25c36",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/B/P302.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

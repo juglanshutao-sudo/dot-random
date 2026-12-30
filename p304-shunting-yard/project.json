@@ -1,1 +1,32 @@
-{"id":"P304","title":"算式调度场","summary":"Shunting-yard显式算术子集与一元符号后缀栈解析","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p304-shunting-yard","review":"independent_pending","references":["https://mathcenter.oxford.emory.edu/site/cs171/shuntingYardAlgorithm/","https://www.engr.mun.ca/~theo/Misc/exp_parsing.htm","https://ocw.mit.edu/courses/6-087-practical-programming-in-c-january-iap-2010/afdb632076595f216692b04cafae216c_MIT6_087IAP10_lec07.pdf"]}
+{
+  "id": "P304",
+  "title": "算式调度场",
+  "summary": "Shunting-yard显式算术子集与一元符号后缀栈解析",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p304-shunting-yard",
+  "references": [
+    "https://mathcenter.oxford.emory.edu/site/cs171/shuntingYardAlgorithm/",
+    "https://www.engr.mun.ca/~theo/Misc/exp_parsing.htm",
+    "https://ocw.mit.edu/courses/6-087-practical-programming-in-c-january-iap-2010/afdb632076595f216692b04cafae216c_MIT6_087IAP10_lec07.pdf"
+  ],
+  "batch_id": "20261230-dot-19",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "dfde151b2ec4f3f19ddde9c3ca56b748f8a0fedeec0106fe64f590d28bc12605",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-19/B/P304.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
