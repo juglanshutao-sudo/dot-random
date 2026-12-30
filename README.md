@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第十八批 · 20261230-dot-18
+
+**16 个新项目独立评审通过；十八批累计 288 个新项目，另有 1 个历史迁移作品。**
+
+[第十八批账本](_lab/batches/20261230-dot-18/state.json) · [独立评审](_lab/reviews/batch-18/) · [最终回归](_lab/batches/20261230-dot-18/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P273 | [主元选择实验](p273-pivot-choice/index.html) | 探索研发 | 0.1.0 | 3 |
+| P274 | [基座振动传递](p274-base-motion/index.html) | 普通 | 0.1.0 | 1 |
+| P275 | [异步转矩滑差谱](p275-slip-curve/index.html) | 普通 | 0.1.0 | 1 |
+| P276 | [挖孔薄板质量惯量](p276-cutout-mass/index.html) | 普通 | 0.1.0 | 1 |
+| P277 | [瞭望花园](p277-visibility-garden/index.html) | 普通 | 0.1.0 | 1 |
+| P278 | [跳珠之径](p278-peg-jump/index.html) | 普通 | 0.1.0 | 1 |
+| P279 | [鞍点分岔](p279-saddle-decider/index.html) | 探索研发 | 0.1.0 | 3 |
+| P280 | [比距之圆](p280-ratio-locus/index.html) | 普通 | 0.1.0 | 1 |
+| P281 | [圆角缩放验算台](p281-radius-scale/index.html) | 普通 | 0.1.1 | 1 |
+| P282 | [时间戳归一台](p282-rfc3339/index.html) | 普通 | 0.1.0 | 1 |
+| P283 | [断行代价实验室](p283-word-wrap/index.html) | 探索研发 | 0.1.0 | 3 |
+| P284 | [忽略规则预演台](p284-ignore-preview/index.html) | 普通 | 0.1.0 | 1 |
+| P285 | [消差实验台](p285-stream-variance/index.html) | 探索研发 | 0.1.1 | 3 |
+| P286 | [区间极值树](p286-segment-tree/index.html) | 普通 | 0.1.0 | 1 |
+| P287 | [二元逻辑证书](p287-two-sat/index.html) | 普通 | 0.1.0 | 1 |
+| P288 | [素数筛网](p288-sieve/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第十七批 · 20261230-dot-17
 
 **16 个新项目独立评审通过；十七批累计 272 个新项目，另有 1 个历史迁移作品。**

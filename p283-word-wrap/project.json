@@ -1,1 +1,31 @@
-{"id":"P283","batch_id":"20261230-dot-18","path":"p283-word-wrap","title":"断行代价实验室","summary":"贪心与DP最优行平方余量432组，真实小例穷举与代价实验","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P283",
+  "batch_id": "20261230-dot-18",
+  "path": "p283-word-wrap",
+  "title": "断行代价实验室",
+  "summary": "贪心与DP最优行平方余量432组，真实小例穷举与代价实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "f511dad45cac07e4475565dc0f9eb7375172b4a547be35f422b2f4eb65697cdb",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/A/P283.md",
+    "_lab/reviews/batch-18/B/P283.md",
+    "_lab/reviews/batch-18/root/P283.md"
+  ]
+}

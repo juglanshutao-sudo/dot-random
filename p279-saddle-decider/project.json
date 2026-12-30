@@ -1,1 +1,30 @@
-{"id":"P279","path":"p279-saddle-decider","title":"鞍点分岔","summary":"固定配对与渐近判别器对照156双线性鞍点样本，独立导数真值","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"游戏与视觉","status":"author_tested_review_pending"}
+{
+  "id": "P279",
+  "path": "p279-saddle-decider",
+  "title": "鞍点分岔",
+  "summary": "固定配对与渐近判别器对照156双线性鞍点样本，独立导数真值",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "游戏与视觉",
+  "status": "independently_reviewed_delivery_snapshot",
+  "batch_id": "20261230-dot-18",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "250133e2c46d5f7256e32c1dca7b21cbf88adc4e1488c484bc090c1d11aea372",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/A/P279.md",
+    "_lab/reviews/batch-18/B/P279.md",
+    "_lab/reviews/batch-18/root/P279.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

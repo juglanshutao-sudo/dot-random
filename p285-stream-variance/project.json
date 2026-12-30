@@ -1,1 +1,36 @@
-{"id":"P285","title":"消差实验台","summary":"Welford与朴素流式方差真实消差及精确binary64有理参照","version":"0.1.1","exploration":true,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p285-stream-variance","review":"independent_pending","references":["https://math.pku.edu.cn/teachers/litj/notes/numer_anal/AmerStat_37_242_Chan_Variance.pdf","https://www.tandfonline.com/doi/full/10.1080/00401706.1962.10490022","https://www.cambridge.org/core/journals/experimental-agriculture/article/abs/calculators-how-to-get-the-answers-right/704171CAABE9EDC9039EA20D778CBF73"]}
+{
+  "id": "P285",
+  "title": "消差实验台",
+  "summary": "Welford与朴素流式方差真实消差及精确binary64有理参照",
+  "version": "0.1.1",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p285-stream-variance",
+  "references": [
+    "https://math.pku.edu.cn/teachers/litj/notes/numer_anal/AmerStat_37_242_Chan_Variance.pdf",
+    "https://www.tandfonline.com/doi/full/10.1080/00401706.1962.10490022",
+    "https://www.cambridge.org/core/journals/experimental-agriculture/article/abs/calculators-how-to-get-the-answers-right/704171CAABE9EDC9039EA20D778CBF73"
+  ],
+  "batch_id": "20261230-dot-18",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/A/P285.md",
+    "_lab/reviews/batch-18/B/P285.md",
+    "_lab/reviews/batch-18/root/P285.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

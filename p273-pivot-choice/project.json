@@ -1,1 +1,37 @@
-{"id":"P273","batch_id":"20261230-dot-18","path":"p273-pivot-choice","title":"主元选择实验","summary":"高斯消元选与不选部分主元的真实增长、残差和制造解误差探索","version":"0.1.0","exploration":true,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt","evidence/experiment.csv","evidence/experiment.json"]}
+{
+  "id": "P273",
+  "batch_id": "20261230-dot-18",
+  "path": "p273-pivot-choice",
+  "title": "主元选择实验",
+  "summary": "高斯消元选与不选部分主元的真实增长、残差和制造解误差探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.csv",
+    "evidence/experiment.json"
+  ],
+  "entry_sha256": "2f38095bbf988f9635d0cb50988693998928d820f0f8b0b53f594874c4dd879d",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/A/P273.md",
+    "_lab/reviews/batch-18/B/P273.md",
+    "_lab/reviews/batch-18/root/P273.md"
+  ]
+}

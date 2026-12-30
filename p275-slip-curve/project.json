@@ -1,1 +1,31 @@
-{"id":"P275","batch_id":"20261230-dot-18","path":"p275-slip-curve","title":"异步转矩滑差谱","summary":"理想感应电机同步速、滑差、简化归一化转矩与峰值条件","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P275",
+  "batch_id": "20261230-dot-18",
+  "path": "p275-slip-curve",
+  "title": "异步转矩滑差谱",
+  "summary": "理想感应电机同步速、滑差、简化归一化转矩与峰值条件",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "7749dd263e9bcdea4dbe8e8ad17fa21bdffba8cedf103f1bb4a66a8e359f980e",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/visual03/P275.md"
+  ]
+}

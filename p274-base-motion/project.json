@@ -1,1 +1,31 @@
-{"id":"P274","batch_id":"20261230-dot-18","path":"p274-base-motion","title":"基座振动传递","summary":"基座激励单自由度绝对/相对位移传递率、相位及无阻尼共振边界","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P274",
+  "batch_id": "20261230-dot-18",
+  "path": "p274-base-motion",
+  "title": "基座振动传递",
+  "summary": "基座激励单自由度绝对/相对位移传递率、相位及无阻尼共振边界",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "e2b96e804a5e19fd0d70aacf9ac814300c37a85db24d24e95ca1f84b954ce825",
+  "reviewers": [
+    "visual03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/visual03/P274.md"
+  ]
+}

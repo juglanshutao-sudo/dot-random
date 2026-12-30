@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ cross date (1.87805ms)
+✔ nano pre epoch (1.017198ms)
+✔ calendar (0.443115ms)
+✔ offset (0.44297ms)
+✔ unsupported and bounds (0.321456ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 248.95988
+
+$ python browser_test.py
+PASS cross-date offset, exact negative nanosecond, leap/unknown offset/calendar rejected, offline dual widths

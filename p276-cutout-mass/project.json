@@ -1,1 +1,31 @@
-{"id":"P276","batch_id":"20261230-dot-18","path":"p276-cutout-mass","title":"挖孔薄板质量惯量","summary":"矩形薄板减两类孔洞的质量质心、质量惯量和平行轴独立核验","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"工程与研究","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":6,"screenshots":["evidence/desktop.png","evidence/mobile.png"],"evidence":["evidence/unit-tests.txt","evidence/browser-tests.txt"]}
+{
+  "id": "P276",
+  "batch_id": "20261230-dot-18",
+  "path": "p276-cutout-mass",
+  "title": "挖孔薄板质量惯量",
+  "summary": "矩形薄板减两类孔洞的质量质心、质量惯量和平行轴独立核验",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 6,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "303e9af647805b631556728ea6069efaa8fae0750d619a6cf5cd3dbfd632cd8c",
+  "reviewers": [
+    "systems03"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/systems03/P276.md"
+  ]
+}

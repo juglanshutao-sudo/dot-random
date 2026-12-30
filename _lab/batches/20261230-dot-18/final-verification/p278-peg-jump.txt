@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ four reverse-generated distinct boards solvable (17.664416ms)
+✔ illegal and dead end (0.460618ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 488.357462
+
+$ python browser_test.py
+1440 PASS four complete jump paths, hint undo
+320 PASS four complete jump paths, hint undo

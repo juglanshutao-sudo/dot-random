@@ -1,0 +1,16 @@
+$ node --test test.cjs
+✔ exact simple rational, floating cancellation (6.878961ms)
+✔ generated deterministic, invalid (6.586163ms)
+✔ cancellation below former bound and subnormal inputs (2.324941ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 926.87703
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

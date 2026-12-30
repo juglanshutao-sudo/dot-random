@@ -1,0 +1,20 @@
+$ node --test test.cjs
+PASS DC transfer
+PASS undamped resonance
+PASS damped resonance
+PASS cross at sqrt2
+PASS undamped above
+PASS bounds
+6 passed
+✔ test.cjs (301.308783ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 349.3097
+
+$ python browser_test.py
+PASS offline 1440/320 resonance undefined, unity crossing, extreme damping, SVG labels, stale clear and reset

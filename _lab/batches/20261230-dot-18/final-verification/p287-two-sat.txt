@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ truth table and contradiction paths (124.048747ms)
+✔ unit and empty and invalid (3.094995ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 566.217352
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

@@ -1,1 +1,27 @@
-{"id":"P284","batch_id":"20261230-dot-18","path":"p284-ignore-preview","title":"忽略规则预演台","summary":"有限根.gitignore通配、否定与祖先目录屏蔽模拟及真实临时仓库oracle","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"效率工具","entry":"index.html","readme":"README.md","status":"author_verified_review_pending","review_status":"pending","tests_passed":5,"screenshots":["evidence/desktop.png","evidence/mobile.png"]}
+{
+  "id": "P284",
+  "batch_id": "20261230-dot-18",
+  "path": "p284-ignore-preview",
+  "title": "忽略规则预演台",
+  "summary": "有限根.gitignore通配、否定与祖先目录屏蔽模拟及真实临时仓库oracle",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "效率工具",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
+  "tests_passed": 5,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "1b4a9938281e6837fae04e4d373d9bb7f400502c35900322ba368232b0d55438",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/B/P284.md"
+  ]
+}

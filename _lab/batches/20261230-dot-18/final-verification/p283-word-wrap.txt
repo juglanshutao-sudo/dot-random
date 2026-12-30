@@ -1,0 +1,17 @@
+$ node --test model.test.cjs
+✔ counterexample last free (3.631955ms)
+✔ last line cost (0.247107ms)
+✔ fitting (4.846851ms)
+✔ ties (1.782716ms)
+✔ invalid (3.868943ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 608.82545
+
+$ python browser_test.py
+PASS seeded strict improvement, last-line mode, raw JSON export, long word dual widths, invalid, offline

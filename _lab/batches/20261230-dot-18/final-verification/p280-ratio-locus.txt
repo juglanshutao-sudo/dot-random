@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ circle/line ratio points and reciprocal (4.903819ms)
+✔ exact line and limits (1.233723ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 167.33223
+
+$ python browser_test.py
+1440 PASS 40 ratios, line and SVG export
+320 PASS 40 ratios, line and SVG export

@@ -1,1 +1,32 @@
-{"id":"P287","title":"二元逻辑证书","summary":"2-SAT蕴含图SCC赋值或双向冲突路径","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p287-two-sat","review":"independent_pending","references":["https://www.cs.ox.ac.uk/people/james.worrell/lecture04.pdf","https://www.khoury.northeastern.edu/home/pete/courses/Computer-Aided-Reasoning/2022-Fall/L8.pdf","https://users.ece.utexas.edu/~garg/publicCompanion/chapter18-classical.html"]}
+{
+  "id": "P287",
+  "title": "二元逻辑证书",
+  "summary": "2-SAT蕴含图SCC赋值或双向冲突路径",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p287-two-sat",
+  "references": [
+    "https://www.cs.ox.ac.uk/people/james.worrell/lecture04.pdf",
+    "https://www.khoury.northeastern.edu/home/pete/courses/Computer-Aided-Reasoning/2022-Fall/L8.pdf",
+    "https://users.ece.utexas.edu/~garg/publicCompanion/chapter18-classical.html"
+  ],
+  "batch_id": "20261230-dot-18",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "a66212e9b3ab82adf27fd9b04d32d31cbfcc46cf56c313d5102615297ae81c84",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/B/P287.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

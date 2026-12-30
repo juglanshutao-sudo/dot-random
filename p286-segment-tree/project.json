@@ -1,1 +1,32 @@
-{"id":"P286","title":"区间极值树","summary":"线段树动态点更新与区间min/max真实访问轨迹","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p286-segment-tree","review":"independent_pending","references":["https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/SegmentTree.html","https://courses.physics.illinois.edu/cs491cap/fa2019/transcripts/segment-trees/","https://people.cs.nycu.edu.tw/~mjkao/CourseMaterial/113-1-algo/Prog-3-SegmentTree-v3.pdf"]}
+{
+  "id": "P286",
+  "title": "区间极值树",
+  "summary": "线段树动态点更新与区间min/max真实访问轨迹",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p286-segment-tree",
+  "references": [
+    "https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/SegmentTree.html",
+    "https://courses.physics.illinois.edu/cs491cap/fa2019/transcripts/segment-trees/",
+    "https://people.cs.nycu.edu.tw/~mjkao/CourseMaterial/113-1-algo/Prog-3-SegmentTree-v3.pdf"
+  ],
+  "batch_id": "20261230-dot-18",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "3adaa75fb143900269de433496484729a9f5c79805e8ac9bf290f44e0c1c4501",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/B/P286.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

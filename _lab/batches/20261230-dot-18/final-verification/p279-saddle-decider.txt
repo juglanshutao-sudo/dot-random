@@ -1,0 +1,15 @@
+$ node --test test.cjs
+✔ all seeded integer cells versus independent oracle (5.531462ms)
+✔ opposite topologies and exact tie (1.746434ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 599.098825
+
+$ python browser_test.py
+1440 PASS 156 selections and exact CSV download
+320 PASS 156 selections and exact CSV download

@@ -1,0 +1,18 @@
+$ node --test model.test.cjs
+✔ all corners (8.643078ms)
+✔ asymmetric (0.255845ms)
+✔ no overlap (0.113011ms)
+✔ zero (3.271229ms)
+✔ invalid (0.445715ms)
+✔ diagonal overlap must satisfy all corner ellipses (0.685236ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 305.69653
+
+$ python browser_test.py
+PASS native hit-test overlap/no overlap/extreme, invalid, offline dual widths

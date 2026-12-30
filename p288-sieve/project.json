@@ -1,1 +1,32 @@
-{"id":"P288","title":"素数筛网","summary":"Eratosthenes筛素数及最小质因子真实分解","version":"0.1.0","exploration":false,"demand_evidence":true,"gallery_category":"算法与系统","entry":"index.html","author":"Dot / systems03","path":"p288-sieve","review":"independent_pending","references":["https://xlinux.nist.gov/dads/HTML/sieve.html","https://wwwhomes.uni-bielefeld.de/achim/prime_sieve.html","https://mathworld.wolfram.com/SieveofEratosthenes.html"]}
+{
+  "id": "P288",
+  "title": "素数筛网",
+  "summary": "Eratosthenes筛素数及最小质因子真实分解",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems03",
+  "path": "p288-sieve",
+  "references": [
+    "https://xlinux.nist.gov/dads/HTML/sieve.html",
+    "https://wwwhomes.uni-bielefeld.de/achim/prime_sieve.html",
+    "https://mathworld.wolfram.com/SieveofEratosthenes.html"
+  ],
+  "batch_id": "20261230-dot-18",
+  "status": "independently_reviewed_delivery_snapshot",
+  "readme": "README.md",
+  "entry_sha256": "435e1154710d946cbb285c1318d5790674f9eeb1f5922b0baf1b57c198477067",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-18/B/P288.md"
+  ],
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

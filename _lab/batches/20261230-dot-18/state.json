@@ -1,135 +1,388 @@
 {
   "batch_id": "20261230-dot-18",
-  "status": "in_progress_not_accepted",
-  "base_commit": "384a6da7c09ea65539f4d7297f20b00d3a65f539",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "384a6da7c09ea65539f4d7297f20b00d3a65f539",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P273",
-      "concept": "Gaussian elimination pivot experiment",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p273-pivot-choice",
-      "entry_sha256": "2f38095bbf988f9635d0cb50988693998928d820f0f8b0b53f594874c4dd879d"
+      "author": "mechanics03",
+      "title": "主元选择实验",
+      "summary": "高斯消元选与不选部分主元的真实增长、残差和制造解误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2f38095bbf988f9635d0cb50988693998928d820f0f8b0b53f594874c4dd879d",
+      "entry_blob_sha": "d782f9565e6cc3abaa82f192c7ce54d0583a37ad",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/A/P273.md",
+        "_lab/reviews/batch-18/B/P273.md",
+        "_lab/reviews/batch-18/root/P273.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P274",
-      "concept": "Base excitation transmissibility",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p274-base-motion",
-      "entry_sha256": "e2b96e804a5e19fd0d70aacf9ac814300c37a85db24d24e95ca1f84b954ce825"
+      "author": "mechanics03",
+      "title": "基座振动传递",
+      "summary": "基座激励单自由度绝对/相对位移传递率、相位及无阻尼共振边界",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e2b96e804a5e19fd0d70aacf9ac814300c37a85db24d24e95ca1f84b954ce825",
+      "entry_blob_sha": "6773b3fc5594f5ed309743923997ad9de4f4ba23",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/visual03/P274.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P275",
-      "concept": "Induction motor slip",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p275-slip-curve",
-      "entry_sha256": "7749dd263e9bcdea4dbe8e8ad17fa21bdffba8cedf103f1bb4a66a8e359f980e"
+      "author": "mechanics03",
+      "title": "异步转矩滑差谱",
+      "summary": "理想感应电机同步速、滑差、简化归一化转矩与峰值条件",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7749dd263e9bcdea4dbe8e8ad17fa21bdffba8cedf103f1bb4a66a8e359f980e",
+      "entry_blob_sha": "ec9ae9afb23ee5a7f2564f3ded598dc5c55bd035",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "visual03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/visual03/P275.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P276",
-      "concept": "Composite cutout moment of inertia",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p276-cutout-mass",
-      "entry_sha256": "303e9af647805b631556728ea6069efaa8fae0750d619a6cf5cd3dbfd632cd8c"
+      "author": "mechanics03",
+      "title": "挖孔薄板质量惯量",
+      "summary": "矩形薄板减两类孔洞的质量质心、质量惯量和平行轴独立核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "303e9af647805b631556728ea6069efaa8fae0750d619a6cf5cd3dbfd632cd8c",
+      "entry_blob_sha": "f67ef2bf1b268566f0559e71983cd60f3f5b1505",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems03"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/systems03/P276.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P277",
-      "concept": "Kuromasu visibility puzzle",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p277-visibility-garden",
-      "entry_sha256": "c204cd356d4b09e731f9422e34e0a24140606ae9842ff04593e4a8508d20b72b"
+      "author": "visual03",
+      "title": "瞭望花园",
+      "summary": "四原创唯一Kuromasu视野规则谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c204cd356d4b09e731f9422e34e0a24140606ae9842ff04593e4a8508d20b72b",
+      "entry_blob_sha": "1c53bf29db6d9c091fc7206057d9e2d0188dee8a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/A/P277.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P278",
-      "concept": "Peg solitaire",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p278-peg-jump",
-      "entry_sha256": "f169d33b9c2c82975895e2e445d8595552aeb5e787d96683cd720cfe066cf00a"
+      "author": "visual03",
+      "title": "跳珠之径",
+      "summary": "四原创渐进逆跳构造跳珠谜题，DFS可解提示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f169d33b9c2c82975895e2e445d8595552aeb5e787d96683cd720cfe066cf00a",
+      "entry_blob_sha": "b1f472bfab2db9778dd0d5ea6806fb9e168d9861",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/A/P278.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P279",
-      "concept": "Marching squares saddle experiment",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p279-saddle-decider",
-      "entry_sha256": "250133e2c46d5f7256e32c1dca7b21cbf88adc4e1488c484bc090c1d11aea372"
+      "author": "visual03",
+      "title": "鞍点分岔",
+      "summary": "固定配对与渐近判别器对照156双线性鞍点样本，独立导数真值",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "250133e2c46d5f7256e32c1dca7b21cbf88adc4e1488c484bc090c1d11aea372",
+      "entry_blob_sha": "0e039f05066eb05bf636c80565577a1bef1569d1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/A/P279.md",
+        "_lab/reviews/batch-18/B/P279.md",
+        "_lab/reviews/batch-18/root/P279.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P280",
-      "concept": "Apollonius locus",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p280-ratio-locus",
-      "entry_sha256": "ea787853c98affccc0e2b17e625986b5049be5b3e99e3f0b81871cf4e855c9c9"
+      "author": "visual03",
+      "title": "比距之圆",
+      "summary": "Apollonius距离比圆轨迹、k=1垂直平分线和SVG图",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ea787853c98affccc0e2b17e625986b5049be5b3e99e3f0b81871cf4e855c9c9",
+      "entry_blob_sha": "7d10c3bbbab8b2f626f27d3bdf97822ad3c9e6c6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/A/P280.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P281",
-      "concept": "CSS border-radius overlap",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p281-radius-scale",
-      "entry_sha256": "c85033ac045ce59951de02caca1d6fb514d846e0cd56c4a2630535b7b12fba54"
+      "author": "utility03",
+      "title": "圆角缩放验算台",
+      "summary": "CSS border-radius 重叠统一缩放及原生DOM hit-test几何对照",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "c85033ac045ce59951de02caca1d6fb514d846e0cd56c4a2630535b7b12fba54",
+      "entry_blob_sha": "a4842e6450f1c95c2648910dd718cc0d5c9d773b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/B/P281.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-18/B/P281-v0.1.0.md"
+      ]
     },
     {
       "id": "P282",
-      "concept": "RFC3339 timestamp normalization",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p282-rfc3339",
-      "entry_sha256": "353a9ec37ff1ed80cea3d851869d65daf4341f58c22d0fe625cc1a4094b57c02"
+      "author": "utility03",
+      "title": "时间戳归一台",
+      "summary": "严格RFC3339有限时间戳、UTC归一与保留纳秒",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "353a9ec37ff1ed80cea3d851869d65daf4341f58c22d0fe625cc1a4094b57c02",
+      "entry_blob_sha": "25bf2effc94b977fb456f12f24cbd15bbc25861d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/B/P282.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P283",
-      "concept": "Greedy vs optimal line wrapping",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p283-word-wrap",
-      "entry_sha256": "f511dad45cac07e4475565dc0f9eb7375172b4a547be35f422b2f4eb65697cdb"
+      "author": "utility03",
+      "title": "断行代价实验室",
+      "summary": "贪心与DP最优行平方余量432组，真实小例穷举与代价实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f511dad45cac07e4475565dc0f9eb7375172b4a547be35f422b2f4eb65697cdb",
+      "entry_blob_sha": "ac56f2b44138e8ce3cd01f4d1700aabd68a9a030",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/A/P283.md",
+        "_lab/reviews/batch-18/B/P283.md",
+        "_lab/reviews/batch-18/root/P283.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P284",
-      "concept": "Git ignore pattern simulator",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p284-ignore-preview",
-      "entry_sha256": "1b4a9938281e6837fae04e4d373d9bb7f400502c35900322ba368232b0d55438"
+      "author": "utility03",
+      "title": "忽略规则预演台",
+      "summary": "有限根.gitignore通配、否定与祖先目录屏蔽模拟及真实临时仓库oracle",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "1b4a9938281e6837fae04e4d373d9bb7f400502c35900322ba368232b0d55438",
+      "entry_blob_sha": "035440b5ed2870ddfe0293c10d4572dd6764d001",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/B/P284.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P285",
-      "concept": "Streaming variance experiment",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": true,
       "path": "p285-stream-variance",
-      "entry_sha256": "d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6"
+      "author": "systems03",
+      "title": "消差实验台",
+      "summary": "Welford与朴素流式方差真实消差及精确binary64有理参照",
+      "version": "0.1.1",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d5980cbfb184cdaa6f48bd690ed7c6db7e9206ee083fc72abc87f8a019d49dc6",
+      "entry_blob_sha": "a8c6a78760760a703b1379d413d5cc68d717d49b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/A/P285.md",
+        "_lab/reviews/batch-18/B/P285.md",
+        "_lab/reviews/batch-18/root/P285.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-18/B/P285-v0.1.0.md",
+        "_lab/reviews/batch-18/A/P285-v0.1.0.md",
+        "_lab/reviews/batch-18/root/P285-v0.1.0.md"
+      ]
     },
     {
       "id": "P286",
-      "concept": "Segment tree min/max",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p286-segment-tree",
-      "entry_sha256": "3adaa75fb143900269de433496484729a9f5c79805e8ac9bf290f44e0c1c4501"
+      "author": "systems03",
+      "title": "区间极值树",
+      "summary": "线段树动态点更新与区间min/max真实访问轨迹",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3adaa75fb143900269de433496484729a9f5c79805e8ac9bf290f44e0c1c4501",
+      "entry_blob_sha": "be8040b7db166d625556cd34c34b358b509f837f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/B/P286.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P287",
-      "concept": "2-SAT implication graph",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p287-two-sat",
-      "entry_sha256": "a66212e9b3ab82adf27fd9b04d32d31cbfcc46cf56c313d5102615297ae81c84"
+      "author": "systems03",
+      "title": "二元逻辑证书",
+      "summary": "2-SAT蕴含图SCC赋值或双向冲突路径",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a66212e9b3ab82adf27fd9b04d32d31cbfcc46cf56c313d5102615297ae81c84",
+      "entry_blob_sha": "58a177908ea5f844cb204beb9216df45722c0b7a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/B/P287.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P288",
-      "concept": "Prime sieve and factorization",
-      "status": "source_checkpoint_not_accepted",
-      "exploration": false,
       "path": "p288-sieve",
-      "entry_sha256": "435e1154710d946cbb285c1318d5790674f9eeb1f5922b0baf1b57c198477067"
+      "author": "systems03",
+      "title": "素数筛网",
+      "summary": "Eratosthenes筛素数及最小质因子真实分解",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "435e1154710d946cbb285c1318d5790674f9eeb1f5922b0baf1b57c198477067",
+      "entry_blob_sha": "c79299ff9a56c9e57d21f9c30b57cde3311d2eb4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-18/B/P288.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }
