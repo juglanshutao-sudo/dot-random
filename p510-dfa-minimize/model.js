@@ -1,0 +1,13 @@
+function parseRows(s){s=s.trim();if(!s)throw Error('至少一个状态行');return s.split(/\s*[\n;]+\s*/).map(row=>{if(!/^\d+(?:\s*,\s*|\s+)\d+$/.test(row))throw Error('每行填写两个后继，以逗号或空格分隔');return row.split(/\s*,\s*|\s+/).map(Number)})}
+function parseFinal(s){s=s.trim();if(!s)return [];if(!/^\d+(?:(?:\s*,\s*|\s+)\d+)*$/.test(s))throw Error('接受状态应为非负编号列表');return s.split(/\s*,\s*|\s+/).map(Number)}
+function solve(rows,start,F){if(!Array.isArray(rows)||rows.length<1||rows.length>12||rows.some(p=>!Array.isArray(p)||p.length!==2||p.some(v=>!Number.isInteger(v)||v<0||v>=rows.length)))throw Error('1–12状态，每行2个0至n−1的后继');const n=rows.length;if(!Number.isInteger(start)||start<0||start>=n||!Array.isArray(F)||F.some(v=>!Number.isInteger(v)||v<0||v>=n))throw Error('起点与接受状态必须为0至n−1');const finals=new Set(F),seen=new Set([start]),q=[start];for(let i=0;i<q.length;i++)for(const v of rows[q[i]])if(!seen.has(v)){seen.add(v);q.push(v)}const reachable=[...seen].sort((a,b)=>a-b),unreachable=Array.from({length:n},(_,i)=>i).filter(v=>!seen.has(v));
+ function sortGroups(g){return g.filter(x=>x.length).sort((a,b)=>a[0]-b[0])}let groups=sortGroups([reachable.filter(x=>!finals.has(x)),reachable.filter(x=>finals.has(x))]),trace=[groups.map(x=>x.slice())],classOf=Array(n).fill(-1);
+ while(true){groups.forEach((g,i)=>g.forEach(v=>classOf[v]=i));const map=new Map();for(const u of reachable){const key=[classOf[u],classOf[rows[u][0]],classOf[rows[u][1]]].join(',');if(!map.has(key))map.set(key,[]);map.get(key).push(u)}const next=sortGroups([...map.values()]);if(JSON.stringify(groups)===JSON.stringify(next))break;groups=next;trace.push(groups.map(x=>x.slice()));}
+ const reduced=groups.map(g=>rows[g[0]].map(v=>classOf[v])),reducedStart=classOf[start],reducedFinal=groups.flatMap((g,i)=>finals.has(g[0])?[i]:[]);
+ // distinguishability table: seed epsilon, synchronous propagation through target pairs.
+ const witnesses=Array.from({length:n},()=>Array(n).fill(null));for(const u of reachable)for(const v of reachable)if(finals.has(u)!==finals.has(v))witnesses[u][v]='';
+ while(true){const next=[];for(const u of reachable)for(const v of reachable)if(u<v&&witnesses[u][v]===null){for(let c=0;c<2;c++){const w=witnesses[rows[u][c]][rows[v][c]];if(w!==null){next.push([u,v,String(c)+w]);break}}}if(!next.length)break;for(const [u,v,w] of next){witnesses[u][v]=w;witnesses[v][u]=w}}
+ for(const u of reachable)for(const v of reachable)if((witnesses[u][v]===null)!==(classOf[u]===classOf[v]))throw Error('细分/可区分表不一致');
+ return {n,rows,start,finals:[...finals].sort((a,b)=>a-b),reachable,unreachable,groups,trace,classOf,reduced,reducedStart,reducedFinal,witnesses};
+}
+if(typeof module!=='undefined')module.exports={solve,parseRows,parseFinal};

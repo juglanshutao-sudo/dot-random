@@ -23,7 +23,9 @@
     },
     {
       "id": "P501",
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p501-quilt-triangles",
+      "entry_sha256": "943bc2bbcc6ed0b2446dbd095245dd34fc1b72e483d7135e57646b9b63ab9e0d"
     },
     {
       "id": "P502",
@@ -67,11 +69,15 @@
     },
     {
       "id": "P510",
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p510-dfa-minimize",
+      "entry_sha256": "17b282dfaaa9dfcc97a879a9b61d98501005c74ecfeb2aeb833d444aa40a8e6f"
     },
     {
       "id": "P511",
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p511-min-window",
+      "entry_sha256": "24793c8a53c1fe9755dcbf9f516103ae8bca87ba70dbcd73921479d0932274d7"
     },
     {
       "id": "P512",

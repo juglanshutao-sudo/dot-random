@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>白域菱裁</title><style>
+*{box-sizing:border-box}body{margin:0;background:#e7e9df;color:#344332;font-family:system-ui,sans-serif}main{max-width:950px;margin:auto;padding:18px}header{border-bottom:2px solid #536249}h1{margin:3px 0;font-size:clamp(31px,5vw,52px)}.tag{font-weight:800;font-size:12px;letter-spacing:.14em;color:#a86f34}p{line-height:1.65}.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:14px;margin-top:14px}.panel{background:#fffcf0;border:1px solid #c7caaf;padding:13px;border-radius:11px}button,select{font:inherit;padding:8px;border:1px solid #b7bda9;border-radius:5px;background:#fffcf0;color:#344832;cursor:pointer}.controls{display:flex;gap:7px;flex-wrap:wrap}#board{display:grid;gap:2px;max-width:390px;margin:16px auto;background:#6f7c66;border:3px solid #6f7c66;border-radius:4px}.cell{padding:0;aspect-ratio:1;border-radius:1px;position:relative;display:grid;place-items:center;font-size:clamp(20px,5vw,32px);font-weight:800;background:#e4e2d1;color:#344832}.cell.clue{background:#283c2f;color:#f9efd0;cursor:default}.cell.white,.cell.tri{background:#fffaf2}.cell svg{position:absolute;inset:0;width:100%;height:100%}.cell svg polygon{fill:#2c4133}.cell.white:after{content:'•';color:#8a937e;font-size:14px}.mode[aria-pressed=true],.action{background:#375642;color:white}.small{color:#68745c;font-size:13px}#status{font-weight:700;min-height:2em;color:#6e653b}@media(max-width:670px){main{padding:10px}.layout{grid-template-columns:1fr}}
+</style><main><header><div class="tag">P501 · SHAKASHAKA / PROOF OF QUILT</div><h1>白域菱裁</h1><p>白格只能留下整白或涂黑一半三角形。所有通过边相连的白色区域必须形成矩形（可以旋转45°）。黑格数字数的是正交邻接三角格数。</p></header><div class="layout"><section class="panel"><label>关卡 <select id="level"></select></label><div id="board" aria-label="Shakashaka 网格"></div><div class="controls"><button id="white" class="mode" aria-pressed="false">留白</button><button id="nw" class="mode" aria-pressed="true">黑◤</button><button id="ne" class="mode" aria-pressed="false">黑◥</button><button id="se" class="mode" aria-pressed="false">黑◢</button><button id="sw" class="mode" aria-pressed="false">黑◣</button><button id="erase" class="mode" aria-pressed="false">擦除</button><button id="undo">撤销</button><button id="reset">重开</button><button id="hint">提示一格</button><button id="check" class="action">核对</button></div><p id="status" role="status"></p></section><aside class="panel"><h2>两条规则</h2><p>① 黑格数字仅计共享边的相邻三角格，不看黑三角是否贴着黑格的这一边。数字格不可修改。</p><p>② 每个通过边相连的白色区域为矩形。白色区域可仅在一点相触；不能有凹角或洞。倾斜45°的菱状白色矩形也允许。</p><p class="small">待定灰米色、白点已留白，黑三角黑在所选角。全格确定后核对。四关原始小规模程序检验唯一。</p></aside></div></main><script>(function(root,f){if(typeof module==='object')module.exports=f();else root.M=f()})(globalThis,()=>{
+const key=p=>p.join(','),edge=(a,b)=>[key(a),key(b)].sort().join('|'),neighbors=(i,w,h)=>[i%w?i-1:-1,i%w<w-1?i+1:-1,i>=w?i-w:-1,i<w*(h-1)?i+w:-1].filter(x=>x>=0);
+function triangles(p,b){let t=[];for(let i=0;i<b.length;i++){let s=b[i];if(s<0)continue;let x=2*(i%p.w),y=2*(i/p.w|0),a=[[x,y],[x+2,y],[x+2,y+2],[x,y+2]],c=[x+1,y+1];for(let k=0;k<4;k++)if(s===0||k===(s+1)%4||k===(s+2)%4)t.push([a[k],a[(k+1)%4],c])}return t}
+function rectangles(p,b){let t=triangles(p,b),parent=t.map((_,i)=>i),find=i=>{while(parent[i]!==i)i=parent[i];return i},shared=new Map();
+ for(let [i,tri]of t.entries())for(let k=0;k<3;k++){let e=edge(tri[k],tri[(k+1)%3]);if(shared.has(e))parent[find(i)]=find(shared.get(e));else shared.set(e,i)}
+ let groups=new Map();for(let[i,tri]of t.entries()){let r=find(i);if(!groups.has(r))groups.set(r,new Set());let E=groups.get(r);for(let k=0;k<3;k++){let e=edge(tri[k],tri[(k+1)%3]);if(E.has(e))E.delete(e);else E.add(e)}}
+ for(let E of groups.values()){let adj={};for(let e of E){let[a,b]=e.split('|');(adj[a]??=[]).push(b);(adj[b]??=[]).push(a)}let keys=Object.keys(adj);if(!keys.length||keys.some(k=>adj[k].length!==2))return false;
+ let first=keys[0],pts=[first],prev=first,cur=adj[first][0];while(cur!==first&&pts.length<=keys.length){pts.push(cur);let n=adj[cur].find(x=>x!==prev);prev=cur;cur=n}if(cur!==first||pts.length!==keys.length)return false;
+ pts=pts.map(k=>k.split(',').map(Number));let corner=pts.filter((p,i)=>{let a=pts[(i+pts.length-1)%pts.length],b=pts[(i+1)%pts.length];return (p[0]-a[0])*(b[1]-p[1])-(p[1]-a[1])*(b[0]-p[0])!==0});
+ if(corner.length!==4)return false;for(let i=0;i<4;i++){let a=corner[(i+3)%4],p=corner[i],b=corner[(i+1)%4];if((p[0]-a[0])*(b[0]-p[0])+(p[1]-a[1])*(b[1]-p[1])!==0)return false}
+ }return true
+}
+function valid(p,b){if(b.length!==p.w*p.h||!b.every((v,i)=>i in p.clues?v===-1:Number.isInteger(v)&&v>=0&&v<=4))return false;return Object.entries(p.clues).every(([i,v])=>neighbors(+i,p.w,p.h).filter(j=>b[j]>0).length===v)&&rectangles(p,b)}
+function solve(p){let b=Array.from({length:p.w*p.h},(_,i)=>i in p.clues?-1:0),free=b.flatMap((v,i)=>v===0?[i]:[]),r=[];function rec(k){if(k===free.length){if(valid(p,b))r.push(b.slice());return}for(let i=0;i<5;i++){b[free[k]]=i;rec(k+1)}}rec(0);return r}
+return {triangles,rectangles,valid,solve,neighbors}
+})
+</script><script>const P=[
+  {
+    "w": 3,
+    "h": 3,
+    "clues": {
+      "2": 1,
+      "5": 1,
+      "8": 0
+    },
+    "solution": [
+      4,
+      1,
+      -1,
+      3,
+      2,
+      -1,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "w": 3,
+    "h": 3,
+    "clues": {
+      "5": 1,
+      "7": 1,
+      "8": 0
+    },
+    "solution": [
+      4,
+      1,
+      0,
+      3,
+      2,
+      -1,
+      0,
+      -1,
+      -1
+    ]
+  },
+  {
+    "w": 3,
+    "h": 3,
+    "clues": {
+      "0": 1,
+      "1": 1,
+      "5": 1
+    },
+    "solution": [
+      -1,
+      -1,
+      0,
+      4,
+      1,
+      -1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "w": 3,
+    "h": 3,
+    "clues": {
+      "0": 1,
+      "3": 1,
+      "7": 1
+    },
+    "solution": [
+      -1,
+      4,
+      1,
+      -1,
+      3,
+      2,
+      0,
+      -1,
+      0
+    ]
+  }
+]
+,$=s=>document.querySelector(s);let p,b,history,done,mode=4;const map=[['white',0],['nw',4],['ne',1],['se',2],['sw',3],['erase',-2]],names=['留白','黑右上','黑右下','黑左下','黑左上'];
+$('#level').innerHTML=P.map((_,i)=>`<option value="${i}">关卡 ${i+1}</option>`).join('');
+function reset(){p=P[+$('#level').value];b=Array(p.w*p.h).fill(-2);for(let i in p.clues)b[i]=-1;history=[];done=false;$('#status').textContent='选角形，然后点击白格。';draw()}
+function draw(){let box=$('#board');box.style.gridTemplateColumns=`repeat(${p.w},minmax(0,1fr))`;box.replaceChildren();
+ for(let i=0;i<b.length;i++){let x=document.createElement('button');x.className='cell';x.dataset.i=i;x.setAttribute('aria-label',`第${(i/p.w|0)+1}行第${i%p.w+1}列`);if(i in p.clues){x.classList.add('clue');x.textContent=p.clues[i];x.disabled=true}else{
+  if(b[i]===0)x.classList.add('white');else if(b[i]>0){x.classList.add('tri');const pts=['','0,0 100,0 100,100','100,0 100,100 0,100','100,100 0,100 0,0','0,100 0,0 100,0'][b[i]];x.innerHTML=`<svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="${pts}"/></svg>`}
+  x.setAttribute('aria-label',x.getAttribute('aria-label')+' '+(b[i]===-2?'待定':names[b[i]]));x.onclick=()=>{if(done)return;history.push(b.slice());b[i]=b[i]===mode?-2:mode;$('#status').textContent='已修改。';draw()}}box.append(x)}}
+for(let[id,v]of map)$('#'+id).onclick=()=>{mode=v;for(let[k]of map)$('#'+k).setAttribute('aria-pressed',k===id)};
+$('#level').onchange=reset;$('#reset').onclick=reset;$('#undo').onclick=()=>{if(history.length){b=history.pop();done=false;$('#status').textContent='已撤销。';draw()}};$('#hint').onclick=()=>{if(done)return;let i=b.findIndex((v,i)=>v!==p.solution[i]);if(i<0){$('#status').textContent='当前已正确，请核对。';return}history.push(b.slice());b[i]=p.solution[i];$('#status').textContent='提示一格。';draw()};
+$('#check').onclick=()=>{if(b.includes(-2)){$('#status').textContent='还有待定格。';return}if(M.valid(p,b)){done=true;$('#status').textContent='正确！所有白域为矩形且数字邻接符合。';return}let bad=Object.entries(p.clues).filter(([i,v])=>M.neighbors(+i,p.w,p.h).filter(j=>b[j]>0).length!==v).length;$('#status').textContent=`数字不符合 ${bad} 个；白域矩形条件 ${M.rectangles(p,b)?'符合':'不符合'}。`};reset()
+</script></html>
