@@ -1,0 +1,1 @@
+const fs=require('fs'),R=require('./model.js');let a=R.experiment();fs.writeFileSync('evidence/experiment.json',JSON.stringify(a));for(let m of R.modes){let z=a.filter(x=>x.mode===m);console.log(m,z.length,z.filter(x=>x.different).length,...['tie-a','tie-b','near-below','near-above','exact'].map(f=>z.filter(x=>x.family===f&&x.different).length))}

@@ -1,0 +1,4 @@
+(function(g){function solve(Ri,Ro,L,mu,rpmi,rpmo){let lim=(x,a,b)=>Number.isFinite(x)&&x>=a&&x<=b;if(!lim(Ri,1,500)||!lim(Ro,1,500)||Ro-Ri<.1-8*Number.EPSILON*Math.max(Ri,Ro)||!lim(L,.01,10)||!lim(mu,.0001,100)||!lim(rpmi,-10000,10000)||!lim(rpmo,-10000,10000))throw Error('半径1–500 mm、外−内≥0.1mm，L=0.01–10m，μ=0.0001–100 Pa·s，转速±10000rpm');let ri=Ri*.001,ro=Ro*.001,wi=rpmi*Math.PI/30,wo=rpmo*Math.PI/30,den=(ro-ri)*(ro+ri),B=(wi-wo)*ri**2*ro**2/den,A=wo-B/ro**2,ti=-4*Math.PI*mu*L*B,to=-ti,diss=4*Math.PI*mu*L*B*(wi-wo);
+function sample(r){if(!Number.isFinite(r)||r<ri||r>ro)throw Error('采样半径超出环隙');let w;if(r===ri)w=wi;else if(r===ro)w=wo;else{let p=ri*ri*(ro-r)*(ro+r)/(r*r*den);w=p*wi+(1-p)*wo}return {r,omega:w,v:w*r,tau:-2*mu*B/(r*r)}}
+return {Ri,Ro,L,mu,rpmi,rpmo,ri,ro,wi,wo,A,B,ti,to,diss,sample}}
+let api={solve};if(typeof module!=='undefined')module.exports=api;else g.Model=api})(globalThis)

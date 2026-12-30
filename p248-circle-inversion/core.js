@@ -1,0 +1,5 @@
+(function(g){function vec(p){if(!Array.isArray(p)||p.length!==2||p.some(x=>!Number.isFinite(x)))throw Error('需要有限坐标')}function rad(R){if(!Number.isFinite(R)||R<=0||R>6)throw Error('反演半径须0–6之间的正数')}
+function inv(R,p){rad(R);vec(p);let n=Math.hypot(...p);if(n===0)throw Error('反演中心的像在无穷远，无有限坐标');let scale=R*R/n;return p.map(x=>x/n*scale)}
+function circle(R,c,r){rad(R);vec(c);if(!Number.isFinite(r)||r<=0)throw Error('圆半径须为正');let D=c[0]**2+c[1]**2-r*r;if(D===0){let n=Math.hypot(...c);return {type:'line',normal:c.slice(),offset:R*R/2,foot:c.map(v=>v*(R*R/2)/(n*n))}}let k=R*R/D;return {type:'circle',center:c.map(x=>x*k),radius:Math.abs(r*k),D}}
+function sample(c,r,t){vec(c);if(!Number.isFinite(r)||r<=0||!Number.isFinite(t))throw Error('参数非法');let angle=((t%360)+360)%360,A=angle*Math.PI/180,quad=angle%90===0?[[1,0],[0,1],[-1,0],[0,-1]][angle/90]:[Math.cos(A),Math.sin(A)];return c.map((v,i)=>v+r*quad[i])}
+let api={inv,circle,sample};if(typeof module!=='undefined')module.exports=api;else g.M=api})(globalThis)
