@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 3723 actions approach 1565 withdraw 798 dual 428 chains 1061 outcomes [ 0, 61, 88, 1 ]
+✔ test.cjs (299.056471ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 321.183909
+
+$ python browser_test.py
+PASS 1440 2 terminal replays/dual choice/undo/reset {'1': 19, '2': 17, '3': 34}
+PASS 320 2 terminal replays/dual choice/undo/reset {'1': 19, '2': 17, '3': 34}

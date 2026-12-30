@@ -1,0 +1,1 @@
+First independent Chromium run reached six numerical cases on desktop and invalid-input check; reviewer script itself errored on SVG locator.inner_text: Node is not an HTMLElement (not app error). Changed only reviewer script to text_content for SVG and reran exact frozen source.

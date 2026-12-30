@@ -15,10 +15,22 @@
     "https://crypto.stanford.edu/~blynn/haskell/change.html",
     "https://www3.cs.stonybrook.edu/~sbps/docs/sbps.pdf"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "2ddcd7281eb202284d2151a85c14ed74aa85770b503db9625f4a3de56ff09d4e",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-38/A/P605.md",
+    "_lab/reviews/batch-38/B/P605.md",
+    "_lab/reviews/batch-38/root/P605.md"
   ]
 }

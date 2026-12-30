@@ -1,0 +1,16 @@
+$ node --test test.cjs
+PASS 50500 original Bernstein vs elevated de Casteljau/Bernstein max distance 1.2716779685529957e-14
+PASS all-domain-boundary controls remain exact
+✔ test.cjs (1349.983778ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1380.373374
+
+$ python browser_test.py
+PASS 1440 15 configs/edit/parameter/stale/invalid/no overflow
+PASS 320 15 configs/edit/parameter/stale/invalid/no overflow

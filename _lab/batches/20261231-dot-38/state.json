@@ -1,136 +1,382 @@
 {
   "batch_id": "20261231-dot-38",
-  "base_sha": "603b47f783f396400c15d834bb7fecd875bb9867",
-  "status": "planned_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "603b47f783f396400c15d834bb7fecd875bb9867",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P593",
-      "title": "端点弱奇异数值求积",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p593-endpoint-singular-quadrature",
-      "entry_sha256": "7aa259950964ede86b94298adc198a549b10263fb1223b185806c2bebe90ebd6"
+      "author": "engineering28",
+      "title": "端点弱奇异求积",
+      "summary": "可积端点根号/对数奇异的直接中点求积与变量代换收敛实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7aa259950964ede86b94298adc198a549b10263fb1223b185806c2bebe90ebd6",
+      "entry_blob_sha": "6cda0fb21840d5774632780f1b1b0b62b000187d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/A/P593.md",
+        "_lab/reviews/batch-38/B/P593.md",
+        "_lab/reviews/batch-38/root/P593.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P594",
-      "title": "旋转流体自由面",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p594-rotating-fluid-surface",
-      "entry_sha256": "96b940a8677a685e3e3f2b8f908d7d55b53c22b4675ccedf550b713b5afbc5f8"
+      "author": "engineering28",
+      "title": "旋转液体自由表面",
+      "summary": "理想圆柱容器刚体旋转，抛物面与干底区的体积守恒",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "96b940a8677a685e3e3f2b8f908d7d55b53c22b4675ccedf550b713b5afbc5f8",
+      "entry_blob_sha": "5d04f2b7650d7cd771c4dd4487b7ce5b3ed37e4d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/systems28/P594.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P595",
-      "title": "理想霍尔效应",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p595-hall-sign-geometry",
-      "entry_sha256": "dcf7666e473821f83aa048783010d30098a7e4d9dd44fcdee1b446d1117dd3a1"
+      "author": "engineering28",
+      "title": "霍尔电压的符号",
+      "summary": "理想单载流子霍尔效应的方向、边缘电势和厚度关系",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "dcf7666e473821f83aa048783010d30098a7e4d9dd44fcdee1b446d1117dd3a1",
+      "entry_blob_sha": "f5e7273fdcd53661249b72dc2ed63ba828536fd2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/systems28/P595.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P596",
-      "title": "斜面静摩擦临界",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p596-incline-static-threshold",
-      "entry_sha256": "1a557c78c7780ba623c46ed88180d8432294a3bd86d2c8b446e1983d0b6c67cc"
+      "author": "engineering28",
+      "title": "斜面静摩擦约束",
+      "summary": "斜面受倾斜外力时静摩擦判据、双方向临界、法向脱离",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "1a557c78c7780ba623c46ed88180d8432294a3bd86d2c8b446e1983d0b6c67cc",
+      "entry_blob_sha": "10bf2df5690ded9ffc53494bfc3705e612923c9c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/root/P596.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P597",
-      "title": "Kojun",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p597-kojun",
-      "entry_sha256": "15f1dc03f583ab07ef16709cb7e0a9703b1c889bab46435d28ac1a1ee6ac14bb"
+      "author": "visual28",
+      "title": "阶序数阵",
+      "summary": "Kojun 原创四个区域数字与竖向大小唯一解谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "15f1dc03f583ab07ef16709cb7e0a9703b1c889bab46435d28ac1a1ee6ac14bb",
+      "entry_blob_sha": "e4d0469de3ff3044fb946f5c310e9aaf9bc7ccf1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/A/P597.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P598",
-      "title": "Fanorona",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p598-fanorona",
-      "entry_sha256": "0948d3f8b8213184ec902750c698a68f1c37ee3307b1b253129dc947d9881b39"
+      "author": "visual28",
+      "title": "进退猎阵",
+      "summary": "Fanorona 5×5进退捕获、可选连捕与双人胜负",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "0948d3f8b8213184ec902750c698a68f1c37ee3307b1b253129dc947d9881b39",
+      "entry_blob_sha": "61e9349eece4bce0ec11d3111184142a5f2617aa",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/A/P598.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P599",
-      "title": "Catmull-Rom参数化",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p599-catmull-parameter",
-      "entry_sha256": "ad19b01cae4d09654d3339bd2894bcc8d48316c55f52a708b5276dd53927542d"
+      "author": "visual28",
+      "title": "路径参数化实验",
+      "summary": "均匀与向心 Catmull–Rom 路径过冲及有限采样误差",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ad19b01cae4d09654d3339bd2894bcc8d48316c55f52a708b5276dd53927542d",
+      "entry_blob_sha": "c3ec0ec43ba02234c7e5133c8412635b3b4e1533",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/A/P599.md",
+        "_lab/reviews/batch-38/B/P599.md",
+        "_lab/reviews/batch-38/root/P599.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P600",
-      "title": "Bézier次数提升",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p600-bezier-elevate",
-      "entry_sha256": "f3aea805948b563df354115d932bf33a5c5b0615bd9f96f0693e1990733e0527"
+      "author": "visual28",
+      "title": "升阶不变曲线",
+      "summary": "Bézier 控制多边形升阶与参数曲线恒等可视化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f3aea805948b563df354115d932bf33a5c5b0615bd9f96f0693e1990733e0527",
+      "entry_blob_sha": "3418a6426ab065aa2469ce7912f0d1cf1a20c633",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/A/P600.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P601",
-      "title": "CSS safe/unsafe",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p601-safe-alignment",
-      "entry_sha256": "0d15d5123ee60a00831966788ea84c2b08e7483fda82368c2c350883e5e68a32"
+      "author": "utility28",
+      "title": "安全对齐观察台",
+      "summary": "原生flex/grid safe与unsafe overflow对齐实际裁剪几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "0d15d5123ee60a00831966788ea84c2b08e7483fda82368c2c350883e5e68a32",
+      "entry_blob_sha": "2b3016312ff50fcdc50f77aa34960395579e46d3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/B/P601.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P602",
-      "title": "CSS flow-root",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p602-flow-root",
-      "entry_sha256": "da2d12ebd66f11ac78cc19b1b4a031230eaf7dab97fe4950bffe7c13991f9e71"
+      "author": "utility28",
+      "title": "浮动包围显影台",
+      "summary": "原生display flow-root BFC浮动高度与普通父盒/兄弟几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "da2d12ebd66f11ac78cc19b1b4a031230eaf7dab97fe4950bffe7c13991f9e71",
+      "entry_blob_sha": "9e79e40670964066aa47e495873c211f75a3a36c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/B/P602.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P603",
-      "title": "CSS background-blend-mode",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p603-background-blend",
-      "entry_sha256": "8465c928b6abf21c98022e693765c0f1b0f43f25a9dd7326237c4bc59e1287ed"
+      "author": "utility28",
+      "title": "背景混合像素实验室",
+      "summary": "原生background-blend-mode乘色/滤色/normal实际像素合成探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "8465c928b6abf21c98022e693765c0f1b0f43f25a9dd7326237c4bc59e1287ed",
+      "entry_blob_sha": "ba5b9654b3a782c7fbe8144a24bf16dbf95d114a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/A/P603.md",
+        "_lab/reviews/batch-38/B/P603.md",
+        "_lab/reviews/batch-38/root/P603.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P604",
-      "title": "CSS shape-outside",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p604-shape-wrap",
-      "entry_sha256": "ac175435edbd0e46b1fbd458a66c56b11e82188e1e2841d8de110c2bffbbad0c"
+      "author": "utility28",
+      "title": "圆形绕排观察台",
+      "summary": "原生CSS shape-outside圆形/矩形排斥域文本真实Range矩形",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ac175435edbd0e46b1fbd458a66c56b11e82188e1e2841d8de110c2bffbbad0c",
+      "entry_blob_sha": "ac0b7e0f1957c1ea6c7bfbddc33f921f54957dde",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/B/P604.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P605",
-      "title": "有限库存找零",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p605-bounded-change",
-      "entry_sha256": "2ddcd7281eb202284d2151a85c14ed74aa85770b503db9625f4a3de56ff09d4e"
+      "author": "systems28",
+      "title": "库存找零实验",
+      "summary": "有限库存找零贪心/有界DP及独立组合枚举探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2ddcd7281eb202284d2151a85c14ed74aa85770b503db9625f4a3de56ff09d4e",
+      "entry_blob_sha": "f0de2d27a3e7e834d5bbc2d25d01b1633805d0fe",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/A/P605.md",
+        "_lab/reviews/batch-38/B/P605.md",
+        "_lab/reviews/batch-38/root/P605.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P606",
-      "title": "Heavy-light decomposition",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p606-heavy-light",
-      "entry_sha256": "7d564fbf89d758c47e786a5c18a22869fddb04a4118f12af2009da3112718193"
+      "author": "systems28",
+      "title": "重链路径仪",
+      "summary": "重链剖分线段树节点在线更新及任意树路径和",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "7d564fbf89d758c47e786a5c18a22869fddb04a4118f12af2009da3112718193",
+      "entry_blob_sha": "c10f7164dbe78206c563cd89759da10b87b2026a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/B/P606.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P607",
-      "title": "整数平方根",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p607-integer-sqrt",
-      "entry_sha256": "42c7c48569f9f089285ef6db3d4f8238eff367c5c8424760dd806eb40e3ef985"
+      "author": "systems28",
+      "title": "整数根工坊",
+      "summary": "BigInt整数平方根逐二进制对恢复与牛顿、精确余数证书",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "42c7c48569f9f089285ef6db3d4f8238eff367c5c8424760dd806eb40e3ef985",
+      "entry_blob_sha": "e0f94edfc0e4bf328a63674378b883743cec9773",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/B/P607.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P608",
-      "title": "树重根距离和",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p608-reroot-distances",
-      "entry_sha256": "5754a5696c76596fd37c37f178a139897b697fd6a134e3ec8040ab771f903e9b"
+      "author": "systems28",
+      "title": "逐根距离谱",
+      "summary": "无权树重根动态规划全节点距离和、独立逐根BFS核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5754a5696c76596fd37c37f178a139897b697fd6a134e3ec8040ab771f903e9b",
+      "entry_blob_sha": "6f6b004ab2439fcc133df71b02d6c6f3a47a7266",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-38/B/P608.md"
+      ],
+      "historical_review_reports": []
     }
   ],
-  "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ positions (0.855387ms)
+✔ domain (0.287031ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.828625
+
+$ python browser_test.py
+48 native safe/unsafe flex/grid alignment rectangles, real clip geometry and dual widths PASS

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+1248 bounded inventory cases with independent all combinations oracle and witnesses; stock exhaustion counterexample PASS
+✔ test.cjs (346.187768ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 371.387802
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

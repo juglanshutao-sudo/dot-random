@@ -15,10 +15,18 @@
     "https://www.akalin.com/computing-isqrt",
     "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigInteger.html"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "42c7c48569f9f089285ef6db3d4f8238eff367c5c8424760dd806eb40e3ef985",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "B"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-38/B/P607.md"
   ]
 }

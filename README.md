@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三十八批 · 20261231-dot-38
+
+**16 个新项目独立评审通过；三十八批累计 608 个新项目，另有 1 个历史迁移作品。**
+
+[第三十八批账本](_lab/batches/20261231-dot-38/state.json) · [独立评审](_lab/reviews/batch-38/) · [最终回归](_lab/batches/20261231-dot-38/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P593 | [端点弱奇异求积](p593-endpoint-singular-quadrature/index.html) | 探索研发 | 0.1.0 | 3 |
+| P594 | [旋转液体自由表面](p594-rotating-fluid-surface/index.html) | 普通 | 0.1.0 | 1 |
+| P595 | [霍尔电压的符号](p595-hall-sign-geometry/index.html) | 普通 | 0.1.0 | 1 |
+| P596 | [斜面静摩擦约束](p596-incline-static-threshold/index.html) | 普通 | 0.1.0 | 1 |
+| P597 | [阶序数阵](p597-kojun/index.html) | 普通 | 0.1.0 | 1 |
+| P598 | [进退猎阵](p598-fanorona/index.html) | 普通 | 0.1.0 | 1 |
+| P599 | [路径参数化实验](p599-catmull-parameter/index.html) | 探索研发 | 0.1.0 | 3 |
+| P600 | [升阶不变曲线](p600-bezier-elevate/index.html) | 普通 | 0.1.0 | 1 |
+| P601 | [安全对齐观察台](p601-safe-alignment/index.html) | 普通 | 0.1.0 | 1 |
+| P602 | [浮动包围显影台](p602-flow-root/index.html) | 普通 | 0.1.0 | 1 |
+| P603 | [背景混合像素实验室](p603-background-blend/index.html) | 探索研发 | 0.1.0 | 3 |
+| P604 | [圆形绕排观察台](p604-shape-wrap/index.html) | 普通 | 0.1.0 | 1 |
+| P605 | [库存找零实验](p605-bounded-change/index.html) | 探索研发 | 0.1.0 | 3 |
+| P606 | [重链路径仪](p606-heavy-light/index.html) | 普通 | 0.1.0 | 1 |
+| P607 | [整数根工坊](p607-integer-sqrt/index.html) | 普通 | 0.1.0 | 1 |
+| P608 | [逐根距离谱](p608-reroot-distances/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三十七批 · 20261231-dot-37
 
 **16 个新项目独立评审通过；三十七批累计 592 个新项目，另有 1 个历史迁移作品。**

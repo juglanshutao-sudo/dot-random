@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS interpolation endpoints, near duplicates finite, exact duplicate reject
+✔ test.cjs (314.755678ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 338.985943
+
+$ python browser_test.py
+PASS 1440 24 configs/near duplicate/stale/no overflow
+PASS 320 24 configs/near duplicate/stale/no overflow

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS four unique independent cell-search results
+✔ test.cjs (150.259782ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 173.687126
+
+$ python browser_test.py
+PASS 1440 4 manual wins/number input/undo/hint/no overflow
+PASS 320 4 manual wins/number input/undo/hint/no overflow
