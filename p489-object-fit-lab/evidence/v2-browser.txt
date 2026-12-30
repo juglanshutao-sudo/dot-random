@@ -1,0 +1,3 @@
+[project]/p489-object-fit-lab/browser_test.py:22: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  raw=list(im.getdata());px=[]
+160 actual IMG screenshots / 640 color-region extents against independent CSS fit and clipping math, native element rects, stale/no overflow PASS

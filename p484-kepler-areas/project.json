@@ -1,0 +1,24 @@
+{
+  "id": "P484",
+  "batch_id": "20261231-dot-31",
+  "path": "p484-kepler-areas",
+  "title": "椭圆轨道等面积图",
+  "summary": "理想二维天体椭圆的三种近点角、等时间扫面积与周期关系",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 2196,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

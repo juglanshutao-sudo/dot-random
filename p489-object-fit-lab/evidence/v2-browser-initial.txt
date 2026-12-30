@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p489-object-fit-lab/browser_test.py", line 21, in <module>
+    im=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');assert im.size==(bw,bh)
+                                                                                         ^^^^^^^^^^^^^^^^
+AssertionError

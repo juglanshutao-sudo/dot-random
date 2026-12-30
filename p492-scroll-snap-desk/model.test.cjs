@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),M=require('./model.js'),test=require('node:test');
+test('bounded geometry and nearest',()=>{assert.deepEqual(M.snapPositions([12,156,300,444],12,310),[0,144,288,310]);assert.deepEqual(M.snapPositions([12,156,300,444],24,220),[0,132,220,220]);assert.deepEqual(M.nearest([0,132,220],140),{value:132,distance:8,index:1});assert.deepEqual(M.nearest([0,100],50),{value:0,distance:50,index:0})});
+test('validate bounded viewport and mode',()=>{assert.deepEqual(M.config('mandatory','180','12'),{mode:'mandatory',width:180,pad:12});for(let a of [['x','180','12'],['none','179','12'],['none','421','12'],['none','180','25']])assert.throws(()=>M.config(...a));for(let r of ['','-1','1201','1.2'])assert.throws(()=>M.request(r))});
