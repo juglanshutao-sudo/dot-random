@@ -81,26 +81,34 @@
     {
       "id": "P877",
       "title": "自组织查找",
-      "status": "pending",
-      "exploration": true
+      "status": "author_frozen_pending_review",
+      "exploration": true,
+      "path": "p877-self-organizing-list",
+      "entry_sha256": "168f813815219d529996ab558595bef0f5f9de8e8226d16c4f89f33867ed1050"
     },
     {
       "id": "P878",
       "title": "最短公共超串",
-      "status": "pending",
-      "exploration": false
+      "status": "author_frozen_pending_review",
+      "exploration": false,
+      "path": "p878-shortest-common-superstring",
+      "entry_sha256": "82bd5c768e3244810b5227479f32bde39a36925ce9193f7d8d752a8c0ce08e33"
     },
     {
       "id": "P879",
       "title": "不同回文子序列计数",
-      "status": "pending",
-      "exploration": false
+      "status": "author_frozen_pending_review",
+      "exploration": false,
+      "path": "p879-distinct-palindromic-subsequences",
+      "entry_sha256": "976264f969ebcbd40670e217ec5c6383fa02d6777591e1d1db55ea31800c56dc"
     },
     {
       "id": "P880",
       "title": "树定额连通最大权",
-      "status": "pending",
-      "exploration": false
+      "status": "author_frozen_pending_review",
+      "exploration": false,
+      "path": "p880-tree-exact-k-connected",
+      "entry_sha256": "f30590d1439caed6a9961833e14c8ecddfb622b58a433f90ee03609d420cbec8"
     }
   ]
 }

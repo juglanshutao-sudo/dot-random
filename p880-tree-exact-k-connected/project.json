@@ -1,0 +1,25 @@
+{
+  "id": "P880",
+  "batch_id": "20261231-dot-55",
+  "title": "树上定额连通选点",
+  "summary": "恰选 k 个形成连通诱导子树的顶点，最大化权重并重建",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p880-tree-exact-k-connected",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://karthe.web.engr.illinois.edu/courses/ie511/lectures-sp-25/lecture-19.pdf",
+    "https://www.cs.cmu.edu/~yangp/15-451/lecture5.pdf",
+    "https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/tree-dynamic-programming.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "f30590d1439caed6a9961833e14c8ecddfb622b58a433f90ee03609d420cbec8"
+}

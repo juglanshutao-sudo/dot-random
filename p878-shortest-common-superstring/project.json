@@ -1,0 +1,25 @@
+{
+  "id": "P878",
+  "batch_id": "20261231-dot-55",
+  "title": "最短公共超串重建",
+  "summary": "字符串必须成为连续子串：重叠图、子集DP及拼接路径",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p878-shortest-common-superstring",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/find-the-shortest-superstring/",
+    "https://math.mit.edu/~goemans/18434S06/superstring-lele.pdf",
+    "https://www3.cs.stonybrook.edu/~skiena/549/lectures/preliminaries/"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "82bd5c768e3244810b5227479f32bde39a36925ce9193f7d8d752a8c0ce08e33"
+}

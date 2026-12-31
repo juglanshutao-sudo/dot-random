@@ -1,0 +1,25 @@
+{
+  "id": "P879",
+  "batch_id": "20261231-dot-55",
+  "title": "不同回文子序列计数",
+  "summary": "按值去重，不同的索引生成同一个回文仅计一次；BigInt精确值",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p879-distinct-palindromic-subsequences",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/count-different-palindromic-subsequences/",
+    "https://anh.cs.luc.edu/363/notes/09dynProg.html",
+    "https://ksvi.mff.cuni.cz/~dingle/2023-4/prog_2/notes_9.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "976264f969ebcbd40670e217ec5c6383fa02d6777591e1d1db55ea31800c56dc"
+}

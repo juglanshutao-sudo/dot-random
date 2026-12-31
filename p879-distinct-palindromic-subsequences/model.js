@@ -1,0 +1,2 @@
+function solve(text){let a=[...text],n=a.length;if(n>80)throw Error('最多80个码点');let dp=Array.from({length:n},()=>Array(n).fill(0n)),get=(l,r)=>l>r?0n:dp[l][r];for(let len=1;len<=n;len++)for(let l=0;l+len<=n;l++){let r=l+len-1;if(l===r)dp[l][r]=1n;else if(a[l]!==a[r])dp[l][r]=get(l+1,r)+get(l,r-1)-get(l+1,r-1);else{let i=l+1,j=r-1;while(i<=j&&a[i]!==a[l])i++;while(j>=i&&a[j]!==a[l])j--;let t=2n*get(l+1,r-1);dp[l][r]=i>j?t+2n:i===j?t+1n:t-get(i+1,j-1)}}return {a,dp,count:get(0,n-1)}}
+if(typeof module!=='undefined')module.exports={solve};

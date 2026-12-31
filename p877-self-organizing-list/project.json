@@ -1,0 +1,25 @@
+{
+  "id": "P877",
+  "batch_id": "20261231-dot-55",
+  "title": "自组织列表顺序查找",
+  "summary": "固定顺序、移至表头和相邻换位：逐次真实键比较和相邻交换",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p877-self-organizing-list",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://people.csail.mit.edu/rivest/pubs/Riv74d.pdf",
+    "https://courses.grainger.illinois.edu/ece511/fa2005/papers/Sleator.1985.CACM.pdf",
+    "https://opendsa-server.cs.vt.edu/ODSA/Books/CSC3280/html/SelfOrg.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "168f813815219d529996ab558595bef0f5f9de8e8226d16c4f89f33867ed1050"
+}
