@@ -1,0 +1,15 @@
+$ node --test test.cjs
+820 direct time-point overlap certificates and pairwise room legality, half-open and zero durations PASS
+✔ test.cjs (325.062459ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 335.307776
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

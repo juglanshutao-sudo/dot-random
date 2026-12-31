@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ isolation (4.782185ms)
+✔ domain (0.401473ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 490.071568
+
+$ python browser_test.py
+576 native mix-blend pixels from 72 same-origin captures, isolation compositing reference dual width PASS

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS incidence duality, Euler, double dual similarity, rotation lengths
+✔ test.cjs (204.85957ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 225.303545
+
+$ python browser_test.py
+PASS 1440 3 solids/face vertex mapping/actual rotation/reset/no overflow
+PASS 320 3 solids/face vertex mapping/actual rotation/reset/no overflow

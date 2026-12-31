@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ norm (1.519934ms)
+✔ domain (0.296405ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 379.976824
+
+$ python browser_test.py
+960 actual native meter DOM normalization states and 8 actual Chromium AX snapshots, dual width PASS

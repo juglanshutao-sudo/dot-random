@@ -1,136 +1,382 @@
 {
   "batch_id": "20261231-dot-40",
-  "base_sha": "12b95b79c1d0b8e023259d490489cd6c5634cc36",
-  "status": "planned_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "12b95b79c1d0b8e023259d490489cd6c5634cc36",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P625",
-      "title": "稳态对流扩散边界层",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p625-steady-convection-diffusion",
-      "entry_sha256": "4ceb5b091a66cf42a6426f483d362aca8806931844eed972f0ad303255d1bc53"
+      "author": "engineering28",
+      "title": "稳态对流扩散：中心与迎风",
+      "summary": "1D边值问题中心/迎风差分、网格Péclet数、非单调和数值扩散实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "4ceb5b091a66cf42a6426f483d362aca8806931844eed972f0ad303255d1bc53",
+      "entry_blob_sha": "e531d148efcdd31036b063849c1a76c0b27b799b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/A/P625.md",
+        "_lab/reviews/batch-40/B/P625.md",
+        "_lab/reviews/batch-40/root/P625.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P626",
-      "title": "Helmholtz共鸣器",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p626-helmholtz-end-correction",
-      "entry_sha256": "d1b2d54e821ae5c2c699a19b7a6aa612fba985d054973d89388a7f605e117cca"
+      "author": "engineering28",
+      "title": "Helmholtz 腔体近似",
+      "summary": "理想集中声学腔体共鸣频率、颈部端修正及低频限制",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "d1b2d54e821ae5c2c699a19b7a6aa612fba985d054973d89388a7f605e117cca",
+      "entry_blob_sha": "49e4bdff6f8e8a16b789b3da1432fffc8b9a7a48",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/systems28/P626.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P627",
-      "title": "Shockley小信号",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p627-shockley-small-signal",
-      "entry_sha256": "c04fde6d99ca8d7fdf2e46dd5bf6b36189e9dceb5c85e1a6c79a68c9b9cbf530"
+      "author": "engineering28",
+      "title": "二极管局部线性化",
+      "summary": "理想 Shockley 指数模型的小信号微分电导、偏置与局部误差",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c04fde6d99ca8d7fdf2e46dd5bf6b36189e9dceb5c85e1a6c79a68c9b9cbf530",
+      "entry_blob_sha": "08fd03a5cbc8460601fd7f25c86d1d75e8b1f139",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/systems28/P627.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P628",
-      "title": "梁剪切挠度",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p628-beam-shear-deflection",
-      "entry_sha256": "44b72fc40de23a64e97318864ca9bb7a71b6918770ddf0046ea9b50602e7c7f3"
+      "author": "engineering28",
+      "title": "梁挠度：弯曲与剪切",
+      "summary": "理想矩形梁 Euler–Bernoulli 弯曲与 Timoshenko 静态剪切挠度对比",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "44b72fc40de23a64e97318864ca9bb7a71b6918770ddf0046ea9b50602e7c7f3",
+      "entry_blob_sha": "ddaede06214b4b6f1c3d67a7bf446f9bbaf5c18c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/root/P628.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P629",
-      "title": "Country Road",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p629-country-road",
-      "entry_sha256": "0bacc2140b17170e27aaacdd61c529ca6cdb2c31c44b5af84caca05d24619fc9"
+      "author": "visual28",
+      "title": "乡间环路",
+      "summary": "Country Road原创四关区域出入、数字与单闭环约束",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "0bacc2140b17170e27aaacdd61c529ca6cdb2c31c44b5af84caca05d24619fc9",
+      "entry_blob_sha": "4ab9b3a63adb2333f1f2b32fa0a7183bd78321ef",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/A/P629.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P630",
-      "title": "Surakarta",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p630-surakarta",
-      "entry_sha256": "3009c6c2c2f35a2c823a339aaaff2779c9beff5ba839f7b3af0e2e774092ec8a"
+      "author": "visual28",
+      "title": "回旋猎棋",
+      "summary": "Surakarta 6×6弧环捕获策略棋及可视路径",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3009c6c2c2f35a2c823a339aaaff2779c9beff5ba839f7b3af0e2e774092ec8a",
+      "entry_blob_sha": "b288e81f587489b12c072ccbdeb30f40fc3558f8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/A/P630.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P631",
-      "title": "二值细化实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p631-binary-thinning",
-      "entry_sha256": "aba6cfbbbdccd6a77de58c0cc8227623136fb812a228925acdcd8c7159ea51bf"
+      "author": "visual28",
+      "title": "像素骨架对照",
+      "summary": "Zhang–Suen与Guo–Hall二值细化逐轮拓扑指标有限实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "aba6cfbbbdccd6a77de58c0cc8227623136fb812a228925acdcd8c7159ea51bf",
+      "entry_blob_sha": "30e89ec23d0aa900290e05beebbf8ef0accd40b1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/A/P631.md",
+        "_lab/reviews/batch-40/B/P631.md",
+        "_lab/reviews/batch-40/root/P631.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P632",
-      "title": "正多面体对偶",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p632-polyhedron-duality",
-      "entry_sha256": "eb7c0616595616a56664adbbcadf66ae19431c6a6d578ae417a95cc15715e1aa"
+      "author": "visual28",
+      "title": "多面体对偶台",
+      "summary": "正多面体面顶点互换、双对偶和同轴旋转可视化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "eb7c0616595616a56664adbbcadf66ae19431c6a6d578ae417a95cc15715e1aa",
+      "entry_blob_sha": "b26dbf8bea5fa144cfde0c51bad261b624158f04",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/A/P632.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P633",
-      "title": "CSS box-sizing",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p633-box-sizing",
-      "entry_sha256": "e32a3c10ae32a035f898b82268fe159e1910880e8f39e2c49f3f3709105206ed"
+      "author": "utility28",
+      "title": "盒模型尺寸显影台",
+      "summary": "原生box-sizing content/border-box百分比及过约束真实几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e32a3c10ae32a035f898b82268fe159e1910880e8f39e2c49f3f3709105206ed",
+      "entry_blob_sha": "75c596965a4774f6d69c0b6c6387d0f8db90a1fa",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/B/P633.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P634",
-      "title": "SVG patternUnits",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p634-pattern-units",
-      "entry_sha256": "a35378b9146e77d78773f9c3a46d4d2ff28833f46f51f2a783730ef32487f247"
+      "author": "utility28",
+      "title": "SVG平铺坐标观察台",
+      "summary": "原生SVG patternUnits与patternContentUnits实际tile/motif位置",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a35378b9146e77d78773f9c3a46d4d2ff28833f46f51f2a783730ef32487f247",
+      "entry_blob_sha": "011cde30754809aaaedbe7a3138237627e8d208b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/B/P634.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P635",
-      "title": "CSS mix-blend-mode隔离",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p635-mix-isolation",
-      "entry_sha256": "719dd788940f6f03a4f210c236cfb9fe7e799412f382c9d651b1d91fb88d1821"
+      "author": "utility28",
+      "title": "混合隔离像素实验室",
+      "summary": "独立DOM叠层mix-blend-mode和isolation隔离原生像素探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "719dd788940f6f03a4f210c236cfb9fe7e799412f382c9d651b1d91fb88d1821",
+      "entry_blob_sha": "16ebf82478b93e7ecea5f6e32da0f31938e0a344",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/A/P635.md",
+        "_lab/reviews/batch-40/B/P635.md",
+        "_lab/reviews/batch-40/root/P635.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P636",
-      "title": "原生meter",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p636-meter-state",
-      "entry_sha256": "d12aeae6977c5b7e988cbe57a9fab1b07162bb4e1dbf3dff2e4a3cd317502859"
+      "author": "utility28",
+      "title": "原生量表边界观察台",
+      "summary": "HTML meter六属性原生规范化与实际Chromium AX语义",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "d12aeae6977c5b7e988cbe57a9fab1b07162bb4e1dbf3dff2e4a3cd317502859",
+      "entry_blob_sha": "13d8ab4e175d5055a59dbdbbd78217df086f9ecf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/B/P636.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P637",
-      "title": "CountSketch带符号流",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p637-count-sketch",
-      "entry_sha256": "7888a8e4bb0c2fedbdf910a9f9af59802bf69608f29e7cdf896663e7ba05b61c"
+      "author": "systems28",
+      "title": "带符号草图",
+      "summary": "CountSketch带符号turnstile流、种子桶碰撞和双向估计误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "7888a8e4bb0c2fedbdf910a9f9af59802bf69608f29e7cdf896663e7ba05b61c",
+      "entry_blob_sha": "d06feb1ad923a67ff8029e6c1c43e5d26ac9284e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/A/P637.md",
+        "_lab/reviews/batch-40/B/P637.md",
+        "_lab/reviews/batch-40/root/P637.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P638",
-      "title": "区间最少房间",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p638-interval-rooms",
-      "entry_sha256": "fddd5a4d54b13d72bf01d12f3ce7905ab11a272e8a233026dd1b4dd9e270151b"
+      "author": "systems28",
+      "title": "最少活动室",
+      "summary": "半开区间最少房间堆贪心与最大同时占用证书",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "fddd5a4d54b13d72bf01d12f3ce7905ab11a272e8a233026dd1b4dd9e270151b",
+      "entry_blob_sha": "22853d8301ad20380322e1d87dbd88d2b0ed696e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/B/P638.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P639",
-      "title": "稀疏多项式乘法",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p639-sparse-polynomial",
-      "entry_sha256": "98afa3e282da8bc3d7ea03f6e7ef4cdccabac64784e8079f5fdb52f2fde294dd"
+      "author": "systems28",
+      "title": "稀疏多项式乘法",
+      "summary": "稀疏非零项Map与密集BigInt朴素卷积精确乘积",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "98afa3e282da8bc3d7ea03f6e7ef4cdccabac64784e8079f5fdb52f2fde294dd",
+      "entry_blob_sha": "cffc4799a41c4f61f0d4dffed723210eed3be7f4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/B/P639.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P640",
-      "title": "树最小支配集",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p640-tree-domination",
-      "entry_sha256": "b828c29d1457f88c9d7db333ee9eb54a964cfa02d347d9552a94bfbadc0b7624"
+      "author": "systems28",
+      "title": "树上最少支配点",
+      "summary": "树上最小支配集三态DP及独立闭邻域穷举",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b828c29d1457f88c9d7db333ee9eb54a964cfa02d347d9552a94bfbadc0b7624",
+      "entry_blob_sha": "a0436e023e6ad399bf5c92565fb14bee0e9887f4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-40/B/P640.md"
+      ],
+      "historical_review_reports": []
     }
   ],
-  "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

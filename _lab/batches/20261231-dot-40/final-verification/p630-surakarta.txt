@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 25698 moves 2173 captures 2526 arcs [ 0, 40, 67, 13 ]
+✔ test.cjs (4055.113069ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4080.404501
+
+$ python browser_test.py
+PASS 1440 2 terminal replays/arc route/undo/reset/no overflow {'1': 151, '2': 68, '3': 104}
+PASS 320 2 terminal replays/arc route/undo/reset/no overflow {'1': 151, '2': 68, '3': 104}

@@ -1,0 +1,5 @@
+PASS all 144 track transitions, 6117 states explicit arc orbit and blockers; captures 479 max arcs 4 endings {(2, '对方无棋或无合法步'): 3, (2, '60步无捕，按余子数'): 1, (1, '对方无棋或无合法步'): 4, (3, '60步无捕，按余子数'): 3, (1, '60步无捕，按余子数'): 1}
+PASS actual offline 320 terminal 1 99 actions, actual target/capture/route path marks and undo
+PASS actual offline 320 terminal 2 116 actions, actual target/capture/route path marks and undo
+PASS actual offline 1440 terminal 1 99 actions, actual target/capture/route path marks and undo
+PASS actual offline 1440 terminal 2 116 actions, actual target/capture/route path marks and undo
