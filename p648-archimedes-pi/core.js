@@ -1,0 +1,1 @@
+(function(g){function bounds(k){if(!Number.isInteger(k)||k<0||k>10)throw Error('steps');let n=6,lo=3,hi=2*Math.sqrt(3),a=[];for(let i=0;i<=k;i++){a.push({n,lo,hi,gap:hi-lo});hi=2*lo*hi/(lo+hi);lo=Math.sqrt(lo*hi);n*=2}return a}g.P={bounds};if(typeof module!=='undefined')module.exports=g.P})(globalThis)

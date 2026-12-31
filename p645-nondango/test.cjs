@@ -1,0 +1,1 @@
+const G=require('./core'),A=require('node:assert/strict');for(let l of require('./levels.json')){let n=0;for(let m=0;m<2**l.c.length;m++){let a=l.c.filter((_,i)=>(m>>i)&1);if(G.valid(l,a)){n++;A.deepEqual(a,l.black)}}A.equal(n,1);A.ok(!G.valid(l,[]))}console.log('PASS independent full-circle masks four unique solutions');

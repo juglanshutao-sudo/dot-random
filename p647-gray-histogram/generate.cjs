@@ -1,0 +1,1 @@
+const H=require('./core');let a=[];for(let n of [32,64])for(let t of H.types)for(let p of [2,5,10]){let raw=H.image(n,t.id);a.push({n,type:t.id,p,raw,...H.compare(raw,p)})}console.log(JSON.stringify(a))

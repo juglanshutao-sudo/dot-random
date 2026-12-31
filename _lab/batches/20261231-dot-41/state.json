@@ -1,7 +1,7 @@
 {
   "batch_id": "20261231-dot-41",
   "base_sha": "331e71db54f49a47e30a6e4fa433fff464cc4bd1",
-  "status": "planned_not_accepted",
+  "status": "all_16_source_checkpointed_not_accepted",
   "projects": [
     {
       "id": "P641",
@@ -15,55 +15,73 @@
       "id": "P642",
       "title": "多变过程 n→1 的功热极限",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p642-polytropic-stable-limit",
+      "entry_sha256": "5cf74da952f53795fec0968427145bdb2216bbc104c48e8a6d7a9c0dac86773f"
     },
     {
       "id": "P643",
       "title": "全波整流理想峰值电容的纹波",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p643-rectifier-capacitor-envelope",
+      "entry_sha256": "7957b3ccafb7f44ee7536db1432fa06b35fb0e24ce11f203fd451d411a69379e"
     },
     {
       "id": "P644",
       "title": "平面偏心碰撞的线角冲量",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p644-eccentric-contact-impulse",
+      "entry_sha256": "40349152061a171459c31824f06da06790266b8cd6b9735b384bd3de9540caee"
     },
     {
       "id": "P645",
       "title": "团子排阵",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p645-nondango",
+      "entry_sha256": "371e95502cff8017983136215fd83a3e332911bb6b9eaf6d84828627bceb1bb0"
     },
     {
       "id": "P646",
       "title": "五连夹击",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p646-pente",
+      "entry_sha256": "3ca318592ca484767f99b3b5ea98ec42d9e6e7bee3dc0e913950f283cd6f3958"
     },
     {
       "id": "P647",
       "title": "灰阶分布实验",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p647-gray-histogram",
+      "entry_sha256": "04db4b6f26943ad9e7c1b8f33cb69ba88781f5390932ba221c1654689947d97e"
     },
     {
       "id": "P648",
       "title": "割圆逼近台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p648-archimedes-pi",
+      "entry_sha256": "9f1a0b3f6b08ce963f18cdbad870720d7df581f6e467baaf173dfaef2929ba62"
     },
     {
       "id": "P649",
       "title": "网格命名区验错台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p649-grid-areas",
+      "entry_sha256": "801d6a14ab74d12a447895aa42205ab38504ac8f83a5d3e89076524daeb5231a"
     },
     {
       "id": "P650",
       "title": "SVG符号实例观察台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p650-symbol-instance",
+      "entry_sha256": "f1c3c70b08a3af1d11f3ac467ea7ca66ff58c864ef8afd05722454e8e60a36c3"
     },
     {
       "id": "P651",
@@ -77,7 +95,9 @@
       "id": "P652",
       "title": "日期输入约束观察台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p652-date-constraints",
+      "entry_sha256": "9348cdc5d8a3a25a6db31be9395c858efa5b0552aff8746abd7e7770dee4c0ae"
     },
     {
       "id": "P653",

@@ -1,0 +1,5 @@
+# SVG符号实例观察台 P650 v0.1.0
+ 真实需求：图标库使用symbol和use复用图形，实例width/height可改变symbol视口而普通g引用不会同样缩放；源图显式fill与实例继承fill不同。核实：[MDN use](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/use)；[MDN symbol](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/symbol)；[MDN viewBox](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/viewBox)；[MDN SVG attribute reference](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute)。打开 index.html 离线。
+ 原创40×20图形由两个20×20 rect组成，左无显式fill继承use，右显式橙。symbol固定viewBox=0 0 40 20，use x20 y15宽60/100高40/60，meet居中等比或none非等比；普通g无viewport缩放，另一个use x20 y95保持40×20。两fill选项蓝/绿。实际getBBox(含x/y/真实绘制宽高)和理论几何并列，实际渲染色彩由外部截图测量。32原生SVG同整数原点截图，两use各左右内部128像素，raw RGB gzip+未压缩SHA。只本地同文档、固定rect无stroke、无额外变换/跨域/CSS shadow tree复杂选择器；不推广任意符号继承与跨引擎。
+ V0先写已知视口与域Node测试缺模块失败；V1模型通过；V2两宽每16组合，64真实实例BBox精确、128真实颜色像素继承/显式值完全匹配，固定截图fixture渲染后恢复实际正常页面，双宽截图无横溢出，实时更新；V3独立Python解压SHA逐像素及几何解析重新核验。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

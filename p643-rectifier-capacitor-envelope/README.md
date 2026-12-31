@@ -1,0 +1,2 @@
+# 全波整流的电容包络
+[Purdue rectifiers](https://engineering.purdue.edu/wcchew/ece255s18/ece%20255%20s18%20latex%20pdf%20files/ece255Lecture_5_Jan23_Diode_Rectifiers.pdf#page=8) 电容充放电数学；[UCSB full-wave rectifier](https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/64.58.html) 时间常数与纹波教学；[Wisconsin electronics](https://www.physics.wisc.edu/courses/home/spring2026/623/sn/Introduction%20To%20Modern%20Electronics%20by%20Julien%20C%20Sprott-2.pdf#page=141) 小纹波近似。归一化 |cosθ|、a=ωRC=.2–30，θ/π=0–1。零压降理想单向元件，零源阻，电容导通需非负电流；用off解析与on二分计算连续周期。独立数值平均、包络/连续性和极小值验证。非实际器件、硬件或电源设计。

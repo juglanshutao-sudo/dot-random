@@ -1,0 +1,593 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "viewport": 1440,
+      "actual": {
+        "i": 0,
+        "c": [
+          "a b b",
+          "a c c"
+        ],
+        "supports": true,
+        "computed": "\"a b b\" \"a c c\"",
+        "accepted": "\"a b b\" \"a c c\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              66,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              66,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "actual": {
+        "i": 1,
+        "c": [
+          "a . b",
+          "c c b"
+        ],
+        "supports": true,
+        "computed": "\"a . b\" \"c c b\"",
+        "accepted": "\"a . b\" \"c c b\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "actual": {
+        "i": 2,
+        "c": [
+          "a a b",
+          "a c b"
+        ],
+        "supports": false,
+        "computed": "\"a a b\" \"c c b\"",
+        "accepted": "",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "actual": {
+        "i": 3,
+        "c": [
+          "a b a",
+          "c c b"
+        ],
+        "supports": false,
+        "computed": "\"a a b\" \"c c b\"",
+        "accepted": "",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "actual": {
+        "i": 4,
+        "c": [
+          "a a b",
+          "c b"
+        ],
+        "supports": false,
+        "computed": "\"a a b\" \"c c b\"",
+        "accepted": "",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "actual": {
+        "i": 5,
+        "c": [
+          "a b c",
+          "a b c"
+        ],
+        "supports": true,
+        "computed": "\"a b c\" \"a b c\"",
+        "accepted": "\"a b c\" \"a b c\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              66,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 1440,
+      "actual": {
+        "i": 6,
+        "c": [
+          "a . c",
+          "b b c"
+        ],
+        "supports": true,
+        "computed": "\"a . c\" \"b b c\"",
+        "accepted": "\"a . c\" \"b b c\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "actual": {
+        "i": 0,
+        "c": [
+          "a b b",
+          "a c c"
+        ],
+        "supports": true,
+        "computed": "\"a b b\" \"a c c\"",
+        "accepted": "\"a b b\" \"a c c\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              66,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              66,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "actual": {
+        "i": 1,
+        "c": [
+          "a . b",
+          "c c b"
+        ],
+        "supports": true,
+        "computed": "\"a . b\" \"c c b\"",
+        "accepted": "\"a . b\" \"c c b\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "actual": {
+        "i": 2,
+        "c": [
+          "a a b",
+          "a c b"
+        ],
+        "supports": false,
+        "computed": "\"a a b\" \"c c b\"",
+        "accepted": "",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "actual": {
+        "i": 3,
+        "c": [
+          "a b a",
+          "c c b"
+        ],
+        "supports": false,
+        "computed": "\"a a b\" \"c c b\"",
+        "accepted": "",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "actual": {
+        "i": 4,
+        "c": [
+          "a a b",
+          "c b"
+        ],
+        "supports": false,
+        "computed": "\"a a b\" \"c c b\"",
+        "accepted": "",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "actual": {
+        "i": 5,
+        "c": [
+          "a b c",
+          "a b c"
+        ],
+        "supports": true,
+        "computed": "\"a b c\" \"a b c\"",
+        "accepted": "\"a b c\" \"a b c\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              66,
+              0,
+              60,
+              90
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": 320,
+      "actual": {
+        "i": 6,
+        "c": [
+          "a . c",
+          "b b c"
+        ],
+        "supports": true,
+        "computed": "\"a . c\" \"b b c\"",
+        "accepted": "\"a . c\" \"b b c\"",
+        "items": [
+          {
+            "name": "a",
+            "rect": [
+              0,
+              0,
+              60,
+              42
+            ]
+          },
+          {
+            "name": "b",
+            "rect": [
+              0,
+              48,
+              126,
+              42
+            ]
+          },
+          {
+            "name": "c",
+            "rect": [
+              132,
+              0,
+              60,
+              90
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

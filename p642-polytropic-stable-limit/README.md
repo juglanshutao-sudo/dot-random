@@ -1,0 +1,2 @@
+# 多变过程的等温极限
+[Purdue polytropic process](https://engineering.purdue.edu/~wassgren/teaching/ME20000/NotesAndReading/Lec25_LectureNotes.pdf#page=9) 多变指数定义；[ERAU thermodynamic worked examples](https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/worked-examples-thermodynamic-foundations/) 明确功、热和温度的准平衡多变练习；[CSUN polytropic gases](https://www.ecs.csun.edu/~nhuttho/me584/Chapter%205%20Fluid%20Systems_part%201.pdf#page=8) 等压/等温/绝热指数。区别P116四固定路径，本项连续指数 n0–2，r=.25–4、γ1.1–1.67。归一化 p1V1、T1，闭系统恒热容理想气体。expm1近等温稳定积分，直接相减对比；独立10000格Simpson积分验证功。非热机/真实压力设备。

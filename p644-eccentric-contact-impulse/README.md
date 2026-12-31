@@ -1,0 +1,2 @@
+# 平面偏心接触冲量
+[Sacramento State plane motion](https://athena.ecs.csus.edu/~grandajj/me240/CHAP17.PDF#page=4) 偏心接触定义；[UNM dynamics](https://www.unm.edu/~heinrich/Notes%20ME306/Lecture%2016.pdf#page=4) 恢复系数与角动量；[Maryland rigid body](https://www.cs.umd.edu/class/fall2019/cmsc828X/LEC/rbd1.pdf#page=46) 摩擦忽略时接触冲量。区别P388一维质点碰撞，本项二维抽象形状、质心偏置、自旋。初始质心速度只沿x，切向冲量为零。m=.5–5、I=.2–5、y±2、u±3、ω±2、e0–1，归一化。接触法线+x，原点为接触点，y是质心到接触点偏距，角动量相加（Iω+y m u）。接近时计算冲量，未接近不施冲量，独立动量/动能核验。非真实设备或碰撞安全应用。
