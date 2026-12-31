@@ -1,0 +1,5 @@
+const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]),cross=(A,B,C)=>(B[0]-A[0])*(C[1]-A[1])-(B[1]-A[1])*(C[0]-A[0]),centroid=p=>[0,1].map(j=>p.reduce((s,v)=>s+v[j],0)/p.length);
+function solve(p){if(p.length!==3||p.some(v=>v.length!==2||v.some(x=>!Number.isFinite(x)||Math.abs(x)>100)))return {valid:false,reason:'有限坐标须在±100范围'};let D=cross(...p),scale=Math.max(dist(p[0],p[1]),dist(p[1],p[2]),dist(p[2],p[0]));if(!scale||Math.abs(D)<=1e-8*scale**2)return {valid:false,reason:'三点重合、共线或近退化'};let sign=Math.sign(D),cent=centroid(p);
+function build(out){let apex=p.map((a,i)=>{let b=p[(i+1)%3],dx=b[0]-a[0],dy=b[1]-a[1],k=(out?-1:1)*sign*Math.sqrt(3)/2;return [(a[0]+b[0])/2-k*dy,(a[1]+b[1])/2+k*dx]});let centers=p.map((a,i)=>centroid([a,p[(i+1)%3],apex[i]])),sides=centers.map((a,i)=>dist(a,centers[(i+1)%3])),area=Math.abs(cross(...centers))/2,collapsed=Math.max(...sides)<=1e-10*scale;return {apex,centers,sides,area,collapsed,centroid:centroid(centers)}}
+return {valid:true,p,area:Math.abs(D)/2,centroid:cent,outer:build(true),inner:build(false)}}
+if(typeof module!=='undefined')module.exports={solve}

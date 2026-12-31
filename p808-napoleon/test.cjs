@@ -1,0 +1,3 @@
+const a=require('assert'),{solve}=require('./core');const near=(x,y,t=1e-9)=>a(Math.abs(x-y)<=t*Math.max(1,Math.abs(y)),x+' != '+y);
+for(let p of [[[0,0],[4,0],[0,3]],[[0,0],[4,0],[2,4]],[[0,0],[4,0],[-1,2]],[[0,3],[4,0],[0,0]],[[0,0],[2,0],[1,Math.sqrt(3)]]]){let z=solve(p);a(z.valid);for(let set of [z.outer,z.inner]){for(let s of set.sides)near(s,set.sides[0]);near(set.centroid[0],z.centroid[0]);near(set.centroid[1],z.centroid[1])}near(z.outer.area-z.inner.area,z.area)}
+let c=solve([[0,0],[2,0],[1,Math.sqrt(3)]]);a(c.inner.collapsed);a(c.outer.sides[0]>0);a(!solve([[0,0],[1,0],[2,0]]).valid);console.log('outer/inner equilateral, shared centroid, area difference, inner collapse and degeneracy')
