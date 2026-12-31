@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 plain prefix 10 differs from single-cell rectangle 4
+V2 120000 operations across 2000 rectangular grids + internal Fenwick cell coverage
+✔ test.cjs (309.900292ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 330.332668
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

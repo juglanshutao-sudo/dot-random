@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第五十批 · 20261231-dot-50
+
+**16 个新项目独立评审通过；五十批累计 800 个新项目，另有 1 个历史迁移作品。**
+
+[第五十批账本](_lab/batches/20261231-dot-50/state.json) · [独立评审](_lab/reviews/batch-50/) · [最终回归](_lab/batches/20261231-dot-50/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P785 | [二维周期热扩散：高斯核与 FFT](p785-periodic-2d-heat-gaussian/index.html) | 探索研发 | 0.1.0 | 3 |
+| P786 | [刚体冲量：支座冲量零点](p786-rigid-center-of-percussion/index.html) | 普通 | 0.1.0 | 1 |
+| P787 | [Euler 理想柱：端约束特征值](p787-euler-column-boundary-modes/index.html) | 普通 | 0.1.0 | 1 |
+| P788 | [电阻热噪声：串并联等效谱](p788-resistor-johnson-network/index.html) | 普通 | 0.1.0 | 1 |
+| P789 | [黑方连白](p789-tasquare/index.html) | 普通 | 0.1.0 | 1 |
+| P790 | [六珠推界](p790-abalone/index.html) | 普通 | 0.1.0 | 1 |
+| P791 | [灰阶匹配台](p791-histogram-matching/index.html) | 探索研发 | 0.1.0 | 3 |
+| P792 | [透视三角轴](p792-desargues/index.html) | 普通 | 0.1.0 | 1 |
+| P793 | [空元素选择器诊断台](p793-empty-selector/index.html) | 普通 | 0.1.0 | 1 |
+| P794 | [SVG色矩阵像素标定台](p794-svg-color-matrix/index.html) | 普通 | 0.1.0 | 1 |
+| P795 | [绘制隔离裁剪实验室](p795-paint-containment/index.html) | 探索研发 | 0.1.0 | 3 |
+| P796 | [原生颜色输入有效性台](p796-color-input-validity/index.html) | 普通 | 0.1.0 | 1 |
+| P797 | [置换选择外排序归并段](p797-replacement-selection-runs/index.html) | 探索研发 | 0.1.0 | 3 |
+| P798 | [少终端 Steiner 树](p798-small-terminal-steiner/index.html) | 普通 | 0.1.0 | 1 |
+| P799 | [类型括号最少补全](p799-typed-bracket-min-insert/index.html) | 普通 | 0.1.0 | 1 |
+| P800 | [二维 Fenwick 矩形和](p800-fenwick-2d-rectangle/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十九批 · 20261231-dot-49
 
 **16 个新项目独立评审通过；四十九批累计 784 个新项目，另有 1 个历史迁移作品。**

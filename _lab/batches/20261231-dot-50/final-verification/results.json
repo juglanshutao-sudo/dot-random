@@ -1,0 +1,322 @@
+[
+  {
+    "path": "p785-periodic-2d-heat-gaussian",
+    "entry_sha256": "864dc715a92fccc971bb0522d99af169edcdc15a0ca915289e3c7c3846d29b12",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p786-rigid-center-of-percussion",
+    "entry_sha256": "544d6d3c4d0eb09e93a49ca97f3c565b149a5e4c087c3d914648c5865b769807",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p787-euler-column-boundary-modes",
+    "entry_sha256": "d251a70c6bbd18d64f94d381361584c42a41141d5e5bb0060434528ab6886407",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p788-resistor-johnson-network",
+    "entry_sha256": "bec770e9e38c1dbf08531007cc28b2edbc65018f0a526738e8ecf7701114bdf8",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p789-tasquare",
+    "entry_sha256": "3a86a838d8106a887554d8ee2c2339bfcd9ecc40a62476a3a928a4cd7b482e06",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p790-abalone",
+    "entry_sha256": "2e6e5b68fb8054495d3dba7556a94c901b1da058bfd20309216e30efafb9786c",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p791-histogram-matching",
+    "entry_sha256": "6e7c9c5ec522e92b238a0d3108e328da77a21465d747974689cadc9945a36276",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p792-desargues",
+    "entry_sha256": "85bd138a73eb72f29d4f3f40c7081f1c2444244ebcbc973a67bb3d84022cc0bf",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p793-empty-selector",
+    "entry_sha256": "70473d7b00d5761d4b25945e2fa280d40e7b0b5c098f571e18fb4caec022b91c",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p794-svg-color-matrix",
+    "entry_sha256": "2aece8a996a4a3e82d249456b82cf64a760a48dd8eb6ffa85784d9a5bc388086",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p795-paint-containment",
+    "entry_sha256": "5f0890791dd7caea4c71197c9148ff742fc348a223602343974fc0022ba985fd",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p796-color-input-validity",
+    "entry_sha256": "a16fc1c0ce0d59878cc5f6f4e7bbecca10db39d7a08fe9f6f9e1dccb72d08b3c",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p797-replacement-selection-runs",
+    "entry_sha256": "39cc9261c9cb7908ea3442ba3bb853c74224ce80d7f45532f506f38c0718dd4d",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p798-small-terminal-steiner",
+    "entry_sha256": "3ce6457cd3d4732c1baa9e9068b0f84b475410ab8df529ecc76b1d07a98a19b4",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p799-typed-bracket-min-insert",
+    "entry_sha256": "fe4418e76d94b40138e375268b08d48d1d33e358e0bd53d78eeb0fd3707f646e",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p800-fenwick-2d-rectangle",
+    "entry_sha256": "3c08caa5efbe26ec856fe9d35914cdca5c790fd54fdfae9b131974e6a395f700",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+61 geometry, standard counts, inline 3v2/3v1/2v1, broadside, pac, blocking and ejection sixth
+✔ test.cjs (171.48787ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 188.166631
+
+$ python browser_test.py
+1440 standard move, 3v2 vs illegal equal force, sixth ejection, undo
+320 standard move, 3v2 vs illegal equal force, sixth ejection, undo

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 equal bracket counts do not ensure nesting
+V2 1555 exhaustive six-symbol strings and all balanced completions of up to 4 pair types/count; witness checked
+✔ test.cjs (215.733705ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 226.513531
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

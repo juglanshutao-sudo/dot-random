@@ -1,0 +1,15 @@
+$ node --test test.cjs
+four unique 262144 masks; square, whole touching area, question clue
+✔ test.cjs (3563.464644ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3576.44463
+
+$ python browser_test.py
+1440 four unique solves, clue area, undo/reset
+320 four unique solves, clue area, undo/reset
