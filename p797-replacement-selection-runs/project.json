@@ -1,0 +1,25 @@
+{
+  "id": "P797",
+  "batch_id": "20261231-dot-50",
+  "title": "置换选择外排序归并段",
+  "summary": "固定记录槽位，对比置换选择与等长分块排序产生的真实有序段",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p797-replacement-selection-runs",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://web.eecs.utk.edu/~bvanderz/cs302/notes/replacement_selection.html",
+    "https://opendsa.cs.vt.edu/ODSA/Books/winthrop/csci271/fall-2025/TRF_930am/html/ExternalSort.html",
+    "https://www.computer.org/csdl/journal/tk/2003/04/k0961/13rRUxBJhFM"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "39cc9261c9cb7908ea3442ba3bb853c74224ce80d7f45532f506f38c0718dd4d"
+}

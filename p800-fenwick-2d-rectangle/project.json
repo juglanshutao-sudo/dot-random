@@ -1,0 +1,25 @@
+{
+  "id": "P800",
+  "batch_id": "20261231-dot-50",
+  "title": "二维 Fenwick 矩形和",
+  "summary": "点增加与二维闭区间查询，展开四个前缀和容斥",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p800-fenwick-2d-rectangle",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://www.cses.fi/problemset/task/1739",
+    "https://usaco.guide/plat/2DRQ",
+    "https://cp-algorithms.com/data_structures/fenwick.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "3c08caa5efbe26ec856fe9d35914cdca5c790fd54fdfae9b131974e6a395f700"
+}

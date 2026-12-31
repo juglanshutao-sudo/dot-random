@@ -1,0 +1,25 @@
+{
+  "id": "P799",
+  "batch_id": "20261231-dot-50",
+  "title": "类型括号最少补全",
+  "summary": "只插入括号、不删除、不改变原顺序，构造最短合法嵌套序列",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p799-typed-bracket-min-insert",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://onlinejudge.org/external/16/1626.pdf",
+    "https://cp-algorithms.com/combinatorics/bracket_sequences.html",
+    "https://web.stanford.edu/class/cs106b-8/assignments/assign3/balanced"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "fe4418e76d94b40138e375268b08d48d1d33e358e0bd53d78eeb0fd3707f646e"
+}

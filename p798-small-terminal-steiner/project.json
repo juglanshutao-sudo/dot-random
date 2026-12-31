@@ -1,0 +1,25 @@
+{
+  "id": "P798",
+  "batch_id": "20261231-dot-50",
+  "title": "少终端 Steiner 树",
+  "summary": "只连接指定终端，允许使用其他中转点降低总边权",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p798-small-terminal-steiner",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://onlinelibrary.wiley.com/doi/10.1002/net.3230010302",
+    "https://www.cs.helsinki.fi/u/mkhkoivi/publications/stoc-2007.pdf",
+    "https://people.engr.tamu.edu/j-chen3/courses/689/2006/presentation/meng2.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "3ce6457cd3d4732c1baa9e9068b0f84b475410ab8df529ecc76b1d07a98a19b4"
+}
