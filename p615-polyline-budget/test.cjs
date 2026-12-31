@@ -1,0 +1,1 @@
+const S=require('./core'),A=require('node:assert/strict');for(let d of S.datasets)for(let k of [4,8,16]){let r=S.compare(d.p,k);for(let q of [r.vw,r.rdp]){A.equal(q.keep.length,k);A.equal(q.keep[0],0);A.equal(q.keep.at(-1),d.p.length-1);A.ok(q.keep.every((v,i)=>!i||v>q.keep[i-1]))}}console.log('PASS exact common budgets and endpoints');

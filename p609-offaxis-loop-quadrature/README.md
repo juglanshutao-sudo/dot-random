@@ -1,0 +1,2 @@
+# 圆环离轴磁场求积
+[UT current loop](https://farside.ph.utexas.edu/teaching/jk1/lectures/node52.html) 离轴场及椭圆积分；[SIU electromagnetic notes](https://www2.physics.siu.edu/~shajesh/rp/files/EM-lnotes.pdf#page=135) 完全椭圆积分形式；[OSU ring field](https://books.physics.oregonstate.edu/GSF/bring.html) 明确任意点场求解练习。P115轴场、P353线段与P417电势不同。本项单位半径细圆环，B*=B/(μ0I/4πR)，0≤ρ≤3，|z|≤3，排除距离<.15。等角中点直接积分两个矢量分量及φ残差；16384点细采样只是数值参考。固定24位置各4档，独立60位mpmath角积分并温和椭圆积分公式校核。只数学课堂，不涉及线圈实物设计。
