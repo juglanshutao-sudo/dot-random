@@ -1,0 +1,1 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');test('dash mapping',()=>{a.equal(M.scale(120,60,10),20);a.equal(M.scale(120,120,10),10);a.throws(()=>M.scale(120,0,10))})

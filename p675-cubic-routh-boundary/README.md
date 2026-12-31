@@ -1,0 +1,2 @@
+# 三次多项式稳定边界
+[Illinois Routh–Hurwitz](https://courses.physics.illinois.edu/ece486/sp2025/documentation/handbook/lec07.html) 首列稳定判据；[UW stability approach](https://faculty.washington.edu/chx/teaching/fbintro/lec10-routh-hurwitz-stability/) 零边界与数值谨慎；[ASU third-order case](https://control.asu.edu/Classes/MAE318/318Lecture10.pdf#page=21) 低阶多项式例题。a,b=.2–5、c=0–30；三次实系数纯抽象。c=0零根、c=ab纯虚共轭临界；浮点|ab−c|≤1e−10max设数值临界提示，不假定严格等号。Cardano求根，对独立复数多项式残差、Vieta和符号分类检验。不是实际控制系统设计。

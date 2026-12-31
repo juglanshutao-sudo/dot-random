@@ -1,0 +1,27 @@
+{
+  "id": "P673",
+  "batch_id": "20261231-dot-43",
+  "path": "p673-gravity-wave-depth-limits",
+  "title": "有限深重力波色散极限",
+  "summary": "线性重力波 tanh 色散与浅/深水近似误差、相群速度实测",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 244,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.json",
+    "evidence/reference.csv",
+    "evidence/oracle-tests.txt"
+  ]
+}

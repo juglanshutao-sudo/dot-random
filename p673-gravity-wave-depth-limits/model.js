@@ -1,0 +1,2 @@
+const GW=(()=>{function calc(x){if(!Number.isFinite(x)||x<.01-1e-14||x>20+1e-12)throw Error('kh超范围');let w=Math.sqrt(x*Math.tanh(x)),cp=w/x,cg=cp/2*(1+2*x/Math.sinh(2*x)),sh=1,deep=1/Math.sqrt(x);let err=(p,q)=>Math.abs(p-q)/q;return{x,w,cp,cg,sh,deep,shP:err(sh,cp),shG:err(sh,cg),dpP:err(deep,cp),dpG:err(deep/2,cg)}}
+function experiment(){return Array.from({length:81},(_,i)=>calc(.01*Math.pow(2000,i/80)))}return{calc,experiment}})();if(typeof module!=='undefined')module.exports=GW;

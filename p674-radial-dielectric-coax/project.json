@@ -1,0 +1,24 @@
+{
+  "id": "P674",
+  "batch_id": "20261231-dot-43",
+  "path": "p674-radial-dielectric-coax",
+  "title": "双层同轴电容",
+  "summary": "同轴圆柱两径向介质层的 D、E、电势降及储能",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 1297,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt"
+  ]
+}

@@ -1,37 +1,47 @@
 {
   "batch_id": "20261231-dot-43",
   "base_sha": "10b6d5225f068ade8afc39f796e093334d2d2800",
-  "status": "planned_not_accepted",
+  "status": "all_16_source_checkpointed_not_accepted",
   "projects": [
     {
       "id": "P673",
       "title": "有限水深重力波色散极限误差",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p673-gravity-wave-depth-limits",
+      "entry_sha256": "4bde365515660088ec5725d11094cb6e0a5633fdd192e42506b6cf7a24d2b725"
     },
     {
       "id": "P674",
       "title": "双层同轴电容的径向场与能量",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p674-radial-dielectric-coax",
+      "entry_sha256": "2492fb3a85b919bcbd19a03995f06d3867a1fc04532380f878d0b6dc34103ca8"
     },
     {
       "id": "P675",
       "title": "三次多项式 Routh–Hurwitz 稳定边界",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p675-cubic-routh-boundary",
+      "entry_sha256": "aae7df1df9bfe92e3861e583a7d67b00998cbe03a47fa67637a85b571cb1a02f"
     },
     {
       "id": "P676",
       "title": "双点相干声源精确近场与远场",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p676-two-source-path-pattern",
+      "entry_sha256": "093fd87b2479952a390b073a64a5f638f3b72257b790db7b69e68f536edb24a5"
     },
     {
       "id": "P677",
       "title": "黑白连线",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p677-shirokuro",
+      "entry_sha256": "0934d515038f0ad357fac5e4685d7a620c8e113b5dc0d275ad25dbaa43991436"
     },
     {
       "id": "P678",
@@ -53,7 +63,9 @@
       "id": "P680",
       "title": "九点圆与欧拉线",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p680-nine-point",
+      "entry_sha256": "ce8f7dad6b8e05cefdaa0c82572ee14d55f0db9731794c7cc6294b8b85ea913c"
     },
     {
       "id": "P681",
@@ -67,7 +79,9 @@
       "id": "P682",
       "title": "SVG路径长度标定尺",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p682-pathlength",
+      "entry_sha256": "7543c0100a3834e1f4d5f4992d61a04b9069e6d33bb751e5752e040e6864c3e9"
     },
     {
       "id": "P683",
@@ -81,7 +95,9 @@
       "id": "P684",
       "title": "数字输入约束观察台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p684-number-constraints",
+      "entry_sha256": "e51dae5dc51671eab9358c10bf52fb4bf044124b598013694468c4061b7b5523"
     },
     {
       "id": "P685",
@@ -103,13 +119,17 @@
       "id": "P687",
       "title": "不同子序列计数",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p687-distinct-subsequence-count",
+      "entry_sha256": "81ce1f94d15c3a87f0d36291c9913595fca7d812099ef37faa5fbc49eef3218f"
     },
     {
       "id": "P688",
       "title": "树质心分治距离对",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p688-centroid-distance-pairs",
+      "entry_sha256": "4ed3f39df8948e4278305df7885bd4dbb9193e31ccf2ada366bbb6e63a9fe374"
     }
   ]
 }

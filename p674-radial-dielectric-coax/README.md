@@ -1,0 +1,2 @@
+# 双层同轴电容
+[UT capacitors](https://farside.ph.utexas.edu/teaching/355/Surveyhtml/node84.html) 柱形电容；[OSU capacitance](https://ximera.osu.edu/electromagnetics/electromagnetics/electrostatics/digInCapacitance) 高斯定律与径向电势积分教学；[UCI cylindrical capacitor](https://webapps.ps.uci.edu/~cyu/p3B/LectureNotes/Lectures_on_Chapter20/chapter20_html/) 柱形练习。区别P132平板介质栈，本项无限长径向两层、每单位长度。a=.2–2、t1,t2=.1–2、ε1,ε2=1–10、λ±2归一化；无界面自由荷，D连续。独立 Simpson 对两层电势与能量积分。无实物高压或设备。

@@ -1,0 +1,2 @@
+# 有限深重力波色散极限
+[UT gravity waves](https://farside.ph.utexas.edu/teaching/315/Waves/node84.html) 精确线性色散与两极限；[Hawaii OCN620](https://uhslc.soest.hawaii.edu/ocn620/lectures/surface-gravity-waves-1.html) 深浅水波比较教学；[MIT OCW](https://ocw.mit.edu/courses/12-802-wave-motion-in-the-ocean-and-the-atmosphere-spring-2008/fca533a5edb5f5d3e975ec4c2e63019f_MIT12_802S08_lec03.pdf#page=10) 相速群速。纯线性重力，无黏/表面张力；h=g=1归一化、kh=.01–20；固定81点对数网格、阈值0.1–10%，满足两种速度误差才计达标。独立mpmath高精度数值微分核验群速及四误差。非真实海况或设备分析。

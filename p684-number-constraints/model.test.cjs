@@ -1,0 +1,1 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');test('step base',()=>{a.equal(M.pred('0.3',1).valid,true);a.equal(M.pred('0.2',1).stepMismatch,true);a.equal(M.pred('bad',1).num,null);a.equal(M.pred('bad',1).valueMissing,true)})

@@ -1,0 +1,4 @@
+# SVG路径长度标定尺 P682 v0.1.0
+真实需求：SVG绘制进度和虚线效果使用pathLength标定，实际几何长度与作者指定距离可能不同。核实 [MDN pathLength](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/pathLength)、[MDN stroke-dasharray](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-dasharray)、[MDN getTotalLength](https://developer.mozilla.org/en-US/docs/Web/API/SVGGeometryElement/getTotalLength)。直接打开 index.html 离线使用。
+固定水平真实SVG path，几何长度60/120/180，pathLength30/60/120/180，等长dash/gap数值5/10/15，原生测getTotalLength并独立预测dash=几何长度×dash/pathLength。区别P234虚拟虚线，本项目使用真正SVG pathLength原生标定；无百分比、复杂曲线、线帽延长、变换、零/负值。72组实际截屏扫描线完整保存，阈值比对仅避开<0.8用户单位的边缘抗锯齿区，不称所有栅格边缘逐像素一致。
+V0预写数值域模型缺模块；V1 Node通过；V2真实原生离线72组截屏，1440/320正常截图、无页面溢出；V3独立Python Fraction逐组复算11396中心扫描线内部阈值像素通过。原始RGB灰度通道扫描线无损gzip与未压缩SHA。复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

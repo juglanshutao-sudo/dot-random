@@ -1,0 +1,2 @@
+# 相干双点源的远近场
+[UCLA two-source](https://dbauer.physics.ucla.edu/5b/27-two-source-interference/) 实际路径差和初相教学；[CUNY superposition](https://hedberg.ccnysites.cuny.edu/viewers/ebook.php?course=introphysics&l=cal&topic=superposition) 相干双源；[UConn constructive/destructive](https://www.phys.uconn.edu/~gibson/Notes/Section5_2/Sec5_2.htm) 路径差练习。区别现有光学双缝/单缝包络，三维点源1/r振幅、精确有限距离与远场对照。d/λ=.2–3，R/d=1–15，初相±180°、θ±90°。归一化均方压力而非近场能流；独立复相量相加核验。静态图，不产生音频、不做真实设备。

@@ -1,0 +1,1 @@
+(function(g){function scale(length,cal,dash){if(![60,120,180].includes(length)||![30,60,120,180].includes(cal)||![5,10,15].includes(dash))throw Error('fixture domain');return length/cal*dash}let api={scale};g.M=api;if(typeof module!=='undefined')module.exports=api})(globalThis)
