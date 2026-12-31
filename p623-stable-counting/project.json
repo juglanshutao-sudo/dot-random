@@ -1,0 +1,24 @@
+{
+  "id": "P623",
+  "batch_id": "20261231-dot-39",
+  "title": "稳定计数排序",
+  "summary": "有界整数键附ID稳定计数排序、前缀落位与插入排序核对",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p623-stable-counting",
+  "references": [
+    "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/cb7df5fee9cb62e0810616491cdd1194_MIT6_006F11_rec07.pdf",
+    "https://www.cs.utexas.edu/~djimenez/utsa/cs3343/lecture9.html",
+    "https://franckc.folk.ntnu.no/idata2302/2024/recursion/radix_sort.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

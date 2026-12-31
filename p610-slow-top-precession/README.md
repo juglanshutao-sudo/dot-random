@@ -1,0 +1,2 @@
+# 重力下的慢进动
+[MIT torque approximation](https://wikis.mit.edu/confluence/pages/viewpage.action?pageId=289277673) 明确 Ω≪ω；[UCF precession](https://pressbooks.online.ucf.edu/phy2048tjb/chapter/11-3-precession-of-a-gyroscope/) 重力矩与角动量方向；[Randolph teaching](https://physics.randolphcollege.edu/psheldon/classes/p3332/Labs/Gyro/labgyro.htm) 理论验证学习任务。固定无摩擦支点、重力矩尺度T=.1–5、I₃,I₁=.2–5、|ω|=.5–20、θ5–85°，归一化课堂量；主惯量三角不等式 I₃≤2I₁。近似 L≈I₃ωe₃、Ω=T/L；I1关于支点用于检查主自旋占优小量。阈值仅示意，非严格稳定判定。独立矢量力矩幅值与反号检查。不解完整刚体方程、不做实物、导航、设备。

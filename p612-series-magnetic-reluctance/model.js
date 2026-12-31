@@ -1,0 +1,1 @@
+const MAG=(()=>{function calc(l,mu,g,A,F){if(![l,mu,g,A,F].every(Number.isFinite)||l<.2||l>5||mu<1||mu>1000||g<0||g>.5||A<.2||A>5||Math.abs(F)>2)throw Error('输入超范围');let rc=l/(mu*A),rg=g/A,rt=rc+rg,phi=F/rt,B=phi/A,Hc=B/mu,Hg=B,dc=Hc*l,dg=Hg*g;return{rc,rg,rt,phi,B,Hc,Hg,dc,dg,share:rg/rt,ratio:rc/rt,res:F-dc-dg}}return{calc}})();if(typeof module!=='undefined')module.exports=MAG;

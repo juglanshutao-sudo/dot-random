@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p619-shadow-alpha/browser_test.py", line 16, in <module>
+    rgb=im.getpixel((x,y));assert max(rgb)-min(rgb)<=1,(x,y,rgb)
+                                  ^^^^^^^^^^^^^^^^^^^^
+AssertionError: (90, 0, (149, 174, 191))

@@ -1,0 +1,2 @@
+# 介质插入：两种能量约束
+[Rochester electrostatics problem set](https://www.pas.rochester.edu/~stte/phy415F03/set6.html) 介质侧插及虚功；[Duke FAQ 5.6](https://webhome.phy.duke.edu/~schol/phy152/faqs/faq5/node6.html) 电荷/电压约束；[Duke FAQ 5.7](https://webhome.phy.duke.edu/~schol/phy152/faqs/faq5/node7.html) 固压场能增大；[Iowa dielectric force](https://instructional-resources.physics.uiowa.edu/5c2022-forces-dielectric) 教学需求。C0=.2–5、κ1–8、s0–1、V0=0–3归一化。横向区域并联，已插入区填满间距，忽略边缘修正。端点广义力内部单侧极限。固定Q和固定V同初始态，电源功/场能/机械可用能区分，差分虚功独立校验。非真实高压实验。

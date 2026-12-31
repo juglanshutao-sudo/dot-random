@@ -1,0 +1,1 @@
+(function(g){const shapes={solid:'M0 0H80V60H0Z',bars:'M8 8H24V52H8Z M56 8H72V52H56Z',ring:'M8 6H72V54H8Z M24 18H56V42H24Z'};function area(s,m){if(!Object.hasOwn(shapes,s)||!['box','drop'].includes(m))throw Error('domain');return m==='box'||s==='solid'?4800:s==='bars'?1408:2304}let api={shapes,area};if(typeof module!=='undefined')module.exports=api;g.M=api})(globalThis)

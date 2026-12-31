@@ -15,19 +15,25 @@
       "id": "P610",
       "title": "理想陀螺慢进动",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p610-slow-top-precession",
+      "entry_sha256": "e7c753ae1f34b7b5476a8a864757c47448975d79bbf3abee7259ce36bebd4963"
     },
     {
       "id": "P611",
       "title": "电容介质横插能量",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p611-dielectric-insertion-energy",
+      "entry_sha256": "693063da159400c15878635166101babac87ed749cf70c07351dbb5a1f725915"
     },
     {
       "id": "P612",
       "title": "理想线性磁路",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p612-series-magnetic-reluctance",
+      "entry_sha256": "a607cbd42fd3957ace70df51ed90fc0e15cac17cb64816e4577e5264e9257db8"
     },
     {
       "id": "P613",
@@ -41,7 +47,9 @@
       "id": "P614",
       "title": "Tablut",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p614-tafl",
+      "entry_sha256": "43c26507b709a93477fcf22e2fdac851ca60397197372cd668beda44ed213802"
     },
     {
       "id": "P615",
@@ -55,31 +63,41 @@
       "id": "P616",
       "title": "Ford circles",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p616-ford-farey",
+      "entry_sha256": "cd8291e95c889b9900d2d0d1cef72967f31eebfbc98bd223d1e25aa0a88e92fd"
     },
     {
       "id": "P617",
       "title": "CSS dense grid",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p617-grid-dense",
+      "entry_sha256": "92b188e13f60f9300e33491b1e26ab4fc350bb068d3f284bbfc74a61256705e3"
     },
     {
       "id": "P618",
       "title": "SVG gradientUnits",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p618-gradient-units",
+      "entry_sha256": "79b4ce2224dd8c55e10d34fb4b3acaa76016af8a954274bc85afcc7b1ff17cdd"
     },
     {
       "id": "P619",
       "title": "CSS drop-shadow与box-shadow",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p619-shadow-alpha",
+      "entry_sha256": "3f14a249fe0edf79f8ce67057785d0f3888fd271425bba652da03af7e502b710"
     },
     {
       "id": "P620",
       "title": "原生progress",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p620-progress-state",
+      "entry_sha256": "7d8dfdc5ef3cbb92ff7c1bd6169f345b7a175ee40579bd904ffbef4499a7c75d"
     },
     {
       "id": "P621",
@@ -101,13 +119,17 @@
       "id": "P623",
       "title": "稳定计数排序",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p623-stable-counting",
+      "entry_sha256": "5f75b9749cfc3f01773cc0af23dffeb832a31f2633485c82eb6ba5aea8e3f132"
     },
     {
       "id": "P624",
       "title": "树最大权独立集",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p624-tree-independent-weight",
+      "entry_sha256": "556ef317945be3d751016b34ae638ede1fad32a57c36cc707dd0fd6e8e688baa"
     }
   ],
   "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"
