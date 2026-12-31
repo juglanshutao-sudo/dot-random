@@ -1,0 +1,5 @@
+const N=4;function neighbors(i){let y=Math.floor(i/N),x=i%N;return [[y-1,x],[y+1,x],[y,x-1],[y,x+1]].filter(([r,c])=>r>=0&&r<N&&c>=0&&c<N).map(([r,c])=>r*N+c)}
+function groups(b,black){let used=new Set(),out=[];for(let i=0;i<16;i++)if(!used.has(i)&&(b[i]===1)===black){let q=[i],g=[];used.add(i);while(q.length){let j=q.pop();g.push(j);for(let k of neighbors(j))if(!used.has(k)&&(b[k]===1)===black){used.add(k);q.push(k)}}out.push(g)}return out}
+function areaAt(b,i,blocks=groups(b,true)){let adj=neighbors(i);return blocks.filter(g=>g.some(j=>adj.includes(j))).reduce((s,g)=>s+g.length,0)}
+function inspect(b,clues){let errors=[],blocks=groups(b,true);if(groups(b,false).length!==1)errors.push('白格未连通');for(let g of blocks){let ys=g.map(i=>Math.floor(i/N)),xs=g.map(i=>i%N),h=Math.max(...ys)-Math.min(...ys)+1,w=Math.max(...xs)-Math.min(...xs)+1;if(h!==w||h*w!==g.length)errors.push('黑团不是实心正方形')}for(let [i,v] of clues){if(b[i]===1)errors.push('线索格不可黑');let n=areaAt(b,i,blocks);if(v==='?'?n===0:n!==v)errors.push('格 '+(i+1)+' 面积线索不符')}return errors}
+if(typeof module!=='undefined')module.exports={neighbors,groups,areaAt,inspect}

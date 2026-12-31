@@ -1,0 +1,8 @@
+const sources=['ramp','ties','bimodal','flat'],targets=['uniform','bright','twoPeaks','constant'],sizes=[32,64];
+function image(type,n,target=false){let a=[];for(let y=0;y<n;y++)for(let x=0;x<n;x++){let t=(x*n+y+.5)/(n*n),v;if(target){v=type==='uniform'?Math.floor(256*t):type==='bright'?Math.round(255*Math.sqrt(t)):type==='twoPeaks'?(t<.5?Math.round(20+60*t*2):Math.round(180+60*(t-.5)*2)):140}else{v=type==='ramp'?Math.round(65+65*t):type==='ties'?[30,100,165,225][Math.floor(t*4)]:type==='bimodal'?(t<.35?Math.round(20+45*t/.35):Math.round(180+40*(t-.35)/.65)):95}a.push(v)}return a}
+function hist(a){let h=Array(256).fill(0);for(let v of a)h[v]++;return h}
+function cum(h){let s=0;return h.map(v=>s+=v)}
+function mapLevels(source,target){let h=hist(source),g=hist(target),f=cum(h),t=cum(g),n=source.length,m=target.length,eqLut=f.map(v=>Math.floor((510*v+n)/(2*n))),min=g.findIndex(x=>x>0),j=min;let matchLut=f.map(v=>{while(j<255&&t[j]*n<v*m)j++;return j});return {eqLut,matchLut,equalized:source.map(v=>eqLut[v]),matched:source.map(v=>matchLut[v])}}
+function metrics(a,target){let h=hist(a),g=hist(target),f=cum(h),t=cum(g),n=a.length,m=target.length,d=f.map((v,i)=>Math.abs(v/n-t[i]/m));return {tv:h.reduce((s,v,i)=>s+Math.abs(v/n-g[i]/m),0)/2,ks:Math.max(...d),w1:d.slice(0,255).reduce((s,v)=>s+v,0)/255,levels:h.filter(v=>v>0).length}}
+function experiment(sourceName,targetName,n){let source=image(sourceName,n),target=image(targetName,n,true),z=mapLevels(source,target);return {sourceName,targetName,n,source,target,...z,sourceMetrics:metrics(source,target),matchMetrics:metrics(z.matched,target),eqMetrics:metrics(z.equalized,target)}}
+if(typeof module!=='undefined')module.exports={sources,targets,sizes,image,hist,cum,mapLevels,metrics,experiment}

@@ -1,0 +1,11 @@
+const R=4,coords=[];for(let r=-R;r<=R;r++)for(let q=-R;q<=R;q++)if(Math.abs(q+r)<=R)coords.push([q,r]);const ids=new Map(coords.map((p,i)=>[p.join(','),i])),index=(q,r)=>ids.get(q+','+r),dirs=[[1,0],[1,-1],[0,-1],[-1,0],[-1,1],[0,1]];
+function next(i,d){let [q,r]=coords[i],[dq,dr]=dirs[d];return index(q+dq,r+dr)}
+function fixture(black,white,captured=[0,0]){let b=Array(61).fill(0);for(let [q,r] of black)b[index(q,r)]=1;for(let [q,r] of white)b[index(q,r)]=2;return {b,turn:1,captured:captured.slice(),winner:0,ply:0}}
+function initial(){let black=coords.filter(([q,r])=>r<=-3||r===-2&&q>=0&&q<=2),white=black.map(([q,r])=>[-q,-r]);return fixture(black,white)}
+function training(){let black=[[0,0],[1,0],[2,0]],white=[[3,0],[4,0]];black.push(...coords.filter(([q,r])=>r<=-2).slice(0,11));white.push(...coords.filter(([q,r])=>r>=2).slice(0,7));return fixture(black,white,[5,0])}
+function groupAxis(s,group){if(s.winner||!Array.isArray(group)||group.length<1||group.length>3||new Set(group).size!==group.length||group.some(i=>!Number.isInteger(i)||i<0||i>=61||s.b[i]!==s.turn))return -2;if(group.length===1)return -1;let set=new Set(group);for(let d=0;d<3;d++)for(let i of group){let arr=[i];for(let k=1;k<group.length;k++){let j=next(arr[k-1],d);if(!set.has(j))break;arr.push(j)}if(arr.length===group.length)return d}return -2}
+function step(s,group,d){if(!Number.isInteger(d)||d<0||d>=6)return null;let axis=groupAxis(s,group);if(axis===-2)return null;let chosen=new Set(group),inline=axis===-1||d%3===axis,opp=[];if(group.some(i=>next(i,d)===undefined))return null;
+if(inline){let front=group.find(i=>!chosen.has(next(i,d))),j=next(front,d);if(s.b[j]===s.turn)return null;while(j!==undefined&&s.b[j]===3-s.turn){opp.push(j);j=next(j,d)}if(opp.length>=group.length||j!==undefined&&s.b[j]!==0)return null}
+else{if(group.some(i=>s.b[next(i,d)]!==0))return null}
+let b=s.b.slice();for(let i of [...group,...opp])b[i]=0;for(let i of group)b[next(i,d)]=s.turn;let cap=0;for(let i of opp){let j=next(i,d);if(j===undefined)cap++;else b[j]=3-s.turn}let captured=s.captured.slice();captured[s.turn-1]+=cap;return {b,turn:3-s.turn,captured,winner:captured[s.turn-1]>=6?s.turn:0,ply:s.ply+1}}
+if(typeof module!=='undefined')module.exports={coords,index,dirs,next,initial,training,fixture,groupAxis,step}
