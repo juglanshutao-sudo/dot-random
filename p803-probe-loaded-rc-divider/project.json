@@ -1,0 +1,26 @@
+{
+  "id": "P803",
+  "batch_id": "20261231-dot-51",
+  "path": "p803-probe-loaded-rc-divider",
+  "title": "电阻分压：并联 RC 读出负载",
+  "summary": "理想电阻分压的有限输入电阻与电容引起的增益、相位。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 486,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "cd05dd90ca2312076348591fb9298b2dc66b58c4fd0a961278ecb942faf696f0"
+}

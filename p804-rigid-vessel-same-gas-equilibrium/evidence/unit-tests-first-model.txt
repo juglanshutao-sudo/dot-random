@@ -1,0 +1,17 @@
+[project]/p804-rigid-vessel-same-gas-equilibrium/model.js:1
+function solve(p){const {x,v,t1,t2,cv,V}=Object.fromEntries(Object.entries(p).map(([k,w])=>[k,+w]));if(![x,v,t1,t2,cv,V].every(Number.isFinite)||x<.1||x>.9||v<.1||v>.9||t1<200||t1>800||t2<200||t2>800||cv<1.5||cv>3||V<10||V>100)throw Error('超出实验范围');const R=8.314462618,T=x*t1+(1-x)*t2,ST=R*cv*(x*Math.log(T/t1)+(1-x)*Math.log(T/t2)),SV=w=>R*(x*Math.log(x/w)+(1-x)*Math.log((1-x)/(1-w))),P=R*T/V;
+                                                                                                                                                                                                                                   ^
+
+Error: 超出实验范围
+    at solve ([project]/p804-rigid-vessel-same-gas-equilibrium/model.js:1:234)
+    at Object.<anonymous> ([project]/p804-rigid-vessel-same-gas-equilibrium/test.cjs:2:160)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.24.0
+exit=1

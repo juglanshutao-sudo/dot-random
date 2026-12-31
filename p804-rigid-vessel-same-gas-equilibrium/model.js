@@ -1,0 +1,3 @@
+function solve(p){const {x,v,t1,t2,cv,V}=Object.fromEntries(Object.entries(p).map(([k,w])=>[k,+w]));if(![x,v,t1,t2,cv,V].every(Number.isFinite)||x<.1||x>.9||v<.1||v>.9||t1<200||t1>800||t2<200||t2>800||cv<1.5||cv>3||V<10||V>100)throw Error('超出实验范围');const R=8.314462618,T=x*t1+(1-x)*t2,ST=R*cv*(x*Math.log(T/t1)+(1-x)*Math.log(T/t2)),SV=w=>R*(x*Math.log(x/w)+(1-x)*Math.log((1-x)/(1-w))),P=R*T/V;
+return {values:[T,P,ST+SV(v),R*cv*T-(R*cv*x*t1+R*cv*(1-x)*t2)],rows:[['一室初压（kPa）',R*x*t1/(v*V)],['二室初压（kPa）',R*(1-x)*t2/((1-v)*V)],['热平衡熵项（J/K）',ST],['密度均衡熵项（J/K）',SV(v)],['无额外异种混合熵',0]],plot:[ST,SV(v),ST+SV(v)],series:[Array.from({length:81},(_,i)=>ST+SV(.1+.8*i/80)),Array.from({length:81},()=>ST)]};}
+if(typeof module!=='undefined')module.exports={solve};

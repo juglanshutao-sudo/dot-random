@@ -1,0 +1,29 @@
+{
+  "id": "P801",
+  "batch_id": "20261231-dot-51",
+  "path": "p801-duffing-period-bounded",
+  "title": "无驱动 Duffing：硬化与软化周期",
+  "summary": "束缚立方恢复力振子的能量积分、RK4过零周期及近似。",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 335,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/browser-tests.txt",
+    "evidence/reference.csv",
+    "evidence/experiment.json",
+    "evidence/oracle-tests.txt"
+  ],
+  "entry_sha256": "aaf292457ff5d77fe486b0125c86d4fd56db50401507d07423dec88a1e995501"
+}

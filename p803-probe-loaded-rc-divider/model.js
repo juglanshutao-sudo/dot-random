@@ -1,0 +1,4 @@
+function solve(p){const {r1,r2,rp,cp,freq}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![r1,r2,rp,cp,freq].every(Number.isFinite)||r1<1||r1>100||r2<1||r2>100||rp<1||rp>1000||cp<1||cp>1000||freq<10||freq>1e7)throw Error('超出实验范围');
+const dc=1/(1+r1/r2+r1/rp),un=1/(1+r1/r2),tau=r1*cp*1e-9*dc,Z=f=>[dc/Math.hypot(1,2*Math.PI*f*tau),-Math.atan(2*Math.PI*f*tau)*180/Math.PI],v=Z(freq),G=1/r2+1/rp,B=2*Math.PI*freq*cp*1e-9,den=G*G+B*B,zre=G/den,zim=-B/den,H=Math.hypot(zre,zim)/Math.hypot(zre+r1,zim);
+return {values:[un,v[0],v[1],1-v[0]/un],rows:[['仅电阻加载直流增益',dc],['数学极点频率（Hz）',1/(2*Math.PI*tau)],['复阻抗分压交叉差',Math.abs(v[0]-H)],['电容加载相对直流增益',v[0]/dc]],plot:[un,v[0],v[1]/90],series:[Array.from({length:81},(_,i)=>Z(10**(1+6*i/80))[0]),Array.from({length:81},()=>un)]};}
+if(typeof module!=='undefined')module.exports={solve};
