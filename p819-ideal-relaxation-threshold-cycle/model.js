@@ -1,0 +1,3 @@
+function solve(p){const {lo,hi,phase}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![lo,hi,phase].every(Number.isFinite)||lo<.05||lo>.45||hi<.55||hi>.95||phase<0||phase>1)throw Error('超出实验范围');const th=Math.log((1-lo)/(1-hi)),tl=Math.log(hi/lo),T=th+tl,D=th/T,cap=z=>z<D?1-(1-lo)*Math.exp(-z*T):hi*Math.exp(-(z*T-th)),v=cap(phase);
+return {values:[T,th,tl,D],rows:[['当前归一电容电压',v],['归一输出状态',phase<D||phase===1?1:0],['充电到阈值残差',1-(1-lo)*Math.exp(-th)-hi],['放电到阈值残差',hi*Math.exp(-tl)-lo]],plot:[th,tl,T],series:[Array.from({length:161},(_,i)=>cap(i/160)),Array.from({length:161},(_,i)=>i===160||i/160<D?1:0)]};}
+if(typeof module!=='undefined')module.exports={solve};

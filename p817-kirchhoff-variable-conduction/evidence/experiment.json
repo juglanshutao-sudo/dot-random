@@ -1,0 +1,13 @@
+{
+  "grid_cases": 60,
+  "independent_nonlinear_systems": 30,
+  "max_node_error_by_N": {
+    "4": 0.05552083144123532,
+    "8": 0.021422795007325246,
+    "16": 0.006021902359771736,
+    "32": 0.0015021642096730847,
+    "64": 0.0003752965472270109
+  },
+  "max_JS_root_node_difference": 1.978417429882029e-13,
+  "scope": "finite grid harmonic-average nonlinear flux equations; no universal bounds"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "P818",
+  "batch_id": "20261231-dot-52",
+  "path": "p818-curved-beam-neutral-axis",
+  "title": "理想曲梁：中性轴偏移与直梁近似",
+  "summary": "矩形曲梁的非线性弯曲应力、平衡和直梁比较。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 150,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "01eea5249e7572836b87f8de7107bf7920b069ad396ca2247d7c9d1548afabc7"
+}

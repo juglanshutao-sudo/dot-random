@@ -1,0 +1,29 @@
+{
+  "id": "P817",
+  "batch_id": "20261231-dot-52",
+  "path": "p817-kirchhoff-variable-conduction",
+  "title": "温变导热：Kirchhoff 变换与离散通量",
+  "summary": "一维稳态非线性导热解析变换和调和平均离散求解。",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 420,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/browser-tests.txt",
+    "evidence/reference.csv",
+    "evidence/experiment.json",
+    "evidence/oracle-tests.txt"
+  ],
+  "entry_sha256": "362d11106abf833fa386bfdde90f011c503871901c348a2190b56a2215f1cd8d"
+}

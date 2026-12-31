@@ -1,0 +1,3 @@
+function solve(p){const {ri,z}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![ri,z].every(Number.isFinite)||ri<.2||ri>20||z<0||z>1)throw Error('超出实验范围');const rc=ri+.5,rn=1/Math.log1p(1/ri),e=rc-rn,S=z=>(rn/(ri+z)-1)/e,B=z=>6-12*z;let net=0,M=0,n=4000;for(let i=0;i<n;i++){let x=(i+.5)/n,s=S(x);net+=s/n;M-=s*(x-.5)/n;}
+return {values:[S(z),B(z),rn-ri,e],rows:[['内侧曲梁应力',S(0)],['外侧曲梁应力',S(1)],['数值合轴力（归一）',net],['数值弯矩（归一）',M]],plot:[S(z),B(z),0],series:[Array.from({length:81},(_,i)=>S(i/80)),Array.from({length:81},(_,i)=>B(i/80))]};}
+if(typeof module!=='undefined')module.exports={solve};

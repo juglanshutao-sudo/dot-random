@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p819-ideal-relaxation-threshold-cycle/browser_test.py", line 9, in <module>
+    assert pg.locator('#metrics b').count()==4
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
