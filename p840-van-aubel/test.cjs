@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let s=C.calc([[0,0],[4,0],[4,3],[0,3]]);a(s.convex);a(Math.abs(s.lengths[0]-s.lengths[1])<1e-10);a(Math.abs(s.dot)<1e-10);a(!C.calc([[0,0],[4,0],[1,1],[0,3]]).convex);console.log('rectangle and out-of-scope concave')

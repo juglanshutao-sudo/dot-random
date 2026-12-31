@@ -1,0 +1,2 @@
+# 曲尺分区 · Sashigane
+原创四局。规则：[Nikoli](https://www.nikoli.co.jp/en/puzzles/sashigane/)，[World Puzzle Championship 2024 规则](https://worldpuzzle.org/wp-content/uploads/2026/09/WPC2024_IB_v2.1.pdf)，需求：[Puzzling SE 6×6 实际讨论](https://puzzling.stackexchange.com/questions/130116/6-x-6-sashigane-puzzle)。每个 L 形弯角和两个末端点确定区域，圆/数字/箭头检验；无标记块允许。V0 缺核心真实失败；V1 JS 精确覆盖；V2 独立 Python 坐标回溯生成唯一解，按候选最少选元并稀疏化线索；V3 双尺寸离线录入、撤销。python generate.py; node test.cjs; python build.py; CHROME_BIN=... python browser_test.py。

@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let n=8,truth=Array.from({length:n*n},()=>[30,80,170]),raw=C.mosaic(truth,n,0,1);for(let mode of ['linear','edge'])a.deepEqual(C.recon(raw,n,mode),truth);console.log('exact constant RGB')

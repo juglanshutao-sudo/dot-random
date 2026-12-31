@@ -1,0 +1,2 @@
+# 五式对决 · Onitama
+基础完整双人棋（16招随机选5；教学固定官方示例牌）。规则 [出版方规则书](https://www.arcanewonders.com/wp-content/uploads/2021/05/Onitama-Rulebook.pdf)，[出版方产品页](https://www.arcanewonders.com/product/onitama/)，需求 [Board Game Arena](https://ei.boardgamearena.com/gamepanel?game=onitama) 玩家在线版；[卡牌实物图](https://www.theboardgamefamily.com/2017/01/onitama-board-game-review/) 核查招式与颜色。只用原创小格坐标图示，不含官方图片、文字卡面、扩展。V0 缺核心；V1 牌交换/起手；V2 500局逐目标遍历独立检查与强制跳过特例（首个单帅角落的尝试未构成跳过，改为左列五子/虎马确实全堵）；V3 双端浏览器真实落棋。node test.cjs; node verify.cjs; python build.py; CHROME_BIN=... python browser_test.py。

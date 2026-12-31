@@ -1,0 +1,1 @@
+const assert=require('assert'),C=require('./core');assert.equal(C.cards.length,16);let s=C.start([0,1,2,3,4]);assert.equal(s.turn,1);let m=C.moves(s)[0],t=C.play(s,...m);assert(t);assert.equal(t.wait,s.h[s.turn][m[0]]);assert.equal(t.h[s.turn][m[0]],s.wait);console.log('setup/turn/exchange')

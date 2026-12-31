@@ -1,0 +1,4 @@
+# 失落的两路颜色 · Bayer去马赛克实验
+需求：[MIT computational photography 作业](https://people.csail.mit.edu/fredo/comp-photo-book/22-appendices-05-problem-set-3-denoising-and-demosaicking.html) 明确要求边缘导向绿色与基本 R/B 比较；[MIT 解说](https://people.csail.mit.edu/fredo/comp-photo-book/03-basic-image-processing-and-isp-12-demosaicking.html) 解释伪色与混叠；[IPOL](https://www.ipol.im/pub/art/2011/g_mhcd/revisions/2011-08-14/g_mhcd.htm) 更复杂线性方法；[Laval](https://wcours.gel.ulaval.ca/GIF4105/tps/tp1/index.html?lang=en) 双线性同色邻点。不是完整 Hamilton-Adams 或相机 ISP。
+算法：3×3 同色有效观测平均，边缘归一化；RGGB 已观测通道保留。缺绿点仅在内部四邻点完整时比较水平/垂直两点绝对差，相等回退均值。R/B 不变。色差 MSE 为 R−G、B−G 两通道差的均方误差。60组 (5图案×2相位×3噪声×2种子)，逐像素合成真值、原始单路样本及两种复原完整留档。边缘导向并不总更好，高频灰条纹可形成伪色。V0 缺核心；V1 常量RGB精确；V2 SciPy掩码卷积独立逐像素/指标；V3 实际交互导出。node generate.cjs; python verify.py; node test.cjs; python build.py; CHROME_BIN=... python browser_test.py。
+60 cases; max abs error 0 edge better 15 worse 29 tie 16
