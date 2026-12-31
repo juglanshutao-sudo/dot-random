@@ -1,0 +1,6 @@
+$ python browser_test.py
+[project]/browser_test.py:34: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');rgb=im.tobytes();mask=bytes(255 if max(q)<90 else 0 for q in im.getdata());bbox=Image.frombytes('L',im.size,mask).getbbox()
+[project]/browser_test.py:38: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ref=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');refmask=bytes(255 if max(q)<90 else 0 for q in ref.getdata());assert refmask==mask,(a,active)
+24 native named ss01 CSS, GSUB, RAQM and bitmap states PASS

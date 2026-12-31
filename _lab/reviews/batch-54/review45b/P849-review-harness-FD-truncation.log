@@ -1,0 +1,7 @@
+P849 0.1.0 5694ced5dd547e50ce7c7eb8d38f01cf17f42a1a8799fdfb35563fc0aa6b6d23
+archive 228 rows, 84 independent finite-difference spectra PASS
+Traceback (most recent call last):
+  File "[reviews]/review45b/p849.py", line 58, in <module>
+    assert abs(b[0]-t[0][2])<abs(a[0]-t[0][2]) and abs(b[0]-t[0][2])<.02
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

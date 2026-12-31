@@ -1,138 +1,382 @@
 {
   "batch_id": "20261231-dot-54",
-  "baseline": "8f713fe8c5011190c00171a6879afa522c154d03",
   "mode": "create_batch",
   "target": 16,
-  "status": "development_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "8f713fe8c5011190c00171a6879afa522c154d03",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P849",
-      "title": "有限方势阱",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p849-finite-well-spectrum",
-      "entry_sha256": "5694ced5dd547e50ce7c7eb8d38f01cf17f42a1a8799fdfb35563fc0aa6b6d23"
+      "author": "engineering45",
+      "title": "有限方势阱：束缚谱与尾部",
+      "summary": "用奇偶边界根和独立差分特征值研究浅阱与边缘状态。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "5694ced5dd547e50ce7c7eb8d38f01cf17f42a1a8799fdfb35563fc0aa6b6d23",
+      "entry_blob_sha": "1c500dd5128ba5730af3fc4769da024a54617791",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45a/P849.md",
+        "_lab/reviews/batch-54/review45b/P849.md",
+        "_lab/reviews/batch-54/root/P849.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P850",
-      "title": "内铰梁",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p850-gerber-hinge",
-      "entry_sha256": "b7eb77273965c51142af063d53a40f243c01d9f236be95ea1f4b6a660334ea0a"
+      "author": "engineering45",
+      "title": "内铰静定梁：分段平衡",
+      "summary": "三个外支座与一个内铰，不把铰误作外支座。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "b7eb77273965c51142af063d53a40f243c01d9f236be95ea1f4b6a660334ea0a",
+      "entry_blob_sha": "ea5d48a4c5a762f638c85d4f76461fb7cfa991c9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/systems45/P850.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P851",
-      "title": "理想电阻双端口 T/π 参数矩阵",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p851-resistive-twoport",
-      "entry_sha256": "afcbf88f99cabe8c8ccfbcb48e5eaa19438ef354b3c55087f85030e12c2f11aa"
+      "author": "engineering45",
+      "title": "电阻双端口：Z/Y 与互易",
+      "summary": "用正电阻 T 网络和等价 Π 网络验证两端口映射。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "afcbf88f99cabe8c8ccfbcb48e5eaa19438ef354b3c55087f85030e12c2f11aa",
+      "entry_blob_sha": "fa90f55d8905765ccb18ecef335d305d28b7c905",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/systems45/P851.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P852",
-      "title": "液滴与气泡",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p852-laplace-interface",
-      "entry_sha256": "c4aaef53165c5e55b027c0dc626b19606d5570b18b25f724755b7d96f64d0911"
+      "author": "engineering45",
+      "title": "水滴与肥皂泡：两层界面",
+      "summary": "区分压力跳跃与表面自由能的倍数。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c4aaef53165c5e55b027c0dc626b19606d5570b18b25f724755b7d96f64d0911",
+      "entry_blob_sha": "da0184afdba0ac4200383e3ec37610847c13236a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/root/P852.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P853",
-      "title": "Nurimisaki",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p853-nurimisaki",
-      "entry_sha256": "ea1d856716cb2ef23512a84a9eee33ab3f9a7eb28297705b8b2475ca4b330ce6"
+      "author": "visual45",
+      "title": "海角迷图",
+      "summary": "四个独立验证唯一解的 Nurimisaki 白区海角谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ea1d856716cb2ef23512a84a9eee33ab3f9a7eb28297705b8b2475ca4b330ce6",
+      "entry_blob_sha": "a528dafddd451ab52a5cbbe91624b857655cc309",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45a/P853.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P854",
-      "title": "Santorini",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p854-santorini",
-      "entry_sha256": "d5d8ca344c23d97562ecbcb1d3e01ff0a6356c27d073aef7903d7202f0fbd968"
+      "author": "visual45",
+      "title": "海岛筑塔",
+      "summary": "Santorini 无神力二人基础棋局与自由布阵",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "d5d8ca344c23d97562ecbcb1d3e01ff0a6356c27d073aef7903d7202f0fbd968",
+      "entry_blob_sha": "d7c9d092cedbc8dc0357cabe66d359b3391d60d3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45a/P854.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P855",
-      "title": "Seam carving",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p855-seam-carving",
-      "entry_sha256": "99c9f70e32331d3782ffa8eee4d0d88d9be2442ebec14e38944dde12b5365427"
+      "author": "visual45",
+      "title": "删缝还是缩放",
+      "summary": "最小能量删缝与近邻缩放有限合成图像探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "99c9f70e32331d3782ffa8eee4d0d88d9be2442ebec14e38944dde12b5365427",
+      "entry_blob_sha": "f044cf0760a71de307b2349defa56ec5075cd510",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45a/P855.md",
+        "_lab/reviews/batch-54/review45b/P855.md",
+        "_lab/reviews/batch-54/root/P855.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P856",
-      "title": "Feuerbach",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p856-feuerbach",
-      "entry_sha256": "c8f08fbc0495129d43ab8d4d3b1f2e248bb704447ad5fcefc643254016945407"
+      "author": "visual45",
+      "title": "四重相切",
+      "summary": "Feuerbach 九点圆与内旁切圆接触及残差演示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c8f08fbc0495129d43ab8d4d3b1f2e248bb704447ad5fcefc643254016945407",
+      "entry_blob_sha": "8680900bd7d9c387ee8b936c17e9b2f3a5a039f8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45a/P856.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P857",
-      "title": "Placeholder状态",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p857-placeholder-state",
-      "entry_sha256": "0e7f11858d45f8e83acb28444ed48e21af9505a88ac17b4c816528e7838e75d6"
+      "author": "utility45",
+      "title": "占位符与默认值状态台",
+      "summary": "原生 :placeholder-shown 与 value/defaultValue/reset 的状态变化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "0e7f11858d45f8e83acb28444ed48e21af9505a88ac17b4c816528e7838e75d6",
+      "entry_blob_sha": "3bd84cbcf2431bbea31c441b35404c293107ccea",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45b/P857.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P858",
-      "title": "SVG feComposite",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p858-svg-composite",
-      "entry_sha256": "175808cc25b1b0ede16e90fba5e1d8d783f4b864bdce074923f386cf21092649"
+      "author": "utility45",
+      "title": "SVG双源合成像素标定台",
+      "summary": "原生 feComposite Porter-Duff/arithmetic 与实际 RGBA 像素",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "175808cc25b1b0ede16e90fba5e1d8d783f4b864bdce074923f386cf21092649",
+      "entry_blob_sha": "820b7f8817d3dc41483049d7a7667594bfa6592a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45b/P858.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P859",
-      "title": "字体stylistic alternate",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p859-named-styleset",
-      "entry_sha256": "c979acf605816593e999884d83a78766a8986539099cfe967c1c25265be33526"
+      "author": "utility45",
+      "title": "命名样式集字形实验室",
+      "summary": "CSS @font-feature-values 命名 ss01 样式集与独立 GSUB/RAQM/光栅",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "c979acf605816593e999884d83a78766a8986539099cfe967c1c25265be33526",
+      "entry_blob_sha": "a9280ff8f48d9bac0b54d85d6aea4e8b85d9f3c9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45a/P859.md",
+        "_lab/reviews/batch-54/review45b/P859.md",
+        "_lab/reviews/batch-54/root/P859.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P860",
-      "title": "Textarea硬换行",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p860-textarea-hard-wrap",
-      "entry_sha256": "dc9d9aabd0c51d0a1def0fd697473bf33c0ae35268ed4f03be49292ca033772d"
+      "author": "utility45",
+      "title": "文本域硬换行提交观察台",
+      "summary": "原生 textarea wrap=hard / soft 的 FormData 和提交换行",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "dc9d9aabd0c51d0a1def0fd697473bf33c0ae35268ed4f03be49292ca033772d",
+      "entry_blob_sha": "feec65ccec2e9f33c5b27a583a95adc2cca9c77f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45b/P860.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P861",
-      "title": "Front coding",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p861-front-coded-dictionary",
-      "entry_sha256": "823cf48e80b6c8f8f5e99d885090d5e7ade1d36d7bd5705718ccfe465e9ccc71"
+      "author": "systems45",
+      "title": "前缀压缩字典实验",
+      "summary": "UTF-8 分块 front coding 与直接存储对照：实际编码字节和随机读记录数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "823cf48e80b6c8f8f5e99d885090d5e7ade1d36d7bd5705718ccfe465e9ccc71",
+      "entry_blob_sha": "8fdbcef65d37e3daf906f9285bde04a7324666c8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45a/P861.md",
+        "_lab/reviews/batch-54/review45b/P861.md",
+        "_lab/reviews/batch-54/root/P861.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P862",
-      "title": "LIS计数",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p862-lis-index-count",
-      "entry_sha256": "09a19f8019c27d72d2c267eb10bfe74a8fab54a5e865d7c57be14e1ec5aee6ca"
+      "author": "systems45",
+      "title": "最长上升子序列计数",
+      "summary": "严格上升，按索引区分同值序列；BigInt 精确计数及见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "09a19f8019c27d72d2c267eb10bfe74a8fab54a5e865d7c57be14e1ec5aee6ca",
+      "entry_blob_sha": "12e360aa2d2c25e8d1f6bf15701adb8a8750fa4c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45b/P862.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P863",
-      "title": "等差子序列",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p863-longest-arithmetic-subsequence",
-      "entry_sha256": "c4d72938c678cc95e0319918f30e0683e0fe1016b9aafef6435d6888c070887b"
+      "author": "systems45",
+      "title": "最长等差子序列重建",
+      "summary": "不限公差，保留输入顺序，从差值状态追溯一条最长见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c4d72938c678cc95e0319918f30e0683e0fe1016b9aafef6435d6888c070887b",
+      "entry_blob_sha": "414a96c2b54f6f8905211fcd4b0a07b4dfa81806",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45b/P863.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P864",
-      "title": "定额树独立集",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p864-tree-exact-k-independent",
-      "entry_sha256": "71d051394b01dfa26768de18ddd12aa08e36bd7c5bac6d6c2505bc2c2ee6edd4"
+      "author": "systems45",
+      "title": "树上定额独立选点",
+      "summary": "恰选 k 个互不相邻顶点，使总权最大：树 DP 卷积 + 见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "71d051394b01dfa26768de18ddd12aa08e36bd7c5bac6d6c2505bc2c2ee6edd4",
+      "entry_blob_sha": "0c1639db9e6ca48977cdae81459b77cbd1ab1195",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-54/review45b/P864.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

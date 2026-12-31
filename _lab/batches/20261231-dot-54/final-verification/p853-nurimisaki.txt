@@ -1,0 +1,15 @@
+$ node --test test.cjs
+unique original boards and invalid all-white
+✔ test.cjs (786.33804ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 805.731922
+
+$ python browser_test.py
+1440 4 unique solutions entered, undo
+320 4 unique solutions entered, undo

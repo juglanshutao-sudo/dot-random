@@ -8,12 +8,19 @@
   "exploration": false,
   "demand_evidence": true,
   "gallery_category": "游戏与视觉",
-  "status": "author_pending_independent_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "entry": "index.html",
   "readme": "README.md",
   "entry_sha256": "ea1d856716cb2ef23512a84a9eee33ab3f9a7eb28297705b8b2475ca4b330ce6",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "review_status": "independent_pass",
+  "reviewers": [
+    "review45a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-54/review45a/P853.md"
   ]
 }

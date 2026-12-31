@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 compression can expand low-redundancy words
+V2 122514 decoded words vs independent sorted buffers
+✔ test.cjs (1419.006605ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1432.983038
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

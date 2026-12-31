@@ -1,0 +1,1 @@
+Initial FD convergence review included q=.3 in finite L20 box; shallow state finite-boundary error cancels discretization and defeats monotonic assertion. Increased independent box to L100 to isolate discretization; product itself explicitly describes box limitation. Retain finite-box counterexample.

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 sorting before DP falsely produces length 3
+V2 3000 exact independent subsets
+✔ test.cjs (216.858012ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 235.611497
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

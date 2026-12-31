@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[reviews]/root/P849-check.py", line 37, in <module>
+    reliable=[e for _,k,e,_ in exp if k>=.65];er=np.max(abs(vals[:len(reliable)]-reliable));assert er<.025,(q,h,er);fd.append((q,h,float(er)))
+                                                                                                   ^^^^^^^
+AssertionError: (6.9, 0.02, np.float64(0.048291345624843274))

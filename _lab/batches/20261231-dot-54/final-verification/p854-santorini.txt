@@ -1,0 +1,15 @@
+$ node --test test.cjs
+setup, move, build, turn
+✔ test.cjs (166.726793ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 180.077947
+
+$ python browser_test.py
+1440 free setup, movement, build and undo
+320 free setup, movement, build and undo

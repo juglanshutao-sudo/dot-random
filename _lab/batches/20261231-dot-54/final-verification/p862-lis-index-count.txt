@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 value-distinct counting/weak increase both fail
+V2 4500 subset oracle; exact BigInt 3^42
+✔ test.cjs (374.734434ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 385.454048
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

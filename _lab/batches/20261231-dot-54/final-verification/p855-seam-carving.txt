@@ -1,0 +1,15 @@
+$ node --test test.cjs
+known diagonal seam and output width
+✔ test.cjs (159.221356ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 170.998527
+
+$ python browser_test.py
+1440 counterexample export, positive scene, mask toggle
+320 counterexample export, positive scene, mask toggle
