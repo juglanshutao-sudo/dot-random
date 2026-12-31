@@ -8,12 +8,23 @@
   "exploration": true,
   "demand_evidence": true,
   "gallery_category": "游戏与视觉",
-  "status": "author_tested",
+  "status": "independently_reviewed_delivery_snapshot",
   "entry": "index.html",
   "readme": "README.md",
   "entry_sha256": "2cc96d330e278447766c4b5ed4d5454367da4a9e0a79ea8e3f5f175af50caa81",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-44/A/P695.md",
+    "_lab/reviews/batch-44/B/P695.md",
+    "_lab/reviews/batch-44/root/P695.md"
   ]
 }

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+262144 exhaustive full board tests confirms four unique solutions
+✔ test.cjs (719.226722ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 732.294593
+
+$ python browser_test.py
+1440 four solves, undo, candidate labels, reset
+320 four solves, undo, candidate labels, reset

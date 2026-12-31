@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十四批 · 20261231-dot-44
+
+**16 个新项目独立评审通过；四十四批累计 704 个新项目，另有 1 个历史迁移作品。**
+
+[第四十四批账本](_lab/batches/20261231-dot-44/state.json) · [独立评审](_lab/reviews/batch-44/) · [最终回归](_lab/batches/20261231-dot-44/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P689 | [圆孔衍射：艾里环求积实验](p689-airy-radial-quadrature/index.html) | 探索研发 | 0.1.0 | 3 |
+| P690 | [RL分段电流与磁能](p690-rl-source-switch-energy/index.html) | 普通 | 0.1.0 | 1 |
+| P691 | [球面镜与抛物面镜焦差](p691-mirror-axial-ray-aberration/index.html) | 普通 | 0.1.0 | 1 |
+| P692 | [冰水混合：三段焓平衡](p692-ice-water-enthalpy-equilibrium/index.html) | 普通 | 0.1.0 | 1 |
+| P693 | [黑点测距](p693-kuroshuto/index.html) | 普通 | 0.1.0 | 1 |
+| P694 | [木瓶一击](p694-kayles/index.html) | 普通 | 0.1.0 | 1 |
+| P695 | [同尺度模糊](p695-gaussian-box/index.html) | 探索研发 | 0.1.0 | 3 |
+| P696 | [正一与负一](p696-ceva-menelaus/index.html) | 普通 | 0.1.0 | 1 |
+| P697 | [百分比间隙诊断台](p697-percentage-gap/index.html) | 普通 | 0.1.0 | 1 |
+| P698 | [SVG滤镜坐标显影尺](p698-svg-filter-units/index.html) | 普通 | 0.1.0 | 1 |
+| P699 | [字偶间距测量实验室](p699-font-kerning/index.html) | 探索研发 | 0.1.0 | 3 |
+| P700 | [ISO周输入约束台](p700-week-constraints/index.html) | 普通 | 0.1.0 | 1 |
+| P701 | [时钟页替换](p701-clock-page-replacement/index.html) | 探索研发 | 0.1.0 | 3 |
+| P702 | [二部带权顶点覆盖](p702-weighted-bipartite-cover/index.html) | 普通 | 0.1.0 | 1 |
+| P703 | [最长公共递增子序列](p703-lcis/index.html) | 普通 | 0.1.0 | 1 |
+| P704 | [重建二叉树](p704-pre-in-tree/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十三批 · 20261231-dot-43
 
 **16 个新项目独立评审通过；四十三批累计 688 个新项目，另有 1 个历史迁移作品。**

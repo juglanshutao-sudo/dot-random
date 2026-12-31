@@ -1,0 +1,13 @@
+$ node --test model.test.cjs
+✔ cyclic percentage (3.387806ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 422.080706
+
+$ python browser_test.py
+108 actual native grid/flex states PASS

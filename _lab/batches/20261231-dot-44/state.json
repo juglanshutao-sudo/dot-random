@@ -1,135 +1,382 @@
 {
   "batch_id": "20261231-dot-44",
-  "base_sha": "a574f933d6cd9f7779c3ba9907e13e4e4e8da3fa",
-  "status": "all_16_source_checkpointed_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "a574f933d6cd9f7779c3ba9907e13e4e4e8da3fa",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P689",
-      "title": "圆孔Airy径向求积与零点误差",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p689-airy-radial-quadrature",
-      "entry_sha256": "a73f6ee1391b6348a23568d7d6b1b2c6a2f1f56ce7c1c5c44ae58f6f7490ee01"
+      "author": "engineering28",
+      "title": "圆孔衍射：艾里环求积实验",
+      "summary": "归一化Airy场径向中点积分、零点偏移及有限参数误差",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a73f6ee1391b6348a23568d7d6b1b2c6a2f1f56ce7c1c5c44ae58f6f7490ee01",
+      "entry_blob_sha": "48cafca07492af7d971a8fc048095a4d7ec23c35",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/A/P689.md",
+        "_lab/reviews/batch-44/B/P689.md",
+        "_lab/reviews/batch-44/root/P689.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P690",
-      "title": "理想RL分段初值与磁能",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p690-rl-source-switch-energy",
-      "entry_sha256": "f67c832f92047f8b93d24027bef9965b86980c1e53e68bae0ce392818137f761"
+      "author": "engineering28",
+      "title": "RL分段电流与磁能",
+      "summary": "理想恒阻电感的两段电压响应、连续初值及能量守恒",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f67c832f92047f8b93d24027bef9965b86980c1e53e68bae0ce392818137f761",
+      "entry_blob_sha": "f592ccad1d10685fd722ecb270ac6bef5ac9396e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/systems28/P690.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P691",
-      "title": "球面与抛物面镜轴向反射焦差",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p691-mirror-axial-ray-aberration",
-      "entry_sha256": "2650478e861445e43957888bfdd09198287a4c9486cdc9ceb005b6665e60f6b6"
+      "author": "engineering28",
+      "title": "球面镜与抛物面镜焦差",
+      "summary": "归一化理想反射曲线、精确反射向量和轴截距",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2650478e861445e43957888bfdd09198287a4c9486cdc9ceb005b6665e60f6b6",
+      "entry_blob_sha": "cafaa9bed3d582706ec6b7f594663bf21a8e8a70",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/systems28/P691.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P692",
-      "title": "绝热冰水混合相变平衡",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p692-ice-water-enthalpy-equilibrium",
-      "entry_sha256": "dcb8c8fc618e30e5d8264521d2dc7111b1d323f76d5d70a6ef362a913c3c31c3"
+      "author": "engineering28",
+      "title": "冰水混合：三段焓平衡",
+      "summary": "理想绝热冰水混合，潜热平台、全冰/共存/全水状态",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "dcb8c8fc618e30e5d8264521d2dc7111b1d323f76d5d70a6ef362a913c3c31c3",
+      "entry_blob_sha": "581fc31e6d3940e1f4d2cd251b3743e4fab94107",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/root/P692.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P693",
-      "title": "黑点测距",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p693-kuroshuto",
-      "entry_sha256": "164f89ee35b5512eeece9cff2b2b96a9dc8a4f52bfacfbfc2a27041f089a1eb8"
+      "author": "visual28",
+      "title": "黑点测距",
+      "summary": "Kuroshuto 数字距离逻辑谜题四关",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "164f89ee35b5512eeece9cff2b2b96a9dc8a4f52bfacfbfc2a27041f089a1eb8",
+      "entry_blob_sha": "58f6bc8eb9c7a8182fdd94dbe4afc972b6488271",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/A/P693.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P694",
-      "title": "木瓶 Kayles",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p694-kayles",
-      "entry_sha256": "0c4836279421707d7fd6e67b88d8d662a21ab06d5f084efe5365313fb23e7b4f"
+      "author": "visual28",
+      "title": "木瓶一击",
+      "summary": "Kayles 双人击瓶与 Grundy 分段",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "0c4836279421707d7fd6e67b88d8d662a21ab06d5f084efe5365313fb23e7b4f",
+      "entry_blob_sha": "060788b2dfb481ff8ba4b7c12a8e042a2dd0d118",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/A/P694.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P695",
-      "title": "高斯与三次盒滤波近似",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p695-gaussian-box",
-      "entry_sha256": "2cc96d330e278447766c4b5ed4d5454367da4a9e0a79ea8e3f5f175af50caa81"
+      "author": "visual28",
+      "title": "同尺度模糊",
+      "summary": "等离散方差的高斯与迭代盒滤波实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "2cc96d330e278447766c4b5ed4d5454367da4a9e0a79ea8e3f5f175af50caa81",
+      "entry_blob_sha": "edf327060c1c9528b44976dc2266aacbc75295ed",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/A/P695.md",
+        "_lab/reviews/batch-44/B/P695.md",
+        "_lab/reviews/batch-44/root/P695.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P696",
-      "title": "Ceva/Menelaus 有向分点",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p696-ceva-menelaus",
-      "entry_sha256": "8e79116bb2b5ac677ed95e084d82ef390a77d1d746b01249d54edcf98068d694"
+      "author": "visual28",
+      "title": "正一与负一",
+      "summary": "Ceva 与 Menelaus 有向比、共点及共线",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "8e79116bb2b5ac677ed95e084d82ef390a77d1d746b01249d54edcf98068d694",
+      "entry_blob_sha": "6c5ed238f2e0ac36133e7da0157e10608353ff41",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/A/P696.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P697",
-      "title": "百分比间隙诊断台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p697-percentage-gap",
-      "entry_sha256": "228b8c5b7d2d326efa89271fca5c0a7f1d3a7063d8aba4f2f2d41e704535275f"
+      "author": "utility28",
+      "title": "百分比间隙诊断台",
+      "summary": "原生Grid与Flex百分比gap明确/不定高度几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "228b8c5b7d2d326efa89271fca5c0a7f1d3a7063d8aba4f2f2d41e704535275f",
+      "entry_blob_sha": "2e957564db9e34e3198d20e9ddb555a021e9e0c3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/B/P697.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P698",
-      "title": "SVG滤镜坐标显影尺",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p698-svg-filter-units",
-      "entry_sha256": "3bd3efbee5d61a72069febe8422ec4394077fc1de5926c0e3d3d062262305cb6"
+      "author": "utility28",
+      "title": "SVG滤镜坐标显影尺",
+      "summary": "原生SVG filterUnits/primitiveUnits及feOffset裁切像素",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "3bd3efbee5d61a72069febe8422ec4394077fc1de5926c0e3d3d062262305cb6",
+      "entry_blob_sha": "c6cbc73bdec2f615478196bcc2c86ccb83e8cd3c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/B/P698.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P699",
-      "title": "字偶间距测量实验室",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p699-font-kerning",
-      "entry_sha256": "8cb3c212d5c884314197805d0245d5527b926bc468001e9dae74ce5571472cd9"
+      "author": "utility28",
+      "title": "字偶间距测量实验室",
+      "summary": "原生font-kerning三模式真实DOM宽度及平台字体有限探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "研究探索",
+      "entry_sha256": "8cb3c212d5c884314197805d0245d5527b926bc468001e9dae74ce5571472cd9",
+      "entry_blob_sha": "a1a79e506a0f0684a2fee9b3d24f57b348d04f1f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/A/P699.md",
+        "_lab/reviews/batch-44/B/P699.md",
+        "_lab/reviews/batch-44/root/P699.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P700",
-      "title": "ISO周输入约束台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p700-week-constraints",
-      "entry_sha256": "ed5f0d16be29a8c88ee3b01323cd790335bf62cd1a61e2b7fc748d6e463eef95"
+      "author": "utility28",
+      "title": "ISO周输入约束台",
+      "summary": "原生week输入ISO跨年与UTC step/min/max约束状态",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "ed5f0d16be29a8c88ee3b01323cd790335bf62cd1a61e2b7fc748d6e463eef95",
+      "entry_blob_sha": "2796b2dd78821ab6b5ae8b98a9fdd7de8ccc251c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/B/P700.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P701",
-      "title": "CLOCK缓存近似置换",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p701-clock-page-replacement",
-      "entry_sha256": "0a8ed298429a3025fc7e4374fab1ec4227e99a667f062a830d2ace589e9ce2bc"
+      "author": "systems28",
+      "title": "时钟页替换",
+      "summary": "CLOCK引用位、环指针和LRU/FIFO样本对比",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "0a8ed298429a3025fc7e4374fab1ec4227e99a667f062a830d2ace589e9ce2bc",
+      "entry_blob_sha": "ac108b23628c9aa49a78ac77a4565d98ba89c9be",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/A/P701.md",
+        "_lab/reviews/batch-44/B/P701.md",
+        "_lab/reviews/batch-44/root/P701.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P702",
-      "title": "二部带权最小顶点覆盖",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p702-weighted-bipartite-cover",
-      "entry_sha256": "df5c3e38896108cd39f47d14c86c636b8fbed36394206ad6be3aff65565b46ee"
+      "author": "systems28",
+      "title": "二部带权顶点覆盖",
+      "summary": "最大流最小割约化与选点证书",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "df5c3e38896108cd39f47d14c86c636b8fbed36394206ad6be3aff65565b46ee",
+      "entry_blob_sha": "fde09f5dd7c45567f3582763a1b15aa48781310c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/B/P702.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P703",
-      "title": "最长共同递增子序列",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p703-lcis",
-      "entry_sha256": "3a33e20b15a953ce258c2ce3d81b89139920566a5cc197297707d1805e29035a"
+      "author": "systems28",
+      "title": "最长公共递增子序列",
+      "summary": "LCIS双序列严格递增DP与不可变见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3a33e20b15a953ce258c2ce3d81b89139920566a5cc197297707d1805e29035a",
+      "entry_blob_sha": "7d81588d1f786e860bdc578b3ce8e80e65d2a473",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/B/P703.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P704",
-      "title": "唯一标签树遍历重建",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p704-pre-in-tree",
-      "entry_sha256": "c83865498ff16f53f8e453011e71648fac4adc4ec322c0a47a48a3f44648b6a9"
+      "author": "systems28",
+      "title": "重建二叉树",
+      "summary": "唯一标签前序中序重建、区间冲突和三种重新游历",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c83865498ff16f53f8e453011e71648fac4adc4ec322c0a47a48a3f44648b6a9",
+      "entry_blob_sha": "ffcd2ddf725acc1612544176ad46e36fa5fd7a4b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-44/B/P704.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

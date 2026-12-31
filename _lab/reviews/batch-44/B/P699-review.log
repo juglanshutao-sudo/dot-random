@@ -1,0 +1,12 @@
+8cb3c212d5c884314197805d0245d5527b926bc468001e9dae74ce5571472cd9  index.html
+PASS 216 archived native kerning DOM/Range measurements, actual CDP font records, independent delta arithmetic; observed finite samples {('serif', 12, True): 18, ('serif', 12, False): 6, ('serif', 24, True): 18, ('serif', 24, False): 6, ('serif', 48, True): 18, ('serif', 48, False): 6, ('sans-serif', 12, True): 18, ('sans-serif', 12, False): 6, ('sans-serif', 24, True): 18, ('sans-serif', 24, False): 6, ('sans-serif', 48, True): 18, ('sans-serif', 48, False): 6, ('monospace', 12, False): 24, ('monospace', 24, False): 24, ('monospace', 48, False): 24}
+1440 serif 48 AV -6.1875 -6.1875 {'normal': ['Liberation Serif'], 'none': ['Liberation Serif'], 'auto': ['Liberation Serif']}
+1440 sans-serif 24 To -2.65625 -2.65625 {'normal': ['Liberation Sans'], 'none': ['Liberation Sans'], 'auto': ['Liberation Sans']}
+1440 monospace 12 AVATAR 0 0 {'normal': ['DejaVu Sans Mono'], 'none': ['DejaVu Sans Mono'], 'auto': ['DejaVu Sans Mono']}
+1440 serif 24 AV汉字 -3.09375 -3.09375 {'normal': ['Liberation Serif', 'Noto Sans CJK SC'], 'none': ['Liberation Serif', 'Noto Sans CJK SC'], 'auto': ['Liberation Serif', 'Noto Sans CJK SC']}
+1440 PASS 4 actual font/size/text configs direct DOM+Range and platform font CDP, exact deltas | zero page errors/external requests/whole-page overflow
+320 serif 48 AV -6.1875 -6.1875 {'normal': ['Liberation Serif'], 'none': ['Liberation Serif'], 'auto': ['Liberation Serif']}
+320 sans-serif 24 To -2.65625 -2.65625 {'normal': ['Liberation Sans'], 'none': ['Liberation Sans'], 'auto': ['Liberation Sans']}
+320 monospace 12 AVATAR 0 0 {'normal': ['DejaVu Sans Mono'], 'none': ['DejaVu Sans Mono'], 'auto': ['DejaVu Sans Mono']}
+320 serif 24 AV汉字 -3.09375 -3.09375 {'normal': ['Liberation Serif', 'Noto Sans CJK SC'], 'none': ['Liberation Serif', 'Noto Sans CJK SC'], 'auto': ['Liberation Serif', 'Noto Sans CJK SC']}
+320 PASS 4 actual font/size/text configs direct DOM+Range and platform font CDP, exact deltas | zero page errors/external requests/whole-page overflow

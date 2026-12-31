@@ -1,0 +1,15 @@
+$ node --test test.cjs
+448 independent subsequence enumeration and witness PASS
+✔ test.cjs (407.13229ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 419.319119
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

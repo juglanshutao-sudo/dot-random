@@ -1,0 +1,15 @@
+$ node --test test.cjs
+4096 bitmask Grundy states and 98304 action validations
+✔ test.cjs (494.713533ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 514.482553
+
+$ python browser_test.py
+1440 both wins, split, undo, gap legality
+320 both wins, split, undo, gap legality
