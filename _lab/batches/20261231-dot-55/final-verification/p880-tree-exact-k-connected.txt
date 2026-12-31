@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 top-k or mandatory root fails
+V2 3300 exact subset edge-count oracle checks
+✔ test.cjs (490.889121ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 519.648515
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

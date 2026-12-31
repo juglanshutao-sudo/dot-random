@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 index-subsets overcount aaa: 7 vs 3
+V2 3600 exhaustive deduplicated sets and exact nested mirrored sequence
+✔ test.cjs (384.17219ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 398.964582
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

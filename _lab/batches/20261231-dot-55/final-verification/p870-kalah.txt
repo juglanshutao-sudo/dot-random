@@ -1,0 +1,15 @@
+$ node --test test.cjs
+starting 48, extra move and invalid opponent pit
+✔ test.cjs (140.99268ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 155.098019
+
+$ python browser_test.py
+1440 sowing, extra turn, undo, opponent turn
+320 sowing, extra turn, undo, opponent turn

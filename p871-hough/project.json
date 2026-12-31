@@ -8,12 +8,23 @@
   "exploration": true,
   "demand_evidence": true,
   "gallery_category": "工程与研究",
-  "status": "author_pending_independent_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "entry": "index.html",
   "readme": "README.md",
   "entry_sha256": "573fef711289f3fb5ce5ac5fe302b50f26fb5148c02ddbbb12d0769e453b4967",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "review_status": "independent_pass",
+  "reviewers": [
+    "review45a",
+    "review45b",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-55/review45a/P871.md",
+    "_lab/reviews/batch-55/review45b/P871.md",
+    "_lab/reviews/batch-55/root/P871.md"
   ]
 }

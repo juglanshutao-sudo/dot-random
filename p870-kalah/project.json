@@ -8,12 +8,19 @@
   "exploration": false,
   "demand_evidence": true,
   "gallery_category": "游戏与视觉",
-  "status": "author_pending_independent_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "entry": "index.html",
   "readme": "README.md",
   "entry_sha256": "cbd8c6a17db69a182ec88930caf6456b57814c2dfe921defaedb613cb63d8307",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "review_status": "independent_pass",
+  "reviewers": [
+    "review45a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-55/review45a/P870.md"
   ]
 }

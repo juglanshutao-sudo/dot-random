@@ -1,0 +1,15 @@
+$ node --test test.cjs
+4 unique and all-black rejected
+✔ test.cjs (321.859121ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 335.295954
+
+$ python browser_test.py
+1440 4 unique solutions entered, undo
+320 4 unique solutions entered, undo

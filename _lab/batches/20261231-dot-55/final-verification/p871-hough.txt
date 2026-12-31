@@ -1,0 +1,15 @@
+$ node --test test.cjs
+vertical target normal and vote reduction
+✔ test.cjs (138.561404ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 148.40407
+
+$ python browser_test.py
+1440 negative case, exported arrays, noise and direction controls
+320 negative case, exported arrays, noise and direction controls

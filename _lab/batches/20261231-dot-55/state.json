@@ -1,138 +1,382 @@
 {
   "batch_id": "20261231-dot-55",
-  "baseline": "584a4a6a11f6851a7cb2726a69035e5cbbfe7023",
   "mode": "create_batch",
   "target": 16,
-  "status": "development_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "584a4a6a11f6851a7cb2726a69035e5cbbfe7023",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P865",
-      "title": "Gaussian beam",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p865-gaussian-optical-beam",
-      "entry_sha256": "dc36d0349fb5f7bdfca844044d529bded357e151a98e54cc265c44a928b7e987"
+      "author": "engineering45",
+      "title": "高斯光场：波前相位与束宽",
+      "summary": "二维横向近轴数学场的复 q 参数、强度及相位；独立 FFT 对照。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "dc36d0349fb5f7bdfca844044d529bded357e151a98e54cc265c44a928b7e987",
+      "entry_blob_sha": "5debbac95c99c47e20682b619f7a4ef67b052884",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45a/P865.md",
+        "_lab/reviews/batch-55/review45b/P865.md",
+        "_lab/reviews/batch-55/root/P865.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P866",
-      "title": "点质量主轴",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p866-pointmass-principal",
-      "entry_sha256": "0604b29ba4cbd09d08fa208fcfb03656ee77445628049625870ff7bd2acf2a90"
+      "author": "engineering45",
+      "title": "点质量主惯性轴：质心与转向",
+      "summary": "三点质量不等时的质心移动、平行轴与转动惯量方向。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "0604b29ba4cbd09d08fa208fcfb03656ee77445628049625870ff7bd2acf2a90",
+      "entry_blob_sha": "2466106349c6d31eda154cdab56ae63b60192916",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/systems45/P866.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P867",
-      "title": "R-2R DAC",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p867-loaded-r2r-dac",
-      "entry_sha256": "d0eeb91e72b79e3febfafd51295366612170ad833998e22e35df1648a9184f08"
+      "author": "engineering45",
+      "title": "R–2R 梯形网络：负载与位权",
+      "summary": "4位理想电压型梯形网络用节点方程与戴维南等效交叉核对。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "d0eeb91e72b79e3febfafd51295366612170ad833998e22e35df1648a9184f08",
+      "entry_blob_sha": "4e45b1a74b0331874f8f2602b4fe9c23e0716218",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/systems45/P867.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P868",
-      "title": "Clausius-Clapeyron",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p868-clapeyron-vapor",
-      "entry_sha256": "6f11bf878040dd530caafdb9193980418cfbc1ef69aee0cbe28eb6104888c692"
+      "author": "engineering45",
+      "title": "饱和蒸汽压：潜热近似的偏差",
+      "summary": "无量纲 Clausius–Clapeyron 对比常潜热与线性变潜热。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "6f11bf878040dd530caafdb9193980418cfbc1ef69aee0cbe28eb6104888c692",
+      "entry_blob_sha": "978a796962968a79b41177595efdb07c5f630a81",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/root/P868.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P869",
-      "title": "Mochikoro",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p869-mochikoro",
-      "entry_sha256": "ed8afba1e3ef8aa997402d25737f974bb428c5cf802defb438bfc5230df09086"
+      "author": "visual45",
+      "title": "方岛相连",
+      "summary": "四个独立唯一解的 Mochikoro 矩形岛谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ed8afba1e3ef8aa997402d25737f974bb428c5cf802defb438bfc5230df09086",
+      "entry_blob_sha": "0a917d5c940f6102ef46efed22897628ddbe9ddb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45a/P869.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P870",
-      "title": "Kalah",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p870-kalah",
-      "entry_sha256": "cbd8c6a17db69a182ec88930caf6456b57814c2dfe921defaedb613cb63d8307"
+      "author": "visual45",
+      "title": "种子入仓",
+      "summary": "双人经典6穴4豆 Kalah 播种对弈",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "cbd8c6a17db69a182ec88930caf6456b57814c2dfe921defaedb613cb63d8307",
+      "entry_blob_sha": "5bb2ec48aaa954f824486d54f0dc36dd30da1bde",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45a/P870.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P871",
-      "title": "Hough方向投票",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p871-hough",
-      "entry_sha256": "573fef711289f3fb5ce5ac5fe302b50f26fb5148c02ddbbb12d0769e453b4967"
+      "author": "visual45",
+      "title": "投票找直线",
+      "summary": "全角与梯度方向约束 Hough 单线检测探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "573fef711289f3fb5ce5ac5fe302b50f26fb5148c02ddbbb12d0769e453b4967",
+      "entry_blob_sha": "db9405d36c5be745d24aef05e48947f24700ae4b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45a/P871.md",
+        "_lab/reviews/batch-55/review45b/P871.md",
+        "_lab/reviews/batch-55/root/P871.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P872",
-      "title": "Miquel",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p872-miquel",
-      "entry_sha256": "e7417648cbc75bd2227db0e4cb4f8ae3670c9e87bbedfe590bea2b931f10ac6c"
+      "author": "visual45",
+      "title": "四圆共点",
+      "summary": "一般位置四线 Miquel 共同点及退化可视化",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e7417648cbc75bd2227db0e4cb4f8ae3670c9e87bbedfe590bea2b931f10ac6c",
+      "entry_blob_sha": "c26303e3619023ddede36d93032fc4ea540dedbe",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45a/P872.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P873",
-      "title": "背景原点与裁切",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p873-background-box",
-      "entry_sha256": "74af73a6dc40def2770c49eb682c65f894444168a1a78add3c0ef4e79e71a5bc"
+      "author": "utility45",
+      "title": "背景定位与裁切像素尺",
+      "summary": "原生 background-origin 与 background-clip 的矩形区域像素",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "74af73a6dc40def2770c49eb682c65f894444168a1a78add3c0ef4e79e71a5bc",
+      "entry_blob_sha": "fb10f798d2aef1f1c877a0526a7f4cdc3efa3a68",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45b/P873.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P874",
-      "title": "SVG feDisplacementMap",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p874-svg-displacement-map",
-      "entry_sha256": "61fd7a0e8764076fd303166daabbfa8c22002e25f6b0d019b2e155d672ec3f83"
+      "author": "utility45",
+      "title": "SVG位移图像坐标标定台",
+      "summary": "feDisplacementMap 原生像素位移公式与通道选择",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "61fd7a0e8764076fd303166daabbfa8c22002e25f6b0d019b2e155d672ec3f83",
+      "entry_blob_sha": "3db5832970b3c4d789a0cf497e18dbd83387af3e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45b/P874.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P875",
-      "title": "OpenType small caps",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p875-small-caps",
-      "entry_sha256": "0608f14acef4ac7275a29f0304f9856b6c29c537f7ef34aa1e560a4e28f77992"
+      "author": "utility45",
+      "title": "小型大写真实字形实验室",
+      "summary": "原生 smcp/c2sc 专用字形与缺失字体的 small-caps 合成",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "0608f14acef4ac7275a29f0304f9856b6c29c537f7ef34aa1e560a4e28f77992",
+      "entry_blob_sha": "4b08262d11ce04f7780f530d2c69993abcb6ba68",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45a/P875.md",
+        "_lab/reviews/batch-55/review45b/P875.md",
+        "_lab/reviews/batch-55/root/P875.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P876",
-      "title": "SubmitEvent与requestSubmit",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p876-form-submit-flow",
-      "entry_sha256": "e5e8f1f9c9d1c79f5a20cb4a4a147fe5ebdeb324d04614fee6b1aace6cd80f36"
+      "author": "utility45",
+      "title": "表单提交者与验证流程台",
+      "summary": "requestSubmit/submitter/formnovalidate 与 form.submit 的原生提交",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e5e8f1f9c9d1c79f5a20cb4a4a147fe5ebdeb324d04614fee6b1aace6cd80f36",
+      "entry_blob_sha": "87ff5725fa6ad7110599c24b6ab9c4c587e156d9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45b/P876.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P877",
-      "title": "自组织查找",
-      "status": "author_frozen_pending_review",
-      "exploration": true,
       "path": "p877-self-organizing-list",
-      "entry_sha256": "168f813815219d529996ab558595bef0f5f9de8e8226d16c4f89f33867ed1050"
+      "author": "systems45",
+      "title": "自组织列表顺序查找",
+      "summary": "固定顺序、移至表头和相邻换位：逐次真实键比较和相邻交换",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "168f813815219d529996ab558595bef0f5f9de8e8226d16c4f89f33867ed1050",
+      "entry_blob_sha": "4a833f6afcd5dbb4082d3a6dcbd99696b0012f48",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45a/P877.md",
+        "_lab/reviews/batch-55/review45b/P877.md",
+        "_lab/reviews/batch-55/root/P877.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P878",
-      "title": "最短公共超串",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p878-shortest-common-superstring",
-      "entry_sha256": "82bd5c768e3244810b5227479f32bde39a36925ce9193f7d8d752a8c0ce08e33"
+      "author": "systems45",
+      "title": "最短公共超串重建",
+      "summary": "字符串必须成为连续子串：重叠图、子集DP及拼接路径",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "82bd5c768e3244810b5227479f32bde39a36925ce9193f7d8d752a8c0ce08e33",
+      "entry_blob_sha": "6b0caf809b40f114fbe758553dd513e9415c55f8",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45b/P878.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P879",
-      "title": "不同回文子序列计数",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p879-distinct-palindromic-subsequences",
-      "entry_sha256": "976264f969ebcbd40670e217ec5c6383fa02d6777591e1d1db55ea31800c56dc"
+      "author": "systems45",
+      "title": "不同回文子序列计数",
+      "summary": "按值去重，不同的索引生成同一个回文仅计一次；BigInt精确值",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "976264f969ebcbd40670e217ec5c6383fa02d6777591e1d1db55ea31800c56dc",
+      "entry_blob_sha": "51aac6841aa420439dd48197d888b97211299f24",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45b/P879.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P880",
-      "title": "树定额连通最大权",
-      "status": "author_frozen_pending_review",
-      "exploration": false,
       "path": "p880-tree-exact-k-connected",
-      "entry_sha256": "f30590d1439caed6a9961833e14c8ecddfb622b58a433f90ee03609d420cbec8"
+      "author": "systems45",
+      "title": "树上定额连通选点",
+      "summary": "恰选 k 个形成连通诱导子树的顶点，最大化权重并重建",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f30590d1439caed6a9961833e14c8ecddfb622b58a433f90ee03609d420cbec8",
+      "entry_blob_sha": "9a414038421558768c77f816f047bf497eebb976",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-55/review45b/P880.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

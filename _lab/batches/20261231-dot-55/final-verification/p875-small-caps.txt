@@ -1,0 +1,6 @@
+$ python browser_test.py
+[project]/browser_test.py:41: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');raw=im.tobytes();mask=bytes(255 if max(q)<90 else 0 for q in im.getdata());bb=Image.frombytes('L',im.size,mask).getbbox();rh=m['raqmBBox'];refHash=None
+[project]/browser_test.py:46: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ref=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');refmask=bytes(255 if max(q)<90 else 0 for q in ref.getdata());refHash=hashlib.sha256(refmask).hexdigest();assert refmask==mask,(a,caps)
+48 native small caps features, missing feature synthesis, RAQM and raster states PASS
