@@ -1,0 +1,18 @@
+{
+  "id": "P795",
+  "batch_id": "20261231-dot-50",
+  "path": "p795-paint-containment",
+  "title": "绘制隔离裁剪实验室",
+  "summary": "原生 contain:paint 与 overflow 的定位、裁剪、命中及像素对照",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "探索实验",
+  "entry": "index.html",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "5f0890791dd7caea4c71197c9148ff742fc348a223602343974fc0022ba985fd"
+}
