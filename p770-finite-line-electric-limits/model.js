@@ -1,0 +1,3 @@
+function solve(p){const rho=+p.rho;if(!Number.isFinite(rho)||rho<.1||rho>100)throw Error('超出实验范围');const v=2*Math.asinh(1/rho),e=2/(rho*Math.hypot(1,rho)),ep=2/(rho*rho),ei=2/rho;let vv=0,ee=0,n=1000,h=2/n;for(let j=0;j<n;j++){let z=-1+(j+.5)*h,d=Math.hypot(rho,z);vv+=h/d;ee+=h*rho/d**3;}
+return {values:[v,e,ep,ei],rows:[['点电荷电势近似',2/rho],['电势积分绝对差',Math.abs(v-vv)],['电场积分绝对差',Math.abs(e-ee)],['点场相对误差',Math.abs(ep/e-1)],['无限线场相对误差',Math.abs(ei/e-1)]],plot:[e,ep,ei],series:[Array.from({length:81},(_,i)=>{let r=10**(-1+3*i/80);return 1/Math.hypot(1,r);}),Array.from({length:81},(_,i)=>{let r=10**(-1+3*i/80);return r/Math.hypot(1,r);})]};}
+if(typeof module!=='undefined')module.exports={solve};

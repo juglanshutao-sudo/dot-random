@@ -1,0 +1,25 @@
+{
+  "id": "P784",
+  "batch_id": "20261231-dot-49",
+  "title": "子树动态区间和",
+  "summary": "DFS 进入顺序使子树连续，点赋值和子树求和由 Fenwick 完成",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p784-euler-subtree-fenwick",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://www.cses.fi/problemset/task/1137",
+    "https://usaco.guide/gold/tree-euler?lang=py",
+    "https://cp-algorithms.com/data_structures/fenwick.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "218015f15f55372bc797b654f8e28b38b6ba1967e2333a4ea98d570f54a9b535"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "P782",
+  "batch_id": "20261231-dot-49",
+  "title": "严格第二短游走",
+  "summary": "寻找严格大于最小代价的次小游走，等价最短路线不重复计数",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p782-strict-second-shortest-walk",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://web.stanford.edu/class/cs97si/probs/3255.htm",
+    "https://cses.fi/problemset/task/1196/",
+    "https://cp-algorithms.com/graph/dijkstra.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "9be97f4e7814fd9052ed0b51811665975cdc3c1bd0cdff5cf242ea8fb92f89d8"
+}

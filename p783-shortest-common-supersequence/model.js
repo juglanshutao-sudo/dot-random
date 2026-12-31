@@ -1,0 +1,5 @@
+function parse(s){let a=Array.from(s);if(a.length>32)throw Error('每串最多32个Unicode码点');return a}
+function solve(a,b){let n=a.length,m=b.length,d=Array.from({length:n+1},()=>Array(m+1).fill(0));for(let i=n;i>=0;i--)for(let j=m;j>=0;j--)d[i][j]=i===n?m-j:j===m?n-i:a[i]===b[j]?1+d[i+1][j+1]:1+Math.min(d[i+1][j],d[i][j+1]);let i=0,j=0,out=[],trace=[];while(i<n||j<m){let pre=[i,j],c,kind;if(i===n){c=b[j++];kind='B'}else if(j===m){c=a[i++];kind='A'}else if(a[i]===b[j]){c=a[i++];j++;kind='AB'}else if(d[i+1][j]<=d[i][j+1]){c=a[i++];kind='A'}else{c=b[j++];kind='B'}out.push(c);trace.push({pre,post:[i,j],c,kind})}return {d,out,trace}}
+function sub(a,b){let i=0;for(let c of b)if(i<a.length&&a[i]===c)i++;return i===a.length}
+function lcs(a,b){let d=Array(b.length+1).fill(0);for(let x of a){let prev=0;for(let j=1;j<=b.length;j++){let old=d[j];d[j]=x===b[j-1]?prev+1:Math.max(d[j],d[j-1]);prev=old}}return d.at(-1)}
+if(typeof module!=='undefined')module.exports={parse,solve,sub,lcs};

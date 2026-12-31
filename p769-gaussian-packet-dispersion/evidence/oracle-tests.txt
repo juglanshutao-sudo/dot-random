@@ -1,0 +1,1 @@
+PASS 108 independent NumPy FFT case checks {'grid_cases': 108, 'max_js_numpy_diff': 5.551115123125783e-16, 'max_analytic_L1_by_domain': {'5': 0.5149506023096537, '10': 0.27144260209664894, '16': 0.03803203101493145}, 'scope': 'finite periodic spectral grid vs infinite-space analytic density; no global guarantee'}

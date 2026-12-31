@@ -1,0 +1,25 @@
+{
+  "id": "P781",
+  "batch_id": "20261231-dot-49",
+  "title": "压缩字典树探测",
+  "summary": "普通字符 Trie 与压缩边 Radix Trie：真实节点、标签与查找比较",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p781-compressed-radix-trie",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://www.cs.cmu.edu/~guyb/realworld/slidesF09/suffix.pdf",
+    "https://www.cse.cuhk.edu.hk/~taoyf/course/5610/22-spring/5610notes.pdf",
+    "https://math.umd.edu/~immortal/CMSC420/notes/tries.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "8120561c903e0305ecd47e129059f66bb4415f13025a7ce041759007575348a4"
+}

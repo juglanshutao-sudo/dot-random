@@ -1,0 +1,25 @@
+{
+  "id": "P783",
+  "batch_id": "20261231-dot-49",
+  "title": "最短共同超序列",
+  "summary": "两串都作为子序列出现；动态规划长度表、确定性回溯与构造见证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p783-shortest-common-supersequence",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/shortest-common-supersequence/?envId=wa2pb7hd&envType=problem-list-v2",
+    "https://www.cs.cmu.edu/~15451-s24/review/dp1.pdf",
+    "https://courses.washington.edu/tcss343/solutions/dynamicpractice2sol.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "ed7f2f664f944fe73a82867269a6580f02bb814de037fa2c70f622e976b6fced"
+}

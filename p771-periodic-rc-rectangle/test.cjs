@@ -1,0 +1,3 @@
+const {solve}=require('./model.js');let n=0;function assert(x){n++;if(!x)throw Error('assertion '+n)}function near(a,b,t=1e-10){assert(Number.isFinite(a)&&Math.abs(a-b)<=t)}
+for(const period of [.05,.1,1,2,20])for(const d of [.05,.25,.5,.9,.95])for(const phase of [0,.1,.5,.9,1]){let a=solve({period,d,phase});assert(a.values[0]>=0&&a.values[1]<=1);assert(a.values[3]>=a.values[0]-1e-12&&a.values[3]<=a.values[1]+1e-12);near(a.rows[0][1],d,1e-12);near(a.rows[2][1],a.values[0],1e-12);}let a=solve({period:1,d:.3,phase:0}),b=solve({period:1,d:.3,phase:1});near(a.values[3],b.values[3]);
+console.log('PASS '+n+' assertions');

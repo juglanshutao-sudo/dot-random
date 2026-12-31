@@ -1,0 +1,3 @@
+function solve(p){const {alpha,mu,force}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![alpha,mu,force].every(Number.isFinite)||alpha<0||alpha>40||mu<0||mu>.8||force< -3||force>6)throw Error('超出实验范围');const a=alpha*Math.PI/180,c=Math.cos(a),s=Math.sin(a),bounds=u=>[(s-u*c)/(c+u*s),(s+u*c)/(c-u*s)],v=bounds(mu),N=c+force*s,f=s-force*c,fr=N>0?f/N:null,inside=force>=v[0]-1e-12&&force<=v[1]+1e-12;
+return {values:[v[0],v[1],fr,mu-Math.tan(a)],rows:[['静力区内（1是/0否）',inside?1:0],['无外力自锁（1是/0否）',v[0]<=1e-12?1:0],['假定静力所需 N/W',N],['假定静力所需 f/W（正沿斜面向上）',f]],plot:[v[0],v[1],force],series:[Array.from({length:81},(_,i)=>bounds(.8*i/80)[0]),Array.from({length:81},(_,i)=>bounds(.8*i/80)[1])]};}
+if(typeof module!=='undefined')module.exports={solve};
