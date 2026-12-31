@@ -1,0 +1,2 @@
+# 海岛筑塔 · Santorini
+完整无神力二人基础版：逐方自由放置两工人，先移动再用同工人建造；八邻接；上升最多一层、下降不限，四层为穹顶；2→3即时胜；对手无合法移动败。参考 [Roxley出版方](https://roxley.com/products/santorini)、[基础规则](https://www.rulespal.com/santorini/rulebook)、[BoardGameGeek实际需求](https://boardgamegeek.com/boardgame/194655/santorini)。原创几何棋面，未使用官方美术；无神力扩展。V0 缺核心；V1 放置移动建造；V2 500局独立逐格合法性与两胜法；V3 实际双宽离线交互。node test.cjs; node verify.cjs; python build.py; CHROME_BIN=... python browser_test.py。

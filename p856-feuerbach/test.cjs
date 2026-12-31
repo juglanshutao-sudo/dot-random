@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let s=C.calc([0,0],[4,0],[2,3]);a(s.valid&&!s.coincident);a(s.contacts.every(t=>Math.abs(t.resid)<1e-9));a(C.calc([0,0],[4,0],[2,Math.sqrt(12)]).coincident);a(!C.calc([0,0],[4,0],[2,0]).valid);console.log('four tangencies, equilateral coincidence, collinear excluded')

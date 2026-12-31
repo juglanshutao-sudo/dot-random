@@ -1,0 +1,2 @@
+# 海角迷图 · Nurimisaki
+依据 [Nikoli](https://www.nikoli.co.jp/en/puzzles/nurimisaki/)、[原始论文规则](https://www.sciencedirect.com/science/article/abs/pii/S0304397523003845) 与 [Puzzling SE 玩家解题](https://puzzling.stackexchange.com/questions/105251/nurimisaki-puzzle-introduction)（学习与练习需求）。四个原创唯一盘面。V0 缺核心；V1 JS 行优先回溯独立解数；V2 Python 全掩码分组后挑唯一关卡，可去除部分数字但保留圆圈；V3 真实离线标色与撤销。python generate.py; node test.cjs; python build.py; CHROME_BIN=... python browser_test.py。

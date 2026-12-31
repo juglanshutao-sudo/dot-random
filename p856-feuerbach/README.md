@@ -1,0 +1,2 @@
+# 四重相切 · Feuerbach
+主题不是单独构造九点圆或内旁心，而是四组切点与内外相切残差。参考 [MathWorld](https://mathworld.wolfram.com/FeuerbachsTheorem.html)、[Buffalo State 几何讲义](https://math.buffalostate.edu/~giambrtm/mat521/eeg.pdf)、[Cut-the-knot证明](https://www.cut-the-knot.org/Curriculum/Geometry/FeuerbachProof.shtml)、[Feuerbach point 非等边约束](https://en.wikipedia.org/wiki/Feuerbach_point)。教学需求：大学讲义与证明可视化。非退化三角形，等边内切圆重合，不声称唯一切点；旁切仍不退化。V0 缺核心；V1 四残差、等边、共线；V2 1800随机三角形、7200切点独立侧线/圆残差；V3 实际双尺寸浏览器选择及等边退化。node test.cjs; node verify.cjs; python build.py; CHROME_BIN=... python browser_test.py。

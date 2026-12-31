@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let s=C.seam([[2,9,9],[9,1,9],[9,9,2]]);a.deepEqual(s.path,[0,1,2]);a.equal(s.cost,5);let d=C.data(0,0,0);let t=C.carve(d.img,d.mask,4);a.equal(t.img[0].length,d.img[0].length-4);console.log('known diagonal seam and output width')

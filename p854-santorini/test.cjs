@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let s=C.start();for(let p of [0,1,23,24])s=C.place(s,p);a.equal(s.phase,'move');a.equal(s.turn,0);let [p,q]=C.moves(s)[0],t=C.move(s,p,q);a(t.phase==='build');a(C.builds(t).includes(p));a(C.build(t,p).turn===1);console.log('setup, move, build, turn')

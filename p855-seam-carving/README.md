@@ -1,0 +1,4 @@
+# 删缝还是缩放 · Seam carving
+实际需求 [Princeton 编程作业](https://www.cs.princeton.edu/courses/archive/fall13/cos226/assignments/seamCarving.html)；原始研究 [Avidan–Shamir / MERL](https://www.merl.com/publications/TR2007-087)；[MIT计算摄影](https://people.csail.mit.edu/fredo/comp-photo-book/05-edges-matter-08-seam-optimization.html) 讲解非万能性；[MathWorld](https://mathworld.wolfram.com/SeamCarving.html) DP。
+算法实现明确是 backward energy（不是 forward-energy objective）：每次 L1 中心差梯度，复制边界，DP 取最小连通竖缝，等价候选选择左边，重算能量。一像素一行；近邻缩放用目标中心映射原图。比较同宽，掩码只度量，不参与能量。36组3场景×2偏移×2噪声×3缩宽。行宽MAE误差相对原图每行主体像素计数，不测形状保持的所有维度；面积比不是视觉保真。噪声纹理场景有4组反例（如type1/shift−3/noise12/k24：删缝MAE8.46、缩放5.14，主体剩余12.2% vs46.7%）。V0 未实现；V1 已知缝；V2 Python 反向最短DP及80组蛮举、36完整路径和数组重放，gzip无损原始数据；V3 双尺寸实际交互与下载。node generate.cjs; python verify.py; node test.cjs; python build.py; CHROME_BIN=... python browser_test.py。
+36 full cases, 80 brute force tiny arrays, width error seam better/worse/tie 32 4 0

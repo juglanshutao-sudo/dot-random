@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core'),L=require('./levels.json');for(let l of L){a(C.valid(l,l.solution));a.equal(C.solve(l).length,1);a(!C.valid(l,Array(l.w*l.h).fill(0)))}console.log('unique original boards and invalid all-white')
