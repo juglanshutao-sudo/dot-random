@@ -1,0 +1,3 @@
+const {solve}=require('./model.js');let n=0;function assert(x){n++;if(!x)throw Error('assertion '+n)}function near(a,b,t=1e-10){assert(Number.isFinite(a)&&Math.abs(a-b)<=t)}
+let a=solve({ratio:1,angle:0});near(a.values[2],0);assert(a.values[3]===null);near(solve({ratio:1,angle:180}).values[2],2);for(let angle=-180;angle<=180;angle+=15)for(const ratio of [.1,.5,1]){let a=solve({ratio,angle}),b=solve({ratio,angle:-angle});near(a.values[0],b.values[0]);near(a.values[1],-b.values[1]);near(a.values[2],Math.sqrt(1+ratio**2-2*ratio*Math.cos(angle*Math.PI/180)),1e-8);near(a.values[0]+a.rows[2][1],0);near(a.values[1]+a.rows[3][1],0);}
+console.log('PASS '+n+' assertions');

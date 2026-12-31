@@ -1,0 +1,18 @@
+[project]/p740-planar-vane-momentum/test.cjs:1
+const {solve}=require('./model.js');let n=0;function assert(x){n++;if(!x)throw Error('assertion '+n)}function near(a,b,t=1e-10){assert(Number.isFinite(a)&&Math.abs(a-b)<=t)}
+                                                                         ^
+
+Error: assertion 6
+    at assert ([project]/p740-planar-vane-momentum/test.cjs:1:80)
+    at near ([project]/p740-planar-vane-momentum/test.cjs:1:129)
+    at Object.<anonymous> ([project]/p740-planar-vane-momentum/test.cjs:2:312)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.24.0
+exit=1

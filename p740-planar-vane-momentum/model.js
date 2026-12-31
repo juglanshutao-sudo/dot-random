@@ -1,0 +1,3 @@
+function solve(p){const {ratio,angle}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(!Number.isFinite(ratio)||ratio<.1||ratio>1||!Number.isFinite(angle)||Math.abs(angle)>180)throw Error('超出实验范围');const F=t=>[1-ratio*Math.cos(t),-ratio*Math.sin(t)],t=angle*Math.PI/180,force=F(t),norm=Math.hypot(...force),direction=norm===0?null:Math.atan2(force[1],force[0])*180/Math.PI;
+return {values:[force[0],force[1],norm,direction],rows:[['出口速度 x / V₁',ratio*Math.cos(t)],['出口速度 y / V₁',ratio*Math.sin(t)],['导流面对流体的 x 反力',-force[0]],['导流面对流体的 y 反力',-force[1]]],plot:[force[0],force[1],norm],series:[Array.from({length:81},(_,i)=>F((i-40)*Math.PI/40)[0]),Array.from({length:81},(_,i)=>F((i-40)*Math.PI/40)[1])]};}
+if(typeof module!=='undefined')module.exports={solve};

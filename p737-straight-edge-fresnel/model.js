@@ -1,0 +1,4 @@
+function solve(p){const {u,n}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(!Number.isFinite(u)||u< -6||u>6||!Number.isInteger(n)||n<16||n>1024||n%2)throw Error('超出实验范围，区间数必须为偶数');
+const integrate=(x,N,sim)=>{let h=x/N,C=0,S=0;if(sim){for(let j=0;j<=N;j++){let t=j*h,a=Math.PI*t*t/2,w=j===0||j===N?1:j%2?4:2;C+=w*Math.cos(a);S+=w*Math.sin(a);}return [C*h/3,S*h/3];}for(let j=0;j<N;j++){let t=(j+.5)*h,a=Math.PI*t*t/2;C+=Math.cos(a);S+=Math.sin(a);}return [C*h,S*h];},I=a=>((.5+a[0])**2+(.5+a[1])**2)/2,J=(x,N,sim)=>I(integrate(x,N,sim)),v=integrate(u,n,true),s=I(v),m=J(u,n,false),geo=u<0?0:u>0?1:null;
+return {values:[s,m,geo,Math.abs(s-m)],rows:[['C(u) 辛普森',v[0]],['S(u) 辛普森',v[1]],['加倍网格强度',J(u,n*2,true)],['加倍网格强度差',Math.abs(J(u,n*2,true)-s)]],plot:[s,m,geo||0],series:[Array.from({length:121},(_,i)=>J((i-60)/10,n,true)),Array.from({length:121},(_,i)=>J((i-60)/10,n,false))]};}
+if(typeof module!=='undefined')module.exports={solve};

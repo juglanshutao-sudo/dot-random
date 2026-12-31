@@ -1,0 +1,25 @@
+{
+  "id": "P752",
+  "batch_id": "20261231-dot-47",
+  "title": "子树颜色频数小并大",
+  "summary": "每个子树合并颜色计数表，记录不同色数量、最高频颜色与合并开销",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p752-subtree-color-frequency",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://cses.fi/problemset/task/1139/",
+    "https://codeforces.com/problemset/problem/600/E?locale=en",
+    "https://usaco.guide/plat/merging"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "88ccc5d4f354bcc9074e69130b261f55b2face51113ed24311594a902dc6ed22"
+}

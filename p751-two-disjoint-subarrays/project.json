@@ -1,0 +1,25 @@
+{
+  "id": "P751",
+  "batch_id": "20261231-dot-47",
+  "title": "双不相交子数组最大和",
+  "summary": "每段至少 L 个元素：前缀和计算左右最优，再枚举分界",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p751-two-disjoint-subarrays",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/sum-of-k-subarrays-with-length-at-least-m/?slug=longest-palindrom",
+    "https://leetcode.com/problems/maximum-sum-of-two-non-overlapping-subarrays/",
+    "https://usaco.guide/silver/more-prefix-sums"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "9ed6fe0c2f52fb825f7826b2325c6c80d075831428cdd754c9edad5cfa26367c"
+}

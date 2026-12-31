@@ -1,0 +1,25 @@
+{
+  "id": "P750",
+  "batch_id": "20261231-dot-47",
+  "title": "恰好 k 条边的最小代价游走",
+  "summary": "固定边数动态规划，即使负权或重复访问也有明确最小值",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p750-exact-k-edge-walk",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://cses.fi/problemset/task/1724",
+    "https://www.cmi.ac.in/~prajakta/courses/f2016/sol3.pdf",
+    "https://cp-algorithms.com/graph/fixed_length_paths.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "a86997bde11d56a65567f67ea379a135087f8ee3e42bd349e1d2589028066422"
+}

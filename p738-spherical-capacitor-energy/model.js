@@ -1,0 +1,4 @@
+function solve(p){const {a,ratio,er,q,rfrac}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![a,ratio,er,q,rfrac].every(Number.isFinite)||a<1||a>10||ratio<1.1||ratio>10||er<1||er>10||Math.abs(q)>10||rfrac<0||rfrac>1)throw Error('超出实验范围');const A=a*.01,B=A*ratio,Eps=8.8541878128e-12*er,Q=q*1e-9,K=1/(4*Math.PI*Eps),r=A+(B-A)*rfrac,cap=4*Math.PI*Eps*A*B/(B-A),v=Q/cap,field=K*Q/r**2,energy=.5*Q*v;
+let s=0,N=400,h=(B-A)/N;for(let j=0;j<N;j++){let x=A+(j+.5)*h;let e=K*Q/(x*x);s+=.5*Eps*e*e*4*Math.PI*x*x*h;}
+return {values:[cap*1e12,v,field,energy*1e9],rows:[['观察点电势（V）',K*Q*(B-r)/(B*r)],['体积积分场能（nJ）',s*1e9],['场能绝对误差（nJ）',Math.abs(s-energy)*1e9],['观察半径（cm）',r*100]],plot:[energy*1e9,s*1e9,0],series:[Array.from({length:81},(_,i)=>{let x=A+(B-A)*i/80;return A*(B-x)/(x*(B-A));}),Array.from({length:81},(_,i)=>(A/(A+(B-A)*i/80))**2)]};}
+if(typeof module!=='undefined')module.exports={solve};

@@ -1,0 +1,3 @@
+const {solve}=require('./model.js');let n=0;function assert(x){n++;if(!x)throw Error('assertion '+n)}function near(a,b,t=1e-10){assert(Number.isFinite(a)&&Math.abs(a-b)<=t)}
+let a=solve({u:0,n:32});near(a.values[0],.25);near(a.values[1],.25);assert(a.values[2]===null);for(let u=-6;u<=6;u+=.25)for(let n of [16,32,128,512]){let a=solve({u,n}),b=solve({u:-u,n});near(a.rows[0][1],-b.rows[0][1]);near(a.rows[1][1],-b.rows[1][1]);assert(a.values[0]>=0&&a.values[1]>=0);near(a.values[0]+b.values[0],.5+a.rows[0][1]**2+a.rows[1][1]**2);}let a1=solve({u:5.5,n:128}),a2=solve({u:5.5,n:512});assert(a2.rows[3][1]<a1.rows[3][1]);
+console.log('PASS '+n+' assertions');
