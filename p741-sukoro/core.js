@@ -1,0 +1,4 @@
+const N=4;function neighbors(i){let r=Math.floor(i/N),c=i%N;return [[r-1,c],[r+1,c],[r,c-1],[r,c+1]].filter(([a,b])=>a>=0&&a<N&&b>=0&&b<N).map(([a,b])=>N*a+b)}
+function fromMask(m){return Array.from({length:16},(_,i)=>(m>>i)&1?neighbors(i).filter(j=>(m>>j)&1).length||5:0)}
+function inspect(b,clues){let errors=[],filled=b.flatMap((v,i)=>v>0?[i]:[]);if(!filled.length)errors.push('至少一个数字群');for(let i of filled){if(b[i]<1||b[i]>4||neighbors(i).filter(j=>b[j]>0).length!==b[i])errors.push('格 '+(i+1)+' 邻数不符');if(neighbors(i).some(j=>b[j]===b[i]))errors.push('格 '+(i+1)+' 与相邻数字相同')}let seen=new Set(filled.slice(0,1)),todo=[...seen];while(todo.length)for(let j of neighbors(todo.pop()))if(b[j]>0&&!seen.has(j)){seen.add(j);todo.push(j)}if(seen.size!==filled.length)errors.push('数字群不连通');for(let [i,v] of clues)if(b[i]!==v)errors.push('线索改变');return errors}
+if(typeof module!=='undefined')module.exports={neighbors,fromMask,inspect};
