@@ -1,0 +1,2 @@
+function solve(p){const r=+p.r,g=+p.g;if(![r,g].every(Number.isFinite)||r<.2||r>5||g<.1||g>3)throw Error('超出实验范围');const dp=2*g/r,A=4*Math.PI*r*r,du=A*g,d=r*.00001,dpfd=(4*Math.PI*g*((r+d)**2-(r-d)**2))/(4*Math.PI/3*((r+d)**3-(r-d)**3));return {values:[dp,2*dp,du,2*du],rows:[['单界面面积',A],['半球截面积',Math.PI*r*r],['有限差分 dU/dV',dpfd],['压差差分相对误差',Math.abs(dpfd-dp)/dp]],plot:[dp,2*dp],series:[Array.from({length:101},(_,i)=>2*g/(.2+4.8*i/100)),Array.from({length:101},(_,i)=>4*g/(.2+4.8*i/100))]};}
+if(typeof module!=='undefined')module.exports={solve};

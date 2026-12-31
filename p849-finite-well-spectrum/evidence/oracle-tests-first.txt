@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p849-finite-well-spectrum/oracle.py", line 20, in <module>
+    maxerr=max(r[6] for r in best);assert maxerr<.03,maxerr
+                                          ^^^^^^^^^^
+AssertionError: 0.04527796245764648

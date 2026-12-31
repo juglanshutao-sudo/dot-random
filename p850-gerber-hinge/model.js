@@ -1,0 +1,2 @@
+function solve(p){const P=+p.p,x=+p.x,w=+p.w;if(![P,x,w].every(Number.isFinite)||P<.1||P>5||x<0||x>2||w<0||w>3)throw Error('超出实验范围');const C=P*x/2,H=P-C,B=(4.5*w+3*H)/2,A=3*w+H-B,M=t=>t<=3?A*t+B*Math.max(0,t-2)-w*t*t/2:H*(t-3)-P*Math.max(0,t-3-x);return {values:[A,B,C,H],rows:[['整体竖向残差',A+B+C-3*w-P],['整体 A 点矩残差',2*B+5*C-4.5*w-P*(3+x)],['铰处弯矩',M(3)],['右端弯矩',M(5)]],plot:[A,B,C],series:[Array.from({length:101},(_,i)=>M(5*i/100))]};}
+if(typeof module!=='undefined')module.exports={solve};

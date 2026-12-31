@@ -1,0 +1,26 @@
+{
+  "id": "P852",
+  "batch_id": "20261231-dot-54",
+  "path": "p852-laplace-interface",
+  "title": "水滴与肥皂泡：两层界面",
+  "summary": "区分压力跳跃与表面自由能的倍数。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 48,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt"
+  ],
+  "entry_sha256": "c4aaef53165c5e55b027c0dc626b19606d5570b18b25f724755b7d96f64d0911"
+}

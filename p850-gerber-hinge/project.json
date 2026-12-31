@@ -1,0 +1,27 @@
+{
+  "id": "P850",
+  "batch_id": "20261231-dot-54",
+  "path": "p850-gerber-hinge",
+  "title": "内铰静定梁：分段平衡",
+  "summary": "三个外支座与一个内铰，不把铰误作外支座。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 271,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-tests-first.txt",
+    "evidence/browser-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt"
+  ],
+  "entry_sha256": "b7eb77273965c51142af063d53a40f243c01d9f236be95ea1f4b6a660334ea0a"
+}
