@@ -1,0 +1,3 @@
+const a=require('assert'),{solve}=require('./core');let max=0;
+for(let t of [[[0,0],[4,0],[0,3]],[[1,2],[7,1],[-4,5]],[[4,1],[1,7],[6,9]]])for(let d=0;d<360;d+=7)for(let q of [.25,.9,1,1.1,1.75]){let z=solve(t,d,q);let [A,B,C]=t,coef=(z.feet[0][0]*(z.feet[1][1]-z.feet[2][1])+z.feet[1][0]*(z.feet[2][1]-z.feet[0][1])+z.feet[2][0]*(z.feet[0][1]-z.feet[1][1]))/2,area=(A[0]*(B[1]-C[1])+B[0]*(C[1]-A[1])+C[0]*(A[1]-B[1]))/2;let residual=Math.abs(coef/area-(1-q*q)/4);max=Math.max(max,residual);a(residual<1e-9);for(let x of t)a(Math.abs(Math.hypot(x[0]-z.O[0],x[1]-z.O[1])-z.R)<1e-9)}
+console.log('780 samples, shoelace area ratio and independent circumradius equality; max',max)

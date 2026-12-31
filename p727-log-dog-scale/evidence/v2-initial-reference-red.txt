@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "[project]/p727-log-dog-scale/verify.py", line 15, in <module>
+    delta=np.max(np.abs(x-np.array(e[key]).reshape(33,33)));mx=max(mx,delta);assert delta<1e-11
+                                                                                    ^^^^^^^^^^^
+AssertionError
+integer input caused truncated SciPy output; corrected to float64 below

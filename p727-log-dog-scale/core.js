@@ -1,0 +1,8 @@
+const N=33,scales=[1,1.5,2,2.5,3.5,4],ratios=[1.1,1.6],shapes=['blob2','blob35','edge','flat'];
+function field(shape){return Array.from({length:N*N},(_,i)=>{let x=i%N-(N-1)/2,y=Math.floor(i/N)-(N-1)/2;if(shape==='flat')return .4;if(shape==='edge')return x>=0?1:0;let s=shape==='blob2'?2:3.5;return Math.exp(-(x*x+y*y)/(2*s*s))})}
+function kernels(s){let r=Math.ceil(4*s),g=Array.from({length:2*r+1},(_,i)=>Math.exp(-((i-r)**2)/(2*s*s))),sum=g.reduce((x,y)=>x+y,0);g=g.map(x=>x/sum);let d=g.map((x,i)=>(((i-r)**2/s**4)-1/s**2)*x),dc=d.reduce((a,b)=>a+b,0);d=d.map((x,i)=>x-dc*g[i]);return {g,d}}
+function conv(im,k,axis){let r=(k.length-1)/2;return Array.from({length:N*N},(_,i)=>{let x=i%N,y=Math.floor(i/N),v=0;for(let j=-r;j<=r;j++){let xx=axis===0?(x+j+N)%N:x,yy=axis===1?(y+j+N)%N:y;v+=im[yy*N+xx]*k[j+r]}return v})}
+function blur(im,s){let {g}=kernels(s);return conv(conv(im,g,0),g,1)}
+function experiment(shape,sigma,k){let image=field(shape),{g,d}=kernels(sigma),x=conv(conv(image,d,0),g,1),y=conv(conv(image,g,0),d,1),log=x.map((v,i)=>sigma**2*(v+y[i])),a=blur(image,sigma),b=blur(image,k*sigma),dog=b.map((v,i)=>(v-a[i])/(k-1)),err=log.map((v,i)=>dog[i]-v),center=Math.floor(N*N/2),rmse=Math.sqrt(err.reduce((acc,v)=>acc+v*v,0)/err.length);return {shape,sigma,k,image,log,dog,err,rmse,centerLog:log[center],centerDog:dog[center],maxError:Math.max(...err.map(Math.abs))}}
+function sweep(shape,k){return scales.map(s=>{let e=experiment(shape,s,k);return {sigma:s,log:e.centerLog,dog:e.centerDog,rmse:e.rmse}})}
+if(typeof module!=='undefined')module.exports={N,kernels,field,experiment,sweep,scales,ratios,shapes}
