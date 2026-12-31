@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[reviews]/review45b/p823.py", line 4, in <module>
+    p=pathlib.Path(sys.argv[1]);freeze(p,sys.argv[2],sys.argv[3] if len(sys.argv)>3 and sys.argv[3].startswith('0.') else '0.1.0');raw=gzip.decompress((p/'evidence/raw.json.gz').read_bytes());assert hashlib.sha256(raw).hexdigest()==(p/'evidence/raw-sha256.txt').read_text().split()[0];data=json.loads(raw)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/review45b/common.py", line 6, in freeze
+    assert sha==a and meta['version']==version, (a,sha,meta)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('2b5b479c8d01c29dca4e78b7ea5de3621a8ffe96e3d474814bdfebe00f149617', 'd0945223778af0f1d5b6dd34a5db5ed7572ac6ab74c6a8e5520d99f0dcd2311c', {'id': 'P823', 'batch_id': '20261231-dot-52', 'path': 'p823-sharpen', 'title': '锐化的副作用', 'summary': '有限合成图像 USM 与四邻域 Laplacian 锐化比较', 'version': '0.1.1', 'exploration': True, 'demand_evidence': True, 'gallery_category': '工程与研究', 'status': 'author_pending_independent_review', 'entry': 'index.html', 'readme': 'README.md', 'entry_sha256': '2b5b479c8d01c29dca4e78b7ea5de3621a8ffe96e3d474814bdfebe00f149617', 'screenshots': ['evidence/desktop.png', 'evidence/mobile.png']})

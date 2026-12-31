@@ -10,8 +10,8 @@
   "gallery_category": "工程与研究",
   "entry": "index.html",
   "readme": "README.md",
-  "status": "author_tested",
-  "review_status": "pending",
+  "status": "independently_reviewed_delivery_snapshot",
+  "review_status": "independent_pass",
   "tests_passed": 120,
   "screenshots": [
     "evidence/desktop.png",
@@ -22,5 +22,11 @@
     "evidence/unit-tests-initial.txt",
     "evidence/browser-tests.txt"
   ],
-  "entry_sha256": "80c5bde03431bdd9481a77020de27418192b82455814a0e02547e355ae0ae453"
+  "entry_sha256": "80c5bde03431bdd9481a77020de27418192b82455814a0e02547e355ae0ae453",
+  "reviewers": [
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-52/root/P820.md"
+  ]
 }

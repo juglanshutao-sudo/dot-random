@@ -1,0 +1,18 @@
+892cd6440a5d799c19652ecaea850450a3d72d0d8189813c41b183939827f521
+Traceback (most recent call last):
+  File "[reviews]/review45a/P824-independent.py", line 29, in <module>
+    check(A,B,C);optimized+=1
+    ^^^^^^^^^^^^
+  File "[reviews]/review45a/fagnano-oracle.py", line 18, in check
+    assert abs(s.fun-v)<1e-7,(s,v)
+           ^^^^^^^^^^^^^^^^^
+AssertionError: (  message: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL
+  success: True
+   status: 0
+      fun: 5.628873301249827
+        x: [ 0.000e+00  8.108e-01  1.000e+00]
+      nit: 6
+      jac: [ 2.717e+00  0.000e+00 -2.115e-01]
+     nfev: 28
+     njev: 7
+ hess_inv: <3x3 LbfgsInvHessProduct with dtype=float64>, np.float64(5.559066382318642))

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+equilateral exact, obtuse excluded, collinear invalid
+✔ test.cjs (121.213144ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 144.843074
+
+$ python browser_test.py
+1440 optimum, obtuse and degenerate states
+320 optimum, obtuse and degenerate states

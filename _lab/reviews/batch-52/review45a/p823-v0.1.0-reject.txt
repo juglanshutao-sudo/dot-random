@@ -1,0 +1,17 @@
+d0945223778af0f1d5b6dd34a5db5ed7572ac6ab74c6a8e5520d99f0dcd2311c
+54 archived arrays recomputed via separable SciPy 1D and cross convolution, 12 noise-over-sharpen counterexamples
+three fresh fields (DC, checkerboard, axis alternating), 864 output pixels
+d0945223778af0f1d5b6dd34a5db5ed7572ac6ab74c6a8e5520d99f0dcd2311c
+Traceback (most recent call last):
+  File "[reviews]/review45a/P823-browser.py", line 15, in <module>
+    runpy.run_path(str(Path(__file__).with_name('browser-helper.py')))['run'](Path(sys.argv[1]),exercise)
+  File "[reviews]/review45a/browser-helper.py", line 13, in run
+    page.goto((p/'index.html').resolve().as_uri()); exercise(page,p)
+                                                    ^^^^^^^^^^^^^^^^
+  File "[reviews]/review45a/P823-browser.py", line 10, in exercise
+    ns=runpy.run_path(str(Path(__file__).with_name('P823-independent.py')),run_name='review');ns['oracle'](e)
+                                                                                              ^^^^^^^^^^^^^^^
+  File "[reviews]/review45a/P823-independent.py", line 10, in oracle
+    n=e['n'];i=np.asarray(e['ideal'],dtype=float).reshape(n,n);c=blur(i);seed=e['seed'];noise=[]
+                                                                              ~^^^^^^^^
+KeyError: 'seed'

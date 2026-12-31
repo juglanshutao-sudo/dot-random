@@ -1,0 +1,6 @@
+$ python browser_test.py
+[project]/browser_test.py:37: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  png=page.locator('#probe').screenshot();im=Image.open(io.BytesIO(png)).convert('RGB');rgb=im.tobytes();black=bytes(255 if R<90 and G<90 and B<90 else 0 for R,G,B in im.getdata());bbox=Image.frombytes('L',im.size,black).getbbox();assert bbox
+[project]/browser_test.py:46: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  mask=bytes(255 if R<90 and G<90 and B<90 else 0 for R,G,B in reference.getdata());refhash=hashlib.sha256(mask).hexdigest()
+24 native subs/sups GSUB advance, outline and bitmap cases PASS

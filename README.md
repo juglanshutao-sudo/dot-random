@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第五十二批 · 20261231-dot-52
+
+**16 个新项目独立评审通过；五十二批累计 832 个新项目，另有 1 个历史迁移作品。**
+
+[第五十二批账本](_lab/batches/20261231-dot-52/state.json) · [独立评审](_lab/reviews/batch-52/) · [最终回归](_lab/batches/20261231-dot-52/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P817 | [温变导热：Kirchhoff 变换与离散通量](p817-kirchhoff-variable-conduction/index.html) | 探索研发 | 0.1.0 | 3 |
+| P818 | [理想曲梁：中性轴偏移与直梁近似](p818-curved-beam-neutral-axis/index.html) | 普通 | 0.1.0 | 1 |
+| P819 | [理想松弛振荡：阈值与驻留时间](p819-ideal-relaxation-threshold-cycle/index.html) | 普通 | 0.1.1 | 1 |
+| P820 | [黑体谱峰：频率谱峰与波长谱峰不可直接换算](p820-planck-two-spectral-peaks/index.html) | 普通 | 0.1.0 | 1 |
+| P821 | [异形三格](p821-heteromino/index.html) | 普通 | 0.1.0 | 1 |
+| P822 | [八色龙塔](p822-kamisado/index.html) | 普通 | 0.1.0 | 1 |
+| P823 | [锐化的副作用](p823-sharpen/index.html) | 探索研发 | 0.1.1 | 3 |
+| P824 | [最短内接三角形](p824-fagnano/index.html) | 普通 | 0.1.0 | 1 |
+| P825 | [溢出裁切与滚动诊断台](p825-overflow-clip/index.html) | 普通 | 0.1.0 | 1 |
+| P826 | [SVG分量传递像素标定台](p826-svg-component-transfer/index.html) | 普通 | 0.1.0 | 1 |
+| P827 | [上下标字形原生实验室](p827-font-variant-position/index.html) | 探索研发 | 0.1.0 | 3 |
+| P828 | [Unicode集合表单校验台](p828-unicode-pattern-v/index.html) | 普通 | 0.1.0 | 1 |
+| P829 | [有序集合交集比较](p829-sorted-intersection-comparisons/index.html) | 探索研发 | 0.1.0 | 3 |
+| P830 | [最大乘积子数组](p830-maximum-product-subarray/index.html) | 普通 | 0.1.0 | 1 |
+| P831 | [最少插入构造回文](p831-minimum-palindrome-insertion/index.html) | 普通 | 0.1.0 | 1 |
+| P832 | [树边权路径 XOR](p832-tree-edge-xor-path/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第五十一批 · 20261231-dot-51
 
 **16 个新项目独立评审通过；五十一批累计 816 个新项目，另有 1 个历史迁移作品。**

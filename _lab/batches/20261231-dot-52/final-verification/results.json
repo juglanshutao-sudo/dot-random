@@ -1,0 +1,322 @@
+[
+  {
+    "path": "p817-kirchhoff-variable-conduction",
+    "entry_sha256": "362d11106abf833fa386bfdde90f011c503871901c348a2190b56a2215f1cd8d",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p818-curved-beam-neutral-axis",
+    "entry_sha256": "01eea5249e7572836b87f8de7107bf7920b069ad396ca2247d7c9d1548afabc7",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p819-ideal-relaxation-threshold-cycle",
+    "entry_sha256": "f4231232da6bc4af9047de0af741f5e0aca263e54e9031586490fc4fa477f369",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p820-planck-two-spectral-peaks",
+    "entry_sha256": "80c5bde03431bdd9481a77020de27418192b82455814a0e02547e355ae0ae453",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p821-heteromino",
+    "entry_sha256": "a565a79a2c0dfc96dbdb60294cc06d6ca27e0887b07fadcd90d6759c08deffa2",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p822-kamisado",
+    "entry_sha256": "1a664c16a2a7703f9c3c39ccb9e8bee7ae8982985cf933dc8f0f26b9ccd64836",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p823-sharpen",
+    "entry_sha256": "2b5b479c8d01c29dca4e78b7ea5de3621a8ffe96e3d474814bdfebe00f149617",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p824-fagnano",
+    "entry_sha256": "892cd6440a5d799c19652ecaea850450a3d72d0d8189813c41b183939827f521",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p825-overflow-clip",
+    "entry_sha256": "5b43a8709175b086d01a2d4a47d678ed17fd6352888898173b2dcdbcd2c51f04",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p826-svg-component-transfer",
+    "entry_sha256": "5c65da6a565aaeaada79e04d42ff69c3ff9597ab80e35622c7bb235159de015a",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p827-font-variant-position",
+    "entry_sha256": "0ee7b1fb3ea17b75721b23064f4b6245ae529ebca392e11c50b8b9907506dec1",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p828-unicode-pattern-v",
+    "entry_sha256": "78b8f147217e4125f3b1a28a2e7e887f35a7b5fb3897a305113cf64352e89d71",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p829-sorted-intersection-comparisons",
+    "entry_sha256": "def98ea323bc53218d4a5086f4be5eb0cca170c892e38a795cbdb1de106687dd",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p830-maximum-product-subarray",
+    "entry_sha256": "4e49d4a8a1bd3cea4c06617a4cfa1aa49f8b7965dd30791d783e8371d597634b",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p831-minimum-palindrome-insertion",
+    "entry_sha256": "f5998f295bd4df7d92c6de9fbc4c8c30b584250aa0955c5e49878aec7a380540",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p832-tree-edge-xor-path",
+    "entry_sha256": "5a5ee3e5682e0bacb120492b0fa6a8e26c06e4fb333aace186220133dd15cdab",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

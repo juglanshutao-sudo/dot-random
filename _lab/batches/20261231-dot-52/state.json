@@ -1,106 +1,386 @@
 {
   "batch_id": "20261231-dot-52",
   "mode": "create_batch",
-  "runner": "Dot only",
   "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "c0d9f045582e8fb32b94f8c917e57a4457b48087",
-  "status": "development_pending_acceptance",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P817",
-      "status": "author_frozen_pending_review",
       "path": "p817-kirchhoff-variable-conduction",
-      "entry_sha256": "362d11106abf833fa386bfdde90f011c503871901c348a2190b56a2215f1cd8d"
+      "author": "engineering45",
+      "title": "温变导热：Kirchhoff 变换与离散通量",
+      "summary": "一维稳态非线性导热解析变换和调和平均离散求解。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "362d11106abf833fa386bfdde90f011c503871901c348a2190b56a2215f1cd8d",
+      "entry_blob_sha": "96c744b35380311f2fe1dbc63566a64d4753a7c9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45a/P817.md",
+        "_lab/reviews/batch-52/review45b/P817.md",
+        "_lab/reviews/batch-52/root/P817.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P818",
-      "status": "author_frozen_pending_review",
       "path": "p818-curved-beam-neutral-axis",
-      "entry_sha256": "01eea5249e7572836b87f8de7107bf7920b069ad396ca2247d7c9d1548afabc7"
+      "author": "engineering45",
+      "title": "理想曲梁：中性轴偏移与直梁近似",
+      "summary": "矩形曲梁的非线性弯曲应力、平衡和直梁比较。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "01eea5249e7572836b87f8de7107bf7920b069ad396ca2247d7c9d1548afabc7",
+      "entry_blob_sha": "cd631ba18469bbaabbaa0f91b516bd7b67607fd9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/systems45/P818.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P819",
-      "status": "author_frozen_pending_review",
       "path": "p819-ideal-relaxation-threshold-cycle",
-      "entry_sha256": "f4231232da6bc4af9047de0af741f5e0aca263e54e9031586490fc4fa477f369"
+      "author": "engineering45",
+      "title": "理想松弛振荡：阈值与驻留时间",
+      "summary": "自治双阈状态反馈 RC 的充放电周期和非对称占空比。",
+      "version": "0.1.1",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f4231232da6bc4af9047de0af741f5e0aca263e54e9031586490fc4fa477f369",
+      "entry_blob_sha": "bac0f351e832ae49c1fa14f68a9dae61194cec0c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/systems45/P819.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-52/systems45/P819-v0.1.0.md"
+      ]
     },
     {
       "id": "P820",
-      "status": "author_frozen_pending_review",
       "path": "p820-planck-two-spectral-peaks",
-      "entry_sha256": "80c5bde03431bdd9481a77020de27418192b82455814a0e02547e355ae0ae453"
+      "author": "engineering45",
+      "title": "黑体谱峰：频率谱峰与波长谱峰不可直接换算",
+      "summary": "同一黑体辐射按波长和频率的不同峰、Jacobian及归一积分。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "80c5bde03431bdd9481a77020de27418192b82455814a0e02547e355ae0ae453",
+      "entry_blob_sha": "fcaf73f88fd0a50d451442d37b25b9abeb2dcd41",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/root/P820.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P821",
-      "status": "author_frozen_pending_review",
       "path": "p821-heteromino",
-      "entry_sha256": "a565a79a2c0dfc96dbdb60294cc06d6ca27e0887b07fadcd90d6759c08deffa2"
+      "author": "visual45",
+      "title": "异形三格",
+      "summary": "四个唯一解 Heteromino 三格分块谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a565a79a2c0dfc96dbdb60294cc06d6ca27e0887b07fadcd90d6759c08deffa2",
+      "entry_blob_sha": "72d6f3e98b986bfc1fa576d8fc6f54049cb9e126",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45a/P821.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P822",
-      "status": "author_frozen_pending_review",
       "path": "p822-kamisado",
-      "entry_sha256": "1a664c16a2a7703f9c3c39ccb9e8bee7ae8982985cf933dc8f0f26b9ccd64836"
+      "author": "visual45",
+      "title": "八色龙塔",
+      "summary": "标准棋盘的 Kamisado 单回合双人棋，自动处理堵塞与死锁",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "1a664c16a2a7703f9c3c39ccb9e8bee7ae8982985cf933dc8f0f26b9ccd64836",
+      "entry_blob_sha": "b330529b88fe9ee8346ba2e2f55bd648498395aa",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45a/P822.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P823",
-      "status": "author_frozen_pending_review",
       "path": "p823-sharpen",
-      "entry_sha256": "2b5b479c8d01c29dca4e78b7ea5de3621a8ffe96e3d474814bdfebe00f149617"
+      "author": "visual45",
+      "title": "锐化的副作用",
+      "summary": "有限合成图像 USM 与四邻域 Laplacian 锐化比较",
+      "version": "0.1.1",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2b5b479c8d01c29dca4e78b7ea5de3621a8ffe96e3d474814bdfebe00f149617",
+      "entry_blob_sha": "cf0a6c33563000e1432acffd4aa780d0644b1e85",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45a/P823.md",
+        "_lab/reviews/batch-52/review45b/P823.md",
+        "_lab/reviews/batch-52/root/P823.md"
+      ],
+      "historical_review_reports": [
+        "_lab/reviews/batch-52/review45a/P823-v0.1.0.md"
+      ]
     },
     {
       "id": "P824",
-      "status": "author_frozen_pending_review",
       "path": "p824-fagnano",
-      "entry_sha256": "892cd6440a5d799c19652ecaea850450a3d72d0d8189813c41b183939827f521"
+      "author": "visual45",
+      "title": "最短内接三角形",
+      "summary": "交互式 Fagnano 垂足三角形周长与锐角适用范围",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "892cd6440a5d799c19652ecaea850450a3d72d0d8189813c41b183939827f521",
+      "entry_blob_sha": "82fbda3c1c18b1cec81047329c1b1a04c621a31b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45a/P824.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P825",
-      "status": "author_frozen_pending_review",
       "path": "p825-overflow-clip",
-      "entry_sha256": "5b43a8709175b086d01a2d4a47d678ed17fd6352888898173b2dcdbcd2c51f04"
+      "author": "utility45",
+      "title": "溢出裁切与滚动诊断台",
+      "summary": "原生 overflow:clip/hidden 的 scrollTop 与浮动BFC几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "5b43a8709175b086d01a2d4a47d678ed17fd6352888898173b2dcdbcd2c51f04",
+      "entry_blob_sha": "caace1b41bd3207eab10b115495934f6a34ccfc7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45b/P825.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P826",
-      "status": "author_frozen_pending_review",
       "path": "p826-svg-component-transfer",
-      "entry_sha256": "5c65da6a565aaeaada79e04d42ff69c3ff9597ab80e35622c7bb235159de015a"
+      "author": "utility45",
+      "title": "SVG分量传递像素标定台",
+      "summary": "原生 SVG feComponentTransfer table/discrete/linear 的通道值",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "5c65da6a565aaeaada79e04d42ff69c3ff9597ab80e35622c7bb235159de015a",
+      "entry_blob_sha": "965547b2bb2330113d45564ad0dcce3297d20f7d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45b/P826.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P827",
-      "status": "author_frozen_pending_review",
       "path": "p827-font-variant-position",
-      "entry_sha256": "0ee7b1fb3ea17b75721b23064f4b6245ae529ebca392e11c50b8b9907506dec1"
+      "author": "utility45",
+      "title": "上下标字形原生实验室",
+      "summary": "font-variant-position:sub/super 与真实 GSUB/hmtx/CDP/字形像素",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "0ee7b1fb3ea17b75721b23064f4b6245ae529ebca392e11c50b8b9907506dec1",
+      "entry_blob_sha": "1137c23917b28a33c19d1df3b96a12bee728960e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45a/P827.md",
+        "_lab/reviews/batch-52/review45b/P827.md",
+        "_lab/reviews/batch-52/root/P827.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P828",
-      "status": "author_frozen_pending_review",
       "path": "p828-unicode-pattern-v",
-      "entry_sha256": "78b8f147217e4125f3b1a28a2e7e887f35a7b5fb3897a305113cf64352e89d71"
+      "author": "utility45",
+      "title": "Unicode集合表单校验台",
+      "summary": "原生 input pattern 隐式 v flag 的 Unicode 集合交/差与有效性",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "78b8f147217e4125f3b1a28a2e7e887f35a7b5fb3897a305113cf64352e89d71",
+      "entry_blob_sha": "ca85eef091aea77b1e39cfba1f29a04e87507a3f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45b/P828.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P829",
-      "status": "author_frozen_pending_review",
       "path": "p829-sorted-intersection-comparisons",
-      "entry_sha256": "def98ea323bc53218d4a5086f4be5eb0cca170c892e38a795cbdb1de106687dd"
+      "author": "systems45",
+      "title": "有序集合交集比较",
+      "summary": "线性双指针 vs 较小集合逐项指数探测，比较真实三态键比较数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "def98ea323bc53218d4a5086f4be5eb0cca170c892e38a795cbdb1de106687dd",
+      "entry_blob_sha": "6f17ebe9e7039bac2ce53c1e0a4c85398bea793e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45a/P829.md",
+        "_lab/reviews/batch-52/review45b/P829.md",
+        "_lab/reviews/batch-52/root/P829.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P830",
-      "status": "author_frozen_pending_review",
       "path": "p830-maximum-product-subarray",
-      "entry_sha256": "4e49d4a8a1bd3cea4c06617a4cfa1aa49f8b7965dd30791d783e8371d597634b"
+      "author": "systems45",
+      "title": "最大乘积子数组",
+      "summary": "同时维护以每点结尾的最大和最小乘积，恢复最大乘积连续区间",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "4e49d4a8a1bd3cea4c06617a4cfa1aa49f8b7965dd30791d783e8371d597634b",
+      "entry_blob_sha": "8c4af8c3b6d47087d7419e4edd2810b87dcc72ad",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45b/P830.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P831",
-      "status": "author_frozen_pending_review",
       "path": "p831-minimum-palindrome-insertion",
-      "entry_sha256": "f5998f295bd4df7d92c6de9fbc4c8c30b584250aa0955c5e49878aec7a380540"
+      "author": "systems45",
+      "title": "最少插入构造回文",
+      "summary": "只插字符，求最短回文并高亮新增字符，核验原串完整保留",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f5998f295bd4df7d92c6de9fbc4c8c30b584250aa0955c5e49878aec7a380540",
+      "entry_blob_sha": "3abd6ec44c41f4844b477a8a4df2f263dd3396f2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45b/P831.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P832",
-      "status": "author_frozen_pending_review",
       "path": "p832-tree-edge-xor-path",
-      "entry_sha256": "5a5ee3e5682e0bacb120492b0fa6a8e26c06e4fb333aace186220133dd15cdab"
+      "author": "systems45",
+      "title": "树边权路径 XOR",
+      "summary": "根前缀异或两次抵消公共边，附 LCA 和真实边路径证据",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5a5ee3e5682e0bacb120492b0fa6a8e26c06e4fb333aace186220133dd15cdab",
+      "entry_blob_sha": "1820941fdada8b8e8b27c07be693b4eaf4b447c4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-52/review45b/P832.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

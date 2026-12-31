@@ -1,0 +1,15 @@
+$ node --test test.cjs
+400 full games
+✔ test.cjs (605.447872ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 626.12416
+
+$ python browser_test.py
+1440 move selection, undo, turn and 16 steps
+320 move selection, undo, turn and 16 steps

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 node/edge and shared-root semantics matter
+V2 100000 independent weighted tree path traversals with unsigned high bits and witnesses
+✔ test.cjs (1286.254058ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1301.241121
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

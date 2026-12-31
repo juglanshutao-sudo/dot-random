@@ -1,0 +1,9 @@
+P823 0.1.0 d0945223778af0f1d5b6dd34a5db5ed7572ac6ab74c6a8e5520d99f0dcd2311c
+Traceback (most recent call last):
+  File "[reviews]/review45b/p823.py", line 13, in <module>
+    for e in data:check(e)
+                  ^^^^^^^^
+  File "[reviews]/review45b/p823.py", line 7, in check
+    clean=convolve(ideal,G,mode='nearest');assert np.allclose(clean.ravel(),e['clean'],atol=1e-12)
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
