@@ -1,0 +1,15 @@
+$ node --test test.cjs
+capture, empty/diagonal rejection, terminal no-move victory
+✔ test.cjs (150.62029ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.828757
+
+$ python browser_test.py
+1440 both board sizes complete to terminal, undo, reset, invalid diagonal
+320 both board sizes complete to terminal, undo, reset, invalid diagonal

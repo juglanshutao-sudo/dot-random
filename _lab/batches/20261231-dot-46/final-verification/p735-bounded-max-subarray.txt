@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 empty subarray breaks all-negative case
+V2 81192 ternary integer sequence/length combinations, interval witness and queue invariants match
+✔ test.cjs (416.893859ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 437.42118
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

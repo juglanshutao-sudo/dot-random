@@ -1,0 +1,12 @@
+d9daad3d166a84ea83297a2761234802646e11a565b77955d5e67ae7b7a1163a
+2070 exhaustive small plus 40 seeded genuine game states; 10849 legal transitions verified independently
+Traceback (most recent call last):
+  File "[reviews]/A/P726-browser.py", line 18, in <module>
+    runpy.run_path(str(Path(__file__).with_name('browser-helper.py')))['run'](Path(sys.argv[1]),exercise)
+  File "[reviews]/A/browser-helper.py", line 13, in run
+    page.goto((p/'index.html').resolve().as_uri()); exercise(page,p)
+                                                    ^^^^^^^^^^^^^^^^
+  File "[reviews]/A/P726-browser.py", line 13, in exercise
+    i,j=m[0];click(i);assert page.locator('#p'+str(j)).get_attribute('class').find('available')>=0;click(j);b[i]=0;b[j]=t;t=3-t;ply+=1
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

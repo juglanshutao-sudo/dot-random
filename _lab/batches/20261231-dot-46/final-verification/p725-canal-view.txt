@@ -1,0 +1,15 @@
+$ node --test test.cjs
+4 unique solutions; exhaustive 262144 candidate masks; disconnected and 2×2 rejected
+✔ test.cjs (2627.619495ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2644.839195
+
+$ python browser_test.py
+1440 four solves, undo, reset
+320 four solves, undo, reset

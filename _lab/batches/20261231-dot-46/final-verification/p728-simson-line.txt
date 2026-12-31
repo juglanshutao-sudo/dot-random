@@ -1,0 +1,15 @@
+$ node --test test.cjs
+576 signed area identities, circle/off-circle residuals, projections and degeneracy
+✔ test.cjs (97.93408ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 106.855774
+
+$ python browser_test.py
+1440 three geometry types, angles, off/on circle, invalid
+320 three geometry types, angles, off/on circle, invalid

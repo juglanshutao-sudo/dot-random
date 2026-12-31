@@ -1,0 +1,15 @@
+$ node --test test.cjs
+DC test, blob analytic center check, near-scale comparison, all finite
+✔ test.cjs (319.250343ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 335.541143
+
+$ python browser_test.py
+1440 48 combinations, curve/table, download
+320 48 combinations, curve/table, download

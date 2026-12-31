@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十六批 · 20261231-dot-46
+
+**16 个新项目独立评审通过；四十六批累计 736 个新项目，另有 1 个历史迁移作品。**
+
+[第四十六批账本](_lab/batches/20261231-dot-46/state.json) · [独立评审](_lab/reviews/batch-46/) · [最终回归](_lab/batches/20261231-dot-46/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P721 | [周期温度波：热穿透深度与幅相](p721-harmonic-thermal-penetration/index.html) | 探索研发 | 0.1.0 | 3 |
+| P722 | [无限弹性地基梁：集中静载](p722-winkler-infinite-beam/index.html) | 普通 | 0.1.0 | 1 |
+| P723 | [双 RC 无源分压：相位超前与滞后](p723-passive-rc-lead-lag/index.html) | 普通 | 0.1.0 | 1 |
+| P724 | [理想气体：节流与等熵膨胀](p724-ideal-gas-process-contrast/index.html) | 普通 | 0.1.0 | 1 |
+| P725 | [运河之眼](p725-canal-view/index.html) | 普通 | 0.1.0 | 1 |
+| P726 | [邻格吞子](p726-clobber/index.html) | 普通 | 0.1.0 | 1 |
+| P727 | [尺度斑点实验](p727-log-dog-scale/index.html) | 探索研发 | 0.1.0 | 3 |
+| P728 | [西姆松投影线](p728-simson-line/index.html) | 普通 | 0.1.0 | 1 |
+| P729 | [列表标记换行定位台](p729-list-marker-position/index.html) | 普通 | 0.1.0 | 1 |
+| P730 | [SVG文字锚点方向尺](p730-svg-text-anchor/index.html) | 普通 | 0.1.0 | 1 |
+| P731 | [字体合成实测实验室](p731-font-synthesis/index.html) | 探索研发 | 0.1.0 | 3 |
+| P732 | [文本框字符长度观察台](p732-textarea-maxlength/index.html) | 普通 | 0.1.0 | 1 |
+| P733 | [Robin Hood 哈希探测](p733-robin-hood-hashing/index.html) | 探索研发 | 0.1.0 | 3 |
+| P734 | [最小平均环](p734-min-mean-cycle/index.html) | 普通 | 0.1.0 | 1 |
+| P735 | [受限长度最大子数组](p735-bounded-max-subarray/index.html) | 普通 | 0.1.0 | 1 |
+| P736 | [树边路径计数](p736-tree-edge-path-count/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十五批 · 20261231-dot-45
 
 **16 个新项目独立评审通过；四十五批累计 720 个新项目，另有 1 个历史迁移作品。**

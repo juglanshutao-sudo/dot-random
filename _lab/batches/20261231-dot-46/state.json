@@ -2,105 +2,381 @@
   "batch_id": "20261231-dot-46",
   "mode": "create_batch",
   "target": 16,
-  "status": "planned_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "58f86dbdbc28b13a7e7c229f6ee60366b50b5fdb",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P721",
-      "status": "author_frozen_pending_review",
       "path": "p721-harmonic-thermal-penetration",
-      "entry_sha256": "7174a12b62492db575cc102438c03583f2558a2774d5ad21d5b6d3e5e0827f90"
+      "author": "engineering45",
+      "title": "周期温度波：热穿透深度与幅相",
+      "summary": "半无限导热的解析解与截断空间复数差分。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7174a12b62492db575cc102438c03583f2558a2774d5ad21d5b6d3e5e0827f90",
+      "entry_blob_sha": "839fb63bd269f4a3bfcd655c861d8477bf01d0b4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/A/P721.md",
+        "_lab/reviews/batch-46/B/P721.md",
+        "_lab/reviews/batch-46/root/P721.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P722",
-      "status": "author_frozen_pending_review",
       "path": "p722-winkler-infinite-beam",
-      "entry_sha256": "5d39defb6f2f6d2f5c780526e68e609ab69527d475f49e044e2e59e04442ae17"
+      "author": "engineering45",
+      "title": "无限弹性地基梁：集中静载",
+      "summary": "Winkler 地基理想模型下的位移、弯矩和总反力。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "5d39defb6f2f6d2f5c780526e68e609ab69527d475f49e044e2e59e04442ae17",
+      "entry_blob_sha": "6ff062fe94429705e1dac9e63c9cc1f23a87162e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/systems45/P722.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P723",
-      "status": "author_frozen_pending_review",
       "path": "p723-passive-rc-lead-lag",
-      "entry_sha256": "330d54d753b6857b31b4320a290da672ab934f908b4603f5526050a4cf67af95"
+      "author": "engineering45",
+      "title": "双 RC 无源分压：相位超前与滞后",
+      "summary": "两个并联 RC 串联分压中的零极点和幅频相频。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "330d54d753b6857b31b4320a290da672ab934f908b4603f5526050a4cf67af95",
+      "entry_blob_sha": "8f7a815f13a0679679e7fc760e46a9329c026b54",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/systems45/P723.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P724",
-      "status": "author_frozen_pending_review",
       "path": "p724-ideal-gas-process-contrast",
-      "entry_sha256": "a08878ce84482d431b04b34e2de36a82f699f57caa06092e33ac5b25ca0750f9"
+      "author": "engineering45",
+      "title": "理想气体：节流与等熵膨胀",
+      "summary": "相同压比的两种稳流过程，对比温度、轴功及熵变。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a08878ce84482d431b04b34e2de36a82f699f57caa06092e33ac5b25ca0750f9",
+      "entry_blob_sha": "e17b545e5396081676d0a78bae1e95ab514c3827",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/root/P724.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P725",
-      "status": "author_frozen_pending_review",
       "path": "p725-canal-view",
-      "entry_sha256": "2d8983e4d5c069ac32ffa1029dbcdc178db3f04c8e3ee0bbb5cf697b747a0f36"
+      "author": "visual45",
+      "title": "运河之眼",
+      "summary": "Canal View 四关连续黑格计数逻辑谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "2d8983e4d5c069ac32ffa1029dbcdc178db3f04c8e3ee0bbb5cf697b747a0f36",
+      "entry_blob_sha": "696406e6540a01278454f24a1b57ff23066972ca",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/A/P725.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P726",
-      "status": "author_frozen_pending_review",
       "path": "p726-clobber",
-      "entry_sha256": "d9daad3d166a84ea83297a2761234802646e11a565b77955d5e67ae7b7a1163a"
+      "author": "visual45",
+      "title": "邻格吞子",
+      "summary": "Clobber 双人相邻敌棋吃子对弈",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "d9daad3d166a84ea83297a2761234802646e11a565b77955d5e67ae7b7a1163a",
+      "entry_blob_sha": "e7af71d2f669b1aa752f09a779c899664b4b6e0a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/A/P726.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P727",
-      "status": "author_frozen_pending_review",
       "path": "p727-log-dog-scale",
-      "entry_sha256": "bdb06c1e48407338f1a102d375e10417948f0b949918c4c926f5357f38170fcc"
+      "author": "visual45",
+      "title": "尺度斑点实验",
+      "summary": "有限尺度归一化 LoG 与 DoG 响应数值比较",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "bdb06c1e48407338f1a102d375e10417948f0b949918c4c926f5357f38170fcc",
+      "entry_blob_sha": "1908249eb22e556857fcc256689bf1101c3ca5e0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/A/P727.md",
+        "_lab/reviews/batch-46/B/P727.md",
+        "_lab/reviews/batch-46/root/P727.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P728",
-      "status": "author_frozen_pending_review",
       "path": "p728-simson-line",
-      "entry_sha256": "93f7f2dbcdd6ddf53652ce7eaaa67e5416d5695db547a0291d419ef5751aaefb"
+      "author": "visual45",
+      "title": "西姆松投影线",
+      "summary": "圆上圆外点的三边垂足、共线残差与面积比",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "93f7f2dbcdd6ddf53652ce7eaaa67e5416d5695db547a0291d419ef5751aaefb",
+      "entry_blob_sha": "3fb6cfbbacbbfac07e3200032810571f7fed7df6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/A/P728.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P729",
-      "status": "author_frozen_pending_review",
       "path": "p729-list-marker-position",
-      "entry_sha256": "f465a84c71f2313a3282dbe8b729086952480adb9359bf26aeaf8228eb77aa85"
+      "author": "utility45",
+      "title": "列表标记换行定位台",
+      "summary": "原生 list-style-position 与换行文字几何比较",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f465a84c71f2313a3282dbe8b729086952480adb9359bf26aeaf8228eb77aa85",
+      "entry_blob_sha": "146dd014007545c01268284c7065daa17a3ed7fb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/B/P729.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P730",
-      "status": "author_frozen_pending_review",
       "path": "p730-svg-text-anchor",
-      "entry_sha256": "3135b85a8122ee05e1ea77815ea476f0d8622293c842a6346e73ad3a4561ef7f"
+      "author": "utility45",
+      "title": "SVG文字锚点方向尺",
+      "summary": "原生 SVG text-anchor / direction 的文字 bbox 与对齐方向",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3135b85a8122ee05e1ea77815ea476f0d8622293c842a6346e73ad3a4561ef7f",
+      "entry_blob_sha": "eb12564d9041732b543186b926c295182d6735cb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/B/P730.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P731",
-      "status": "author_frozen_pending_review",
       "path": "p731-font-synthesis",
-      "entry_sha256": "7d8df0ca811e883e212aa0deb3b05be5eb8a14c40941df982eae1f7f8f888f95"
+      "author": "utility45",
+      "title": "字体合成实测实验室",
+      "summary": "单一正文字体的合成粗体、倾斜与实际光栅对比",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "7d8df0ca811e883e212aa0deb3b05be5eb8a14c40941df982eae1f7f8f888f95",
+      "entry_blob_sha": "7bf7960882964619fa063ed00e9d276b7c65dd9c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/A/P731.md",
+        "_lab/reviews/batch-46/B/P731.md",
+        "_lab/reviews/batch-46/root/P731.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P732",
-      "status": "author_frozen_pending_review",
       "path": "p732-textarea-maxlength",
-      "entry_sha256": "f8310e531e9a6a8eb879afa795363221fc3991105a02442780118b630185da44"
+      "author": "utility45",
+      "title": "文本框字符长度观察台",
+      "summary": "UTF-16、码点、字素簇和 textarea maxlength 的原生约束",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f8310e531e9a6a8eb879afa795363221fc3991105a02442780118b630185da44",
+      "entry_blob_sha": "8e362621c02e794d8875e807934ec079e37fd3a4",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/B/P732.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P733",
-      "status": "author_frozen_pending_review",
       "path": "p733-robin-hood-hashing",
-      "entry_sha256": "cc4b3a0c08bf0bd3f9301e524ff3069b89015bd2f1bf605039c4fe72cee7addc"
+      "author": "systems45",
+      "title": "Robin Hood 哈希探测",
+      "summary": "同一组键，比较线性探测与 Robin Hood 的成功/失败查询探测分布",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "cc4b3a0c08bf0bd3f9301e524ff3069b89015bd2f1bf605039c4fe72cee7addc",
+      "entry_blob_sha": "84f213ffac1fcf29bf797ed2a2616f9133d5f055",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/A/P733.md",
+        "_lab/reviews/batch-46/B/P733.md",
+        "_lab/reviews/batch-46/root/P733.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P734",
-      "status": "author_frozen_pending_review",
       "path": "p734-min-mean-cycle",
-      "entry_sha256": "94a356738b0be47571f1529514a5aa73ab3cf327357e1ae466160d76982d5f45"
+      "author": "systems45",
+      "title": "最小平均环",
+      "summary": "Karp 动态规划与小图简单环穷举，寻找单位边最小平均权重",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "94a356738b0be47571f1529514a5aa73ab3cf327357e1ae466160d76982d5f45",
+      "entry_blob_sha": "d827909edf9e677817d26f887cd59e1036370d7b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/B/P734.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P735",
-      "status": "author_frozen_pending_review",
       "path": "p735-bounded-max-subarray",
-      "entry_sha256": "f5d2235aa0f69fc637ab18e09c69bfebce2fb91d4e6940e9bf387f0a1d19aad8"
+      "author": "systems45",
+      "title": "受限长度最大子数组",
+      "summary": "在长度下限和上限间寻找最大区间和，查看前缀最小值队列",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f5d2235aa0f69fc637ab18e09c69bfebce2fb91d4e6940e9bf387f0a1d19aad8",
+      "entry_blob_sha": "aa64ec217059df9bcce640cf3115b42939589aab",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/B/P735.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P736",
-      "status": "author_frozen_pending_review",
       "path": "p736-tree-edge-path-count",
-      "entry_sha256": "da56981fe0547293c644eda8eae090dc167e61e3b30c054e71895cb75cb62ea3"
+      "author": "systems45",
+      "title": "树边路径计数",
+      "summary": "批量树路径只标记端点与最近共同祖先，再从叶到根汇总边负载",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "da56981fe0547293c644eda8eae090dc167e61e3b30c054e71895cb75cb62ea3",
+      "entry_blob_sha": "9873e6105765062471bc3b661d50d2afc5048fb1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-46/B/P736.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

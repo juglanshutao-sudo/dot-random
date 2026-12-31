@@ -1,0 +1,37 @@
+7d8df0ca811e883e212aa0deb3b05be5eb8a14c40941df982eae1f7f8f888f95
+independent WOFF parse name, weight 400, no bold/italic style bits, upright post angle and glyph coverage: DejaVu Sans Book
+32 archived raw luminance images: all SHA, area, font identity and selective synthesis differences verified; 2 negative controls
+[reviews]/A/P731-browser.py:26: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  diff=ImageChops.difference(im,baseline);count=sum(1 for x in diff.getdata() if x)
+1440 ('none', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('none', '400', 'italic') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('none', '700', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('none', '700', 'italic') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight', '400', 'italic') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight', '700', 'normal') 1608 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight', '700', 'italic') 1608 changed luminance pixels {'DejaVu Sans'}
+1440 ('style', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('style', '400', 'italic') 3240 changed luminance pixels {'DejaVu Sans'}
+1440 ('style', '700', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('style', '700', 'italic') 3240 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight style', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight style', '400', 'italic') 3240 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight style', '700', 'normal') 1608 changed luminance pixels {'DejaVu Sans'}
+1440 ('weight style', '700', 'italic') 3502 changed luminance pixels {'DejaVu Sans'}
+320 ('none', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('none', '400', 'italic') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('none', '700', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('none', '700', 'italic') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('weight', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('weight', '400', 'italic') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('weight', '700', 'normal') 1608 changed luminance pixels {'DejaVu Sans'}
+320 ('weight', '700', 'italic') 1608 changed luminance pixels {'DejaVu Sans'}
+320 ('style', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('style', '400', 'italic') 3240 changed luminance pixels {'DejaVu Sans'}
+320 ('style', '700', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('style', '700', 'italic') 3240 changed luminance pixels {'DejaVu Sans'}
+320 ('weight style', '400', 'normal') 0 changed luminance pixels {'DejaVu Sans'}
+320 ('weight style', '400', 'italic') 3240 changed luminance pixels {'DejaVu Sans'}
+320 ('weight style', '700', 'normal') 1608 changed luminance pixels {'DejaVu Sans'}
+320 ('weight style', '700', 'italic') 3502 changed luminance pixels {'DejaVu Sans'}

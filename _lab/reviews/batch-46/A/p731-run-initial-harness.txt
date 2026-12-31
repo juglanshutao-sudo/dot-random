@@ -1,0 +1,7 @@
+7d8df0ca811e883e212aa0deb3b05be5eb8a14c40941df982eae1f7f8f888f95
+independent WOFF parse name, weight 400, no bold/italic style bits, upright post angle and glyph coverage: DejaVu Sans Book
+Traceback (most recent call last):
+  File "[reviews]/A/P731-browser.py", line 20, in <module>
+    png=page.locator('#probe').screenshot();im=Image.open(io.BytesIO(png)).convert('L');assert im.size==(232,90);pixels[syn,weight,style]=im
+                                                                                               ^^^^^^^^^^^^^^^^^
+AssertionError

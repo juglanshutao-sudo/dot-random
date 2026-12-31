@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 cycle total weight is not mean
+V2 4000 random directed graphs match independent elementary-cycle enumeration
+✔ test.cjs (430.894191ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 452.454183
+
+$ python browser_test.py
+desktop PASS
+mobile PASS
