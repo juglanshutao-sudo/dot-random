@@ -1,0 +1,25 @@
+{
+  "id": "P848",
+  "batch_id": "20261231-dot-53",
+  "title": "树的最大权路径森林",
+  "summary": "选树边使每个顶点度至多2，恢复最大权不相交无向路径",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p848-tree-degree-two-path-forest",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://atcoder.jp/contests/abc259/tasks/abc259_f?lang=en",
+    "https://atcoder.jp/contests/abc259/editorial/4296",
+    "https://www.sciencedirect.com/science/article/pii/S0012365X08006274"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "d94de2eda8daf4a46c7dcd67f7af62bb7b0d042ef38fa567f349a03e07048171"
+}

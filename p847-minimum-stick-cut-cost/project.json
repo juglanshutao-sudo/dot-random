@@ -1,0 +1,25 @@
+{
+  "id": "P847",
+  "batch_id": "20261231-dot-53",
+  "title": "最小切木棒代价",
+  "summary": "每次切割费用是当时所在木段长度，区间DP恢复真实执行顺序",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p847-minimum-stick-cut-cost",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+    "https://onlinejudge.org/external/100/10003.pdf",
+    "https://i.cs.hku.hk/~provinci/files/b2-programming_challenges.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "f69327f91e9b23d69fc9aed8b9be14851de388f1dfce608cbd80ec8f58a7a588"
+}
