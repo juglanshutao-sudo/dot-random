@@ -1,0 +1,4 @@
+  File "[project]/p630-surakarta/browser_test.py", line 17
+    q.screenshot(path=f'evidence/{"desktop" if w==1440 else "mobile"}.png",full_page=True);print('PASS',w,'2 terminal replays/arc route/undo/reset/no overflow',{k:len(v) for k,v in paths.items()});q.close()
+                                                                                                                                                              ^
+SyntaxError: unterminated string literal (detected at line 17)

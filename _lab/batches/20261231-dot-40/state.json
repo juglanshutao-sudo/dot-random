@@ -47,7 +47,9 @@
       "id": "P630",
       "title": "Surakarta",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p630-surakarta",
+      "entry_sha256": "3009c6c2c2f35a2c823a339aaaff2779c9beff5ba839f7b3af0e2e774092ec8a"
     },
     {
       "id": "P631",
@@ -61,7 +63,9 @@
       "id": "P632",
       "title": "正多面体对偶",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p632-polyhedron-duality",
+      "entry_sha256": "eb7c0616595616a56664adbbcadf66ae19431c6a6d578ae417a95cc15715e1aa"
     },
     {
       "id": "P633",
@@ -75,7 +79,9 @@
       "id": "P634",
       "title": "SVG patternUnits",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p634-pattern-units",
+      "entry_sha256": "a35378b9146e77d78773f9c3a46d4d2ff28833f46f51f2a783730ef32487f247"
     },
     {
       "id": "P635",
@@ -89,7 +95,9 @@
       "id": "P636",
       "title": "原生meter",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p636-meter-state",
+      "entry_sha256": "d12aeae6977c5b7e988cbe57a9fab1b07162bb4e1dbf3dff2e4a3cd317502859"
     },
     {
       "id": "P637",
@@ -111,13 +119,17 @@
       "id": "P639",
       "title": "稀疏多项式乘法",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p639-sparse-polynomial",
+      "entry_sha256": "98afa3e282da8bc3d7ea03f6e7ef4cdccabac64784e8079f5fdb52f2fde294dd"
     },
     {
       "id": "P640",
       "title": "树最小支配集",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p640-tree-domination",
+      "entry_sha256": "b828c29d1457f88c9d7db333ee9eb54a964cfa02d347d9552a94bfbadc0b7624"
     }
   ],
   "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"

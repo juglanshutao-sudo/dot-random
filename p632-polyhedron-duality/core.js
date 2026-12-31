@@ -1,0 +1,8 @@
+(function(g){const sub=(a,b)=>a.map((v,i)=>v-b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],unit=a=>a.map(v=>v/Math.hypot(...a)),mean=a=>[0,1,2].map(i=>a.reduce((s,v)=>s+v[i],0)/a.length);
+function ring(v,f,n){let c=mean(f.map(i=>v[i])),u=unit(sub(v[f[0]],c)),w=unit(cross(n,u));return f.slice().sort((i,j)=>Math.atan2(dot(sub(v[i],c),w),dot(sub(v[i],c),u))-Math.atan2(dot(sub(v[j],c),w),dot(sub(v[j],c),u)))}
+function solid(v,fs){let f=fs.map(q=>ring(v,q,unit(mean(q.map(i=>v[i]))))),e=new Map();for(let q of f)for(let i=0;i<q.length;i++){let a=[q[i],q[(i+1)%q.length]].sort((a,b)=>a-b);e.set(a.join(','),a)}return {v,f,e:[...e.values()]}}
+function base(type){let v=[],f=[];if(type==='cube'){for(let x of [-1,1])for(let y of [-1,1])for(let z of [-1,1])v.push([x,y,z]);for(let k=0;k<3;k++)for(let s of [-1,1])f.push(v.flatMap((q,i)=>q[k]===s?[i]:[]))}else if(type==='octa'){v=[[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]];for(let i of [0,1])for(let j of [2,3])for(let k of [4,5])f.push([i,j,k])}else{v=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]];for(let i=0;i<4;i++)f.push([0,1,2,3].filter(j=>j!==i))}return solid(v,f)}
+function dual(p){let v=p.f.map(q=>mean(q.map(i=>p.v[i]))),f=p.v.map((_,i)=>p.f.flatMap((q,j)=>q.includes(i)?[j]:[]));return solid(v,f)}
+function normal(v){let m=Math.max(...v.map(q=>Math.hypot(...q)));return v.map(q=>q.map(z=>z/m))}
+function rotate([x,y,z],a,b){let u=x*Math.cos(a)+z*Math.sin(a),v=-x*Math.sin(a)+z*Math.cos(a);return [u,y*Math.cos(b)-v*Math.sin(b),y*Math.sin(b)+v*Math.cos(b)]}
+g.D={base,dual,normal,rotate};if(typeof module!=='undefined')module.exports=g.D})(globalThis)
