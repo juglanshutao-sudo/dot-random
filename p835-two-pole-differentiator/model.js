@@ -1,0 +1,3 @@
+function solve(p){const {lam,g,x}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![lam,g,x].every(Number.isFinite)||lam<.1||lam>10||g<.1||g>10||x<.01||x>100)throw Error('超出实验范围');const mag=z=>g*z/(Math.hypot(1,z)*Math.hypot(1,lam*z)),phase=z=>-90-(Math.atan(z)+Math.atan(lam*z))*180/Math.PI,v=mag(x),target=g*x,dr=1-lam*x*x,di=x*(1+lam),alt=g*x/Math.hypot(dr,di),peak=1/Math.sqrt(lam);
+return {values:[v,target,phase(x),v/target],rows:[['归一峰幅频率 x',peak],['峰值幅度',mag(peak)],['复分母直接计算差',Math.abs(v-alt)],['理想微分相位（°）',-90]],plot:[v,target,0],series:[Array.from({length:101},(_,i)=>20*Math.log10(mag(10**(-2+4*i/100)))),Array.from({length:101},(_,i)=>20*Math.log10(g*10**(-2+4*i/100)))]};}
+if(typeof module!=='undefined')module.exports={solve};

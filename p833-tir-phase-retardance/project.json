@@ -1,0 +1,29 @@
+{
+  "id": "P833",
+  "batch_id": "20261231-dot-53",
+  "path": "p833-tir-phase-retardance",
+  "title": "全反射：TE/TM 相位与倏逝衰减",
+  "summary": "只研究全反射区的复反射相位差、界面连续性与临界近似。",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 189,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/browser-tests.txt",
+    "evidence/reference.csv",
+    "evidence/experiment.json",
+    "evidence/oracle-tests.txt"
+  ],
+  "entry_sha256": "1388a7b0d6607ff194c18123848f1748cce828b2136b34031823125ad8e0cb55"
+}

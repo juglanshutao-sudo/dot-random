@@ -1,0 +1,3 @@
+function solve(p){const {h,t}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![h,t].every(Number.isFinite)||h<.5||h>2||t<.005||t>.025)throw Error('超出实验范围');const P=2*(1+h),O=z=>P*z**3/3,C=z=>4*h*h*z/P,jo=O(t),jc=C(t),exactStrip=(w,t)=>{let s=0;for(let i=1;i<80;i+=2)s+=Math.tanh(i*Math.PI*w/(2*t))/i**5;return w*t**3/3*(1-192*t*s/(Math.PI**5*w));},strip=2*exactStrip(1,t)+2*exactStrip(h,t);
+return {values:[jo,jc,jc/jo,jc/jo],rows:[['逐片孤立矩形精确级数和',strip],['薄片近似相对差',Math.abs(jo-strip)/strip],['中线周长 / 宽',P],['近似开口 J 对壁厚三次方',3]],plot:[jo,jc,0],series:[Array.from({length:81},(_,i)=>Math.log10(O(.005+.02*i/80))),Array.from({length:81},(_,i)=>Math.log10(C(.005+.02*i/80)))]};}
+if(typeof module!=='undefined')module.exports={solve};
