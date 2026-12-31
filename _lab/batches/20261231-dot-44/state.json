@@ -1,7 +1,7 @@
 {
   "batch_id": "20261231-dot-44",
   "base_sha": "a574f933d6cd9f7779c3ba9907e13e4e4e8da3fa",
-  "status": "planned_not_accepted",
+  "status": "all_16_source_checkpointed_not_accepted",
   "projects": [
     {
       "id": "P689",
@@ -23,19 +23,25 @@
       "id": "P691",
       "title": "球面与抛物面镜轴向反射焦差",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p691-mirror-axial-ray-aberration",
+      "entry_sha256": "2650478e861445e43957888bfdd09198287a4c9486cdc9ceb005b6665e60f6b6"
     },
     {
       "id": "P692",
       "title": "绝热冰水混合相变平衡",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p692-ice-water-enthalpy-equilibrium",
+      "entry_sha256": "dcb8c8fc618e30e5d8264521d2dc7111b1d323f76d5d70a6ef362a913c3c31c3"
     },
     {
       "id": "P693",
       "title": "黑点测距",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p693-kuroshuto",
+      "entry_sha256": "164f89ee35b5512eeece9cff2b2b96a9dc8a4f52bfacfbfc2a27041f089a1eb8"
     },
     {
       "id": "P694",
@@ -57,7 +63,9 @@
       "id": "P696",
       "title": "Ceva/Menelaus 有向分点",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p696-ceva-menelaus",
+      "entry_sha256": "8e79116bb2b5ac677ed95e084d82ef390a77d1d746b01249d54edcf98068d694"
     },
     {
       "id": "P697",
@@ -87,7 +95,9 @@
       "id": "P700",
       "title": "ISO周输入约束台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p700-week-constraints",
+      "entry_sha256": "ed5f0d16be29a8c88ee3b01323cd790335bf62cd1a61e2b7fc748d6e463eef95"
     },
     {
       "id": "P701",
@@ -117,7 +127,9 @@
       "id": "P704",
       "title": "唯一标签树遍历重建",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p704-pre-in-tree",
+      "entry_sha256": "c83865498ff16f53f8e453011e71648fac4adc4ec322c0a47a48a3f44648b6a9"
     }
   ]
 }

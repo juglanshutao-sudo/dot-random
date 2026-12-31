@@ -1,0 +1,25 @@
+{
+  "id": "P691",
+  "batch_id": "20261231-dot-44",
+  "path": "p691-mirror-axial-ray-aberration",
+  "title": "球面镜与抛物面镜焦差",
+  "summary": "归一化理想反射曲线、精确反射向量和轴截距",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 2561,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/unit-tests-initial.txt"
+  ]
+}

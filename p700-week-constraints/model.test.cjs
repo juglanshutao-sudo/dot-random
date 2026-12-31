@@ -1,0 +1,1 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');test('ISO boundary',()=>{a.equal(M.ms('1970-W01'),-259200000);a.equal(M.ms('2021-W53'),null);a.equal(M.ms('2020-W53'),Date.UTC(2020,11,28));a.equal(M.pred('1970-W02',0).stepMismatch,true)})

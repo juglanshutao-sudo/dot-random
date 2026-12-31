@@ -1,0 +1,1 @@
+const A=require('assert'),C=require('./core.js'),levels=require('./levels.json');for(let l of levels){let sols=[];for(let m=0;m<65536;m++){let b=Array.from({length:16},(_,i)=>i).filter(i=>m>>i&1);if(C.check(l,b).ok)sols.push(b)}A.deepEqual(sols,[l.solution]);A(!C.check(l,[l.clues[0][0]]).ok)}console.log('262144 exhaustive full board tests confirms four unique solutions')
