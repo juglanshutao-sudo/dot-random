@@ -1,0 +1,7 @@
+PASS 96 raw images 112728 pixels; exact integer nearest and actual mix counts/SHAs; differing auto/pix pairs 42
+320 0 8 auto box {'x': 156, 'y': 734.34375, 'width': 8, 'height': 8} capture (9, 8, 3) metrics (7, 68)
+Traceback (most recent call last):
+  File "[reviews]/A/P667-browser.py", line 18, in <module>
+    assert a.shape==(s,s,3)
+           ^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,135 +1,382 @@
 {
   "batch_id": "20261231-dot-42",
-  "base_sha": "66ca67410ab59f9087768ebff9e07fe7ac89d816",
-  "status": "all_16_source_checkpointed_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "66ca67410ab59f9087768ebff9e07fe7ac89d816",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P657",
-      "title": "非线性单摆周期的振幅误差",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p657-pendulum-amplitude-period",
-      "entry_sha256": "85aca6cde65191781f14c029cb4a64ca2649c0212448c7aba27a0ea3eba5dbbb"
+      "author": "engineering28",
+      "title": "非线性单摆的周期误差",
+      "summary": "振幅修正、完整椭圆积分与固定求积收敛实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "85aca6cde65191781f14c029cb4a64ca2649c0212448c7aba27a0ea3eba5dbbb",
+      "entry_blob_sha": "92b9127ac473de4f73ff44675da631c93a4f527c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/A/P657.md",
+        "_lab/reviews/batch-42/B/P657.md",
+        "_lab/reviews/batch-42/root/P657.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P658",
-      "title": "复合梁换算截面弹性应力",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p658-elastic-transformed-section",
-      "entry_sha256": "ba14ff1de4a3e71d2c5e61e4aba5b0c141c45cbbda03bfee311e914297aeb43a"
+      "author": "engineering28",
+      "title": "复合梁换算截面",
+      "summary": "两材质同宽上下层弹性纯弯曲、中性轴与应力跳变",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ba14ff1de4a3e71d2c5e61e4aba5b0c141c45cbbda03bfee311e914297aeb43a",
+      "entry_blob_sha": "22db55278ddbd6beee95ee229617f613dd46432d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/systems28/P658.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P659",
-      "title": "差分放大器比值失配",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p659-difference-amplifier-ratio",
-      "entry_sha256": "f639eadeb54849b78a9a537210bb5aab17221bc8b918fa895d99096c808d9813"
+      "author": "engineering28",
+      "title": "差分放大器的比值失配",
+      "summary": "理想四电阻差分放大器的共模增益、差模增益和比值误差",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f639eadeb54849b78a9a537210bb5aab17221bc8b918fa895d99096c808d9813",
+      "entry_blob_sha": "f2a76388f8599a1fa460355e67b76eff7ac7ab30",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/systems28/P659.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P660",
-      "title": "曲面静水压力合力",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p660-curved-gate-resultant",
-      "entry_sha256": "092979605c2c028f9a9193d03cdec8afb3083d32ae5de80374e9468fccf24826"
+      "author": "engineering28",
+      "title": "曲面静水压力合力",
+      "summary": "四分之一圆柱曲面压力的水平投影与竖向液柱重量对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "092979605c2c028f9a9193d03cdec8afb3083d32ae5de80374e9468fccf24826",
+      "entry_blob_sha": "2ddb9760856355c8b724f5267a5784dee2872163",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/root/P660.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P661",
-      "title": "骨牌暗岛",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p661-norinori",
-      "entry_sha256": "ef04d67332b4c4571981dc93d2aff9de9afa4919bd6bfe42f6d26ac1e486fa0f"
+      "author": "visual28",
+      "title": "骨牌暗岛",
+      "summary": "Norinori区域双黑与隔离骨牌原创四个唯一谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ef04d67332b4c4571981dc93d2aff9de9afa4919bd6bfe42f6d26ac1e486fa0f",
+      "entry_blob_sha": "8c7ab475f41e21c980ff1c38f46470f6baca7020",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/A/P661.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P662",
-      "title": "虎羊围猎",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p662-bagh-chal",
-      "entry_sha256": "d0c7e9e593b1b88ff6ff1ad4c66d5bc4c6305f625cf8bb7aa253a0c1a160e381"
+      "author": "visual28",
+      "title": "虎羊围猎",
+      "summary": "Bagh Chal四虎20羊放置、跳捕与封锁的完整双人棋",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "d0c7e9e593b1b88ff6ff1ad4c66d5bc4c6305f625cf8bb7aa253a0c1a160e381",
+      "entry_blob_sha": "ff987cb674d3c7f8cebad8a1ceaa6f5d5636cc17",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/A/P662.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P663",
-      "title": "梯度方向台",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p663-gradient-angle",
-      "entry_sha256": "f2894d58b4c2883118e70e177e4d05aecc6e68756bcfca1c2a5c0bc8748274fb"
+      "author": "visual28",
+      "title": "梯度方向台",
+      "summary": "Sobel与Scharr已知斜边法线角误差及有限噪声实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f2894d58b4c2883118e70e177e4d05aecc6e68756bcfca1c2a5c0bc8748274fb",
+      "entry_blob_sha": "0c0f0054df771023af94190edbcde3ab6c185f23",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/A/P663.md",
+        "_lab/reviews/batch-42/B/P663.md",
+        "_lab/reviews/batch-42/root/P663.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P664",
-      "title": "复指数环带",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p664-exp-strip",
-      "entry_sha256": "52edc01cceb6b855f5510f2a02c4961272547e68d254b37c11a90eaa31897c50"
+      "author": "visual28",
+      "title": "复指数环带",
+      "summary": "复指数有限条带映射、周期同像与局部尺度交互",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "52edc01cceb6b855f5510f2a02c4961272547e68d254b37c11a90eaa31897c50",
+      "entry_blob_sha": "63a0b0f9154750c5d4f219cfa7d9568e15f82630",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/A/P664.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P665",
-      "title": "行内基线对齐观察台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p665-vertical-align",
-      "entry_sha256": "726105aed05275c8da30714df17d027669a10b3721cf4639a35b1cead0d9e911"
+      "author": "utility28",
+      "title": "行内基线对齐观察台",
+      "summary": "原生vertical-align inline-block内容/overflow基线及真实行盒",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "726105aed05275c8da30714df17d027669a10b3721cf4639a35b1cead0d9e911",
+      "entry_blob_sha": "573e6dd2e06adb12ec5fef142ffd9cb8f797b168",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/B/P665.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P666",
-      "title": "SVG端帽轮廓尺",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p666-stroke-linecap",
-      "entry_sha256": "996c23aefba309eaa69eff3f0121f700ff2f90d06a4fe5f20a72fcbe1d8b8f0f"
+      "author": "utility28",
+      "title": "SVG端帽轮廓尺",
+      "summary": "原生SVG stroke-linecap端帽墨迹bbox/面积及零长度像素",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "996c23aefba309eaa69eff3f0121f700ff2f90d06a4fe5f20a72fcbe1d8b8f0f",
+      "entry_blob_sha": "08142c56b5280c7d0482e425fe18f573fda45403",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/B/P666.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P667",
-      "title": "像素放大显影实验室",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p667-image-rendering",
-      "entry_sha256": "fa82349a842e8f441352c5836101c900038f0a57956fd6c78b41f9f87eb751ca"
+      "author": "utility28",
+      "title": "像素放大显影实验室",
+      "summary": "原生CSS image-rendering auto/pixelated整数与非整数放大像素实测探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "fa82349a842e8f441352c5836101c900038f0a57956fd6c78b41f9f87eb751ca",
+      "entry_blob_sha": "bd404675e4c72c42449ad99508098a3034dde0fb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/A/P667.md",
+        "_lab/reviews/batch-42/B/P667.md",
+        "_lab/reviews/batch-42/root/P667.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P668",
-      "title": "午夜时间约束观察台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p668-time-constraints",
-      "entry_sha256": "52809c42df278e846f72517f283b9802fa5a5ee4c2f5404bc70ce7593f72026a"
+      "author": "utility28",
+      "title": "午夜时间约束观察台",
+      "summary": "原生time周期跨午夜有效性与毫秒及秒步长",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "52809c42df278e846f72517f283b9802fa5a5ee4c2f5404bc70ce7593f72026a",
+      "entry_blob_sha": "ae156755d40ba2d1e1f0b927c211928dc53f00dc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/B/P668.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P669",
-      "title": "保守更新CMS",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p669-conservative-count-min",
-      "entry_sha256": "2a064ed9a3e62e8f2c1464afc3631a75beef1585b0b2c3a7f22d577681bf2144"
+      "author": "systems28",
+      "title": "保守更新草图",
+      "summary": "标准CMS与加权保守更新误差和桶改写实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2a064ed9a3e62e8f2c1464afc3631a75beef1585b0b2c3a7f22d577681bf2144",
+      "entry_blob_sha": "6136e2d316329a3f19729cc94d7749e476010873",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/A/P669.md",
+        "_lab/reviews/batch-42/B/P669.md",
+        "_lab/reviews/batch-42/root/P669.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P670",
-      "title": "可达闭包",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p670-warshall-reachability",
-      "entry_sha256": "125e2fb54bf68f1a3dc13d906dc47cd065e46a264a0f6e6a74ade4c04afa4d1c"
+      "author": "systems28",
+      "title": "可达闭包",
+      "summary": "BigInt Warshall位行与逐源BFS闭包核对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "125e2fb54bf68f1a3dc13d906dc47cd065e46a264a0f6e6a74ade4c04afa4d1c",
+      "entry_blob_sha": "e91181b3ae3b549644808488dea7534c0e537c39",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/B/P670.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P671",
-      "title": "真Damerau vs OSA",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p671-damerau-unrestricted",
-      "entry_sha256": "53d0b8a61e7da23d4f5b08c6d36b05914d9d24471cfc9de8a5aaa225d5d2bd1c"
+      "author": "systems28",
+      "title": "交换也算一步",
+      "summary": "真Damerau–Levenshtein与受限OSA前缀表对照",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "53d0b8a61e7da23d4f5b08c6d36b05914d9d24471cfc9de8a5aaa225d5d2bd1c",
+      "entry_blob_sha": "8431ec4645c5b38c9a222e5b297b13b09e53ce98",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/B/P671.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P672",
-      "title": "无根树同构",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p672-tree-isomorphism",
-      "entry_sha256": "c8b0a60f8c915f17431d1237c05616d738b188030e7117f02f2b1be89b02a9b3"
+      "author": "systems28",
+      "title": "无根树同构",
+      "summary": "剥叶中心和AHU式规范括号编码",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c8b0a60f8c915f17431d1237c05616d738b188030e7117f02f2b1be89b02a9b3",
+      "entry_blob_sha": "d4c6ed0197a5c210f08d6b0309559592d7cfe5ff",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-42/B/P672.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

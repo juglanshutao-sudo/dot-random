@@ -1,0 +1,16 @@
+$ node --test model.test.cjs
+✔ integer nearest (1.022953ms)
+✔ domain (0.393354ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 205.192111
+
+$ python browser_test.py
+[project]/browser_test.py:13: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  page.locator('#auto').evaluate('(e,m)=>e.style.imageRendering=m',mode);im=Image.open(io.BytesIO(page.locator('#auto').screenshot())).convert('RGB');assert im.size==(s,s);bits=im.tobytes();raw.append(base64.b64encode(bits).decode());idx=len(raw)-1;counts=collections.Counter(im.getdata());mixed=sum(n for p,n in counts.items() if p not in palette)
+96 real native image-rendering captures, integer pixelated exact nearest, native palette counts dual widths PASS

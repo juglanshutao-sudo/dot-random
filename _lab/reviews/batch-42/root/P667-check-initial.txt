@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[reviews]/root/P667-check.py", line 19, in <module>
+    a=np.array(Image.open(io.BytesIO(t.locator('#pixelated').screenshot())).convert('RGB'));src=np.array([palette[i] for i in patterns[2]]).reshape(4,4,3);assert np.array_equal(a,np.repeat(np.repeat(src,3,0),3,1));assert not e and t.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

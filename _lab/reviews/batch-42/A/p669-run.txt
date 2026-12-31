@@ -1,0 +1,3 @@
+PASS 144 archive + 50 new cases; 36676 weighted operations; exact every bucket, query, MAE and write count; 7 rejects
+PASS native offline 320 3 full cases including maximum; stale clearing, error
+PASS native offline 1440 3 full cases including maximum; stale clearing, error

@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ baseline (0.921696ms)
+✔ range (0.603438ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 212.705315
+
+$ python browser_test.py
+180 native inline-block baseline alignment and line-edge geometries, dual widths PASS

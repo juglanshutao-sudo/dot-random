@@ -15,10 +15,22 @@
     "https://www.cs.purdue.edu/homes/spa/courses/pg17/mu-book.pdf",
     "https://dimacs.rutgers.edu/~graham/ssbd/ssbd3.pdf"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "2a064ed9a3e62e8f2c1464afc3631a75beef1585b0b2c3a7f22d577681bf2144",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-42/A/P669.md",
+    "_lab/reviews/batch-42/B/P669.md",
+    "_lab/reviews/batch-42/root/P669.md"
   ]
 }

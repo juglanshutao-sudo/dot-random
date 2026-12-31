@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 7834 moves 456 captures and outcomes [ 0, 79, 65, 16 ]
+✔ test.cjs (561.349488ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 576.189193
+
+$ python browser_test.py
+PASS 1440 both terminal paths/placement/jump/undo/reset/no overflow {'1': 26, '2': 33}
+PASS 320 both terminal paths/placement/jump/undo/reset/no overflow {'1': 26, '2': 33}

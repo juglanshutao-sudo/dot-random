@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十二批 · 20261231-dot-42
+
+**16 个新项目独立评审通过；四十二批累计 672 个新项目，另有 1 个历史迁移作品。**
+
+[第四十二批账本](_lab/batches/20261231-dot-42/state.json) · [独立评审](_lab/reviews/batch-42/) · [最终回归](_lab/batches/20261231-dot-42/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P657 | [非线性单摆的周期误差](p657-pendulum-amplitude-period/index.html) | 探索研发 | 0.1.0 | 3 |
+| P658 | [复合梁换算截面](p658-elastic-transformed-section/index.html) | 普通 | 0.1.0 | 1 |
+| P659 | [差分放大器的比值失配](p659-difference-amplifier-ratio/index.html) | 普通 | 0.1.0 | 1 |
+| P660 | [曲面静水压力合力](p660-curved-gate-resultant/index.html) | 普通 | 0.1.0 | 1 |
+| P661 | [骨牌暗岛](p661-norinori/index.html) | 普通 | 0.1.0 | 1 |
+| P662 | [虎羊围猎](p662-bagh-chal/index.html) | 普通 | 0.1.0 | 1 |
+| P663 | [梯度方向台](p663-gradient-angle/index.html) | 探索研发 | 0.1.0 | 3 |
+| P664 | [复指数环带](p664-exp-strip/index.html) | 普通 | 0.1.0 | 1 |
+| P665 | [行内基线对齐观察台](p665-vertical-align/index.html) | 普通 | 0.1.0 | 1 |
+| P666 | [SVG端帽轮廓尺](p666-stroke-linecap/index.html) | 普通 | 0.1.0 | 1 |
+| P667 | [像素放大显影实验室](p667-image-rendering/index.html) | 探索研发 | 0.1.0 | 3 |
+| P668 | [午夜时间约束观察台](p668-time-constraints/index.html) | 普通 | 0.1.0 | 1 |
+| P669 | [保守更新草图](p669-conservative-count-min/index.html) | 探索研发 | 0.1.0 | 3 |
+| P670 | [可达闭包](p670-warshall-reachability/index.html) | 普通 | 0.1.0 | 1 |
+| P671 | [交换也算一步](p671-damerau-unrestricted/index.html) | 普通 | 0.1.0 | 1 |
+| P672 | [无根树同构](p672-tree-isomorphism/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十一批 · 20261231-dot-41
 
 **16 个新项目独立评审通过；四十一批累计 656 个新项目，另有 1 个历史迁移作品。**
