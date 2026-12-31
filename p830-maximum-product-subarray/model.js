@@ -1,0 +1,4 @@
+function parse(s){let a=s.trim().split(/[\s,]+/).filter(Boolean);if(!a.length||a.length>100||a.some(x=>!(/^-?\d+$/.test(x))||Math.abs(+x)>10000))throw Error('输入1–100个±10000整数');return a.map(BigInt)}
+function solve(a){let hi={v:a[0],l:0},lo={v:a[0],l:0},best=a[0],left=0,right=0,rows=[{i:0,hi:{...hi},lo:{...lo}}];for(let i=1;i<a.length;i++){let c=[{v:a[i],l:i},{v:hi.v*a[i],l:hi.l},{v:lo.v*a[i],l:lo.l}];hi=c.reduce((x,y)=>y.v>x.v?y:x);lo=c.reduce((x,y)=>y.v<x.v?y:x);rows.push({i,hi:{...hi},lo:{...lo}});if(hi.v>best){best=hi.v;left=hi.l;right=i}}return {best,left,right,rows}}
+function brute(a){let best=a[0];for(let i=0;i<a.length;i++){let p=1n;for(let j=i;j<a.length;j++){p*=a[j];if(p>best)best=p}}return best}
+if(typeof module!=='undefined')module.exports={parse,solve,brute};

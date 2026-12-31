@@ -1,0 +1,25 @@
+{
+  "id": "P832",
+  "batch_id": "20261231-dot-52",
+  "title": "树边权路径 XOR",
+  "summary": "根前缀异或两次抵消公共边，附 LCA 和真实边路径证据",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p832-tree-edge-xor-path",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://atcoder.jp/contests/ABC201/tasks/abc201_e",
+    "https://atcoder.jp/contests/abc201/editorial/1827",
+    "https://cp-algorithms.com/graph/lca_binary_lifting.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "5a5ee3e5682e0bacb120492b0fa6a8e26c06e4fb333aace186220133dd15cdab"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "P830",
+  "batch_id": "20261231-dot-52",
+  "title": "最大乘积子数组",
+  "summary": "同时维护以每点结尾的最大和最小乘积，恢复最大乘积连续区间",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p830-maximum-product-subarray",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/maximum-product-subarray/?envId=v3sayo8s&envType=problem-list-v2",
+    "https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/38413",
+    "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/487dc976eabd0f9bcd6a3c385203ea27_MIT6_006S20_r16.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "4e49d4a8a1bd3cea4c06617a4cfa1aa49f8b7965dd30791d783e8371d597634b"
+}

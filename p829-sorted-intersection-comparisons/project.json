@@ -1,0 +1,25 @@
+{
+  "id": "P829",
+  "batch_id": "20261231-dot-52",
+  "title": "有序集合交集比较",
+  "summary": "线性双指针 vs 较小集合逐项指数探测，比较真实三态键比较数",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p829-sorted-intersection-comparisons",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://arxiv.org/abs/1401.6399",
+    "https://cs.uwaterloo.ca/~alopez-o/files/AEIoSIAfTS_2009.pdf",
+    "https://www.cambridge.org/core/books/abs/pearls-of-algorithm-engineering/set-intersection/6E6D22DF933E96D87F6EAFC8FB24F688"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "def98ea323bc53218d4a5086f4be5eb0cca170c892e38a795cbdb1de106687dd"
+}

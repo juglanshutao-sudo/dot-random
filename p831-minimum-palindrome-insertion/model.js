@@ -1,0 +1,6 @@
+function parse(s){let a=Array.from(s);if(a.length>48)throw Error('最多48码点');return a}
+function solve(a){let n=a.length,d=Array.from({length:n+1},()=>Array(n+1).fill(0));for(let len=2;len<=n;len++)for(let i=0;i+len<=n;i++){let j=i+len;d[i][j]=a[i]===a[j-1]?d[i+1][j-1]:1+Math.min(d[i+1][j],d[i][j-1])}function build(i,j){if(i===j)return [];if(i+1===j)return [{c:a[i],orig:true}];if(a[i]===a[j-1])return [{c:a[i],orig:true},...build(i+1,j-1),{c:a[j-1],orig:true}];if(d[i+1][j]<=d[i][j-1])return [{c:a[i],orig:true},...build(i+1,j),{c:a[i],orig:false}];return [{c:a[j-1],orig:false},...build(i,j-1),{c:a[j-1],orig:true}]}return {cost:d[0][n],d,out:build(0,n)}}
+function palindrome(a){return a.every((c,i)=>c===a[a.length-1-i])}
+function sub(a,b){let i=0;for(let c of b)if(c===a[i])i++;return i===a.length}
+function brute(a){let best=0;for(let m=1;m<1<<a.length;m++){let b=a.filter((_,i)=>m>>i&1);if(b.length>best&&palindrome(b))best=b.length}return a.length-best}
+if(typeof module!=='undefined')module.exports={parse,solve,palindrome,sub,brute};
