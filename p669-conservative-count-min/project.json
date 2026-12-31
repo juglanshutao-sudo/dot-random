@@ -1,0 +1,24 @@
+{
+  "id": "P669",
+  "batch_id": "20261231-dot-42",
+  "title": "保守更新草图",
+  "summary": "标准CMS与加权保守更新误差和桶改写实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p669-conservative-count-min",
+  "references": [
+    "https://dsf.berkeley.edu/cs286/papers/countmin-latin2004.pdf",
+    "https://www.cs.purdue.edu/homes/spa/courses/pg17/mu-book.pdf",
+    "https://dimacs.rutgers.edu/~graham/ssbd/ssbd3.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
