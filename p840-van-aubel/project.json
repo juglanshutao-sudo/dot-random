@@ -8,12 +8,19 @@
   "exploration": false,
   "demand_evidence": true,
   "gallery_category": "工程与研究",
-  "status": "author_pending_independent_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "entry": "index.html",
   "readme": "README.md",
   "entry_sha256": "3ee7596e6d65eec642335e5ebcc4e3b97523da5ac39cf7f1b21b836b144e75cb",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "review_status": "independent_pass",
+  "reviewers": [
+    "review45a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-53/review45a/P840.md"
   ]
 }

@@ -1,0 +1,16 @@
+P833 0.1.0 1388a7b0d6607ff194c18123848f1748cce828b2136b34031823125ad8e0cb55
+archive reference.csv 72 PASS
+independent high precision complex boundary coefficients 133 cases + 5 series positions each PASS
+Traceback (most recent call last):
+  File "[reviews]/review45b/p833.py", line 48, in <module>
+    browsers(p,exercise)
+  File "[reviews]/review45b/common.py", line 18, in browsers
+    page.goto((p/'index.html').resolve().as_uri());detail=exercise(page,w)
+                                                          ^^^^^^^^^^^^^^^^
+  File "[reviews]/review45b/p833.py", line 44, in exercise
+    for e,u in [(.823,0),(.823,.37),(.823,1),(.901,1e-7),(.5,.5)]:go(e,u)
+                                                                  ^^^^^^^
+  File "[reviews]/review45b/p833.py", line 41, in go
+    if y is None:assert x=='不定义'
+                        ^^^^^^^^^^^
+AssertionError

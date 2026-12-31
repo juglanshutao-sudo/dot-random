@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 row-sorted-only flattened binary premise is invalid
+V2 7500 independent grid scans and actual trace comparison counts
+✔ test.cjs (518.86893ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 537.686495
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

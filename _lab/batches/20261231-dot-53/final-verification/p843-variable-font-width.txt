@@ -1,0 +1,6 @@
+$ python browser_test.py
+[project]/browser_test.py:29: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');rgb=im.tobytes();mask=bytes(1 if max(q)<90 else 0 for q in im.getdata());sha=hashlib.sha256(mask).hexdigest()
+[project]/browser_test.py:31: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ref=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');refmask=bytes(1 if max(q)<90 else 0 for q in ref.getdata());assert refmask==mask,(a,stretch)
+24 variable Open Sans wdth native advance and explicit-axis raster PASS

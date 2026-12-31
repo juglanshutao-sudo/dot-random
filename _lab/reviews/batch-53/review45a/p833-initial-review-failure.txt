@@ -1,0 +1,14 @@
+1388a7b0d6607ff194c18123848f1748cce828b2136b34031823125ad8e0cb55
+84 fresh TIR parameter cases, high-precision direct sine-square + complex boundary coefficient (101 chart points each), including 1e-15 near critical
+far-from-critical approximation counterexamples and grazing phase limit
+72 archived high-precision reference rows independently recomputed
+Traceback (most recent call last):
+  File "[reviews]/review45a/P833-browser.py", line 14, in <module>
+    runpy.run_path(str(Path(__file__).with_name('browser-helper.py')))['run'](Path(sys.argv[1]),exercise)
+  File "[reviews]/review45a/browser-helper.py", line 13, in run
+    page.goto((p/'index.html').resolve().as_uri()); exercise(page,p)
+                                                    ^^^^^^^^^^^^^^^^
+  File "[reviews]/review45a/P833-browser.py", line 8, in exercise
+    if u=='0':assert all(abs(float(v))<1e-8 for v in s[:3]) and '不定义'==s[3]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

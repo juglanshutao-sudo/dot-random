@@ -1,0 +1,15 @@
+$ node --test test.cjs
+rectangle and out-of-scope concave
+✔ test.cjs (132.956481ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 146.021789
+
+$ python browser_test.py
+1440 outer, inward zero, degenerate scope
+320 outer, inward zero, degenerate scope

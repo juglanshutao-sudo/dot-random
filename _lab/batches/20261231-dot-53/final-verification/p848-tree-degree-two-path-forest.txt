@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 degree-one matching would choose only one adjacent edge
+V2 3000 exhaustive edge-subset trees with degree bounds, weights and path components
+✔ test.cjs (831.107581ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 847.766123
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

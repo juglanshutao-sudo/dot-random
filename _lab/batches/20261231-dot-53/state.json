@@ -1,106 +1,382 @@
 {
   "batch_id": "20261231-dot-53",
   "mode": "create_batch",
-  "runner": "Dot only",
   "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "bab72265cf898cd6d890066b35061a6cb3303351",
-  "status": "development_pending_acceptance",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P833",
-      "status": "author_frozen_pending_review",
       "path": "p833-tir-phase-retardance",
-      "entry_sha256": "1388a7b0d6607ff194c18123848f1748cce828b2136b34031823125ad8e0cb55"
+      "author": "engineering45",
+      "title": "全反射：TE/TM 相位与倏逝衰减",
+      "summary": "只研究全反射区的复反射相位差、界面连续性与临界近似。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "1388a7b0d6607ff194c18123848f1748cce828b2136b34031823125ad8e0cb55",
+      "entry_blob_sha": "821f7efc48f0f38e112bd967243c309f3d5ee7d2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45a/P833.md",
+        "_lab/reviews/batch-53/review45b/P833.md",
+        "_lab/reviews/batch-53/root/P833.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P834",
-      "status": "author_frozen_pending_review",
       "path": "p834-open-thinwall-torsion",
-      "entry_sha256": "a1f511a7011df7ebb5c13dfa073b5790bbd13c5618d0757ff678a2ca7069fbdf"
+      "author": "engineering45",
+      "title": "薄壁开口扭转：Saint-Venant 近似",
+      "summary": "矩形中线薄壁的纵向理想缝口与闭合极限对照。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a1f511a7011df7ebb5c13dfa073b5790bbd13c5618d0757ff678a2ca7069fbdf",
+      "entry_blob_sha": "9217cfc00acc673bbcb87d3410ddde4d71b61090",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/systems45/P834.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P835",
-      "status": "author_frozen_pending_review",
       "path": "p835-two-pole-differentiator",
-      "entry_sha256": "ea3f3b8aa32d856fdf9d7e08699ccacc97c63063dd62ce4ac8fc3b481a971714"
+      "author": "engineering45",
+      "title": "带限反相微分：双极点数学响应",
+      "summary": "无量纲双极点传递函数对照理想微分器。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ea3f3b8aa32d856fdf9d7e08699ccacc97c63063dd62ce4ac8fc3b481a971714",
+      "entry_blob_sha": "8aed4794cd5ef534646f9efd702c512859a31771",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/systems45/P835.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P836",
-      "status": "author_frozen_pending_review",
       "path": "p836-banked-curve-static-band",
-      "entry_sha256": "0677b697b4f77e59f5a95ba79317e7edce6e65d1e608f53459d5d7cb2df2b6be"
+      "author": "engineering45",
+      "title": "倾斜圆弯道：质点静摩擦区间",
+      "summary": "理想质点的法向力、坡面摩擦方向与无量纲速度边界。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "0677b697b4f77e59f5a95ba79317e7edce6e65d1e608f53459d5d7cb2df2b6be",
+      "entry_blob_sha": "89de889178e3b5c9145137d6f1047c6c81454ed1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/root/P836.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P837",
-      "status": "author_frozen_pending_review",
       "path": "p837-sashigane",
-      "entry_sha256": "e7f7cca68a09c24bfcd9cc6da1acd2a8d88d7897a12aca5a2c7dde07bab07fb6"
+      "author": "visual45",
+      "title": "曲尺分区",
+      "summary": "四个独立验证唯一的 Sashigane L 形分区关卡",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "e7f7cca68a09c24bfcd9cc6da1acd2a8d88d7897a12aca5a2c7dde07bab07fb6",
+      "entry_blob_sha": "7cc0c22ddc72d7e580e696dcf6b6cecaaa6c6c7a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45a/P837.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P838",
-      "status": "author_frozen_pending_review",
       "path": "p838-onitama",
-      "entry_sha256": "31d6c4b8ad7049f30c0bea105972a16a90dcd339e6fcdf76733582d36054449f"
+      "author": "visual45",
+      "title": "五式对决",
+      "summary": "基础16招 Onitama 双人棋与轮换机制",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "31d6c4b8ad7049f30c0bea105972a16a90dcd339e6fcdf76733582d36054449f",
+      "entry_blob_sha": "9bbf88c6efdc11a5afa2a797948ee31d53d68407",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45a/P838.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P839",
-      "status": "author_frozen_pending_review",
       "path": "p839-bayer",
-      "entry_sha256": "2f411dace17e32d1e06b2b15cbd1237cfef273dff4ac26209a155bf33ac646b8"
+      "author": "visual45",
+      "title": "失落的两路颜色",
+      "summary": "真值 RGB 有限 CFA 去马赛克实验、伪色及负例",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2f411dace17e32d1e06b2b15cbd1237cfef273dff4ac26209a155bf33ac646b8",
+      "entry_blob_sha": "1252d196bcafa6726b851f2627264ae5812e0603",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45a/P839.md",
+        "_lab/reviews/batch-53/review45b/P839.md",
+        "_lab/reviews/batch-53/root/P839.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P840",
-      "status": "author_frozen_pending_review",
       "path": "p840-van-aubel",
-      "entry_sha256": "3ee7596e6d65eec642335e5ebcc4e3b97523da5ac39cf7f1b21b836b144e75cb"
+      "author": "visual45",
+      "title": "方块中心的直角",
+      "summary": "Van Aubel 四边形内外方块中心连线几何演示",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "3ee7596e6d65eec642335e5ebcc4e3b97523da5ac39cf7f1b21b836b144e75cb",
+      "entry_blob_sha": "aa2008f784b98bbb30f4aabbbbbf0df6ad3d45c7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45a/P840.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P841",
-      "status": "author_frozen_pending_review",
       "path": "p841-layout-containment",
-      "entry_sha256": "426e581c8e1fc9fb7f245dce341124d4c596186f50512c83664989a40b1989aa"
+      "author": "utility45",
+      "title": "布局隔离包含块定位台",
+      "summary": "原生 contain:layout 与 abs/fixed 位置参考框",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "426e581c8e1fc9fb7f245dce341124d4c596186f50512c83664989a40b1989aa",
+      "entry_blob_sha": "8fe67850f8d14da1002c41e88c220e126893ed86",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45b/P841.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P842",
-      "status": "author_frozen_pending_review",
       "path": "p842-svg-morphology",
-      "entry_sha256": "d745d46319d7a05e875a95b6b1c46bcb29ea8342f7d8e6777075b248a9bf5bc5"
+      "author": "utility45",
+      "title": "SVG形态学滤镜像素标定台",
+      "summary": "原生 feMorphology dilate / erode 半径与实际 RGBA 像素",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "d745d46319d7a05e875a95b6b1c46bcb29ea8342f7d8e6777075b248a9bf5bc5",
+      "entry_blob_sha": "6072679fccb6f3506a00374e9c74aa82ab8a3d30",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45b/P842.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P843",
-      "status": "author_frozen_pending_review",
       "path": "p843-variable-font-width",
-      "entry_sha256": "4fd6da767c4c23f847b7f0c73b4bcfb1ba04df7cc4342af7e0a604e45a6a91c5"
+      "author": "utility45",
+      "title": "变量字宽真实字体实验室",
+      "summary": "CSS font-stretch 与 Open Sans 真实可变 wdth 轴、字宽和光栅",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "4fd6da767c4c23f847b7f0c73b4bcfb1ba04df7cc4342af7e0a604e45a6a91c5",
+      "entry_blob_sha": "f08c76b0e2db38ace7681882462a9d0dde5859a7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45a/P843.md",
+        "_lab/reviews/batch-53/review45b/P843.md",
+        "_lab/reviews/batch-53/root/P843.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P844",
-      "status": "author_frozen_pending_review",
       "path": "p844-month-input",
-      "entry_sha256": "2bb3c51828a96b43edce2253117d9cbe5dc6e09bb075a1eb0078b62484716bce"
+      "author": "utility45",
+      "title": "月份输入约束观察台",
+      "summary": "原生 input type=month 的 valueAsNumber、min/max/step 与有效性",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "2bb3c51828a96b43edce2253117d9cbe5dc6e09bb075a1eb0078b62484716bce",
+      "entry_blob_sha": "12a426e61b6ff7ee8cfe33f4cf858849f24e0fb2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45b/P844.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P845",
-      "status": "author_frozen_pending_review",
       "path": "p845-monotone-matrix-search-compare",
-      "entry_sha256": "86ffc76b32e511d08e9de95d8c81325c45deff979adf25595789ba76156fbd96"
+      "author": "systems45",
+      "title": "单调矩阵搜索比较",
+      "summary": "行列都递增：右上阶梯搜索 vs 每行二分，记录真实目标比较数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "86ffc76b32e511d08e9de95d8c81325c45deff979adf25595789ba76156fbd96",
+      "entry_blob_sha": "a5b6d7bdbd342e1f0c5b50d50f8bb2b3386be2c9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45a/P845.md",
+        "_lab/reviews/batch-53/review45b/P845.md",
+        "_lab/reviews/batch-53/root/P845.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P846",
-      "status": "author_frozen_pending_review",
       "path": "p846-maxsum-increasing-subsequence",
-      "entry_sha256": "f62d8058efb481f8c749f518fa76ba905892b3e4b20c4af66435e303e0170b70"
+      "author": "systems45",
+      "title": "最大和严格递增子序列",
+      "summary": "最大元素和与最长元素数量是两个不同目标，同时构造真实索引见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f62d8058efb481f8c749f518fa76ba905892b3e4b20c4af66435e303e0170b70",
+      "entry_blob_sha": "05a0af604554291f11ae9aa416f25def7b53be2a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45b/P846.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P847",
-      "status": "author_frozen_pending_review",
       "path": "p847-minimum-stick-cut-cost",
-      "entry_sha256": "f69327f91e9b23d69fc9aed8b9be14851de388f1dfce608cbd80ec8f58a7a588"
+      "author": "systems45",
+      "title": "最小切木棒代价",
+      "summary": "每次切割费用是当时所在木段长度，区间DP恢复真实执行顺序",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f69327f91e9b23d69fc9aed8b9be14851de388f1dfce608cbd80ec8f58a7a588",
+      "entry_blob_sha": "dad9395edfea8aaa73d879118af81adc223f4b27",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45b/P847.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P848",
-      "status": "author_frozen_pending_review",
       "path": "p848-tree-degree-two-path-forest",
-      "entry_sha256": "d94de2eda8daf4a46c7dcd67f7af62bb7b0d042ef38fa567f349a03e07048171"
+      "author": "systems45",
+      "title": "树的最大权路径森林",
+      "summary": "选树边使每个顶点度至多2，恢复最大权不相交无向路径",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d94de2eda8daf4a46c7dcd67f7af62bb7b0d042ef38fa567f349a03e07048171",
+      "entry_blob_sha": "46c30d7db188d309e2452d3c70c9b83c5bde7cd5",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-53/review45b/P848.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }
