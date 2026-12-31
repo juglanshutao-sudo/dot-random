@@ -1,0 +1,12 @@
+P810 0.1.0 f619ff90c718bf12daf7114af1bce5e6acb6c1db74650a094072853f1cbcd146
+archived 32 143.0.7499.0
+Traceback (most recent call last):
+  File "[reviews]/review45b/native51.py", line 67, in <module>
+    browsers(p,exercise)
+  File "[reviews]/review45b/common.py", line 18, in browsers
+    page.goto((p/'index.html').resolve().as_uri());detail=exercise(page,w)
+                                                          ^^^^^^^^^^^^^^^^
+  File "[reviews]/review45b/native51.py", line 37, in exercise
+    assert np.max(abs(alpha.astype(int)-expected))<=1,(a,alpha.shape,alpha.max(),box)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'units': 'objectBoundingBox', 'contentUnits': 'userSpaceOnUse', 'region': ['0.25', '0.25', '0.5', '0.5'], 'target': {'x': 40, 'y': 30, 'w': 80, 'h': 60}, 'opacity': '1'}, (121, 230), np.uint8(255), (60.0, 45, 100.0, 75))

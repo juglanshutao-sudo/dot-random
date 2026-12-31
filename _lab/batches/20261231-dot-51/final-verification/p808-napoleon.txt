@@ -1,0 +1,15 @@
+$ node --test test.cjs
+outer/inner equilateral, shared centroid, area difference, inner collapse and degeneracy
+✔ test.cjs (324.450412ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 435.684424
+
+$ python browser_test.py
+1440 five presets, inner collapse, toggle, invalid input
+320 five presets, inner collapse, toggle, invalid input

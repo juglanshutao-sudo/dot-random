@@ -1,0 +1,1 @@
+Pre-freeze independent harness initially expected four negative controls and <0.2 px unrounded hmtx width, matching initial draft. Author revised test to two negative controls because at 40px glyph advances round to identical total; 48px differs. Exact final check must predict rounded individual advances from glyph metrics. No product defect inferred from this draft mismatch.

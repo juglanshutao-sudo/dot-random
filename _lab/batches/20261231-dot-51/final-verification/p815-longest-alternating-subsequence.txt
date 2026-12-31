@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 non-strict differences and merely increasing sequences fail
+V2 9840 ternary strings, exhaustive subsequence masks and index witness
+✔ test.cjs (643.632309ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 666.680763
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

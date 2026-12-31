@@ -1,106 +1,382 @@
 {
   "batch_id": "20261231-dot-51",
   "mode": "create_batch",
-  "runner": "Dot only",
   "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "a58560a87ded3aaf05c12e23bad40a1bfb91dcc8",
-  "status": "development_pending_acceptance",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P801",
-      "status": "author_frozen_pending_review",
       "path": "p801-duffing-period-bounded",
-      "entry_sha256": "aaf292457ff5d77fe486b0125c86d4fd56db50401507d07423dec88a1e995501"
+      "author": "engineering45",
+      "title": "无驱动 Duffing：硬化与软化周期",
+      "summary": "束缚立方恢复力振子的能量积分、RK4过零周期及近似。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "aaf292457ff5d77fe486b0125c86d4fd56db50401507d07423dec88a1e995501",
+      "entry_blob_sha": "9b5f113c9495e83d6d550c5236d0e70d11089bfa",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45a/P801.md",
+        "_lab/reviews/batch-51/review45b/P801.md",
+        "_lab/reviews/batch-51/root/P801.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P802",
-      "status": "author_frozen_pending_review",
       "path": "p802-simple-beam-influence-lines",
-      "entry_sha256": "6dc609831301f480f59015ed6d0b54cd6deb0f32ec4bd5d5110e1bb56bfa8578"
+      "author": "engineering45",
+      "title": "简支梁移动载荷：固定截面影响线",
+      "summary": "单位移动点载荷的支座反力、固定截面剪力跃变与弯矩。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "6dc609831301f480f59015ed6d0b54cd6deb0f32ec4bd5d5110e1bb56bfa8578",
+      "entry_blob_sha": "6147df609e63571a7d4399bbd2ccc259ca89b262",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/systems45/P802.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P803",
-      "status": "author_frozen_pending_review",
       "path": "p803-probe-loaded-rc-divider",
-      "entry_sha256": "cd05dd90ca2312076348591fb9298b2dc66b58c4fd0a961278ecb942faf696f0"
+      "author": "engineering45",
+      "title": "电阻分压：并联 RC 读出负载",
+      "summary": "理想电阻分压的有限输入电阻与电容引起的增益、相位。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cd05dd90ca2312076348591fb9298b2dc66b58c4fd0a961278ecb942faf696f0",
+      "entry_blob_sha": "660c012e03cf9d1fae26c603733ebdd23a7b16d6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/systems45/P803.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P804",
-      "status": "author_frozen_pending_review",
       "path": "p804-rigid-vessel-same-gas-equilibrium",
-      "entry_sha256": "d885b02551d3fb2b8ce8d365d4782b6a643a72369299c60f1e370450ce9526d6"
+      "author": "engineering45",
+      "title": "同种理想气体：绝热刚性容器平衡",
+      "summary": "两室温度、密度不同但同种气体，撤隔板后总能量和熵变。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "d885b02551d3fb2b8ce8d365d4782b6a643a72369299c60f1e370450ce9526d6",
+      "entry_blob_sha": "87a0d734b6965f7a05993458f882c3ce6cef0d16",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/root/P804.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P805",
-      "status": "author_frozen_pending_review",
       "path": "p805-spiral-galaxies",
-      "entry_sha256": "fbc9259daeb962bf162f49a8e866e2e04e6c8fea034581dcc9987577c2ffff54"
+      "author": "visual45",
+      "title": "星系回旋",
+      "summary": "Spiral Galaxies 180°旋转对称区域逻辑四关",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "fbc9259daeb962bf162f49a8e866e2e04e6c8fea034581dcc9987577c2ffff54",
+      "entry_blob_sha": "8ef017eb445913c109d528831f41dd224d8b4b1e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45a/P805.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P806",
-      "status": "author_frozen_pending_review",
       "path": "p806-yinsh",
-      "entry_sha256": "b2a6a7483e2c870a3b18927537bdeeb2c1c900f024901545b369a7a61f751cbd"
+      "author": "visual45",
+      "title": "翻环五连",
+      "summary": "YINSH 环滑动、标记翻色和五连移环标准双人棋",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "b2a6a7483e2c870a3b18927537bdeeb2c1c900f024901545b369a7a61f751cbd",
+      "entry_blob_sha": "2468ff85cc5c3c60aa74c045d973477864997986",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45a/P806.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P807",
-      "status": "author_frozen_pending_review",
       "path": "p807-clahe",
-      "entry_sha256": "400bfa40d10898eca6bff272565066273fad7fef3baa2f213bdf47321c29ba78"
+      "author": "visual45",
+      "title": "分块均衡实验",
+      "summary": "有限图像裁剪直方图、块间插值与全局均衡比较",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "400bfa40d10898eca6bff272565066273fad7fef3baa2f213bdf47321c29ba78",
+      "entry_blob_sha": "5bfd93ff125f2dbc7dbe4df80aa2aa525f901d63",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45a/P807.md",
+        "_lab/reviews/batch-51/review45b/P807.md",
+        "_lab/reviews/batch-51/root/P807.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P808",
-      "status": "author_frozen_pending_review",
       "path": "p808-napoleon",
-      "entry_sha256": "cbcddde26abb451419faa9971b80e12a0f6afb13c61958614af694c52ed30b11"
+      "author": "visual45",
+      "title": "拿破仑重心三角",
+      "summary": "任意三角形内外等边三角重心与面积关系",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cbcddde26abb451419faa9971b80e12a0f6afb13c61958614af694c52ed30b11",
+      "entry_blob_sha": "955b3ca0867b60b3b6b8e523cfa524cbdfe463cc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45a/P808.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P809",
-      "status": "author_frozen_pending_review",
       "path": "p809-content-hidden",
-      "entry_sha256": "cb7fc3ed4219b81f7e1cad2ec86d1c318268a9903e9b6353674123f86b797780"
+      "author": "utility45",
+      "title": "内容跳过与隐藏实验台",
+      "summary": "原生 content-visibility:hidden 与 visibility:hidden 的布局/绘制/命中",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "cb7fc3ed4219b81f7e1cad2ec86d1c318268a9903e9b6353674123f86b797780",
+      "entry_blob_sha": "bbafbafc89e0be40e1e3def63adc1903d8bceb4b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45b/P809.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P810",
-      "status": "author_frozen_pending_review",
       "path": "p810-svg-mask-units",
-      "entry_sha256": "f619ff90c718bf12daf7114af1bce5e6acb6c1db74650a094072853f1cbcd146"
+      "author": "utility45",
+      "title": "SVG遮罩区域坐标标定尺",
+      "summary": "原生 maskUnits 两坐标模式与实际 alpha 区域",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f619ff90c718bf12daf7114af1bce5e6acb6c1db74650a094072853f1cbcd146",
+      "entry_blob_sha": "0c920919e91b67c98618964fdf1026c772741b3c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45b/P810.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P811",
-      "status": "author_frozen_pending_review",
       "path": "p811-font-ligatures",
-      "entry_sha256": "dab857302c3ab316e056fbd25a5ec0d82ae407013f4ca7511f548579d966fde3"
+      "author": "utility45",
+      "title": "连字功能光栅实验室",
+      "summary": "原生 common-ligatures/none 与 Lato GSUB、实际字宽和光栅",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "dab857302c3ab316e056fbd25a5ec0d82ae407013f4ca7511f548579d966fde3",
+      "entry_blob_sha": "0065d034f4242eb4da888a2119f1c004f6c04584",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45a/P811.md",
+        "_lab/reviews/batch-51/review45b/P811.md",
+        "_lab/reviews/batch-51/root/P811.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P812",
-      "status": "author_frozen_pending_review",
       "path": "p812-select-multiple-reset",
-      "entry_sha256": "a8db8a1dad2457a39302fcc56e84bf253eea18919e70aa1c2441a973921d8f40"
+      "author": "utility45",
+      "title": "多选菜单提交与重置观察台",
+      "summary": "原生 select multiple 的 DOM 顺序、默认状态、reset 和 FormData",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "a8db8a1dad2457a39302fcc56e84bf253eea18919e70aa1c2441a973921d8f40",
+      "entry_blob_sha": "58adcf3d3dccbf057922b2ac67cf241bb0137c4a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45b/P812.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P813",
-      "status": "author_frozen_pending_review",
       "path": "p813-static-rmq-comparison-ledger",
-      "entry_sha256": "d469eafebc4c76485fb5404bf746ef842a65f900c689e55e05b7bcb3a0ffd506"
+      "author": "systems45",
+      "title": "静态 RMQ 比较账本",
+      "summary": "静态数组区间最小值：Sparse Table 与 Segment Tree 真实键比较次数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d469eafebc4c76485fb5404bf746ef842a65f900c689e55e05b7bcb3a0ffd506",
+      "entry_blob_sha": "934d312de204b497f3132c993c4699211bfacf42",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "review45a",
+        "review45b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45a/P813.md",
+        "_lab/reviews/batch-51/review45b/P813.md",
+        "_lab/reviews/batch-51/root/P813.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P814",
-      "status": "author_frozen_pending_review",
       "path": "p814-minimum-feedback-vertex-set",
-      "entry_sha256": "3b8368d0f9e6f1b81a4d153c7317a52a63b2c55bef9a10dc050f256272c1a856"
+      "author": "systems45",
+      "title": "最小反馈顶点集",
+      "summary": "在小型无向图删除最少节点，让剩余图成为森林",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3b8368d0f9e6f1b81a4d153c7317a52a63b2c55bef9a10dc050f256272c1a856",
+      "entry_blob_sha": "41559fc0789895e6b9a8fbe3e3e9a679875dee90",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45b/P814.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P815",
-      "status": "author_frozen_pending_review",
       "path": "p815-longest-alternating-subsequence",
-      "entry_sha256": "d097bd69fd7650e55897819338bf9642115001671ff7eaf1d66c55fbd56f271b"
+      "author": "systems45",
+      "title": "最长交替子序列",
+      "summary": "相邻差严格正负交替，动态规划构造原数组中的索引证据",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d097bd69fd7650e55897819338bf9642115001671ff7eaf1d66c55fbd56f271b",
+      "entry_blob_sha": "62240894642b3b3b1b2188c474150b5a2fe15eb6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45b/P815.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P816",
-      "status": "author_frozen_pending_review",
       "path": "p816-tree-distance-square-reroot",
-      "entry_sha256": "e66d76b0bcbc93a650a3c4e4d03af8223e9b90445ffba8513d52e1f7cff1ef53"
+      "author": "systems45",
+      "title": "树距离平方矩换根",
+      "summary": "从所有根计算距离平方和，换根时保留一阶矩与子树条件量",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e66d76b0bcbc93a650a3c4e4d03af8223e9b90445ffba8513d52e1f7cff1ef53",
+      "entry_blob_sha": "d4a36267efb171da311d8079abb6a69c33dc2b44",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "review45b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-51/review45b/P816.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

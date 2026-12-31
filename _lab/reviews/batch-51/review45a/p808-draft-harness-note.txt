@@ -1,0 +1,1 @@
+Independent prefreeze candidate oracle first failed on the external apex comparison because review code used copysign(sign, signedArea), which discards sign's own sign. The corrected external rotation uses sign * copysign(1, signedArea). Re-ran 278 triangles successfully; no project defect inferred. Final frozen validation will rerun the corrected script.

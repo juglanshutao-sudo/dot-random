@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第五十一批 · 20261231-dot-51
+
+**16 个新项目独立评审通过；五十一批累计 816 个新项目，另有 1 个历史迁移作品。**
+
+[第五十一批账本](_lab/batches/20261231-dot-51/state.json) · [独立评审](_lab/reviews/batch-51/) · [最终回归](_lab/batches/20261231-dot-51/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P801 | [无驱动 Duffing：硬化与软化周期](p801-duffing-period-bounded/index.html) | 探索研发 | 0.1.0 | 3 |
+| P802 | [简支梁移动载荷：固定截面影响线](p802-simple-beam-influence-lines/index.html) | 普通 | 0.1.0 | 1 |
+| P803 | [电阻分压：并联 RC 读出负载](p803-probe-loaded-rc-divider/index.html) | 普通 | 0.1.0 | 1 |
+| P804 | [同种理想气体：绝热刚性容器平衡](p804-rigid-vessel-same-gas-equilibrium/index.html) | 普通 | 0.1.0 | 1 |
+| P805 | [星系回旋](p805-spiral-galaxies/index.html) | 普通 | 0.1.0 | 1 |
+| P806 | [翻环五连](p806-yinsh/index.html) | 普通 | 0.1.0 | 1 |
+| P807 | [分块均衡实验](p807-clahe/index.html) | 探索研发 | 0.1.0 | 3 |
+| P808 | [拿破仑重心三角](p808-napoleon/index.html) | 普通 | 0.1.0 | 1 |
+| P809 | [内容跳过与隐藏实验台](p809-content-hidden/index.html) | 普通 | 0.1.0 | 1 |
+| P810 | [SVG遮罩区域坐标标定尺](p810-svg-mask-units/index.html) | 普通 | 0.1.0 | 1 |
+| P811 | [连字功能光栅实验室](p811-font-ligatures/index.html) | 探索研发 | 0.1.0 | 3 |
+| P812 | [多选菜单提交与重置观察台](p812-select-multiple-reset/index.html) | 普通 | 0.1.0 | 1 |
+| P813 | [静态 RMQ 比较账本](p813-static-rmq-comparison-ledger/index.html) | 探索研发 | 0.1.0 | 3 |
+| P814 | [最小反馈顶点集](p814-minimum-feedback-vertex-set/index.html) | 普通 | 0.1.0 | 1 |
+| P815 | [最长交替子序列](p815-longest-alternating-subsequence/index.html) | 普通 | 0.1.0 | 1 |
+| P816 | [树距离平方矩换根](p816-tree-distance-square-reroot/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第五十批 · 20261231-dot-50
 
 **16 个新项目独立评审通过；五十批累计 800 个新项目，另有 1 个历史迁移作品。**

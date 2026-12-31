@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 overlapping blocks work for min but not summation
+V2 357760 exhaustive intervals across all sizes 1–128; direct oracle and actual cover checks
+✔ test.cjs (3330.923639ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3346.053633
+
+$ python browser_test.py
+desktop PASS
+mobile PASS
