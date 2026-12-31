@@ -1,0 +1,24 @@
+{
+  "id": "P637",
+  "batch_id": "20261231-dot-40",
+  "title": "带符号草图",
+  "summary": "CountSketch带符号turnstile流、种子桶碰撞和双向估计误差探索",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p637-count-sketch",
+  "references": [
+    "https://cs.au.dk/~larsen/papers/CountSketchMedian3.pdf",
+    "https://www.cs.rice.edu/~as143/COMP480_580_Spring20/scribe/lect10.pdf",
+    "https://cs368-stanford.github.io/spring2022/lectures/lec8.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

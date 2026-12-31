@@ -1,0 +1,2 @@
+# 二极管局部线性化
+[Georgia Tech diode models](https://alan.ece.gatech.edu/ECE3040/Lectures/Lecture15-DiodeModelsSmalSignalZener.pdf#page=17) 小信号微分电导；[UCSD diode model](https://web.eng.ucsd.edu/ece/groups/electromagnetics/Classes/ECE65Fall2010/FN-Notes/main/transistor-2.pdf#page=20) 偏置切线；[NJIT Shockley model](https://web.njit.edu/~joelsd/electronics/classwork/electronics1/BME373electronics1cw6.pdf#page=23) 教学小信号近似。区别P323静态交点，本项固定偏置与局部增量误差。u0=-3–8，δ=-2–2，Is=.1–2归一化。使用完整Shockley −1 项与expm1；g=Is exp(u0)而非近似I0，物理动态电阻还需乘nVT。独立指数差及中心差分导数校验。无任何实际器件/电路设计。

@@ -1,0 +1,5 @@
+# 盒模型尺寸显影台 P633 v0.1.0
+ 真实需求：网页布局中的百分比宽盒加边框、内边距可能超父容器；content-box与border-box尺寸语义不同，且过约束border-box内容尺寸不能为负。核实：[MDN box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing)；[MDN box model](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model)；[MDN box model introduction](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Introduction)。打开 index.html 离线。
+ 固定父200×140无边框内边距，普通非替换块，4声明尺寸20×20/90×60 px、70%×50%、100%×100%，padding0/12/30四边，border0/4/8四边，两种native box-sizing。真实外rect、100%子内容探针rect、client/offset宽高；content-box outer=d+2(p+b)，border-box outer=max(d,2(p+b))，内容=outer−2(p+b)非负。实验区域内滚动，参数立即测量。不推广auto、复杂百分比、滚动条、margin collapses、max/min sizing。
+ V0预先写固定几何和过约束Node测试缺模块；V1模型通过；V2两宽各72共144实际几何，百分比及过约束案例精确核对实际rect/client/offset，参数变化实时更新、双宽真实截图无页面溢出；V3独立Python从原始144状态复算几何、统计border-box零轴案例。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

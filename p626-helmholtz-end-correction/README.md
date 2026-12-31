@@ -1,0 +1,2 @@
+# Helmholtz 腔体近似
+[UCSB wind instruments](https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/44.27.html) 腔颈共鸣与内外端修正；[MIT notes](https://people.csail.mit.edu/haotang/notes/helmholtz-resonators.html) 声学质量弹簧模型及公式（正文文字与公式有矛盾，以明确量纲公式为准）；[Virginia Tech education](https://indico.phys.vt.edu/event/55/contributions/1331/) 端修正学习目标。归一化 c=ρ=1，V=.2–10、r=.05–.3、L=.05–.8、β∈{0,1.2,1.6,1.7}只是示意，不作真器件端口。共同截面圆颈、集中声学低频、小振幅、无损；等体积立方体特征尺寸与λ比、颈体积比的0.1仅提示。独立质量/刚度频率及长度变化关系。静态图，不生成音频、不做真实设备或医疗。

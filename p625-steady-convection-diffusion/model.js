@@ -1,0 +1,4 @@
+const CD=(()=>{function exact(Pe,x){return Pe===0?x:Math.expm1(Pe*x)/Math.expm1(Pe)}
+function tri(N,l,d,u){let n=N-1,c=Array(n),r=Array(n);for(let i=0;i<n;i++){let den=d-(i?l*c[i-1]:0),rhs=i===n-1?-u:0;c[i]=u/den;r[i]=(rhs-(i?l*r[i-1]:0))/den}for(let i=n-2;i>=0;i--)r[i]-=c[i]*r[i+1];return[0,...r,1]}
+function calc(Pe,N){if(!Number.isFinite(Pe)||Pe<0||Pe>100||![8,16,32,64,128,256].includes(N))throw Error('输入超范围');let p=Pe/N,ce=tri(N,-1-p/2,2,-1+p/2),up=tri(N,-1-p,2+p,-1),ex=Array.from({length:N+1},(_,i)=>exact(Pe,i/N)),err=v=>Math.max(...v.map((x,i)=>Math.abs(x-ex[i]))),non=v=>v.some((x,i)=>i>0&&x<v[i-1]-1e-10),bounds=v=>[Math.min(...v),Math.max(...v)];return{Pe,N,p,ce,up,ex,errC:err(ce),errU:err(up),nonC:non(ce),nonU:non(up),boundsC:bounds(ce),boundsU:bounds(up)}}
+function experiment(){return[0,1,10,40,100].flatMap(p=>[8,16,32,64,128,256].map(n=>calc(p,n)))}return{calc,exact,experiment}})();if(typeof module!=='undefined')module.exports=CD;

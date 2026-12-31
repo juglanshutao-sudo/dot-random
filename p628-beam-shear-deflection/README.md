@@ -1,0 +1,2 @@
+# 梁挠度：弯曲与剪切
+[USNA wood chapter](https://www.usna.edu/NAOE/_files/documents/Courses/EN380/Course_Notes/Ch13_Wood.pdf#page=6) 梁弯曲+剪切挠度系数；[Georgia Tech shear theory](https://dhodges.gatech.edu/wp-content/uploads/sheartheory.pdf#page=12) 矩形κ=5/6是常用工程近似而非普适精确；[Purdue structural elements](https://web.ics.purdue.edu/~gonza226/SM2/Lecture-21.pdf#page=12) Timoshenko 横截面转角。区别P514悬臂叠加及P564仅弯曲能。本项矩形b=h=E=1、L/h2–30、ν0–.49、P/(Ebh)±.001，G=E/[2(1+ν)]，κ=5/6；悬臂端力或简支跨中力。独立虚功数值积分验证弯曲、剪切两分量；比值为载荷非零时系数比，P=0仍可显示系数。跨高比<5或δ/L>.05示意提醒，不作真实设备设计、安全或工程判断。

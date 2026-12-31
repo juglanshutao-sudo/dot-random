@@ -1,0 +1,2 @@
+# 稳态对流扩散：中心与迎风
+[BYU steady advection-diffusion](https://ignite.byu.edu/cbe541/lectures/exponential_scheme/) 解析边值及不同离散；[Portland State applied CFD](https://web.cecs.pdx.edu/~gerry/class/ME448/notes/1Dmodels/finiteVolumeOneDimensionalConvection/) 明确大网格Pe振荡、迎风耗散和加密实践；[Wisconsin Saad textbook](https://pages.stat.wisc.edu/~bwu62/771/saad2000.pdf#page=64) 一维常系数差分。区别P129时间推进，本项稳态边值 −u''+Pe u'=0，u0=0,u1=1，Pe0–100、N固定六档。三对角求解，expm1精确解，Pe=0单独处理。30组独立满矩阵求解，保存所有节点；非单调判差<−1e−10，经验计数仅固定样本。

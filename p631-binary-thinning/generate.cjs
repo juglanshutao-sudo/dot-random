@@ -1,0 +1,1 @@
+const T=require('./core');let a=[];for(let n of [16,24,32])for(let t of T.types){let m=T.mask(n,t.id);for(let method of ['zs','gh'])a.push({n,type:t.id,method,mask:m,...T.thin(n,m,method)})}console.log(JSON.stringify(a))

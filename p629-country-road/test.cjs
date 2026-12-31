@@ -1,0 +1,1 @@
+const G=require('./core'),A=require('node:assert/strict');for(let l of require('./levels.json')){let s=G.solve(l);A.equal(s.length,1);A.deepEqual(s[0],l.edges);A.ok(G.valid(l,l.edges));A.ok(!G.valid(l,l.edges.slice(1)))}console.log('PASS independent subset/Hamilton cycle search four unique levels');

@@ -1,0 +1,1 @@
+const DS=(()=>{function calc(u,d,Is){if(![u,d,Is].every(Number.isFinite)||u< -3||u>8||Math.abs(d)>2||Is<.1||Is>2)throw Error('输入超范围');let I0=Is*Math.expm1(u),g=Is*Math.exp(u),r=1/g,exact=g*Math.expm1(d),linear=g*d,err=exact-linear,rel=d===0?0:Math.abs(err/exact);return{I0,g,r,exact,linear,err,rel}}return{calc}})();if(typeof module!=='undefined')module.exports=DS;
