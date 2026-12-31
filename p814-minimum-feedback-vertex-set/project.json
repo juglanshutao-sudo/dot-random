@@ -1,0 +1,25 @@
+{
+  "id": "P814",
+  "batch_id": "20261231-dot-51",
+  "title": "最小反馈顶点集",
+  "summary": "在小型无向图删除最少节点，让剩余图成为森林",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p814-minimum-feedback-vertex-set",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S0166218X99001808",
+    "https://cgi.cse.unsw.edu.au/~sergeg/papers/FVS.pdf",
+    "https://networkx.org/documentation/stable/reference/algorithms/tree.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "3b8368d0f9e6f1b81a4d153c7317a52a63b2c55bef9a10dc050f256272c1a856"
+}

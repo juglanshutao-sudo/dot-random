@@ -1,0 +1,5 @@
+function parse(s){let a=s.trim().split(/[\s,]+/).filter(Boolean);if(!a.length||a.length>120||a.some(x=>!(/^-?\d+$/.test(x))||Math.abs(+x)>10000))throw Error('需要1–120个±10000整数');return a.map(Number)}
+function solve(a){let n=a.length,d=Array.from({length:n},()=>[1,1]),prev=Array.from({length:n},()=>[-1,-1]);let best=1,end=0,state=0;for(let i=0;i<n;i++){for(let j=0;j<i;j++){let k=a[i]>a[j]?0:a[i]<a[j]?1:-1;if(k>=0&&d[j][1-k]+1>d[i][k]){d[i][k]=d[j][1-k]+1;prev[i][k]=j}}for(let k=0;k<2;k++)if(d[i][k]>best){best=d[i][k];end=i;state=k}}let path=[];while(end>=0){path.push(end);let p=prev[end][state];state=1-state;end=p}path.reverse();return {best,path,d,prev}}
+function valid(a){let last=0;for(let i=1;i<a.length;i++){let sign=Math.sign(a[i]-a[i-1]);if(!sign||sign===last)return false;last=sign}return true}
+function brute(a){let best=0;for(let m=1;m<1<<a.length;m++){let x=a.filter((_,i)=>m>>i&1);if(x.length>best&&valid(x))best=x.length}return best}
+if(typeof module!=='undefined')module.exports={parse,solve,valid,brute};

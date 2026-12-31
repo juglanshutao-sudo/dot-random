@@ -1,0 +1,25 @@
+{
+  "id": "P816",
+  "batch_id": "20261231-dot-51",
+  "title": "树距离平方矩换根",
+  "summary": "从所有根计算距离平方和，换根时保留一阶矩与子树条件量",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p816-tree-distance-square-reroot",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S0096300318307409",
+    "https://cses.fi/problemset/task/1133/",
+    "https://usaco.guide/problems/cses-1133-tree-distances-ii/solution"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "e66d76b0bcbc93a650a3c4e4d03af8223e9b90445ffba8513d52e1f7cff1ef53"
+}

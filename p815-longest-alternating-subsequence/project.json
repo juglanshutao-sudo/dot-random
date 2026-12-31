@@ -1,0 +1,25 @@
+{
+  "id": "P815",
+  "batch_id": "20261231-dot-51",
+  "title": "最长交替子序列",
+  "summary": "相邻差严格正负交替，动态规划构造原数组中的索引证据",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p815-longest-alternating-subsequence",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/wiggle-subsequence/description/?trk=public_post_comment-text",
+    "https://math.mit.edu/~rstan/papers/altseq.pdf",
+    "https://dmtcs.episciences.org/2956"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "d097bd69fd7650e55897819338bf9642115001671ff7eaf1d66c55fbd56f271b"
+}
