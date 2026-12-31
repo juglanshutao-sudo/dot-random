@@ -1,0 +1,1 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),M=require('./model');test('bounded geometry',()=>{assert.equal(M.expected(.5,20,2).left,10.5);assert.equal(M.expected(.5,20,2).physicalWidth,40);assert.throws(()=>M.expected(3,20,2))})

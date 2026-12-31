@@ -1,0 +1,1 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');test('minimum',()=>{a.equal(M.expect(160,240,'auto','visible'),240);a.equal(M.expect(160,240,'0','visible'),100);a.equal(M.expect(160,240,'auto','hidden'),100);a.equal(M.expect(160,240,'auto','clip'),240)})

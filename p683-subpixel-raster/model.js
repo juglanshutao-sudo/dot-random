@@ -1,0 +1,1 @@
+(function(g){function expected(x,w,dpr){if(![0,.25,.5,.75].includes(x)||![20,20.5].includes(w)||![1,2].includes(dpr))throw Error('fixture domain');return{left:10+x,width:w,physicalWidth:w*dpr}}let api={expected};g.M=api;if(typeof module!=='undefined')module.exports=api})(globalThis)

@@ -1,0 +1,1 @@
+const C=require('./core.js');let z=[];for(let n of [8,16,32])for(let kind=0;kind<4;kind++)for(let k of [1,4,8,16,n*n]){let a=C.field(n,kind);for(let t of ['dct','haar'])z.push({n,kind,k,t,a,...C.run(a,n,t,k)})}console.log(JSON.stringify(z))

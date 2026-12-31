@@ -1,0 +1,24 @@
+{
+  "id": "P686",
+  "batch_id": "20261231-dot-43",
+  "title": "有向最小根树形图",
+  "summary": "Chu–Liu Edmonds环收缩及原始选边恢复",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p686-directed-arborescence",
+  "references": [
+    "https://nvlpubs.nist.gov/nistpubs/jres/71B/jresv71Bn4p233_A1b.pdf",
+    "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsII.pdf",
+    "https://homepages.cwi.nl/~lex/files/agtco.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

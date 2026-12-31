@@ -1,0 +1,4 @@
+# Flex自动最小宽度诊断台 P681 v0.1.0
+真实需求：长URL或不可断文本令Flex布局超出父容器，min-width:0 可让子盒缩小，但内容仍可能溢出。核实 [MDN min-width](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/min-width)、[MDN flex](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex)、[MDN main-axis flex ratios](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Controlling_flex_item_ratios)。打开 index.html 离线使用。
+单行横向固定60px侧栏、flex:1 1 0目标盒，父宽96/160/224px、词长8/24/40、min-width:auto/0、overflow:visible/clip/hidden/auto。实测不可断词宽及弹性项原生rect；模型在本有限无建议尺寸 fixture 以max(剩余,自动最小值)对照，scrollWidth独立显示内容和盒不同。可滚舞台；无需重新测量时每次直接清除旧结果并重新计算。区别P217通用flex分配，此处自动最小值及overflow语义；非复杂Flex算法。
+V0预写测试缺模块；V1 Node通过；V2 原生离线1440/320各72几何，真实控件、截图无溢出；V3 独立Python按144组原生记录复算，28组目标盒加侧栏宽超容器。复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

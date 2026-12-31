@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p683-subpixel-raster/oracle.py", line 4, in <module>
+    a=c['record'];row=c['row'];d=a['dpr'];assert len(row)==64*d and a['left']==10+a['x'] and a['width']==a['w'];assert row[0]==row[-1]==[255]*3;non=[i for i,z in enumerate(row) if z!=[255]*3];assert non and abs(min(non)-d*a['left'])<=1 and abs(max(non)+1-d*(a['left']+a['width']))<=1
+                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
