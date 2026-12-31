@@ -1,0 +1,1 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');test('cyclic percentage',()=>{a.deepEqual(M.ref('grid','auto',20,25),{height:60,gap:15});a.deepEqual(M.ref('flex','auto',20,25),{height:60,gap:0});a.deepEqual(M.ref('flex','160',20,25),{height:160,gap:40})})

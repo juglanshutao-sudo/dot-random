@@ -1,0 +1,28 @@
+{
+  "id": "P689",
+  "batch_id": "20261231-dot-44",
+  "path": "p689-airy-radial-quadrature",
+  "title": "圆孔衍射：艾里环求积实验",
+  "summary": "归一化Airy场径向中点积分、零点偏移及有限参数误差",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 2427,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/browser-tests.txt",
+    "evidence/experiment.json",
+    "evidence/reference.csv",
+    "evidence/oracle-tests.txt",
+    "evidence/unit-tests-initial.txt"
+  ]
+}

@@ -1,0 +1,1 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),M=require('./model');test('intersection',()=>{a.deepEqual(M.ref(40,'bbox','bbox','tight'),[30,20,60,40]);a.deepEqual(M.ref(60,'user','user','wide'),[30,20,90,50]);a.throws(()=>M.ref(5,'user','user','wide'))})

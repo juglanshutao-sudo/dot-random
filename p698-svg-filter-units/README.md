@@ -1,0 +1,4 @@
+# SVG滤镜坐标显影尺 P698 v0.1.0
+真实需求：SVG滤镜偏移、阴影被意外裁切，常因filterUnits区域和primitiveUnits距离的坐标不同。核实 [MDN filterUnits](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/filterUnits)、[MDN primitiveUnits](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/primitiveUnits)、[MDN feOffset](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feOffset)、[MDN applying SVG filters](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Filters)。打开index.html离线。
+固定20,20矩形，宽40/60/80，高半宽；filterUnits/primitiveUnits分别bbox/user，裁切宽窄两模式。feOffset距离取宽度1/4或10单位，无dy、变换、模糊。实际原生图形及原始未滤几何getBBox实测，预计渲染边缘按坐标交集求得；页面不是屏幕像素读取器。48原生200×100截图，保存全部960000阈值掩码像素（不是完整RGB，明确以红通道<128划分），无损gzip及原始JSON SHA。独立Python按实际filter区属性映射，每个像素中心判断交集，全部一致。区别P619阴影透明形状、P509/507滤镜效果，本项目专注坐标系与裁切。
+V0预写测试缺模块，V1模型通过，V2真离线浏览器48采样、正常1440/320截图无溢出，V3独立全掩码核验通过。复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

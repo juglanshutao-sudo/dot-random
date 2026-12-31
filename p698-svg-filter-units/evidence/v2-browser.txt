@@ -1,0 +1,3 @@
+[project]/p698-svg-filter-units/browser_test.py:11: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  img=Image.open(io.BytesIO(page.screenshot(clip={'x':0,'y':0,'width':200,'height':100}))).convert('RGB');pix=list(img.getdata());black=[(i%200,i//200) for i,v in enumerate(pix) if v[0]<128];bbox=[min(x for x,y in black),min(y for x,y in black),max(x for x,y in black)+1,max(y for x,y in black)+1];assert bbox==a['expected'],(a,bbox)
+48 native SVG filter captures PASS

@@ -1,0 +1,1 @@
+const C=require('./core.js');let rows=[];for(let n of [16,32,64])for(let kind=0;kind<4;kind++)for(let r=1;r<=4;r++){let a=C.field(n,kind);rows.push({a,n,kind,r,...C.run(a,n,r)})}console.log(JSON.stringify(rows))

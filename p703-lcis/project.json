@@ -1,0 +1,24 @@
+{
+  "id": "P703",
+  "batch_id": "20261231-dot-44",
+  "title": "最长公共递增子序列",
+  "summary": "LCIS双序列严格递增DP与不可变见证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p703-lcis",
+  "references": [
+    "https://www.csie.ntu.edu.tw/~kmchao/papers/2005_IPL_LCIS.pdf",
+    "https://www.cs.au.dk/~gerth/papers/jda11.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S0304397520301158"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

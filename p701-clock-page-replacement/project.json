@@ -1,0 +1,24 @@
+{
+  "id": "P701",
+  "batch_id": "20261231-dot-44",
+  "title": "时钟页替换",
+  "summary": "CLOCK引用位、环指针和LRU/FIFO样本对比",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p701-clock-page-replacement",
+  "references": [
+    "https://web.sfc.keio.ac.jp/~rdv/keio/sfc/teaching/undergrad-OS/undergrad-OS-2016/lec08-page-replacement.html",
+    "https://cs.nyu.edu/~gottlieb/courses/os202/class-notes.html",
+    "https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/9_VirtualMemory.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

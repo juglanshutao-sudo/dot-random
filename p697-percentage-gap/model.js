@@ -1,0 +1,1 @@
+(function(g){function ref(mode,h,item,pct){if(!['grid','flex'].includes(mode)||!['auto','160','200'].includes(h)||![20,32,40].includes(item)||![0,10,25].includes(pct))throw Error('domain');let height=h==='auto'?3*item:+h;return{height,gap:h==='auto'&&mode==='flex'?0:height*pct/100}}let api={ref};g.M=api;if(typeof module!=='undefined')module.exports=api})(globalThis)

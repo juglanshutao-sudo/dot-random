@@ -1,0 +1,1 @@
+(function(g){const texts=['AV','WA','To','Ta','Yo','HH','00','AVATAR','Toto','A V','汉字','AV汉字'];function delta(n,k){if(!Number.isFinite(n)||!Number.isFinite(k)||n<=0||k<=0)throw Error('invalid metric');return k-n}let api={texts,delta};g.M=api;if(typeof module!=='undefined')module.exports=api})(globalThis)

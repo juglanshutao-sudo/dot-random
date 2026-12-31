@@ -1,0 +1,2 @@
+# 圆孔衍射：艾里环求积实验
+MIT [圆孔傅里叶光学](https://web.mit.edu/2.710/Fall06/2.710-wk9-b-sl.pdf#page=22) jinc 与圆形环；UT [Two-Dimensional Fourier Optics](https://farside.ph.utexas.edu/teaching/315/Waves/node98.html) 首零点3.83171；BYU [Cylindrical Apertures](https://physics.byu.edu/faculty/colton/docs/phy471-winter12/lecture-35-cylindrical-apertures.pdf#page=4) Bessel J₀/J₁径向积分。课程需求为连接圆孔积分、Airy盘与真实有限离散误差。均匀标量远场，无真实装置设计；q∈[0,16]，N=8,16,32,64,128。中点求积用J0级数，解析jinc用独立J1级数（有限域，非任意大参数算法）。固定161个点的绝对误差、二分首零点，独立mpmath高精度验证。重现 node build.cjs; node test.cjs; node experiment.cjs; python oracle.py。

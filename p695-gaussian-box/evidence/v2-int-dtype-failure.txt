@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p695-gaussian-box/verify.py", line 8, in <module>
+    assert np.allclose(g.ravel(),z['gaussian']) and np.allclose(b.ravel(),z['box'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
