@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十八批 · 20261231-dot-48
+
+**16 个新项目独立评审通过；四十八批累计 768 个新项目，另有 1 个历史迁移作品。**
+
+[第四十八批账本](_lab/batches/20261231-dot-48/state.json) · [独立评审](_lab/reviews/batch-48/) · [最终回归](_lab/batches/20261231-dot-48/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P753 | [二维矩形边值：单谐波 Dirichlet](p753-rectangular-dirichlet-mode/index.html) | 探索研发 | 0.1.0 | 3 |
+| P754 | [偏心圆柱电容：几何与同心极限](p754-eccentric-cylinder-capacitance/index.html) | 普通 | 0.1.0 | 1 |
+| P755 | [并联 RLC：导纳抵消与谐振](p755-parallel-rlc-admittance/index.html) | 普通 | 0.1.0 | 1 |
+| P756 | [单室闭合薄壁：Bredt 剪流](p756-bredt-single-cell-torsion/index.html) | 普通 | 0.1.0 | 1 |
+| P757 | [寻珠罗盘](p757-shinro/index.html) | 普通 | 0.1.0 | 1 |
+| P758 | [落子四连](p758-connect-four/index.html) | 普通 | 0.1.0 | 1 |
+| P759 | [明暗分割](p759-otsu-sauvola/index.html) | 探索研发 | 0.1.0 | 3 |
+| P760 | [莫雷三等分](p760-morley-trisectors/index.html) | 普通 | 0.1.0 | 1 |
+| P761 | [竖排字符方向观察台](p761-vertical-orientation/index.html) | 普通 | 0.1.0 | 1 |
+| P762 | [SVG变换参考框标定尺](p762-svg-transform-box/index.html) | 普通 | 0.1.0 | 1 |
+| P763 | [下划线避墨光栅实验室](p763-underline-skip-ink/index.html) | 探索研发 | 0.1.0 | 3 |
+| P764 | [单选组必填与提交观察台](p764-radio-group/index.html) | 普通 | 0.1.0 | 1 |
+| P765 | [二叉与四叉堆比较次数](p765-dary-heap-comparisons/index.html) | 探索研发 | 0.1.0 | 3 |
+| P766 | [最小瓶颈路径](p766-minimax-bottleneck-path/index.html) | 普通 | 0.1.0 | 1 |
+| P767 | [回文树 Eertree](p767-eertree-palindrome-count/index.html) | 普通 | 0.1.0 | 1 |
+| P768 | [向下路径目标和](p768-tree-downward-target-sum/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十七批 · 20261231-dot-47
 
 **16 个新项目独立评审通过；四十七批累计 752 个新项目，另有 1 个历史迁移作品。**

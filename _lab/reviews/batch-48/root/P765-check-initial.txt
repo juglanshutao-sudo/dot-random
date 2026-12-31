@@ -1,0 +1,1 @@
+Initial independent harness failed at second viewport: AttributeError: 'int' object has no attribute 'new_context'. Review harness reused browser variable b as integer comparison count. Author source unchanged. Corrected variable name and re-run exact hash.

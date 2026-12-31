@@ -1,0 +1,4 @@
+$ python browser_test.py
+[project]/browser_test.py:24: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');rgb=im.tobytes();red=[1 if R>150 and G<90 and B<90 else 0 for R,G,B in im.getdata()];counts=[sum(red[y*im.width:(y+1)*im.width]) for y in range(im.height)];total=sum(counts);assert total>0
+16 verified native decoration skip-ink pixel observations PASS

@@ -1,0 +1,28 @@
+P765 0.1.0 079b6784aad783d639c833932713e8154c87483cd6b81f040f0977b5ede35602
+[eval]:1
+const m=require("[project]/p765-dary-heap-comparisons/model.js");console.log(JSON.stringify(JSON.parse(require("fs").readFileSync(0)).map(x=>{let o=m.generate(...x);return [o,m.run(o,2),m.run(o,4)]})))
+                                                                                                                                                                                                             ^
+
+TypeError: m.run is not a function
+    at [eval]:1:206
+    at Array.map (<anonymous>)
+    at [eval]:1:163
+    at runScriptInThisContext (node:internal/vm:219:10)
+    at node:internal/process/execution:451:12
+    at [eval]-wrapper:6:24
+    at runScriptInContext (node:internal/process/execution:449:60)
+    at evalFunction (node:internal/process/execution:283:30)
+    at evalTypeScript (node:internal/process/execution:295:3)
+    at node:internal/main/eval_string:71:3
+
+Node.js v24.24.0
+Traceback (most recent call last):
+  File "[reviews]/B/systems48.py", line 23, in <module>
+    v=json.loads(subprocess.check_output(['node','-e',f'const m=require({json.dumps(str(p/"model.js"))});console.log(JSON.stringify(JSON.parse(require("fs").readFileSync(0)).map({code})))'],input=json.dumps(cases).encode()))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', '-e', 'const m=require("[project]/p765-dary-heap-comparisons/model.js");console.log(JSON.stringify(JSON.parse(require("fs").readFileSync(0)).map(x=>{let o=m.generate(...x);return [o,m.run(o,2),m.run(o,4)]})))']' returned non-zero exit status 1.

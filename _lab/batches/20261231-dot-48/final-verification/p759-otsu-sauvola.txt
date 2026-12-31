@@ -1,0 +1,15 @@
+$ node --test test.cjs
+histogram threshold and constant guard, local mean/std, confusion-matrix invariants; all 54 finite scenes
+✔ test.cjs (378.850261ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 394.055666
+
+$ python browser_test.py
+1440 54 comparisons, export
+320 54 comparisons, export

@@ -2,105 +2,381 @@
   "batch_id": "20261231-dot-48",
   "mode": "create_batch",
   "target": 16,
-  "status": "planned_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "0ee13c6901222f4422fdb098647ef68dd2149412",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P753",
-      "status": "author_frozen_pending_review",
       "path": "p753-rectangular-dirichlet-mode",
-      "entry_sha256": "1b09dea61db785a777c76b261e551df5e78c6886aae30519ef75b8dfd494ffe5"
+      "author": "engineering45",
+      "title": "二维矩形边值：单谐波 Dirichlet",
+      "summary": "稳态 Laplace 方程解析分离与五点离散模式。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "1b09dea61db785a777c76b261e551df5e78c6886aae30519ef75b8dfd494ffe5",
+      "entry_blob_sha": "4eeebef6e8567b589914f251080e923685d4696a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/A/P753.md",
+        "_lab/reviews/batch-48/B/P753.md",
+        "_lab/reviews/batch-48/root/P753.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P754",
-      "status": "author_frozen_pending_review",
       "path": "p754-eccentric-cylinder-capacitance",
-      "entry_sha256": "ad2246e1f06fd21b3c8c68367e44c49303defc8853e12a2e76d885dda0c9aaab"
+      "author": "engineering45",
+      "title": "偏心圆柱电容：几何与同心极限",
+      "summary": "理想无限长偏心圆柱的电容公式与数值稳定性。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ad2246e1f06fd21b3c8c68367e44c49303defc8853e12a2e76d885dda0c9aaab",
+      "entry_blob_sha": "8e9a0b5393f76bc5da88998a460c2803582a7ce6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/systems45/P754.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P755",
-      "status": "author_frozen_pending_review",
       "path": "p755-parallel-rlc-admittance",
-      "entry_sha256": "f695be1bb86a57adb2afe0bdd785be80658d0ee8237009c82d4e2b822493c6cd"
+      "author": "engineering45",
+      "title": "并联 RLC：导纳抵消与谐振",
+      "summary": "理想并联 RLC 阻抗幅相特征、半功率根与 Q。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f695be1bb86a57adb2afe0bdd785be80658d0ee8237009c82d4e2b822493c6cd",
+      "entry_blob_sha": "50aee066329cef2fdab4b24ecea2a5f060b36e71",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/systems45/P755.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P756",
-      "status": "author_frozen_pending_review",
       "path": "p756-bredt-single-cell-torsion",
-      "entry_sha256": "af4ccfca9c1e0d269b23241f8182a50cbdf0a354392378346ffe17047f00c594"
+      "author": "engineering45",
+      "title": "单室闭合薄壁：Bredt 剪流",
+      "summary": "矩形中线单室的均匀剪流、不同壁厚剪应力与能量。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "af4ccfca9c1e0d269b23241f8182a50cbdf0a354392378346ffe17047f00c594",
+      "entry_blob_sha": "ce1ff9301358da28b0fa08310ca620f71bd1c572",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/root/P756.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P757",
-      "status": "author_frozen_pending_review",
       "path": "p757-shinro",
-      "entry_sha256": "45654702de286ab8d062d23bc847e4ff8eae5648573bbd2e8d94829d9f696810"
+      "author": "visual45",
+      "title": "寻珠罗盘",
+      "summary": "Shinro 行列珠数与八向箭头逻辑四关",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "45654702de286ab8d062d23bc847e4ff8eae5648573bbd2e8d94829d9f696810",
+      "entry_blob_sha": "62e91803ac7f49ae1c078327063bc615c7f7a3ed",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/A/P757.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P758",
-      "status": "author_frozen_pending_review",
       "path": "p758-connect-four",
-      "entry_sha256": "62b541b5182d1132b14d8d8d1ed61e3994fb5f039d5a1be56c679212c33259d3"
+      "author": "visual45",
+      "title": "落子四连",
+      "summary": "7×6标准重力落子四连双人对弈",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "62b541b5182d1132b14d8d8d1ed61e3994fb5f039d5a1be56c679212c33259d3",
+      "entry_blob_sha": "cb9edcbe295e88f192758b642f864c92b1321028",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/A/P758.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P759",
-      "status": "author_frozen_pending_review",
       "path": "p759-otsu-sauvola",
-      "entry_sha256": "c2afa7827bc848daf193c6a09bfe513eb6ff83684ddcdb55510f327d720ea9d0"
+      "author": "visual45",
+      "title": "明暗分割",
+      "summary": "有限合成照明梯度下 Otsu 与 Sauvola 的前景像素比较",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c2afa7827bc848daf193c6a09bfe513eb6ff83684ddcdb55510f327d720ea9d0",
+      "entry_blob_sha": "a0794b4ad1a85a47cd4ccc007ceaf7b122174eef",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/A/P759.md",
+        "_lab/reviews/batch-48/B/P759.md",
+        "_lab/reviews/batch-48/root/P759.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P760",
-      "status": "author_frozen_pending_review",
       "path": "p760-morley-trisectors",
-      "entry_sha256": "f839f21b91f6826f6426e3553d104df963fdda335a8822d11e00e84482c51e59"
+      "author": "visual45",
+      "title": "莫雷三等分",
+      "summary": "三角形内角三等分线交点与等边关系",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f839f21b91f6826f6426e3553d104df963fdda335a8822d11e00e84482c51e59",
+      "entry_blob_sha": "d95dc0400a209182aa998f8894036a2ade1711c6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/A/P760.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P761",
-      "status": "author_frozen_pending_review",
       "path": "p761-vertical-orientation",
-      "entry_sha256": "901903bd6c0056843550062fc24afe5c9ecc72461a566f3b33eb25175e95d1e3"
+      "author": "utility45",
+      "title": "竖排字符方向观察台",
+      "summary": "原生 vertical-rl 中 mixed / upright 字符方向与几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "901903bd6c0056843550062fc24afe5c9ecc72461a566f3b33eb25175e95d1e3",
+      "entry_blob_sha": "5f6942babe75bb5dfa1f7c342ff114c7b9dda767",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/B/P761.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P762",
-      "status": "author_frozen_pending_review",
       "path": "p762-svg-transform-box",
-      "entry_sha256": "c971f210c4b373bcf5df49ad6e4cd8f7bb09939779f004635fcaf71db7c91fa9"
+      "author": "utility45",
+      "title": "SVG变换参考框标定尺",
+      "summary": "SVG transform-box fill-box/view-box、变换原点与原生 CTM",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c971f210c4b373bcf5df49ad6e4cd8f7bb09939779f004635fcaf71db7c91fa9",
+      "entry_blob_sha": "8c43766abbfffe2892975edcf7296ded1f7b1125",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/B/P762.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P763",
-      "status": "author_frozen_pending_review",
       "path": "p763-underline-skip-ink",
-      "entry_sha256": "d06f4bc0fbce3b4c770208e32fbf7fc8b254a8a5799f15da4c9258b5ca79daa0"
+      "author": "utility45",
+      "title": "下划线避墨光栅实验室",
+      "summary": "text-decoration-skip-ink 的原生下降部避墨与像素对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "d06f4bc0fbce3b4c770208e32fbf7fc8b254a8a5799f15da4c9258b5ca79daa0",
+      "entry_blob_sha": "bf87b5a21ad0f91a404ab5dfe19802cca1209b61",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/A/P763.md",
+        "_lab/reviews/batch-48/B/P763.md",
+        "_lab/reviews/batch-48/root/P763.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P764",
-      "status": "author_frozen_pending_review",
       "path": "p764-radio-group",
-      "entry_sha256": "67c8a992dd21df069e9e29e61ef75905d05c55d01c9a7f1a495e3bca9c49c419"
+      "author": "utility45",
+      "title": "单选组必填与提交观察台",
+      "summary": "原生同名 radio 组的 required/disabled/有效性与 FormData",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "67c8a992dd21df069e9e29e61ef75905d05c55d01c9a7f1a495e3bca9c49c419",
+      "entry_blob_sha": "8d7bc8bb5f40fb3cd42dbc87ce0daabefa7df244",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/B/P764.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P765",
-      "status": "author_frozen_pending_review",
       "path": "p765-dary-heap-comparisons",
-      "entry_sha256": "079b6784aad783d639c833932713e8154c87483cd6b81f040f0977b5ede35602"
+      "author": "systems45",
+      "title": "二叉与四叉堆比较次数",
+      "summary": "固定种子插入/取最小序列，分别记录实际键比较次数",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "079b6784aad783d639c833932713e8154c87483cd6b81f040f0977b5ede35602",
+      "entry_blob_sha": "cac114b370695535c0db4c4688468a37efee5b0c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/A/P765.md",
+        "_lab/reviews/batch-48/B/P765.md",
+        "_lab/reviews/batch-48/root/P765.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P766",
-      "status": "author_frozen_pending_review",
       "path": "p766-minimax-bottleneck-path",
-      "entry_sha256": "12db9eaf9b133078eaca5c3328af834643f43f268dd12636b81ff6e7073c2f46"
+      "author": "systems45",
+      "title": "最小瓶颈路径",
+      "summary": "不求最小边权总和，而求路径中最大边权最小的路线",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "12db9eaf9b133078eaca5c3328af834643f43f268dd12636b81ff6e7073c2f46",
+      "entry_blob_sha": "8e2ee3f04eed8ac96cceba3e0b0184080fd62a41",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/B/P766.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P767",
-      "status": "author_frozen_pending_review",
       "path": "p767-eertree-palindrome-count",
-      "entry_sha256": "b8dfb9c26baf81797f6f3c4df1637186f55d7fa84190ac0cd8bff34a73c73d30"
+      "author": "systems45",
+      "title": "回文树 Eertree",
+      "summary": "每个不同的回文子串建一个节点，统计全部出现次数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b8dfb9c26baf81797f6f3c4df1637186f55d7fa84190ac0cd8bff34a73c73d30",
+      "entry_blob_sha": "231c6c08861f62a5a010a0d713ba3507e825ab30",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/B/P767.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P768",
-      "status": "author_frozen_pending_review",
       "path": "p768-tree-downward-target-sum",
-      "entry_sha256": "e9ca2d72bd11ef10d9c08885084fdbf18983804e9b1f331cdf11a5160b278ae1"
+      "author": "systems45",
+      "title": "向下路径目标和",
+      "summary": "只统计从祖先走向后代的非空路径，利用 DFS 前缀和频次",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e9ca2d72bd11ef10d9c08885084fdbf18983804e9b1f331cdf11a5160b278ae1",
+      "entry_blob_sha": "93332f89925c960231e0860ec53f38161b9df77a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-48/B/P768.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

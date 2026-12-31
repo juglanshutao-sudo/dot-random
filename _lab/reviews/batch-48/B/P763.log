@@ -1,0 +1,9 @@
+P763 0.1.0 d06f4bc0fbce3b4c770208e32fbf7fc8b254a8a5799f15da4c9258b5ca79daa0
+archived 16 143.0.7499.0
+[reviews]/B/native48.py:55: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  pix=list(im.getdata());red=sum(r>150 and g<100 and b<100 for r,g,b in pix)
+actual raster red counts {(0, 0, 0): 180, (0, 0, 1): 370, (0, 1, 0): 164, (0, 1, 1): 345, (1, 0, 0): 448, (1, 0, 1): 448, (1, 1, 0): 448, (1, 1, 1): 448}
+1440 PASS 8
+actual raster red counts {(0, 0, 0): 180, (0, 0, 1): 370, (0, 1, 0): 164, (0, 1, 1): 345, (1, 0, 0): 448, (1, 0, 1): 448, (1, 1, 0): 448, (1, 1, 1): 448}
+320 PASS 8
+archived 16 verified

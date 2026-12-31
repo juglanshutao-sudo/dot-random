@@ -1,0 +1,322 @@
+[
+  {
+    "path": "p753-rectangular-dirichlet-mode",
+    "entry_sha256": "1b09dea61db785a777c76b261e551df5e78c6886aae30519ef75b8dfd494ffe5",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p754-eccentric-cylinder-capacitance",
+    "entry_sha256": "ad2246e1f06fd21b3c8c68367e44c49303defc8853e12a2e76d885dda0c9aaab",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p755-parallel-rlc-admittance",
+    "entry_sha256": "f695be1bb86a57adb2afe0bdd785be80658d0ee8237009c82d4e2b822493c6cd",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p756-bredt-single-cell-torsion",
+    "entry_sha256": "af4ccfca9c1e0d269b23241f8182a50cbdf0a354392378346ffe17047f00c594",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p757-shinro",
+    "entry_sha256": "45654702de286ab8d062d23bc847e4ff8eae5648573bbd2e8d94829d9f696810",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p758-connect-four",
+    "entry_sha256": "62b541b5182d1132b14d8d8d1ed61e3994fb5f039d5a1be56c679212c33259d3",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p759-otsu-sauvola",
+    "entry_sha256": "c2afa7827bc848daf193c6a09bfe513eb6ff83684ddcdb55510f327d720ea9d0",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p760-morley-trisectors",
+    "entry_sha256": "f839f21b91f6826f6426e3553d104df963fdda335a8822d11e00e84482c51e59",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p761-vertical-orientation",
+    "entry_sha256": "901903bd6c0056843550062fc24afe5c9ecc72461a566f3b33eb25175e95d1e3",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p762-svg-transform-box",
+    "entry_sha256": "c971f210c4b373bcf5df49ad6e4cd8f7bb09939779f004635fcaf71db7c91fa9",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p763-underline-skip-ink",
+    "entry_sha256": "d06f4bc0fbce3b4c770208e32fbf7fc8b254a8a5799f15da4c9258b5ca79daa0",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p764-radio-group",
+    "entry_sha256": "67c8a992dd21df069e9e29e61ef75905d05c55d01c9a7f1a495e3bca9c49c419",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p765-dary-heap-comparisons",
+    "entry_sha256": "079b6784aad783d639c833932713e8154c87483cd6b81f040f0977b5ede35602",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p766-minimax-bottleneck-path",
+    "entry_sha256": "12db9eaf9b133078eaca5c3328af834643f43f268dd12636b81ff6e7073c2f46",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p767-eertree-palindrome-count",
+    "entry_sha256": "b8dfb9c26baf81797f6f3c4df1637186f55d7fa84190ac0cd8bff34a73c73d30",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p768-tree-downward-target-sum",
+    "entry_sha256": "e9ca2d72bd11ef10d9c08885084fdbf18983804e9b1f331cdf11a5160b278ae1",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]
