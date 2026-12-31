@@ -1,0 +1,1 @@
+const assert=require('assert'),C=require('./core');let s=C.start();assert.equal(C.moves(s).length,102);for(let k=0;k<400;k++){s=C.start();let steps=0;while(s.win===null){let m=C.moves(s);assert(m.length);let x=m[(k*17+steps*23)%m.length],t=C.play(s,x[0],x[1]);assert(t);assert(t.p.flat().length===16);s=t;assert(++steps<=112)} }console.log('400 full games');

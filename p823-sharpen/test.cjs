@@ -1,0 +1,1 @@
+const assert=require('assert'),C=require('./core');let a=Array(64).fill(32);for(let m of ['unsharp','lap'])assert(C.sharp(a,8,m,2).every(x=>Math.abs(x-32)<1e-10));let z=Array(64).fill(0);z[27]=1;let u=C.sharp(z,8,'unsharp',1),l=C.sharp(z,8,'lap',1);assert(u[27]>1&&l[27]===2);assert(u[25]<0&&l[25]===0);console.log('DC and impulse kernel verified');

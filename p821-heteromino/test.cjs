@@ -1,0 +1,1 @@
+const assert=require('assert'),{solve,valid}=require('./core.js'),levels=require('./levels.json');for(const l of levels){assert.equal(solve(l).length,1);assert(valid(l,l.solution));assert(!valid(l,l.solution.slice(1)));}assert(!valid({n:3,black:[]},[[0,1,2],[3,4,5],[6,7,8]]));console.log('unique, missing, same orientation forbidden');

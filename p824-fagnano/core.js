@@ -1,0 +1,4 @@
+const sub=(a,b)=>a.map((v,i)=>v-b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),norm=a=>Math.hypot(...a),lerp=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t),per=g=>g.reduce((s,p,i)=>s+norm(sub(p,g[(i+1)%3])),0);
+function foot(a,b,c){let d=sub(c,b),q=dot(d,d);return q>1e-14?lerp(b,c,dot(sub(a,b),d)/q):null}
+function calc(a,b,c,t){let cross=(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);let orthic=[foot(a,b,c),foot(b,c,a),foot(c,a,b)],valid=Math.abs(cross)>1e-9&&orthic.every(Boolean),acute=valid&&dot(sub(b,a),sub(c,a))>1e-9&&dot(sub(a,b),sub(c,b))>1e-9&&dot(sub(a,c),sub(b,c))>1e-9;let trial=[lerp(b,c,t[0]),lerp(c,a,t[1]),lerp(a,b,t[2])];return {acute,valid,orthic,trial,orthicPer:valid?per(orthic):null,trialPer:per(trial),params:valid?orthic.map((p,i)=>{let x=[b,c,a][i],y=[c,a,b][i];return dot(sub(p,x),sub(y,x))/dot(sub(y,x),sub(y,x))}):null}}
+if(typeof module!=='undefined')module.exports={calc,foot,per};

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p823-sharpen/browser_test.py", line 9, in <module>
+    d=json.load(open(dl.value.path()));assert d['seed']==88;assert d['metrics'][1]['mse']>d['metrics'][0]['mse'];assert d['metrics'][2]['mse']>d['metrics'][0]['mse'];assert not errs and q.evaluate('document.documentElement.scrollWidth<=innerWidth');print(w,'render, gain change, export noisy flat counterexample');q.close()
+                                              ~^^^^^^^^
+KeyError: 'seed'
