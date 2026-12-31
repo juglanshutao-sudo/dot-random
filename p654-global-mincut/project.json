@@ -1,0 +1,24 @@
+{
+  "id": "P654",
+  "batch_id": "20261231-dot-41",
+  "title": "全局最小割",
+  "summary": "Stoer–Wagner合并阶段和原图割证书",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p654-global-mincut",
+  "references": [
+    "https://www.cs.dartmouth.edu/~ac/Teach/CS105-Winter05/Handouts/stoerwagner-mincut.pdf",
+    "https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/GlobalMincut.html",
+    "https://www.cs.tau.ac.il/~zwick/grad-algo-1011/gmc.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}
