@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 mid-edge prefix is not a word; terminal unary node must remain
+V2 1400 Unicode tries, structure, Set membership and explicit lookup comparison invariants
+✔ test.cjs (790.29307ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 816.465775
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

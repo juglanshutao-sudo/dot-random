@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十九批 · 20261231-dot-49
+
+**16 个新项目独立评审通过；四十九批累计 784 个新项目，另有 1 个历史迁移作品。**
+
+[第四十九批账本](_lab/batches/20261231-dot-49/state.json) · [独立评审](_lab/reviews/batch-49/) · [最终回归](_lab/batches/20261231-dot-49/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P769 | [自由高斯波包：解析色散与 FFT](p769-gaussian-packet-dispersion/index.html) | 探索研发 | 0.1.0 | 3 |
+| P770 | [均匀有限线电荷：近场与远场](p770-finite-line-electric-limits/index.html) | 普通 | 0.1.0 | 1 |
+| P771 | [RC 周期稳态：占空比与纹波](p771-periodic-rc-rectangle/index.html) | 普通 | 0.1.0 | 1 |
+| P772 | [理想滑动楔：静摩擦平衡区间](p772-wedge-static-friction/index.html) | 普通 | 0.1.0 | 1 |
+| P773 | [界格领地](p773-nawabari/index.html) | 普通 | 0.1.0 | 1 |
+| P774 | [推方成线](p774-quixo/index.html) | 普通 | 0.1.0 | 1 |
+| P775 | [保边滤波台](p775-bilateral-gaussian/index.html) | 探索研发 | 0.1.0 | 3 |
+| P776 | [帕斯卡共线](p776-pascal-conic/index.html) | 普通 | 0.1.0 | 1 |
+| P777 | [注音上下排定位台](p777-ruby-position/index.html) | 普通 | 0.1.0 | 1 |
+| P778 | [SVG可见绘制与点击命中台](p778-svg-pointer-events/index.html) | 普通 | 0.1.0 | 1 |
+| P779 | [数字字宽与光栅实验室](p779-numeric-font-width/index.html) | 探索研发 | 0.1.0 | 3 |
+| P780 | [文件选择提示与有效性台](p780-file-accept/index.html) | 普通 | 0.1.0 | 1 |
+| P781 | [压缩字典树探测](p781-compressed-radix-trie/index.html) | 探索研发 | 0.1.0 | 3 |
+| P782 | [严格第二短游走](p782-strict-second-shortest-walk/index.html) | 普通 | 0.1.0 | 1 |
+| P783 | [最短共同超序列](p783-shortest-common-supersequence/index.html) | 普通 | 0.1.0 | 1 |
+| P784 | [子树动态区间和](p784-euler-subtree-fenwick/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十八批 · 20261231-dot-48
 
 **16 个新项目独立评审通过；四十八批累计 768 个新项目，另有 1 个历史迁移作品。**

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 node numeric order need not make subtree contiguous
+V2 120000 operations across 2000 trees with independent ancestor scan and Fenwick coverage
+✔ test.cjs (447.100546ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 479.780584
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

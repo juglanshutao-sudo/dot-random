@@ -1,0 +1,15 @@
+$ node --test test.cjs
+four unique exact covers, edge count 0/2/4, missing rectangle rejection
+✔ test.cjs (185.014765ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 213.0094
+
+$ python browser_test.py
+1440 four full unique partitions, undo/reset
+320 four full unique partitions, undo/reset

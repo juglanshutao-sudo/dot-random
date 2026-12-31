@@ -1,0 +1,15 @@
+$ node --test test.cjs
+edge selection, two/three insertion ends, shift and opponent lock
+✔ test.cjs (161.11541ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 174.512345
+
+$ python browser_test.py
+1440 corner/edge options, undo, own/enemy/both outcome
+320 corner/edge options, undo, own/enemy/both outcome

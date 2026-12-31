@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[reviews]/root/P779-check.py", line 34, in <module>
+    assert abs(v['ones']-expected['ones'])<1 and abs(v['eights']-expected['eights'])<1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

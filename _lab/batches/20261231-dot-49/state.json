@@ -2,105 +2,381 @@
   "batch_id": "20261231-dot-49",
   "mode": "create_batch",
   "target": 16,
-  "status": "planned_not_accepted",
+  "status": "independent_review_complete_delivery_snapshot",
   "baseline": "926670a013d319c0ebb9c7a0b5e6eb5b5929a15d",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P769",
-      "status": "author_frozen_pending_review",
       "path": "p769-gaussian-packet-dispersion",
-      "entry_sha256": "b698d4b7ca64b95773f37c1165a487d1a28fa6a10c22a7f95461f152601dce20"
+      "author": "engineering45",
+      "title": "自由高斯波包：解析色散与 FFT",
+      "summary": "一维自由薛定谔波包在有限周期域的谱法与解析密度。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "b698d4b7ca64b95773f37c1165a487d1a28fa6a10c22a7f95461f152601dce20",
+      "entry_blob_sha": "833f069e9722da7be3a45c47cf6a9d42a6e55b0d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/A/P769.md",
+        "_lab/reviews/batch-49/B/P769.md",
+        "_lab/reviews/batch-49/root/P769.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P770",
-      "status": "author_frozen_pending_review",
       "path": "p770-finite-line-electric-limits",
-      "entry_sha256": "9cdb9ad0ba04eba1534dad648e89bcd0b8a3d228886b86610c4bf053865aa598"
+      "author": "engineering45",
+      "title": "均匀有限线电荷：近场与远场",
+      "summary": "中垂线精确电势与电场、点电荷及无限线近似。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "9cdb9ad0ba04eba1534dad648e89bcd0b8a3d228886b86610c4bf053865aa598",
+      "entry_blob_sha": "74bb7621c7543cadf7c2f40ac2dff0e715b6446a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/systems45/P770.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P771",
-      "status": "author_frozen_pending_review",
       "path": "p771-periodic-rc-rectangle",
-      "entry_sha256": "f92e8b537080dea8e3d4e70698b82cb89dc085f9f597df67f378c5b99aa7b831"
+      "author": "engineering45",
+      "title": "RC 周期稳态：占空比与纹波",
+      "summary": "一阶无源 RC 矩形激励的周期固定点、平均值与峰峰差。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f92e8b537080dea8e3d4e70698b82cb89dc085f9f597df67f378c5b99aa7b831",
+      "entry_blob_sha": "3816230be3031bcb137267f3f2ac9bb1c9f68d78",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/systems45/P771.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P772",
-      "status": "author_frozen_pending_review",
       "path": "p772-wedge-static-friction",
-      "entry_sha256": "eb9a9e5422446ca1475cc5ba317e250fcd0a04884f3db8f5cc258532462a2ba0"
+      "author": "engineering45",
+      "title": "理想滑动楔：静摩擦平衡区间",
+      "summary": "归一化水平楔与竖向导向块的摩擦边界、自锁和方向。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "eb9a9e5422446ca1475cc5ba317e250fcd0a04884f3db8f5cc258532462a2ba0",
+      "entry_blob_sha": "a0798cc776571a8ddb5a50f9ec58502027ea2e34",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/root/P772.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P773",
-      "status": "author_frozen_pending_review",
       "path": "p773-nawabari",
-      "entry_sha256": "a349d890520c72c7c75f007e7c3d3904a0cb08c5d0d2df9db59ca1f22a829020"
+      "author": "visual45",
+      "title": "界格领地",
+      "summary": "Nawabari 矩形边界数逻辑四关",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a349d890520c72c7c75f007e7c3d3904a0cb08c5d0d2df9db59ca1f22a829020",
+      "entry_blob_sha": "ade8f491807c49156e8418af83d246f7487294ec",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/A/P773.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P774",
-      "status": "author_frozen_pending_review",
       "path": "p774-quixo",
-      "entry_sha256": "ce9be843b7fa7960b9a9725c938ab802355eea31e52e04cfcded19e76761f2a9"
+      "author": "visual45",
+      "title": "推方成线",
+      "summary": "Quixo 5×5外围方块推移双人五连棋",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ce9be843b7fa7960b9a9725c938ab802355eea31e52e04cfcded19e76761f2a9",
+      "entry_blob_sha": "a98c53bf70bbf8d517bf74adbac1a025509d06c7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/A/P774.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P775",
-      "status": "author_frozen_pending_review",
       "path": "p775-bilateral-gaussian",
-      "entry_sha256": "adbfa08c449028a46921c49f5919aaea867193e288a3698b9527fd0a5918c698"
+      "author": "visual45",
+      "title": "保边滤波台",
+      "summary": "有限边缘纹理噪声图像的双边与高斯滤波对照",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "adbfa08c449028a46921c49f5919aaea867193e288a3698b9527fd0a5918c698",
+      "entry_blob_sha": "cfc81e7fb7593e7047758994275cff7dd828cb41",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/A/P775.md",
+        "_lab/reviews/batch-49/B/P775.md",
+        "_lab/reviews/batch-49/root/P775.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P776",
-      "status": "author_frozen_pending_review",
       "path": "p776-pascal-conic",
-      "entry_sha256": "aa046df10d7ff70de54ef03a7d62f0d9c757450c09f72901dcc20ee637c6cd6c"
+      "author": "visual45",
+      "title": "帕斯卡共线",
+      "summary": "椭圆六点相对弦齐次交点与无穷远线",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "aa046df10d7ff70de54ef03a7d62f0d9c757450c09f72901dcc20ee637c6cd6c",
+      "entry_blob_sha": "f62288222ab1cf25c9722c779d68cb9b6f6592e6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/A/P776.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P777",
-      "status": "author_frozen_pending_review",
       "path": "p777-ruby-position",
-      "entry_sha256": "c1d8dfc002cef75a59ff71a8f0b02a8480d7deaf1dbe0cc11e5be0faf762cde9"
+      "author": "utility45",
+      "title": "注音上下排定位台",
+      "summary": "原生 ruby-position over/under 与基字、注音的真实几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "c1d8dfc002cef75a59ff71a8f0b02a8480d7deaf1dbe0cc11e5be0faf762cde9",
+      "entry_blob_sha": "6f1fe4bcce8323e1ad91b6d953e09dd39f8d419e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/B/P777.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P778",
-      "status": "author_frozen_pending_review",
       "path": "p778-svg-pointer-events",
-      "entry_sha256": "830edfdfe8fa097d4ae52ea05bcbe98080d331fd685672d9ac4dc484392d06a5"
+      "author": "utility45",
+      "title": "SVG可见绘制与点击命中台",
+      "summary": "原生 SVG pointer-events 与实际 elementFromPoint、点击目标",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "830edfdfe8fa097d4ae52ea05bcbe98080d331fd685672d9ac4dc484392d06a5",
+      "entry_blob_sha": "13957852c9999d59191f777810f9a0065ff6904b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/B/P778.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P779",
-      "status": "author_frozen_pending_review",
       "path": "p779-numeric-font-width",
-      "entry_sha256": "b1aceac5f055307bdc8d16c9249198e293a1ce996a4dba2346643052641de69c"
+      "author": "utility45",
+      "title": "数字字宽与光栅实验室",
+      "summary": "原生 font-variant-numeric 比例/等宽数字与实际字宽光栅",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "b1aceac5f055307bdc8d16c9249198e293a1ce996a4dba2346643052641de69c",
+      "entry_blob_sha": "83699607ce30f093909e6960fdea5919f46870e1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/A/P779.md",
+        "_lab/reviews/batch-49/B/P779.md",
+        "_lab/reviews/batch-49/root/P779.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P780",
-      "status": "author_frozen_pending_review",
       "path": "p780-file-accept",
-      "entry_sha256": "8ad33f780e065af74963cf8e3cdd3b44d5d420f2c7191670d00cc6637a05b743"
+      "author": "utility45",
+      "title": "文件选择提示与有效性台",
+      "summary": "原生 file accept 提示、required 与 FormData 语义",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "8ad33f780e065af74963cf8e3cdd3b44d5d420f2c7191670d00cc6637a05b743",
+      "entry_blob_sha": "39b3173111ea65cdbd29cf2f7b6053b2c99fc406",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/B/P780.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P781",
-      "status": "author_frozen_pending_review",
       "path": "p781-compressed-radix-trie",
-      "entry_sha256": "8120561c903e0305ecd47e129059f66bb4415f13025a7ce041759007575348a4"
+      "author": "systems45",
+      "title": "压缩字典树探测",
+      "summary": "普通字符 Trie 与压缩边 Radix Trie：真实节点、标签与查找比较",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "8120561c903e0305ecd47e129059f66bb4415f13025a7ce041759007575348a4",
+      "entry_blob_sha": "b4b45fa4e9ac686400ae07ebed73f7b9ab3bbd18",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/A/P781.md",
+        "_lab/reviews/batch-49/B/P781.md",
+        "_lab/reviews/batch-49/root/P781.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P782",
-      "status": "author_frozen_pending_review",
       "path": "p782-strict-second-shortest-walk",
-      "entry_sha256": "9be97f4e7814fd9052ed0b51811665975cdc3c1bd0cdff5cf242ea8fb92f89d8"
+      "author": "systems45",
+      "title": "严格第二短游走",
+      "summary": "寻找严格大于最小代价的次小游走，等价最短路线不重复计数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "9be97f4e7814fd9052ed0b51811665975cdc3c1bd0cdff5cf242ea8fb92f89d8",
+      "entry_blob_sha": "d7c8492cc080d8a05babd7d6cc22ba65b95fe64a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/B/P782.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P783",
-      "status": "author_frozen_pending_review",
       "path": "p783-shortest-common-supersequence",
-      "entry_sha256": "ed7f2f664f944fe73a82867269a6580f02bb814de037fa2c70f622e976b6fced"
+      "author": "systems45",
+      "title": "最短共同超序列",
+      "summary": "两串都作为子序列出现；动态规划长度表、确定性回溯与构造见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "ed7f2f664f944fe73a82867269a6580f02bb814de037fa2c70f622e976b6fced",
+      "entry_blob_sha": "06f70203262dff568ce1254c32b86ed9dd8b21d2",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/B/P783.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P784",
-      "status": "author_frozen_pending_review",
       "path": "p784-euler-subtree-fenwick",
-      "entry_sha256": "218015f15f55372bc797b654f8e28b38b6ba1967e2333a4ea98d570f54a9b535"
+      "author": "systems45",
+      "title": "子树动态区间和",
+      "summary": "DFS 进入顺序使子树连续，点赋值和子树求和由 Fenwick 完成",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "218015f15f55372bc797b654f8e28b38b6ba1967e2333a4ea98d570f54a9b535",
+      "entry_blob_sha": "f6cd2128cc2dcc55d1a52c9db4ef47ed9c73070f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-49/B/P784.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

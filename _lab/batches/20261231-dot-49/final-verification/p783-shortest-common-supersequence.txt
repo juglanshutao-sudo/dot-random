@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 LCS is not a common supersequence
+V2 16129 binary string pairs checked against independent LCS formula and subsequence scan
+✔ test.cjs (298.722419ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 313.220638
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

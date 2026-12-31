@@ -1,0 +1,15 @@
+$ node --test test.cjs
+generic, one parallel pair, line at infinity, duplicate and degenerate conic
+✔ test.cjs (342.665214ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 360.802557
+
+$ python browser_test.py
+1440 generic/one/full infinity, duplicate and axis guard
+320 generic/one/full infinity, duplicate and axis guard

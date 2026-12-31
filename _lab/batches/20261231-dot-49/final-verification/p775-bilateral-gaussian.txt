@@ -1,0 +1,15 @@
+$ node --test test.cjs
+DC, large range convergence, noiseless step, 54 finite filter comparisons
+✔ test.cjs (1001.831582ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1015.540374
+
+$ python browser_test.py
+1440 54 comparisons, profile and export
+320 54 comparisons, profile and export

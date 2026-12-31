@@ -1,0 +1,6 @@
+$ python browser_test.py
+[project]/browser_test.py:24: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=Image.open(io.BytesIO(page.locator('#probe').screenshot())).convert('RGB');rgb=im.tobytes();mask=[1 if R>150 and G<90 and B<90 else 0 for R,G,B in im.getdata()];redxs=sorted({i%im.width for i,val in enumerate(mask) if val});assert redxs
+[project]/browser_test.py:25: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  black=bytes(1 if R<90 and G<90 and B<90 else 0 for R,G,B in im.getdata()); d=dict(blackGlyphHash=hashlib.sha256(black).hexdigest(),blackPixels=sum(black),viewport=w,actual=a,font=fontinfo,platformFonts=fonts,redLineXs=redxs,width=im.width,height=im.height,rgb_hex=rgb.hex(),pixelHash=hashlib.sha256(rgb).hexdigest());obs[(num,size)]=d;cases.append(d)
+12 native OpenType numeral widths and raster observations PASS
