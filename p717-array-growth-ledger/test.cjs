@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),{parse,simulate}=require('./model');
+const faulty=(capacity,size)=>capacity+1;assert.notEqual(faulty(4,4),8);console.log('V0 counterexample: additive growth is not doubling');
+function ref(ops,p){let arr=[],cap=0,copies=0;let trace=[];for(let op of ops){if(op===1){if(arr.length===cap){let old=arr.slice();copies+=old.length;let target=p==='chunk'?cap+4:Math.max(1,Math.ceil(cap*(p==='2'?2:1.5)));if(target<=cap) target=cap+1;cap=target;arr=old.slice()}arr.push(1)}else arr.pop();trace.push([arr.length,cap,copies])}return trace}
+let seed=123;const rng=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)%1000);for(let j=0;j<1000;j++){let ops=[],size=0;for(let i=0;i<80;i++){let op=size&&rng()<450?-1:1;ops.push(op);size+=op}for(let p of ['2','1.5','chunk'])assert.deepEqual(simulate(ops,p).rows.map(x=>[x.size,x.capacity,x.total]),ref(ops,p));}
+assert.equal(simulate(parse('+9 -9'),'2').total,15);assert.throws(()=>parse('-1'));assert.throws(()=>parse('+401'));assert.throws(()=>parse('+0'));assert.equal(simulate(parse('+4 -4 +4'),'chunk').total,0);console.log('V2: 240000 policy operation rows matched, boundary tests pass');

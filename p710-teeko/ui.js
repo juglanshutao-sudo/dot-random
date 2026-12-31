@@ -1,0 +1,6 @@
+let s=initial(),selected=null,history=[];let board=document.getElementById('board'),st=document.getElementById('status');
+function render(){let win=s.winner?winning(s.b,s.winner):[];board.innerHTML='';for(let i=0;i<25;i++){let q=document.createElement('button');q.id='p'+i;q.className='cell '+(s.b[i]===1?'ink':s.b[i]===2?'red':'')+(selected===i?' selected':'')+(win.includes(i)?' win':'')+(selected!==null&&legal(s,selected,i)?' available':'');q.textContent=s.b[i]?'●':'·';q.setAttribute('aria-label','第'+(Math.floor(i/5)+1)+'行第'+(i%5+1)+'列 '+['空','黑','红'][s.b[i]]);q.onclick=()=>act(i);board.append(q)}st.textContent=s.draw?'双方和棋':s.winner?(s.winner===1?'黑方':'红方')+'获胜！':(s.turn===1?'黑方':'红方')+' · '+(s.ply<8?'落子 '+(s.ply+1)+'/8':selected===null?'选自己的棋子':'选择相邻空格')}
+function act(i){if(s.winner||s.draw)return;if(s.ply>=8&&s.b[i]===s.turn){selected=selected===i?null:i;render();return}let next=step(s,s.ply<8?null:selected,i);if(next){history.push(s);s=next;selected=null;render()}}
+document.getElementById('undo').onclick=()=>{if(history.length){s=history.pop();selected=null;render()}};
+document.getElementById('reset').onclick=()=>{s=initial();history=[];selected=null;render()};
+document.getElementById('draw').onclick=()=>{if(!s.winner&&!s.draw&&s.ply>=8&&confirm('双方均同意和棋？')){history.push(s);s={...s,draw:true};selected=null;render()}};render();

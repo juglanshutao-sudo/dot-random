@@ -1,0 +1,5 @@
+仅追加64 [{"p":"2","total":63,"capacity":64,"size":64,"peak":31,"events":7},{"p":"1.5","total":179,"capacity":93,"size":64,"peak":30,"events":11},{"p":"chunk","total":480,"capacity":64,"size":64,"peak":3,"events":16}]
+仅追加128 [{"p":"2","total":127,"capacity":128,"size":128,"peak":63,"events":8},{"p":"1.5","total":272,"capacity":140,"size":128,"peak":46,"events":12},{"p":"chunk","total":1984,"capacity":128,"size":128,"peak":3,"events":32}]
+仅追加256 [{"p":"2","total":255,"capacity":256,"size":256,"peak":127,"events":9},{"p":"1.5","total":622,"capacity":315,"size":256,"peak":104,"events":14},{"p":"chunk","total":8064,"capacity":256,"size":256,"peak":3,"events":64}]
+扩容后删除再追加 [{"p":"2","total":127,"capacity":128,"size":96,"peak":96,"events":8},{"p":"1.5","total":272,"capacity":140,"size":96,"peak":108,"events":12},{"p":"chunk","total":1984,"capacity":128,"size":96,"peak":96,"events":32}]
+循环振荡 [{"p":"2","total":0,"capacity":1,"size":0,"peak":1,"events":1},{"p":"1.5","total":0,"capacity":1,"size":0,"peak":1,"events":1},{"p":"chunk","total":0,"capacity":4,"size":0,"peak":4,"events":1}]

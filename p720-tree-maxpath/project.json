@@ -1,0 +1,25 @@
+{
+  "id": "P720",
+  "batch_id": "20261231-dot-45",
+  "title": "二叉树最大权路径",
+  "summary": "任意非空简单路径，不要求穿过根；展示最优路径证据",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p720-tree-maxpath",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.simple_paths.all_simple_paths.html",
+    "https://networkx.org/documentation/stable/reference/algorithms/tree.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "b68bf3ba7865c74fe95364b4b6d6bb2f0e171f53ff48b4b6714efea5329c6f3e"
+}

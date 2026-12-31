@@ -1,0 +1,25 @@
+{
+  "id": "P719",
+  "batch_id": "20261231-dot-45",
+  "title": "滑窗逆序计数",
+  "summary": "固定长度窗口，比较 Fenwick 增量维护与逐窗双循环",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p719-sliding-inversion",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/minimum-inversion-count-in-subarrays-of-fixed-length/",
+    "https://cp-algorithms.com/data_structures/fenwick.html",
+    "https://atcoder.jp/contests/awc0112/editorial/22101"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "fc2bc493c5a199b373ef728a874f8587806e413014e3c1426b2a83b25dd7d248"
+}

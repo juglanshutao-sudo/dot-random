@@ -1,0 +1,5 @@
+function parse(s,k){let a=s.trim().split(/[\s,]+/).filter(Boolean);if(!a.length||a.length>120||a.some(t=>!(/^-?\d+$/.test(t))||Math.abs(Number(t))>10000))throw Error('需要1–120个±10000整数');a=a.map(Number);if(!Number.isInteger(k)||k<1||k>a.length)throw Error('窗口长度无效');return a}
+function sliding(a,k){let keys=[...new Set(a)].sort((x,y)=>x-y),rank=new Map(keys.map((v,i)=>[v,i+1])),bit=Array(keys.length+1).fill(0),count=0,size=0,inv=0,rows=[];function up(x,v){for(;x<bit.length;x+=x&-x){count++;bit[x]+=v}}function pre(x){let s=0;for(;x;x-=x&-x){count++;s+=bit[x]}return s}
+for(let i=0;i<a.length;i++){let remove=0,add=0;if(i>=k){let x=rank.get(a[i-k]);remove=pre(x-1);inv-=remove;up(x,-1);size--}let y=rank.get(a[i]);add=size-pre(y);inv+=add;up(y,1);size++;if(i>=k-1)rows.push({start:i-k+1,end:i,inv,add,remove,bitVisits:count})}return rows}
+function brute(a,k){let r=[];for(let i=0;i+k<=a.length;i++){let v=0;for(let j=i;j<i+k;j++)for(let l=j+1;l<i+k;l++)if(a[j]>a[l])v++;r.push(v)}return r}
+if(typeof module!=='undefined')module.exports={parse,sliding,brute};

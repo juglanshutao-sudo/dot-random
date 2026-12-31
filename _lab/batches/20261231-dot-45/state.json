@@ -1,7 +1,7 @@
 {
   "batch_id": "20261231-dot-45",
   "base_sha": "440e9d2a0b24b90ae50c6bbd6504d4238589cc00",
-  "status": "planned_not_accepted",
+  "status": "all_16_source_checkpointed_not_accepted",
   "projects": [
     {
       "id": "P705",
@@ -39,25 +39,33 @@
       "id": "P709",
       "title": "箭语真假",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p709-yajisan-kazusan",
+      "entry_sha256": "48c13a266d68e7cc8d7ad16fcd7f4869df6a1db335d031a3f796aa1298874a98"
     },
     {
       "id": "P710",
       "title": "四子棋场",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p710-teeko",
+      "entry_sha256": "0809ffef943ecb01676e7fa87e9585fec04b307d84d288bf73d1959085d24dc8"
     },
     {
       "id": "P711",
       "title": "角点双镜",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p711-harris-shi-tomasi",
+      "entry_sha256": "e90cb122d6356f8c721c28d078a8274da0025cd86a7cb9cdab24e04e90e6134e"
     },
     {
       "id": "P712",
       "title": "内外切圆",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p712-incircle-excircles",
+      "entry_sha256": "b550fc80336f0e36de7ca300481c3cf5122c6bf25a41b656cc53f4c6b4339be7"
     },
     {
       "id": "P713",
@@ -95,25 +103,33 @@
       "id": "P717",
       "title": "动态数组扩容账本",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p717-array-growth-ledger",
+      "entry_sha256": "a5b4323f5ac71ae8fdf298c5a7300628f58af4f0257022d082b9f8ccccc11622"
     },
     {
       "id": "P718",
       "title": "图的k核剥离",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p718-kcore-peeling",
+      "entry_sha256": "3576e5c21d9d609662d5375353da24b7bb056d7d9ebc202d92340d5e41f0d6bb"
     },
     {
       "id": "P719",
       "title": "滑窗逆序计数",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p719-sliding-inversion",
+      "entry_sha256": "fc2bc493c5a199b373ef728a874f8587806e413014e3c1426b2a83b25dd7d248"
     },
     {
       "id": "P720",
       "title": "二叉树最大权路径",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p720-tree-maxpath",
+      "entry_sha256": "b68bf3ba7865c74fe95364b4b6d6bb2f0e171f53ff48b4b6714efea5329c6f3e"
     }
   ]
 }
