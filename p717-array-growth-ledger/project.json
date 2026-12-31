@@ -20,6 +20,17 @@
     "https://doc.rust-lang.org/std/vec/struct.Vec.html",
     "https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/util/ArrayList.html"
   ],
-  "status": "author_candidate",
-  "entry_sha256": "a5b4323f5ac71ae8fdf298c5a7300628f58af4f0257022d082b9f8ccccc11622"
+  "status": "independently_reviewed_delivery_snapshot",
+  "entry_sha256": "a5b4323f5ac71ae8fdf298c5a7300628f58af4f0257022d082b9f8ccccc11622",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-45/A/P717.md",
+    "_lab/reviews/batch-45/B/P717.md",
+    "_lab/reviews/batch-45/root/P717.md"
+  ]
 }

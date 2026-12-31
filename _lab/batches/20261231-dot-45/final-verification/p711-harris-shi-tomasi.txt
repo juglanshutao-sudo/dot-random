@@ -1,0 +1,15 @@
+$ node --test test.cjs
+24 deterministic samples, flat and axis edge analytic checks
+✔ test.cjs (310.32039ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 338.115484
+
+$ python browser_test.py
+1440 24 scene selections, raw pixel bounds, JSON download
+320 24 scene selections, raw pixel bounds, JSON download

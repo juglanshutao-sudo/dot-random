@@ -1,0 +1,15 @@
+$ node --test test.cjs
+44 winning configurations; placement, movement, invalid/terminal
+✔ test.cjs (144.463891ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 156.816242
+
+$ python browser_test.py
+1440 win, undo, phase switch, legal/illegal moves
+320 win, undo, phase switch, legal/illegal moves

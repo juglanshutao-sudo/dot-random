@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十五批 · 20261231-dot-45
+
+**16 个新项目独立评审通过；四十五批累计 720 个新项目，另有 1 个历史迁移作品。**
+
+[第四十五批账本](_lab/batches/20261231-dot-45/state.json) · [独立评审](_lab/reviews/batch-45/) · [最终回归](_lab/batches/20261231-dot-45/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P705 | [电偶极子势：远场与消差](p705-dipole-far-field/index.html) | 探索研发 | 0.1.0 | 3 |
+| P706 | [平行辐射条带：交叉线视角因子](p706-crossed-string-view-factor/index.html) | 普通 | 0.1.0 | 1 |
+| P707 | [理想运放：输入偏置与电阻补偿](p707-ideal-opamp-bias-offset/index.html) | 普通 | 0.1.0 | 1 |
+| P708 | [双平行灰体辐射交换](p708-graybody-radiation-network/index.html) | 普通 | 0.1.0 | 1 |
+| P709 | [箭语真假](p709-yajisan-kazusan/index.html) | 普通 | 0.1.0 | 1 |
+| P710 | [四子棋场](p710-teeko/index.html) | 普通 | 0.1.0 | 1 |
+| P711 | [角点双镜](p711-harris-shi-tomasi/index.html) | 探索研发 | 0.1.0 | 3 |
+| P712 | [内外切圆](p712-incircle-excircles/index.html) | 普通 | 0.1.0 | 1 |
+| P713 | [RTL滚动方向观察台](p713-rtl-scroll/index.html) | 普通 | 0.1.0 | 1 |
+| P714 | [SVG绘制顺序叠色尺](p714-svg-paint-order/index.html) | 普通 | 0.1.0 | 1 |
+| P715 | [原生控件明暗实验室](p715-native-color-scheme/index.html) | 探索研发 | 0.1.0 | 3 |
+| P716 | [邮箱格式约束观察台](p716-email-validity/index.html) | 普通 | 0.1.0 | 1 |
+| P717 | [动态数组扩容账本](p717-array-growth-ledger/index.html) | 探索研发 | 0.1.0 | 3 |
+| P718 | [图的 k 核剥离](p718-kcore-peeling/index.html) | 普通 | 0.1.0 | 1 |
+| P719 | [滑窗逆序计数](p719-sliding-inversion/index.html) | 普通 | 0.1.0 | 1 |
+| P720 | [二叉树最大权路径](p720-tree-maxpath/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十四批 · 20261231-dot-44
 
 **16 个新项目独立评审通过；四十四批累计 704 个新项目，另有 1 个历史迁移作品。**

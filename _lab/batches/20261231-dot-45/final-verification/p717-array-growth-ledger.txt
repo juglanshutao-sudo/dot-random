@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 counterexample: additive growth is not doubling
+V2: 240000 policy operation rows matched, boundary tests pass
+✔ test.cjs (1170.638887ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1182.442876
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

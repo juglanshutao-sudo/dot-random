@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 ordinary decreasing degree loses triangle core
+V2 independent all subsets, all 1099 graphs of up to five vertices
+✔ test.cjs (261.96751ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 279.100998
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

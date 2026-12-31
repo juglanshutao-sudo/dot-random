@@ -1,135 +1,382 @@
 {
   "batch_id": "20261231-dot-45",
-  "base_sha": "440e9d2a0b24b90ae50c6bbd6504d4238589cc00",
-  "status": "all_16_source_checkpointed_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "440e9d2a0b24b90ae50c6bbd6504d4238589cc00",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P705",
-      "title": "电偶极子势近似与数值消差",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p705-dipole-far-field",
-      "entry_sha256": "f095cce1c31944a777a1633f702a4c28ef383e5c52b92e078e9ceb0e4d95597e"
+      "author": "engineering45",
+      "title": "电偶极子势：远场与消差",
+      "summary": "比较归一化电偶极子精确势、远场项与相消误差。",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "f095cce1c31944a777a1633f702a4c28ef383e5c52b92e078e9ceb0e4d95597e",
+      "entry_blob_sha": "4c1d1a91397ada60088c520711903a3cd8861bf6",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/A/P705.md",
+        "_lab/reviews/batch-45/B/P705.md",
+        "_lab/reviews/batch-45/root/P705.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P706",
-      "title": "平行辐射条带视角因子",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p706-crossed-string-view-factor",
-      "entry_sha256": "0dbe2c7d158d8a3122dce804145faf67f6c250b71715652601f83ed2fa81678e"
+      "author": "engineering45",
+      "title": "平行辐射条带：交叉线视角因子",
+      "summary": "无限长、有限宽平行条带视角因子与面积求积验证。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "0dbe2c7d158d8a3122dce804145faf67f6c250b71715652601f83ed2fa81678e",
+      "entry_blob_sha": "aa6a101d8adecdacd1912b900c84e4854d2b842c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/systems45/P706.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P707",
-      "title": "理想运放输入偏置电流补偿",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p707-ideal-opamp-bias-offset",
-      "entry_sha256": "c1cf56f1a652bba489635f38ac26b305e8b7ae3df387f333301d3a4028da7214"
+      "author": "engineering45",
+      "title": "理想运放：输入偏置与电阻补偿",
+      "summary": "反相理想运放的双输入偏置电流、误差以及匹配条件。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c1cf56f1a652bba489635f38ac26b305e8b7ae3df387f333301d3a4028da7214",
+      "entry_blob_sha": "84349fbe553fd0e11908af5a74a983b9db4e5809",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems45"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/systems45/P707.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P708",
-      "title": "双平行灰体辐射交换",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p708-graybody-radiation-network",
-      "entry_sha256": "1aa84064edd03411bb762847e3ba7bbe3a818f0bcecec08e2b447a76ceb99777"
+      "author": "engineering45",
+      "title": "双平行灰体辐射交换",
+      "summary": "无限平行两灰表面：热阻网络、辐射度与净热流。",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "1aa84064edd03411bb762847e3ba7bbe3a818f0bcecec08e2b447a76ceb99777",
+      "entry_blob_sha": "0d814c550d8ac01fa4110f47698fa9d6092cd32f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/root/P708.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P709",
-      "title": "箭语真假",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p709-yajisan-kazusan",
-      "entry_sha256": "48c13a266d68e7cc8d7ad16fcd7f4869df6a1db335d031a3f796aa1298874a98"
+      "author": "visual45",
+      "title": "箭语真假",
+      "summary": "Yajisan-Kazusan 四关真假线索逻辑谜题",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "48c13a266d68e7cc8d7ad16fcd7f4869df6a1db335d031a3f796aa1298874a98",
+      "entry_blob_sha": "dc483067e72d79ee6bf3d90c86058409b1eefb18",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/A/P709.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P710",
-      "title": "四子棋场",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p710-teeko",
-      "entry_sha256": "0809ffef943ecb01676e7fa87e9585fec04b307d84d288bf73d1959085d24dc8"
+      "author": "visual45",
+      "title": "四子棋场",
+      "summary": "标准 Teeko 双人放置与移动棋局",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "0809ffef943ecb01676e7fa87e9585fec04b307d84d288bf73d1959085d24dc8",
+      "entry_blob_sha": "20da45e9d53768165620e7bbb74dab9dfda2c2c9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/A/P710.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P711",
-      "title": "角点双镜",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p711-harris-shi-tomasi",
-      "entry_sha256": "e90cb122d6356f8c721c28d078a8274da0025cd86a7cb9cdab24e04e90e6134e"
+      "author": "visual45",
+      "title": "角点双镜",
+      "summary": "有限合成场中 Harris 与 Shi–Tomasi 的原始响应和角点匹配",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e90cb122d6356f8c721c28d078a8274da0025cd86a7cb9cdab24e04e90e6134e",
+      "entry_blob_sha": "1efe8ff16ccbf3f7921b8dc2618613af4216aafe",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/A/P711.md",
+        "_lab/reviews/batch-45/B/P711.md",
+        "_lab/reviews/batch-45/root/P711.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P712",
-      "title": "内外切圆",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p712-incircle-excircles",
-      "entry_sha256": "b550fc80336f0e36de7ca300481c3cf5122c6bf25a41b656cc53f4c6b4339be7"
+      "author": "visual45",
+      "title": "内外切圆",
+      "summary": "三角形内切圆与三个旁切圆的垂足、面积关系",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "b550fc80336f0e36de7ca300481c3cf5122c6bf25a41b656cc53f4c6b4339be7",
+      "entry_blob_sha": "30238a0db0add40bf5c4bd9ccf0abdc4ac63cdb0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/A/P712.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P713",
-      "title": "RTL滚动方向观察台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p713-rtl-scroll",
-      "entry_sha256": "4642eef342151476486f5f891e4e805957a9d3740479cb027f6a4435221957f9"
+      "author": "utility45",
+      "title": "RTL滚动方向观察台",
+      "summary": "比较原生 LTR / RTL 的 scrollLeft、边界与物理位移",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "4642eef342151476486f5f891e4e805957a9d3740479cb027f6a4435221957f9",
+      "entry_blob_sha": "cea33245e2785f9317f40870944837b5174b28fc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/B/P713.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P714",
-      "title": "SVG绘制顺序叠色尺",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p714-svg-paint-order",
-      "entry_sha256": "f343115e6be4d9e661f07df47d64fa8c5e22c5abfca42debfdb80b22cbaa18cd"
+      "author": "utility45",
+      "title": "SVG绘制顺序叠色尺",
+      "summary": "原生 SVG paint-order 对不透明填充、描边交叠的像素影响",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f343115e6be4d9e661f07df47d64fa8c5e22c5abfca42debfdb80b22cbaa18cd",
+      "entry_blob_sha": "4eca4c78c19203edce4178492ee84b5e4bc99c9a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/B/P714.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P715",
-      "title": "原生控件明暗实验室",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p715-native-color-scheme",
-      "entry_sha256": "2f933d3bce4dd5375faba9726b8651e4233ff7d2511c943356aaa86547a97428"
+      "author": "utility45",
+      "title": "原生控件明暗实验室",
+      "summary": "原生 color-scheme 与浏览器首选色调下控件计算值及像素实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "2f933d3bce4dd5375faba9726b8651e4233ff7d2511c943356aaa86547a97428",
+      "entry_blob_sha": "fc510d19f6ad4404760870bfcaa7483536e11846",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/A/P715.md",
+        "_lab/reviews/batch-45/B/P715.md",
+        "_lab/reviews/batch-45/root/P715.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P716",
-      "title": "邮箱格式约束观察台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p716-email-validity",
-      "entry_sha256": "12806f66f7c1042d963681c0853a6b819afee8cc0772118896993f88bb6e960c"
+      "author": "utility45",
+      "title": "邮箱格式约束观察台",
+      "summary": "原生 email 的 multiple、required、pattern 与规范化输入",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "12806f66f7c1042d963681c0853a6b819afee8cc0772118896993f88bb6e960c",
+      "entry_blob_sha": "c1ab439110dba01d69477511b9f1e5ba4da48194",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/B/P716.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P717",
-      "title": "动态数组扩容账本",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p717-array-growth-ledger",
-      "entry_sha256": "a5b4323f5ac71ae8fdf298c5a7300628f58af4f0257022d082b9f8ccccc11622"
+      "author": "systems45",
+      "title": "动态数组扩容账本",
+      "summary": "同一操作序列，比较倍增、1.5 倍与固定块扩容的复制成本",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "a5b4323f5ac71ae8fdf298c5a7300628f58af4f0257022d082b9f8ccccc11622",
+      "entry_blob_sha": "c86aaff3700a966f9fcd99dbe0d4bd85dc6b8a27",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/A/P717.md",
+        "_lab/reviews/batch-45/B/P717.md",
+        "_lab/reviews/batch-45/root/P717.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P718",
-      "title": "图的k核剥离",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p718-kcore-peeling",
-      "entry_sha256": "3576e5c21d9d609662d5375353da24b7bb056d7d9ebc202d92340d5e41f0d6bb"
+      "author": "systems45",
+      "title": "图的 k 核剥离",
+      "summary": "可视化每个顶点的核数、剥离顺序，以及指定 k 核",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "3576e5c21d9d609662d5375353da24b7bb056d7d9ebc202d92340d5e41f0d6bb",
+      "entry_blob_sha": "5e3be4bb2211ac380ba8efffea534662a1a48001",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/B/P718.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P719",
-      "title": "滑窗逆序计数",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p719-sliding-inversion",
-      "entry_sha256": "fc2bc493c5a199b373ef728a874f8587806e413014e3c1426b2a83b25dd7d248"
+      "author": "systems45",
+      "title": "滑窗逆序计数",
+      "summary": "固定长度窗口，比较 Fenwick 增量维护与逐窗双循环",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "fc2bc493c5a199b373ef728a874f8587806e413014e3c1426b2a83b25dd7d248",
+      "entry_blob_sha": "9f344c1cb024a89603b9af42101b0560a6165a58",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/B/P719.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P720",
-      "title": "二叉树最大权路径",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p720-tree-maxpath",
-      "entry_sha256": "b68bf3ba7865c74fe95364b4b6d6bb2f0e171f53ff48b4b6714efea5329c6f3e"
+      "author": "systems45",
+      "title": "二叉树最大权路径",
+      "summary": "任意非空简单路径，不要求穿过根；展示最优路径证据",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "b68bf3ba7865c74fe95364b4b6d6bb2f0e171f53ff48b4b6714efea5329c6f3e",
+      "entry_blob_sha": "8cb4d7eb2986164fb2451aea8ff1b5b75ca657b1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-45/B/P720.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }
