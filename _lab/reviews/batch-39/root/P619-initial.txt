@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[reviews]/root/P619-check.py", line 25, in <module>
+    im=Image.open(io.BytesIO(t.locator('#box').screenshot()));cnt,bbox,dark=metrics(im);ref=4800 if mode=='box' else 800;assert cnt==ref and dark==ref*255,(width,mode,cnt,ref)
+                                                                            ^^^^^^^^^^^
+  File "[reviews]/root/P619-check.py", line 8, in metrics
+    a=np.asarray(im.convert('RGB')).astype(int)[:,90:];assert np.max(a.max(2)-a.min(2))<=1;d=255-a[:,:,0];y,x=np.where(d>=5);return len(x),[int(x.min()+90),int(y.min()),int(x.max()+91),int(y.max()+1)],int(d.sum())
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

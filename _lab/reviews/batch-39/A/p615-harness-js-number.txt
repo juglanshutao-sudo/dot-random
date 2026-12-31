@@ -1,0 +1,20 @@
+PASS 40 archive +32 new, exact Fraction priority gap splitting, VW effective area and parametric intersections; max metric diff 7.105427357601002e-15
+Traceback (most recent call last):
+  File "[reviews]/A/P615-browser.py", line 10, in <module>
+    pg.locator('#run').click();pts=pg.evaluate('i=>S.datasets[i].p',i);q=R.ref(pts,k);lo=np.min(pts,axis=0);hi=np.max(pts,axis=0);s=min(460/max(1,hi[0]-lo[0]),320/max(1,hi[1]-lo[1]));mid=(lo+hi)/2
+                                                                         ^^^^^^^^^^^^
+  File "[reviews]/A/P615-independent.py", line 33, in ref
+    add(0,n-1);rc=0
+    ^^^^^^^^^^
+  File "[reviews]/A/P615-independent.py", line 32, in add
+    val,j=max((ds(p[i],p[l],p[r]),-i) for i in range(l+1,r));heapq.heappush(q,(-val,-j,l,r))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/A/P615-independent.py", line 32, in <genexpr>
+    val,j=max((ds(p[i],p[l],p[r]),-i) for i in range(l+1,r));heapq.heappush(q,(-val,-j,l,r))
+               ^^^^^^^^^^^^^^^^^^
+  File "[reviews]/A/P615-independent.py", line 7, in ds
+    t=F(sum(x*y for x,y in zip(u,v)),dd) if dd else F(0);t=max(F(0),min(F(1),t));return sum((x-t*y)**2 for x,y in zip(u,v))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py", line 277, in __new__
+    raise TypeError("both arguments should be "
+TypeError: both arguments should be Rational instances

@@ -1,0 +1,15 @@
+838d63fa5264c065b106551eda80d45b9780deee250ee349302352fcc4f27a24  index.html
+PASS 40 archived equal-budget paths, independent rational distance/area/tie order/crossing and point-segment max/mean
+Traceback (most recent call last):
+  File "[reviews]/B/P615-ui.py", line 9, in <module>
+    z=p.evaluate('a=>{let d=S.datasets[a[0]];return {p:d.p,k:a[1],...S.compare(d.p,a[1])}}',[i,k]);R.check(z)
+                                                                                                   ^^^^^^^^^^
+  File "[reviews]/B/P615-oracle.py", line 19, in check
+    opts=[(-dist2(p[i],p[x],p[y]),i)for x,y in zip(r,r[1:])for i in range(x+1,y)]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/B/P615-oracle.py", line 8, in dist2
+    t=max(0,min(1,Fraction(sum(x*y for x,y in zip(u,v)),l)))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py", line 277, in __new__
+    raise TypeError("both arguments should be "
+TypeError: both arguments should be Rational instances

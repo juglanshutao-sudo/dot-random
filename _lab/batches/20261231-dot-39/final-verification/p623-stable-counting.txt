@@ -1,0 +1,15 @@
+$ node --test test.cjs
+324 independent key/id sort and histogram/prefix/stability checks PASS
+✔ test.cjs (362.05545ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 379.497628
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

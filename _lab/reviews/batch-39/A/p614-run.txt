@@ -1,0 +1,5 @@
+PASS independent rook paths and midpoint captures 3944 states, captures incl kings 151 endings {(2, '国王抵达角落'): 28, (1, '国王被四面围困（边界减少所需方向）'): 4, (3, '80步无吃子'): 1}
+PASS actual offline 320 terminal 1 41 actions, all actual targets/endboard/undo
+PASS actual offline 320 terminal 2 18 actions, all actual targets/endboard/undo
+PASS actual offline 1440 terminal 1 41 actions, all actual targets/endboard/undo
+PASS actual offline 1440 terminal 2 18 actions, all actual targets/endboard/undo

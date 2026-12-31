@@ -1,136 +1,382 @@
 {
   "batch_id": "20261231-dot-39",
-  "base_sha": "b5db50ca8ae9465a32d5157c0101eece125c765f",
-  "status": "planned_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "b5db50ca8ae9465a32d5157c0101eece125c765f",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P609",
-      "title": "理想圆环电流离轴磁场求积",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p609-offaxis-loop-quadrature",
-      "entry_sha256": "bf897caa1255c3ff47cb9868c0d2a08403ba93c69e121868dabb380452aacdb2"
+      "author": "engineering28",
+      "title": "圆环离轴磁场求积",
+      "summary": "理想细圆环 Biot–Savart 角度离散求积与高精度收敛实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "bf897caa1255c3ff47cb9868c0d2a08403ba93c69e121868dabb380452aacdb2",
+      "entry_blob_sha": "25ba09a2b1783691759e22239f2194c3fef87287",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/A/P609.md",
+        "_lab/reviews/batch-39/B/P609.md",
+        "_lab/reviews/batch-39/root/P609.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P610",
-      "title": "理想陀螺慢进动",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p610-slow-top-precession",
-      "entry_sha256": "e7c753ae1f34b7b5476a8a864757c47448975d79bbf3abee7259ce36bebd4963"
+      "author": "engineering28",
+      "title": "重力下的慢进动",
+      "summary": "理想固定支点对称刚体的角动量矢量和慢进动近似",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "e7c753ae1f34b7b5476a8a864757c47448975d79bbf3abee7259ce36bebd4963",
+      "entry_blob_sha": "3522f28152223c0de1ebf0cdb623ede802c0812a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/systems28/P610.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P611",
-      "title": "电容介质横插能量",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p611-dielectric-insertion-energy",
-      "entry_sha256": "693063da159400c15878635166101babac87ed749cf70c07351dbb5a1f725915"
+      "author": "engineering28",
+      "title": "介质插入：两种能量约束",
+      "summary": "理想平行板侧向插入介质的固定电压与固定电荷能量/力",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "693063da159400c15878635166101babac87ed749cf70c07351dbb5a1f725915",
+      "entry_blob_sha": "0d7ead4114128ad89f2e4d2763a0842a42109173",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/systems28/P611.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P612",
-      "title": "理想线性磁路",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p612-series-magnetic-reluctance",
-      "entry_sha256": "a607cbd42fd3957ace70df51ed90fc0e15cac17cb64816e4577e5264e9257db8"
+      "author": "engineering28",
+      "title": "线性磁路与气隙",
+      "summary": "理想串联线性磁阻的磁通、磁动势降与气隙比例",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "a607cbd42fd3957ace70df51ed90fc0e15cac17cb64816e4577e5264e9257db8",
+      "entry_blob_sha": "485dc7f60855b538e08e3e26292d60121f2636d9",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/root/P612.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P613",
-      "title": "Yajilin",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p613-yajilin",
-      "entry_sha256": "a4582c4c43f4331196059c58b98f3c24d64b61aa2b666cb3ba4e30f31f7182c5"
+      "author": "visual28",
+      "title": "箭环谜阵",
+      "summary": "原创 Yajilin 黑格计数与单闭合环四个唯一解小关",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "a4582c4c43f4331196059c58b98f3c24d64b61aa2b666cb3ba4e30f31f7182c5",
+      "entry_blob_sha": "0fbacc206dca34a45c4a52a29d06fd950e293408",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/A/P613.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P614",
-      "title": "Tablut",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p614-tafl",
-      "entry_sha256": "43c26507b709a93477fcf22e2fdac851ca60397197372cd668beda44ed213802"
+      "author": "visual28",
+      "title": "王庭突围",
+      "summary": "7×7原创塔夫尔棋夹捕、王逃逸或围困及和局",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "43c26507b709a93477fcf22e2fdac851ca60397197372cd668beda44ed213802",
+      "entry_blob_sha": "eda5daf4840ede3b0fd95ef50b570430ea81b327",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/A/P614.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P615",
-      "title": "VW/RDP等预算简化",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p615-polyline-budget",
-      "entry_sha256": "838d63fa5264c065b106551eda80d45b9780deee250ee349302352fcc4f27a24"
+      "author": "visual28",
+      "title": "折线预算赛",
+      "summary": "VW面积删点与固定预算RDP同点数误差及交叉实测",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "838d63fa5264c065b106551eda80d45b9780deee250ee349302352fcc4f27a24",
+      "entry_blob_sha": "15d68959a8278c85dc77f7805cb494987149e108",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/A/P615.md",
+        "_lab/reviews/batch-39/B/P615.md",
+        "_lab/reviews/batch-39/root/P615.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P616",
-      "title": "Ford circles",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p616-ford-farey",
-      "entry_sha256": "cd8291e95c889b9900d2d0d1cef72967f31eebfbc98bd223d1e25aa0a88e92fd"
+      "author": "visual28",
+      "title": "分数相切图谱",
+      "summary": "Ford 圆与 Farey 序列相切、互素行列式及媒介分数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "cd8291e95c889b9900d2d0d1cef72967f31eebfbc98bd223d1e25aa0a88e92fd",
+      "entry_blob_sha": "bd27d9ca5689af0e9b4d540196034273e10eb183",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/A/P616.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P617",
-      "title": "CSS dense grid",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p617-grid-dense",
-      "entry_sha256": "92b188e13f60f9300e33491b1e26ab4fc350bb068d3f284bbfc74a61256705e3"
+      "author": "utility28",
+      "title": "网格填洞与焦点顺序台",
+      "summary": "原生grid-auto-flow dense自动填洞与实际视觉/DOM/Tab顺序",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "92b188e13f60f9300e33491b1e26ab4fc350bb068d3f284bbfc74a61256705e3",
+      "entry_blob_sha": "cfb3f2d8515eccddb233deac262001c10e98856a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/B/P617.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P618",
-      "title": "SVG gradientUnits",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p618-gradient-units",
-      "entry_sha256": "79b4ce2224dd8c55e10d34fb4b3acaa76016af8a954274bc85afcc7b1ff17cdd"
+      "author": "utility28",
+      "title": "渐变坐标观察台",
+      "summary": "原生SVG gradientUnits局部/用户坐标实际色值与矩形bbox",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "79b4ce2224dd8c55e10d34fb4b3acaa76016af8a954274bc85afcc7b1ff17cdd",
+      "entry_blob_sha": "8a9c590e1bbe614b0b01ad6cecd1a2f633b1d0d1",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/B/P618.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P619",
-      "title": "CSS drop-shadow与box-shadow",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p619-shadow-alpha",
-      "entry_sha256": "3f14a249fe0edf79f8ce67057785d0f3888fd271425bba652da03af7e502b710"
+      "author": "utility28",
+      "title": "透明形状投影实验室",
+      "summary": "原生drop-shadow与box-shadow透明轮廓实际像素面积与模糊探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "3f14a249fe0edf79f8ce67057785d0f3888fd271425bba652da03af7e502b710",
+      "entry_blob_sha": "5cc43a6c45374e04f834c02b71838d55e983ed09",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/A/P619.md",
+        "_lab/reviews/batch-39/B/P619.md",
+        "_lab/reviews/batch-39/root/P619.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P620",
-      "title": "原生progress",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p620-progress-state",
-      "entry_sha256": "7d8dfdc5ef3cbb92ff7c1bd6169f345b7a175ee40579bd904ffbef4499a7c75d"
+      "author": "utility28",
+      "title": "原生进度状态观察台",
+      "summary": "HTML progress attribute净化、position和真实Chromium AX状态",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "7d8dfdc5ef3cbb92ff7c1bd6169f345b7a175ee40579bd904ffbef4499a7c75d",
+      "entry_blob_sha": "be29a0e935dc797e3bf51836b62ad089083b18aa",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/B/P620.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P621",
-      "title": "Misra–Gries",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p621-misra-gries",
-      "entry_sha256": "bf4243136fbbf6e47d63c255261fbe0f927755fc35caa15ad691e8b951662cab"
+      "author": "systems28",
+      "title": "有限计数器",
+      "summary": "Misra–Gries有限计数槽、一遍估计/二遍精确候选及合成误差探索",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "bf4243136fbbf6e47d63c255261fbe0f927755fc35caa15ad691e8b951662cab",
+      "entry_blob_sha": "983d6b0bdeebd5d3c5d44d62c66bf650fc1c3b00",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/A/P621.md",
+        "_lab/reviews/batch-39/B/P621.md",
+        "_lab/reviews/batch-39/root/P621.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P622",
-      "title": "次优MST",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p622-second-mst",
-      "entry_sha256": "5c44ed9dc4b6e8b0e79c4b1ed803ceb7c076cc69d16100d7a6b3152d81f677d4"
+      "author": "systems28",
+      "title": "生成树备选",
+      "summary": "最小生成树不同树次优与严格次优、环交换和全树枚举",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5c44ed9dc4b6e8b0e79c4b1ed803ceb7c076cc69d16100d7a6b3152d81f677d4",
+      "entry_blob_sha": "7ff653fd47de8b146760871a4ddd5d689b4e0463",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/B/P622.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P623",
-      "title": "稳定计数排序",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p623-stable-counting",
-      "entry_sha256": "5f75b9749cfc3f01773cc0af23dffeb832a31f2633485c82eb6ba5aea8e3f132"
+      "author": "systems28",
+      "title": "稳定计数排序",
+      "summary": "有界整数键附ID稳定计数排序、前缀落位与插入排序核对",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "5f75b9749cfc3f01773cc0af23dffeb832a31f2633485c82eb6ba5aea8e3f132",
+      "entry_blob_sha": "838c869c3e23319e34badb137b6219323008a07d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/B/P623.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P624",
-      "title": "树最大权独立集",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p624-tree-independent-weight",
-      "entry_sha256": "556ef317945be3d751016b34ae638ede1fad32a57c36cc707dd0fd6e8e688baa"
+      "author": "systems28",
+      "title": "树上独立选点",
+      "summary": "有符号权树最大权独立集DP、空集和全子集独立核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "556ef317945be3d751016b34ae638ede1fad32a57c36cc707dd0fd6e8e688baa",
+      "entry_blob_sha": "7b602828cae0ecd4228b0ea7c58f63305f8f2bd3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-39/B/P624.md"
+      ],
+      "historical_review_reports": []
     }
   ],
-  "note": "未验收；只有真实源码、浏览器与独立评审通过后方可合入主线。"
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

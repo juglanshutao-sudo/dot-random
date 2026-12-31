@@ -1,0 +1,9 @@
+PASS 48 archive screenshot hashes and independent exact spatial binary masks, blur count/bbox/darkness
+Traceback (most recent call last):
+  File "[reviews]/A/P619-browser.py", line 15, in <module>
+    im=np.array(Image.open(io.BytesIO(pg.locator('#'+mode).screenshot())).convert('RGB'));count,bbox,dark,area=R.stats(im,s,dx,blur,mode)
+                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/A/P619-independent.py", line 11, in stats
+    h,w,_=im.shape;mask=expected(s,mode,dx,w,h);area=int(mask.sum());im=im.astype(int);v=255-im[:,:,0];region=v[:,90:];assert np.max(np.ptp(im[:,90:],axis=2))<=1
+                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

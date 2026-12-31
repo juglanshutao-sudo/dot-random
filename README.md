@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第三十九批 · 20261231-dot-39
+
+**16 个新项目独立评审通过；三十九批累计 624 个新项目，另有 1 个历史迁移作品。**
+
+[第三十九批账本](_lab/batches/20261231-dot-39/state.json) · [独立评审](_lab/reviews/batch-39/) · [最终回归](_lab/batches/20261231-dot-39/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P609 | [圆环离轴磁场求积](p609-offaxis-loop-quadrature/index.html) | 探索研发 | 0.1.0 | 3 |
+| P610 | [重力下的慢进动](p610-slow-top-precession/index.html) | 普通 | 0.1.0 | 1 |
+| P611 | [介质插入：两种能量约束](p611-dielectric-insertion-energy/index.html) | 普通 | 0.1.0 | 1 |
+| P612 | [线性磁路与气隙](p612-series-magnetic-reluctance/index.html) | 普通 | 0.1.0 | 1 |
+| P613 | [箭环谜阵](p613-yajilin/index.html) | 普通 | 0.1.0 | 1 |
+| P614 | [王庭突围](p614-tafl/index.html) | 普通 | 0.1.0 | 1 |
+| P615 | [折线预算赛](p615-polyline-budget/index.html) | 探索研发 | 0.1.0 | 3 |
+| P616 | [分数相切图谱](p616-ford-farey/index.html) | 普通 | 0.1.0 | 1 |
+| P617 | [网格填洞与焦点顺序台](p617-grid-dense/index.html) | 普通 | 0.1.0 | 1 |
+| P618 | [渐变坐标观察台](p618-gradient-units/index.html) | 普通 | 0.1.0 | 1 |
+| P619 | [透明形状投影实验室](p619-shadow-alpha/index.html) | 探索研发 | 0.1.0 | 3 |
+| P620 | [原生进度状态观察台](p620-progress-state/index.html) | 普通 | 0.1.0 | 1 |
+| P621 | [有限计数器](p621-misra-gries/index.html) | 探索研发 | 0.1.0 | 3 |
+| P622 | [生成树备选](p622-second-mst/index.html) | 普通 | 0.1.0 | 1 |
+| P623 | [稳定计数排序](p623-stable-counting/index.html) | 普通 | 0.1.0 | 1 |
+| P624 | [树上独立选点](p624-tree-independent-weight/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第三十八批 · 20261231-dot-38
 
 **16 个新项目独立评审通过；三十八批累计 608 个新项目，另有 1 个历史迁移作品。**

@@ -1,0 +1,16 @@
+$ node --test test.cjs
+PASS 11957 moves 449 captures [ 0, 4, 105, 11 ] { '国王抵达角落': 105, '国王被四面围困（边界减少所需方向）': 4, '80步无吃子': 11 }
+PASS independent explicit normal/throne/armed king/corner/edge capture scenarios
+✔ test.cjs (1651.623353ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1672.532753
+
+$ python browser_test.py
+PASS 1440 2 terminal replays/undo/reset/no overflow {'1': 61, '2': 14, '3': 96}
+PASS 320 2 terminal replays/undo/reset/no overflow {'1': 61, '2': 14, '3': 96}

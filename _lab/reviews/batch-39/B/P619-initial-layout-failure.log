@@ -1,0 +1,13 @@
+3f14a249fe0edf79f8ce67057785d0f3888fd271425bba652da03af7e502b710  index.html
+PASS 48 raw RGB captures independently hash/raster area/threshold bbox/integrated dark energy, geometric no-blur exact and blur bounds
+Traceback (most recent call last):
+  File "[reviews]/B/P619-ui.py", line 15, in <module>
+    im=Image.open(io.BytesIO(el.screenshot(animations='disabled'))).convert('RGB');R.check(im,s,mode,blur)
+                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "[reviews]/B/P619-oracle.py", line 10, in check
+    count,box,dark=measure(im);exp=4800 if mode=='box'else AREA[s]
+                   ^^^^^^^^^^^
+  File "[reviews]/B/P619-oracle.py", line 6, in measure
+    a=np.array(im,dtype=np.int16)[:,90:,:];assert np.max(np.ptp(a,axis=2))<=1
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

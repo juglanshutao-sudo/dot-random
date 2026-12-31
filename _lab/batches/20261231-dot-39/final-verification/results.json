@@ -1,0 +1,354 @@
+[
+  {
+    "path": "p609-offaxis-loop-quadrature",
+    "entry_sha256": "bf897caa1255c3ff47cb9868c0d2a08403ba93c69e121868dabb380452aacdb2",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p610-slow-top-precession",
+    "entry_sha256": "e7c753ae1f34b7b5476a8a864757c47448975d79bbf3abee7259ce36bebd4963",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p611-dielectric-insertion-energy",
+    "entry_sha256": "693063da159400c15878635166101babac87ed749cf70c07351dbb5a1f725915",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p612-series-magnetic-reluctance",
+    "entry_sha256": "a607cbd42fd3957ace70df51ed90fc0e15cac17cb64816e4577e5264e9257db8",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p613-yajilin",
+    "entry_sha256": "a4582c4c43f4331196059c58b98f3c24d64b61aa2b666cb3ba4e30f31f7182c5",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p614-tafl",
+    "entry_sha256": "43c26507b709a93477fcf22e2fdac851ca60397197372cd668beda44ed213802",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p615-polyline-budget",
+    "entry_sha256": "838d63fa5264c065b106551eda80d45b9780deee250ee349302352fcc4f27a24",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p616-ford-farey",
+    "entry_sha256": "cd8291e95c889b9900d2d0d1cef72967f31eebfbc98bd223d1e25aa0a88e92fd",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p617-grid-dense",
+    "entry_sha256": "92b188e13f60f9300e33491b1e26ab4fc350bb068d3f284bbfc74a61256705e3",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p618-gradient-units",
+    "entry_sha256": "79b4ce2224dd8c55e10d34fb4b3acaa76016af8a954274bc85afcc7b1ff17cdd",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p619-shadow-alpha",
+    "entry_sha256": "3f14a249fe0edf79f8ce67057785d0f3888fd271425bba652da03af7e502b710",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p620-progress-state",
+    "entry_sha256": "7d8dfdc5ef3cbb92ff7c1bd6169f345b7a175ee40579bd904ffbef4499a7c75d",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "model.test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p621-misra-gries",
+    "entry_sha256": "bf4243136fbbf6e47d63c255261fbe0f927755fc35caa15ad691e8b951662cab",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p622-second-mst",
+    "entry_sha256": "5c44ed9dc4b6e8b0e79c4b1ed803ceb7c076cc69d16100d7a6b3152d81f677d4",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p623-stable-counting",
+    "entry_sha256": "5f75b9749cfc3f01773cc0af23dffeb832a31f2633485c82eb6ba5aea8e3f132",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p624-tree-independent-weight",
+    "entry_sha256": "556ef317945be3d751016b34ae638ede1fad32a57c36cc707dd0fd6e8e688baa",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]
