@@ -1,0 +1,1 @@
+const fs=require('fs'),z=require('zlib'),crypto=require('crypto'),M=require('./model');let s=Buffer.from(JSON.stringify(M.experiment()));fs.writeFileSync('evidence/experiment.json.gz',z.gzipSync(s));fs.writeFileSync('evidence/raw.sha256',crypto.createHash('sha256').update(s).digest('hex')+'  experiment.json\n');

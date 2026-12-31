@@ -1,0 +1,2 @@
+# 简谐振子积分器漂移
+[K-State integrator class](https://www.phys.ksu.edu/personal/gahs/phys707-prog/Class6.html) 明确显式Euler简谐能量失真、辛方法；[MSU ODE exam](https://math.msu.edu/Graduate/exams/numerical-ode/May_2021_Numerical_ODE.aspx) Verlet稳定性及Euler相位；[UMass integration comparison](https://people.umass.edu/~bvs/281_Pendulum.html) semi-implicit、velocity Verlet 比较（辛格式不等于严格能量守恒）。区别P97单摆能量和P321旋转不变量。本项 x'=v,v'=-x，(1,0)，h四档，T三档，实际迭代3算法；相位角解卷绕连续求偏差，能量归一比。独立NumPy迭代矩阵和精确解析公式验证全部步骤；原始JSON无损gzip，未压缩SHA及复现。仅有限样本、纯数学无真实设备。

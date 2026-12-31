@@ -1,0 +1,24 @@
+{
+  "id": "P656",
+  "batch_id": "20261231-dot-41",
+  "title": "树最大权匹配",
+  "summary": "带符号边权的两状态树DP及匹配见证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p656-tree-weighted-matching",
+  "references": [
+    "https://jeffe.cs.illinois.edu/teaching/algorithms/hwex/f24/hw/f24-hw3.pdf",
+    "https://courses.grainger.illinois.edu/cs374/fa2018/homework/hw6.pdf",
+    "https://www.arl.wustl.edu/~jon.turner/gads/graphAlgorithms/match/match.html"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

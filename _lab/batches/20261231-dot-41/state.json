@@ -7,7 +7,9 @@
       "id": "P641",
       "title": "简谐振子积分器能量与相位",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p641-oscillator-integrator-drift",
+      "entry_sha256": "432ecca00b4b00b76a159216126a5499368b9445a26941339341b55332c97c34"
     },
     {
       "id": "P642",
@@ -67,7 +69,9 @@
       "id": "P651",
       "title": "透明组叠色实验室",
       "exploration": true,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p651-group-opacity",
+      "entry_sha256": "f5e7ae9591af592f73770a64207934a1c694da0b99cd2e527c8346650b7b1fb5"
     },
     {
       "id": "P652",
@@ -95,13 +99,17 @@
       "id": "P655",
       "title": "最长回文子序列",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p655-palindromic-subsequence",
+      "entry_sha256": "c5e44b0e364e8e053106f0f42d8845173df78e6f52498cdc95cda6454423d3b5"
     },
     {
       "id": "P656",
       "title": "树最大权匹配",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p656-tree-weighted-matching",
+      "entry_sha256": "c219518f021d6b06450a60763d0709e692236531d84048e85a477a8e36b98baf"
     }
   ]
 }

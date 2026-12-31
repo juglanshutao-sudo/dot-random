@@ -1,0 +1,5 @@
+# 透明组叠色实验室 P651 v0.1.0（探索）
+ 真实需求：UI容器及图标整体透明与逐子元素透明会在重叠区域产生不同颜色。核实：[MDN opacity](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/opacity) 明确opacity为组整体作用，非子元素继承；[W3C Compositing and Blending Level1](https://www.w3.org/TR/compositing-1/) 普通source-over及分组合成规则；[MDN stacking context](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Positioned_layout/Stacking_context) opacity创建stacking context。打开 index.html 离线。
+ 两个原生DOM不透明矩形源A/B交叠40px，外背景C不透明；3合成配色×4 opacity(.25/.5/.75/1)×2模式(group/child)×2宽×4区域(背景/A-only/overlap/B-only)=192实测像素。组opacity在整个已合成组上统一应用，B遮住A；逐子opacity重叠连续source-over，保留A贡献。普通sRGB编码通道理论 over(S,D)=aS+(1−a)D，逐层不做中间舍入，最后round。实际48同原点native screenshot，raw RGB gzip+未压缩SHA，页面表格明确为理论不假称读屏，真实组渲染另行截图。仅有限背景/矩形、普通 source-over，无mix-blend/滤镜/展现性能和感知，无跨引擎承诺；不同P187数学叠色/P603同元素背景混合/P635独立blend隔离。
+ V0预先已知合成案例与域Node测试缺模块失败；V1模型通过；V2原生Chromium整数无外框fixture两宽，192真实像素预测误差≤3，最终恢复正常布局真实双宽截图无溢出；V3独立Python Fraction理论、原始RGB gzip/SHA、像素索引、误差与重叠差实测统计见 evidence/v3-oracle.txt。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。
