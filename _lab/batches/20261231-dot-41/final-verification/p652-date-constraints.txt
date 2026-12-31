@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ date (5.35079ms)
+✔ domain (0.507169ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 209.896063
+
+$ python browser_test.py
+180 actual native date states across 2 timezone/viewport environments, validity and UTC, dual width PASS

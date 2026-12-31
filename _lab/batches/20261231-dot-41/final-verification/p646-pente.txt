@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS 9363 moves 903 captured pairs [ 0, 93, 87, 0 ] { '连成五子或更多': 96, '夹满五对': 84 }
+✔ test.cjs (13051.275955ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13066.98293
+
+$ python browser_test.py
+PASS 1440 five-in-row and five-pair terminals/undo/reset/no overflow {'连成五子或更多': 18, '夹满五对': 28}
+PASS 320 five-in-row and five-pair terminals/undo/reset/no overflow {'连成五子或更多': 18, '夹满五对': 28}

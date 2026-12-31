@@ -1,0 +1,14 @@
+$ node --test model.test.cjs
+✔ overlap (5.158762ms)
+✔ domain (0.323181ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 232.047829
+
+$ python browser_test.py
+192 actual group-vs-child opacity RGB samples from 48 captures, dual viewport PASS

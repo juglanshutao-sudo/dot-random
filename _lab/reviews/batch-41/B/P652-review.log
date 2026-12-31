@@ -1,0 +1,4 @@
+9348cdc5d8a3a25a6db31be9395c858efa5b0552aff8746abd7e7770dee4c0ae  index.html
+PASS 180 native date states archived two timezones, independent Gregorian ordinal leap/day count, UTC epoch and range/step/required flags
+1440 PASS 4 actual assign/batch configs and 60 native values, manual leap day, stale; timezone Pacific/Honolulu | zero page errors/external requests/whole-page overflow
+320 PASS 4 actual assign/batch configs and 60 native values, manual leap day, stale; timezone Asia/Tokyo | zero page errors/external requests/whole-page overflow

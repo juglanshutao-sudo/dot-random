@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十一批 · 20261231-dot-41
+
+**16 个新项目独立评审通过；四十一批累计 656 个新项目，另有 1 个历史迁移作品。**
+
+[第四十一批账本](_lab/batches/20261231-dot-41/state.json) · [独立评审](_lab/reviews/batch-41/) · [最终回归](_lab/batches/20261231-dot-41/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P641 | [简谐振子积分器漂移](p641-oscillator-integrator-drift/index.html) | 探索研发 | 0.1.0 | 3 |
+| P642 | [多变过程的等温极限](p642-polytropic-stable-limit/index.html) | 普通 | 0.1.0 | 1 |
+| P643 | [全波整流的电容包络](p643-rectifier-capacitor-envelope/index.html) | 普通 | 0.1.0 | 1 |
+| P644 | [平面偏心接触冲量](p644-eccentric-contact-impulse/index.html) | 普通 | 0.1.0 | 1 |
+| P645 | [团子排阵](p645-nondango/index.html) | 普通 | 0.1.0 | 1 |
+| P646 | [五连夹击](p646-pente/index.html) | 普通 | 0.1.0 | 1 |
+| P647 | [灰阶分布实验](p647-gray-histogram/index.html) | 探索研发 | 0.1.0 | 3 |
+| P648 | [割圆逼近台](p648-archimedes-pi/index.html) | 普通 | 0.1.0 | 1 |
+| P649 | [网格命名区验错台](p649-grid-areas/index.html) | 普通 | 0.1.0 | 1 |
+| P650 | [SVG符号实例观察台](p650-symbol-instance/index.html) | 普通 | 0.1.0 | 1 |
+| P651 | [透明组叠色实验室](p651-group-opacity/index.html) | 探索研发 | 0.1.0 | 3 |
+| P652 | [日期输入约束观察台](p652-date-constraints/index.html) | 普通 | 0.1.0 | 1 |
+| P653 | [计数布隆过滤器](p653-counting-bloom/index.html) | 探索研发 | 0.1.0 | 3 |
+| P654 | [全局最小割](p654-global-mincut/index.html) | 普通 | 0.1.0 | 1 |
+| P655 | [最长回文子序列](p655-palindromic-subsequence/index.html) | 普通 | 0.1.0 | 1 |
+| P656 | [树最大权匹配](p656-tree-weighted-matching/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十批 · 20261231-dot-40
 
 **16 个新项目独立评审通过；四十批累计 640 个新项目，另有 1 个历史迁移作品。**

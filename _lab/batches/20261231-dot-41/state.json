@@ -1,135 +1,382 @@
 {
   "batch_id": "20261231-dot-41",
-  "base_sha": "331e71db54f49a47e30a6e4fa433fff464cc4bd1",
-  "status": "all_16_source_checkpointed_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "331e71db54f49a47e30a6e4fa433fff464cc4bd1",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P641",
-      "title": "简谐振子积分器能量与相位",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p641-oscillator-integrator-drift",
-      "entry_sha256": "432ecca00b4b00b76a159216126a5499368b9445a26941339341b55332c97c34"
+      "author": "engineering28",
+      "title": "简谐振子积分器漂移",
+      "summary": "显式Euler、辛Euler、Velocity Verlet 长时间能量与相位对照实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "432ecca00b4b00b76a159216126a5499368b9445a26941339341b55332c97c34",
+      "entry_blob_sha": "722e103c0c8c16dcfc6454d64bed03d38d4014bb",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/A/P641.md",
+        "_lab/reviews/batch-41/B/P641.md",
+        "_lab/reviews/batch-41/root/P641.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P642",
-      "title": "多变过程 n→1 的功热极限",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p642-polytropic-stable-limit",
-      "entry_sha256": "5cf74da952f53795fec0968427145bdb2216bbc104c48e8a6d7a9c0dac86773f"
+      "author": "engineering28",
+      "title": "多变过程的等温极限",
+      "summary": "理想气体多变指数连续变化与 n→1 的稳定功热计算",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "5cf74da952f53795fec0968427145bdb2216bbc104c48e8a6d7a9c0dac86773f",
+      "entry_blob_sha": "3d0a5b998106705e2ec3604e70a44aa3b9a923f3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/systems28/P642.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P643",
-      "title": "全波整流理想峰值电容的纹波",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p643-rectifier-capacitor-envelope",
-      "entry_sha256": "7957b3ccafb7f44ee7536db1432fa06b35fb0e24ce11f203fd451d411a69379e"
+      "author": "engineering28",
+      "title": "全波整流的电容包络",
+      "summary": "理想全波正弦峰值保持与电阻放电的分段数学模型",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "7957b3ccafb7f44ee7536db1432fa06b35fb0e24ce11f203fd451d411a69379e",
+      "entry_blob_sha": "ff54f1f6a44b479526e3b51359a58bd249be927a",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/systems28/P643.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P644",
-      "title": "平面偏心碰撞的线角冲量",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p644-eccentric-contact-impulse",
-      "entry_sha256": "40349152061a171459c31824f06da06790266b8cd6b9735b384bd3de9540caee"
+      "author": "engineering28",
+      "title": "平面偏心接触冲量",
+      "summary": "理想两个自由平面刚体的无摩擦单点碰撞与线角动量",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "40349152061a171459c31824f06da06790266b8cd6b9735b384bd3de9540caee",
+      "entry_blob_sha": "a2c497189800bf8221515e3b1ae669ccb358297f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/root/P644.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P645",
-      "title": "团子排阵",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p645-nondango",
-      "entry_sha256": "371e95502cff8017983136215fd83a3e332911bb6b9eaf6d84828627bceb1bb0"
+      "author": "visual28",
+      "title": "团子排阵",
+      "summary": "Nondango原创四关区域单黑与横竖斜同色三连禁制",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "371e95502cff8017983136215fd83a3e332911bb6b9eaf6d84828627bceb1bb0",
+      "entry_blob_sha": "478e0dce07046c490a2eb2f5ef8a5d0a7f608292",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/A/P645.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P646",
-      "title": "五连夹击",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p646-pente",
-      "entry_sha256": "3ca318592ca484767f99b3b5ea98ec42d9e6e7bee3dc0e913950f283cd6f3958"
+      "author": "visual28",
+      "title": "五连夹击",
+      "summary": "9×9简化Pente五连或捕获五对双人棋",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3ca318592ca484767f99b3b5ea98ec42d9e6e7bee3dc0e913950f283cd6f3958",
+      "entry_blob_sha": "ef16cfebb1fd28b50b9eb5e035d4eee0457fe236",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/A/P646.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P647",
-      "title": "灰阶分布实验",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p647-gray-histogram",
-      "entry_sha256": "04db4b6f26943ad9e7c1b8f33cb69ba88781f5390932ba221c1654689947d97e"
+      "author": "visual28",
+      "title": "灰阶分布实验",
+      "summary": "8位全局CDF均衡与百分位拉伸像素/直方图/离散指标",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "04db4b6f26943ad9e7c1b8f33cb69ba88781f5390932ba221c1654689947d97e",
+      "entry_blob_sha": "544f795299ea890f2504f5b0589c19efacff982b",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/A/P647.md",
+        "_lab/reviews/batch-41/B/P647.md",
+        "_lab/reviews/batch-41/root/P647.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P648",
-      "title": "割圆逼近台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p648-archimedes-pi",
-      "entry_sha256": "9f1a0b3f6b08ce963f18cdbad870720d7df581f6e467baaf173dfaef2929ba62"
+      "author": "visual28",
+      "title": "割圆逼近台",
+      "summary": "阿基米德内外正多边形确定性π双界递推",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "9f1a0b3f6b08ce963f18cdbad870720d7df581f6e467baaf173dfaef2929ba62",
+      "entry_blob_sha": "5609f35ac889106bb39a558efa5f457d1ede5d0d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/A/P648.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P649",
-      "title": "网格命名区验错台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p649-grid-areas",
-      "entry_sha256": "801d6a14ab74d12a447895aa42205ab38504ac8f83a5d3e89076524daeb5231a"
+      "author": "utility28",
+      "title": "网格命名区验错台",
+      "summary": "原生grid-template-areas无效矩形解析拒绝及实际fallback布局",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "801d6a14ab74d12a447895aa42205ab38504ac8f83a5d3e89076524daeb5231a",
+      "entry_blob_sha": "a9a7a722a81196547d160c7942ec290501ab08d3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/B/P649.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P650",
-      "title": "SVG符号实例观察台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p650-symbol-instance",
-      "entry_sha256": "f1c3c70b08a3af1d11f3ac467ea7ca66ff58c864ef8afd05722454e8e60a36c3"
+      "author": "utility28",
+      "title": "SVG符号实例观察台",
+      "summary": "SVG use/symbol viewBox实际实例缩放与fill继承像素",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "f1c3c70b08a3af1d11f3ac467ea7ca66ff58c864ef8afd05722454e8e60a36c3",
+      "entry_blob_sha": "bc159c14f1e3636dbeace23bad1c244d344e2f27",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/B/P650.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P651",
-      "title": "透明组叠色实验室",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p651-group-opacity",
-      "entry_sha256": "f5e7ae9591af592f73770a64207934a1c694da0b99cd2e527c8346650b7b1fb5"
+      "author": "utility28",
+      "title": "透明组叠色实验室",
+      "summary": "原生父组opacity与逐子opacity重叠source-over定量像素实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "探索实验",
+      "entry_sha256": "f5e7ae9591af592f73770a64207934a1c694da0b99cd2e527c8346650b7b1fb5",
+      "entry_blob_sha": "412e41dab51680e63d8ff11af4952c4d13cc181d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/A/P651.md",
+        "_lab/reviews/batch-41/B/P651.md",
+        "_lab/reviews/batch-41/root/P651.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P652",
-      "title": "日期输入约束观察台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p652-date-constraints",
-      "entry_sha256": "9348cdc5d8a3a25a6db31be9395c858efa5b0552aff8746abd7e7770dee4c0ae"
+      "author": "utility28",
+      "title": "日期输入约束观察台",
+      "summary": "原生HTML date min/max/step有效性及UTC毫秒跨时区观察",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "9348cdc5d8a3a25a6db31be9395c858efa5b0552aff8746abd7e7770dee4c0ae",
+      "entry_blob_sha": "acd29e67a6bdb82a445a34378b2065630ef659ca",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/B/P652.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P653",
-      "title": "计数Bloom",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p653-counting-bloom",
-      "entry_sha256": "bad6676986af34a8f961c8976837aa04936c0e471fdd0407210a8178b238eaef"
+      "author": "systems28",
+      "title": "计数布隆过滤器",
+      "summary": "合法删除与普通Bloom的当前集合误报实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "bad6676986af34a8f961c8976837aa04936c0e471fdd0407210a8178b238eaef",
+      "entry_blob_sha": "e23a51343071c98ab5e6336e8e0ba993e78bdac0",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/A/P653.md",
+        "_lab/reviews/batch-41/B/P653.md",
+        "_lab/reviews/batch-41/root/P653.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P654",
-      "title": "全局最小割",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p654-global-mincut",
-      "entry_sha256": "6a3ef6199d2f8b27b68eef38dd5cbc52c0fe3f046b754729441c5a5e71db57dc"
+      "author": "systems28",
+      "title": "全局最小割",
+      "summary": "Stoer–Wagner合并阶段和原图割证书",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "6a3ef6199d2f8b27b68eef38dd5cbc52c0fe3f046b754729441c5a5e71db57dc",
+      "entry_blob_sha": "d697c0745c933f1372c99575eb8415ab76f2166d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/B/P654.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P655",
-      "title": "最长回文子序列",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p655-palindromic-subsequence",
-      "entry_sha256": "c5e44b0e364e8e053106f0f42d8845173df78e6f52498cdc95cda6454423d3b5"
+      "author": "systems28",
+      "title": "最长回文子序列",
+      "summary": "Unicode码点区间DP与回溯见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c5e44b0e364e8e053106f0f42d8845173df78e6f52498cdc95cda6454423d3b5",
+      "entry_blob_sha": "f5113dd5cd4e29c65b1a3765112960179b887170",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/B/P655.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P656",
-      "title": "树最大权匹配",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p656-tree-weighted-matching",
-      "entry_sha256": "c219518f021d6b06450a60763d0709e692236531d84048e85a477a8e36b98baf"
+      "author": "systems28",
+      "title": "树最大权匹配",
+      "summary": "带符号边权的两状态树DP及匹配见证",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "c219518f021d6b06450a60763d0709e692236531d84048e85a477a8e36b98baf",
+      "entry_blob_sha": "c14cd7e9a6a9b6f31dc033d0d710bb5bf381487f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-41/B/P656.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }

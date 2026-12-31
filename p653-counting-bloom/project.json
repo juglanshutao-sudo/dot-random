@@ -15,10 +15,22 @@
     "https://www.cs.bu.edu/fac/byers/courses/559/F07/SCRIBE/scribe-notes-10-1.pdf",
     "https://hadoop.apache.org/docs/stable3/api/org/apache/hadoop/util/bloom/CountingBloomFilter.html"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "bad6676986af34a8f961c8976837aa04936c0e471fdd0407210a8178b238eaef",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-41/A/P653.md",
+    "_lab/reviews/batch-41/B/P653.md",
+    "_lab/reviews/batch-41/root/P653.md"
   ]
 }

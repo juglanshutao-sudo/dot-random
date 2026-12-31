@@ -1,0 +1,15 @@
+$ node --test test.cjs
+PASS constant/two-tone/dimensions/histogram
+✔ test.cjs (164.024394ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 186.90245
+
+$ python browser_test.py
+PASS 1440 30 configs/constant/stale/CSV/no overflow
+PASS 320 30 configs/constant/stale/CSV/no overflow
