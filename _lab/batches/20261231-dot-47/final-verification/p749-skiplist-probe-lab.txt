@@ -1,0 +1,16 @@
+$ node --test test.cjs
+V0 treating predecessor as membership gives false positive
+V2 603000 linear membership comparisons + layer-link invariant
+✔ test.cjs (1205.107269ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1219.791893
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

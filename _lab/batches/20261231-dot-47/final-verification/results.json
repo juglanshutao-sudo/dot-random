@@ -1,0 +1,322 @@
+[
+  {
+    "path": "p737-straight-edge-fresnel",
+    "entry_sha256": "4bd1754ff83ee895df004a1624f0b82797be35b3018e2f2c2a4c98674d76930f",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p738-spherical-capacitor-energy",
+    "entry_sha256": "d7e9e29b19bb871cf90fdf3f10173d2eddd4a2f069c1c3d1230c124e9a806512",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p739-rotating-loop-flux-phase",
+    "entry_sha256": "b3d7e71813276a065850bc00f793a6085202da248deb7c68fa04bf4e6970b99b",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p740-planar-vane-momentum",
+    "entry_sha256": "42bf823cb8c21f256f86cf49108f4c0452c5fa5b554dbd1b0d243b815c6db63d",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p741-sukoro",
+    "entry_sha256": "2557dbf613b24bd8a38fead6135b6a2be8fbddafcfa8a09d2a8f65fa1bb76288",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p742-yavalath",
+    "entry_sha256": "53b4a504bf0befa94e792c88ebbbaaeff1218c84314c59da0b6198cf0823c836",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p743-canny-hysteresis",
+    "entry_sha256": "34ffe64a2c6a44448bbe19af2315806f38760f40917c5b4a8eca26233887673f",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p744-steiner-inellipse",
+    "entry_sha256": "af06f86fd824c041454ce2469575221e05c9c7e3b739f25f594d47a2e442a20a",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p745-collapsed-border",
+    "entry_sha256": "d0fa3fd4253f83578f7bd53118938b89e637e0caf5803808f03508afedaee51f",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p746-svg-dominant-baseline",
+    "entry_sha256": "ef6b9470af7635226ec1c41713567f6d65957288d35ea8e6f1afe71f9aa6324e",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p747-forced-colors",
+    "entry_sha256": "ea58f400a69a67f124d1527475820ecf4d07f7e38042f6cffb9004142e386697",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p748-fieldset-disabled",
+    "entry_sha256": "413423e242613b336092d1861e41c09fa9b327aeb1004d75f1a8044fefa24c73",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p749-skiplist-probe-lab",
+    "entry_sha256": "d32bf34f333e7e1375eed276f83a6883924fc453344589310e61cd8c2e43b15e",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p750-exact-k-edge-walk",
+    "entry_sha256": "a86997bde11d56a65567f67ea379a135087f8ee3e42bd349e1d2589028066422",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p751-two-disjoint-subarrays",
+    "entry_sha256": "9ed6fe0c2f52fb825f7826b2325c6c80d075831428cdd754c9edad5cfa26367c",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "path": "p752-subtree-color-frequency",
+    "entry_sha256": "88ccc5d4f354bcc9074e69130b261f55b2face51113ed24311594a902dc6ed22",
+    "steps": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "test.cjs"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python",
+          "browser_test.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "pass": true
+  }
+]

@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十七批 · 20261231-dot-47
+
+**16 个新项目独立评审通过；四十七批累计 752 个新项目，另有 1 个历史迁移作品。**
+
+[第四十七批账本](_lab/batches/20261231-dot-47/state.json) · [独立评审](_lab/reviews/batch-47/) · [最终回归](_lab/batches/20261231-dot-47/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P737 | [直边菲涅耳衍射：数值积分收敛](p737-straight-edge-fresnel/index.html) | 探索研发 | 0.1.0 | 3 |
+| P738 | [同心球形电容：电势与场能](p738-spherical-capacitor-energy/index.html) | 普通 | 0.1.0 | 1 |
+| P739 | [旋转单环：磁通与感生电动势](p739-rotating-loop-flux-phase/index.html) | 普通 | 0.1.0 | 1 |
+| P740 | [平面导流：无量纲动量收支](p740-planar-vane-momentum/index.html) | 普通 | 0.1.0 | 1 |
+| P741 | [数邻聚落](p741-sukoro/index.html) | 普通 | 0.1.0 | 1 |
+| P742 | [三线陷阱](p742-yavalath/index.html) | 普通 | 0.1.0 | 1 |
+| P743 | [边缘续航](p743-canny-hysteresis/index.html) | 探索研发 | 0.1.0 | 3 |
+| P744 | [中点椭圆](p744-steiner-inellipse/index.html) | 普通 | 0.1.0 | 1 |
+| P745 | [表格边框冲突实测尺](p745-collapsed-border/index.html) | 普通 | 0.1.0 | 1 |
+| P746 | [SVG字体基线定位台](p746-svg-dominant-baseline/index.html) | 普通 | 0.1.0 | 1 |
+| P747 | [强制色调浏览器实验室](p747-forced-colors/index.html) | 探索研发 | 0.1.0 | 3 |
+| P748 | [禁用字段集表单提交观察台](p748-fieldset-disabled/index.html) | 普通 | 0.1.0 | 1 |
+| P749 | [跳表探测分布](p749-skiplist-probe-lab/index.html) | 探索研发 | 0.1.0 | 3 |
+| P750 | [恰好 k 条边的最小代价游走](p750-exact-k-edge-walk/index.html) | 普通 | 0.1.0 | 1 |
+| P751 | [双不相交子数组最大和](p751-two-disjoint-subarrays/index.html) | 普通 | 0.1.0 | 1 |
+| P752 | [子树颜色频数小并大](p752-subtree-color-frequency/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十六批 · 20261231-dot-46
 
 **16 个新项目独立评审通过；四十六批累计 736 个新项目，另有 1 个历史迁移作品。**
