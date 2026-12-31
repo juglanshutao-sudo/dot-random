@@ -1,0 +1,29 @@
+{
+  "id": "P705",
+  "batch_id": "20261231-dot-45",
+  "path": "p705-dipole-far-field",
+  "title": "电偶极子势：远场与消差",
+  "summary": "比较归一化电偶极子精确势、远场项与相消误差。",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 520,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/browser-tests.txt",
+    "evidence/reference.csv",
+    "evidence/experiment.json",
+    "evidence/oracle-tests.txt"
+  ],
+  "entry_sha256": "f095cce1c31944a777a1633f702a4c28ef383e5c52b92e078e9ceb0e4d95597e"
+}

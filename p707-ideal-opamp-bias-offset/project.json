@@ -1,0 +1,26 @@
+{
+  "id": "P707",
+  "batch_id": "20261231-dot-45",
+  "path": "p707-ideal-opamp-bias-offset",
+  "title": "理想运放：输入偏置与电阻补偿",
+  "summary": "反相理想运放的双输入偏置电流、误差以及匹配条件。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 290,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/unit-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/browser-tests.txt"
+  ],
+  "entry_sha256": "c1cf56f1a652bba489635f38ac26b305e8b7ae3df387f333301d3a4028da7214"
+}

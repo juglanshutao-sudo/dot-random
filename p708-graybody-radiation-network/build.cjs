@@ -1,0 +1,1 @@
+const fs=require('fs');let h=fs.readFileSync('index.in.html','utf8');for(const [tag,f] of [['MODEL','model.js'],['APP','app.js']])h=h.replace('/*'+tag+'*/',()=>fs.readFileSync(f,'utf8'));fs.writeFileSync('index.html',h);
