@@ -1,0 +1,25 @@
+{
+  "id": "P767",
+  "batch_id": "20261231-dot-48",
+  "title": "回文树 Eertree",
+  "summary": "每个不同的回文子串建一个节点，统计全部出现次数",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p767-eertree-palindrome-count",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://arxiv.org/abs/1506.04862",
+    "https://www.sciencedirect.com/science/article/pii/S0195669817301294",
+    "https://www.sciencedirect.com/science/article/pii/S0020019021000892"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "b8dfb9c26baf81797f6f3c4df1637186f55d7fa84190ac0cd8bff34a73c73d30"
+}

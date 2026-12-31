@@ -1,0 +1,25 @@
+{
+  "id": "P768",
+  "batch_id": "20261231-dot-48",
+  "title": "向下路径目标和",
+  "summary": "只统计从祖先走向后代的非空路径，利用 DFS 前缀和频次",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p768-tree-downward-target-sum",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/path-sum-iii/",
+    "https://usaco.guide/silver/prefix-sums",
+    "https://github.com/doocs/leetcode/blob/main/solution/0400-0499/0437.Path%20Sum%20III/README_EN.md"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "e9ca2d72bd11ef10d9c08885084fdbf18983804e9b1f331cdf11a5160b278ae1"
+}

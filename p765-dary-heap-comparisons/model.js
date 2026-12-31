@@ -1,0 +1,6 @@
+function generate(seed,n,mode){if(!Number.isInteger(seed)||seed<0||seed>4294967295||!Number.isInteger(n)||n<1||n>400||!['bulk','mixed','repeat'].includes(mode))throw Error('种子、操作数或负载类型非法');let t=seed>>>0,rng=()=>((t=Math.imul(t,1664525)+1013904223>>>0)>>>8);let ops=[],size=0;for(let i=0;i<n;i++){let push=mode==='bulk'||!size||rng()%100<60;if(push){ops.push({op:'in',key:mode==='repeat'?rng()%5:rng()%1000});size++}else{ops.push({op:'out'});size--}}while(size-- >0)ops.push({op:'out'});return ops}
+function heapRun(ops,d){let a=[],cmp=0,ins=0,ext=0,rows=[],out=[];function less(x,y){cmp++;return x<y}
+for(let q of ops){let old=cmp,v=null;if(q.op==='in'){a.push(q.key);let i=a.length-1;while(i>0){let p=Math.floor((i-1)/d);if(!less(a[i],a[p]))break;[a[i],a[p]]=[a[p],a[i]];i=p}ins+=cmp-old}
+else{if(!a.length)throw Error('空堆取出');v=a[0];out.push(v);let last=a.pop();if(a.length){a[0]=last;let i=0;while(true){let lo=d*i+1;if(lo>=a.length)break;let c=lo;for(let j=lo+1;j<Math.min(lo+d,a.length);j++)if(less(a[j],a[c]))c=j;if(!less(a[c],a[i]))break;[a[c],a[i]]=[a[i],a[c]];i=c}}ext+=cmp-old}rows.push({key:q.key??null,op:q.op,value:v,cmp:cmp-old,total:cmp,size:a.length})}
+return {rows,out,ins,ext,total:cmp}}
+if(typeof module!=='undefined')module.exports={generate,heapRun};

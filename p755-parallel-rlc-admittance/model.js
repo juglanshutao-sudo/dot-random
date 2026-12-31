@@ -1,0 +1,4 @@
+function solve(p){const {r,l,c,x}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![r,l,c,x].every(Number.isFinite)||r<10||r>1000||l<1||l>100||c<1||c>100||x<.1||x>10)throw Error('超出实验范围');
+const L=l*1e-3,C=c*1e-6,w0=1/Math.sqrt(L*C),f0=w0/(2*Math.PI),Q=r*Math.sqrt(C/L),z=v=>{let b=Q*(v-1/v);return [1/Math.hypot(1,b),-Math.atan(b)*180/Math.PI]},v=z(x),a=1/Q,hi=(Math.hypot(a,2)+a)/2,lo=1/hi,omega=w0*x,Yr=1/r,Yi=omega*C-1/(omega*L);
+return {values:[f0,r*v[0],v[1],Q],rows:[['下半功率频率（恒定电流源，Hz）',f0*lo],['上半功率频率（Hz）',f0*hi],['频宽（Hz）',f0*(hi-lo)],['导纳倒数幅值误差（Ω）',Math.abs(r*v[0]-1/Math.hypot(Yr,Yi))]],plot:[v[0],v[1]/90,0],series:[Array.from({length:81},(_,i)=>z(10**((i-40)/40))[0]),Array.from({length:81},(_,i)=>z(10**((i-40)/40))[1]/90)]};}
+if(typeof module!=='undefined')module.exports={solve};

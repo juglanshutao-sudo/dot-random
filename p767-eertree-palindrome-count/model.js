@@ -1,0 +1,6 @@
+function parse(s){let a=Array.from(s);if(a.length>160)throw Error('最多160个Unicode码点');return a}
+function solve(a){let nodes=[{len:-1,link:0,next:new Map,count:0,end:-1},{len:0,link:0,next:new Map,count:0,end:-1}],last=1,trace=[];function extend(v,i,ch){while(i-1-nodes[v].len<0||a[i-1-nodes[v].len]!==ch)v=nodes[v].link;return v}
+for(let i=0;i<a.length;i++){let ch=a[i],v=extend(last,i,ch),fresh=false;if(!nodes[v].next.has(ch)){fresh=true;let len=nodes[v].len+2,id=nodes.length,link=1;if(len>1){let p=extend(nodes[v].link,i,ch);link=nodes[p].next.get(ch)}nodes.push({len,link,next:new Map,count:0,end:i});nodes[v].next.set(ch,id)}last=nodes[v].next.get(ch);nodes[last].count++;trace.push({i,last,fresh})}
+for(let i=nodes.length-1;i>=2;i--)nodes[nodes[i].link].count+=nodes[i].count;let words=nodes.slice(2).map((x,j)=>({id:j+2,len:x.len,link:x.link,count:x.count,text:a.slice(x.end-x.len+1,x.end+1).join('')}));return {words,total:words.reduce((s,x)=>s+x.count,0),trace,nodes}}
+function brute(a){let m=new Map;for(let i=0;i<a.length;i++)for(let j=i;j<a.length;j++){let good=true;for(let l=i,r=j;l<r;l++,r--)if(a[l]!==a[r]){good=false;break}if(good){let s=a.slice(i,j+1).join('');m.set(s,(m.get(s)||0)+1)}}return m}
+if(typeof module!=='undefined')module.exports={parse,solve,brute};

@@ -1,0 +1,25 @@
+{
+  "id": "P765",
+  "batch_id": "20261231-dot-48",
+  "title": "二叉与四叉堆比较次数",
+  "summary": "固定种子插入/取最小序列，分别记录实际键比较次数",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p765-dary-heap-comparisons",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2005/13851ef27b7bcf8cbcf91862f0f53dec_fibheaps.pdf",
+    "https://www.cs.princeton.edu/courses/archive/spr14/cos423/Lectures/HeapsRev2014.pdf",
+    "https://docs.rs/dary_heap/latest/dary_heap/"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "079b6784aad783d639c833932713e8154c87483cd6b81f040f0977b5ede35602"
+}

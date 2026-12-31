@@ -1,0 +1,25 @@
+{
+  "id": "P766",
+  "batch_id": "20261231-dot-48",
+  "title": "最小瓶颈路径",
+  "summary": "不求最小边权总和，而求路径中最大边权最小的路线",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p766-minimax-bottleneck-path",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://link.springer.com/article/10.1007/s10994-022-06270-0",
+    "https://leetcode.com/problems/path-with-minimum-effort/",
+    "https://cp-algorithms.com/graph/dijkstra.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "12db9eaf9b133078eaca5c3328af834643f43f268dd12636b81ff6e7073c2f46"
+}

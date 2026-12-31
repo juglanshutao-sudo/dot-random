@@ -1,0 +1,3 @@
+function solve(p){const {h,th,tv,t}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![h,th,tv,t].every(Number.isFinite)||h<.5||h>2||th<.005||th>.025||tv<.005||tv>.025||Math.abs(t)>2)throw Error('超出实验范围');const A=h,q=t/(2*A),S=2/th+2*h/tv,J=4*A*A/S,theta=t/J,Wh=2*q*q/(2*th),Wv=2*h*q*q/(2*tv),P=2*(1+h);
+return {values:[J,q/th,q/tv,theta],rows:[['恒定剪流 q',q],['截面周长',P],['壁积分能量/长度',Wh+Wv],['宏观扭转能量/长度',.5*t*theta]],plot:[Wh,Wv,Wh+Wv],series:[Array.from({length:81},()=>t===0?0:(q/th)/Math.max(Math.abs(q/th),Math.abs(q/tv))),Array.from({length:81},(_,i)=>{const z=P*i/80;return t===0?0:(q/(z<1||z>=1+h&&z<2+h?th:tv))/Math.max(Math.abs(q/th),Math.abs(q/tv));})]};}
+if(typeof module!=='undefined')module.exports={solve};

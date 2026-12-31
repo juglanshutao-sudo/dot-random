@@ -1,0 +1,4 @@
+function solve(p){const {ratio,frac,er}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![ratio,frac,er].every(Number.isFinite)||ratio<1.1||ratio>10||frac<0||frac>.95||er<1||er>10)throw Error('超出实验范围');
+const K=2*Math.PI*8.8541878128e-12*er,delta=ratio-1,offset=delta*frac,den=f=>2*Math.asinh(Math.sqrt((delta*(1-f)*delta*(1+f))/(4*ratio))),C=f=>K/den(f),c=C(frac),c0=K/Math.log(ratio),raw=K/Math.acosh((ratio*ratio+1-offset*offset)/(2*ratio));
+return {values:[c*1e12,c0*1e12,c/c0,delta*(1-frac)],rows:[['偏心距 / a',offset],['最大间距 / a',delta*(1+frac)],['双曲反函数替代式差（pF/m）',Math.abs(raw-c)*1e12],['同心公式极限差（pF/m）',Math.abs(C(0)-c0)*1e12]],plot:[c*1e12,c0*1e12,0],series:[Array.from({length:81},(_,i)=>C(.95*i/80)/c0),Array.from({length:81},()=>1)]};}
+if(typeof module!=='undefined')module.exports={solve};
