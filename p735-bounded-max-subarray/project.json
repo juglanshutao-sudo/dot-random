@@ -1,0 +1,25 @@
+{
+  "id": "P735",
+  "batch_id": "20261231-dot-46",
+  "title": "受限长度最大子数组",
+  "summary": "在长度下限和上限间寻找最大区间和，查看前缀最小值队列",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p735-bounded-max-subarray",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://cses.fi/problemset/task/1644/",
+    "https://cp-algorithms.com/data_structures/stack_queue_modification.html",
+    "https://usaco.guide/silver/more-prefix-sums"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "f5d2235aa0f69fc637ab18e09c69bfebce2fb91d4e6940e9bf387f0a1d19aad8"
+}

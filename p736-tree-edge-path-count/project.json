@@ -1,0 +1,25 @@
+{
+  "id": "P736",
+  "batch_id": "20261231-dot-46",
+  "title": "树边路径计数",
+  "summary": "批量树路径只标记端点与最近共同祖先，再从叶到根汇总边负载",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p736-tree-edge-path-count",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://codeforces.com/problemset/problem/191/C",
+    "https://cp-algorithms.com/graph/lca_binary_lifting.html",
+    "https://cses.fi/problemset/task/1136/"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "da56981fe0547293c644eda8eae090dc167e61e3b30c054e71895cb75cb62ea3"
+}

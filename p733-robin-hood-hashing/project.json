@@ -1,0 +1,25 @@
+{
+  "id": "P733",
+  "batch_id": "20261231-dot-46",
+  "title": "Robin Hood 哈希探测",
+  "summary": "同一组键，比较线性探测与 Robin Hood 的成功/失败查询探测分布",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p733-robin-hood-hashing",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://xlinux.nist.gov/dads/HTML/robinHoodHashing.html",
+    "https://www.cs.cornell.edu/courses/JavaAndDS/files/hashing_RobinHood.pdf",
+    "https://github.com/Tessil/robin-map/blob/master/include/tsl/robin_hash.h"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "cc4b3a0c08bf0bd3f9301e524ff3069b89015bd2f1bf605039c4fe72cee7addc"
+}

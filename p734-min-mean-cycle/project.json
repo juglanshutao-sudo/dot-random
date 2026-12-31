@@ -1,0 +1,25 @@
+{
+  "id": "P734",
+  "batch_id": "20261231-dot-46",
+  "title": "最小平均环",
+  "summary": "Karp 动态规划与小图简单环穷举，寻找单位边最小平均权重",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p734-min-mean-cycle",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1977/29121.html",
+    "https://www.sciencedirect.com/science/article/pii/0012365X78900110",
+    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.cycles.simple_cycles.html"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "94a356738b0be47571f1529514a5aa73ab3cf327357e1ae466160d76982d5f45"
+}

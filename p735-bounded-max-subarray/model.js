@@ -1,0 +1,4 @@
+function parse(s,l,u){let a=s.trim().split(/[\s,]+/).filter(Boolean);if(!a.length||a.length>120||a.some(t=>!(/^-?\d+$/.test(t))||Math.abs(+t)>10000))throw Error('请输入1–120个±10000整数');if(!Number.isInteger(l)||!Number.isInteger(u)||l<1||u<l||u>a.length)throw Error('长度范围无效');return a.map(Number)}
+function solve(a,l,u){let p=[0];a.forEach(v=>p.push(p.at(-1)+v));let q=[],head=0,best=-Infinity,interval=[],rows=[];for(let r=l;r<=a.length;r++){while(head<q.length&&q[head]<r-u)head++;let i=r-l;while(q.length>head&&p[q.at(-1)]>=p[i])q.pop();q.push(i);let left=q[head],val=p[r]-p[left];if(val>best){best=val;interval=[left,r-1]}rows.push({r,left,val,queue:q.slice(head),best})}return {best,interval,rows,p}}
+function brute(a,l,u){let best=-Infinity;for(let i=0;i<a.length;i++){let s=0;for(let j=i;j<a.length&&j-i+1<=u;j++){s+=a[j];if(j-i+1>=l)best=Math.max(best,s)}}return best}
+if(typeof module!=='undefined')module.exports={parse,solve,brute};

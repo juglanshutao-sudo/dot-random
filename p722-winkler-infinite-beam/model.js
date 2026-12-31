@@ -1,0 +1,4 @@
+function solve(p){const {ei,k,force,x}=Object.fromEntries(Object.entries(p).map(([k,v])=>[k,+v]));if(![ei,k,force,x].every(Number.isFinite)||ei<10||ei>1000||k<1||k>1000||force<1||force>100||Math.abs(x)>20)throw Error('超出实验范围');
+const beta=Math.pow(k/(4*ei),.25),w0=force/(8*ei*beta**3),f=z=>Math.exp(-Math.abs(z))*(Math.cos(Math.abs(z))+Math.sin(Math.abs(z))),u=beta*Math.abs(x),w=w0*f(u),moment=2*ei*beta**2*w0*Math.exp(-u)*(Math.cos(u)-Math.sin(u));let integ=0,n=2000,h=20/n;for(let i=0;i<n;i++)integ+=f((i+.5)*h)*h;integ*=2*k*w0/beta;
+return {values:[w*1000,moment,w0*1000,1/beta],rows:[['地基反力密度 k·w（kN/m）',k*w],['数值总反力（kN）',integ],['载荷 − 总反力（kN）',force-integ],['无量纲距离 βx',beta*x]],plot:[w*1000,w0*1000,0],series:[Array.from({length:81},(_,i)=>f((i-40)/8)),Array.from({length:81},(_,i)=>Math.exp(-Math.abs((i-40)/8))*(Math.cos(Math.abs((i-40)/8))-Math.sin(Math.abs((i-40)/8))))]};}
+if(typeof module!=='undefined')module.exports={solve};

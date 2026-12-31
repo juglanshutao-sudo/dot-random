@@ -1,0 +1,6 @@
+const hash=(x,m)=>((x%m)+m)%m;
+function parse(s,m){let a=s.trim().split(/[\s,]+/).filter(Boolean);if(!Number.isInteger(m)||m<4||m>64||a.length>128||a.some(t=>!(/^-?\d+$/.test(t))||Math.abs(+t)>100000))throw Error('容量或键格式无效');return a.map(Number)}
+function search(t,key,robin){let m=t.length;for(let d=0;d<m;d++){let i=(hash(key,m)+d)%m,x=t[i];if(x===null)return {found:false,probes:d+1,stop:'空槽'};if(x.key===key)return {found:true,probes:d+1,stop:'命中'};if(robin&&x.d<d)return {found:false,probes:d+1,stop:'提前终止'}}return {found:false,probes:m,stop:'整表'} }
+function build(keys,m,robin){const t=Array(m).fill(null),rows=[];let count=0;for(let k of keys){let q=search(t,k,robin);if(q.found){rows.push({key:k,status:'重复',probes:0,swaps:0});continue}if(count===m){rows.push({key:k,status:'满表',probes:0,swaps:0});continue}let x={key:k,d:0},swaps=0,probes=0;for(let i=hash(k,m);;i=(i+1)%m){probes++;if(t[i]===null){t[i]=x;break}if(robin&&x.d>t[i].d){let y=t[i];t[i]=x;x=y;swaps++}x={key:x.key,d:x.d+1}}count++;rows.push({key:k,status:'插入',probes,swaps})}return {t,rows,count}}
+function stats(probes){if(!probes.length)return {mean:0,max:0,variance:0};let mean=probes.reduce((s,x)=>s+x,0)/probes.length;return {mean,max:Math.max(...probes),variance:probes.reduce((s,x)=>s+(x-mean)**2,0)/probes.length}}
+if(typeof module!=='undefined')module.exports={parse,build,search,stats,hash};
