@@ -1,0 +1,5 @@
+# SVG端帽轮廓尺 P666 v0.1.0
+ 真实需求：画线图标/CAD示意时，描边端帽会使可见墨迹超出几何端点；零长度图形也可能因端帽而产生可见点。核实：[MDN stroke-linecap SVG](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-linecap)；[MDN stroke-linecap CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/stroke-linecap)；[MDN SVG fills and strokes](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Fills_and_strokes)。打开 index.html 离线。
+ 原生水平open SVG path从(60,30)到(60+L,30)，3长度0/40/100、3宽8/16/24、3cap butt/round/square，两宽54实际同原点截图。理论butt面积Lw、square=Lw+w²、round=Lw+π(w/2)²；square/round各端延伸w/2，零长度butt无墨迹。原生getTotalLength/computed cap与理论表并列，网页显示真实渲染不伪造读屏。实际截图白背景黑描边：threshold R<128墨迹bbox与coverage sum(255−R)/255 area，raw RGB压缩/未压缩SHA证据。无模糊端帽圆形抗锯齿仅容许小量面积差。限定单水平路径、整数尺寸、无dash/transform，不推广复杂角端/linejoin/别的引擎；不同其它miter/路径形状。
+ V0预写已知帽面积/bbox/域Node测试缺模块；V1模型通过；V2真实SVG两宽各27、54实际像素截图，阈值bbox全部精确/无圆帽面积精确/圆帽覆盖允许有限差，整数原点截图fixture恢复正常页面、双宽实际截图与无横溢出；V3独立Python解压SHA、逐原始像素重算面积bbox/理论误差，零长度原生状态见 evidence/v3-oracle.txt。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

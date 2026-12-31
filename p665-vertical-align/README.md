@@ -1,0 +1,5 @@
+# 行内基线对齐观察台 P665 v0.1.0
+ 真实需求：文字旁inline-block图标和按钮对齐时，baseline不总等同盒底；空盒、文字与overflow可能改变基线。核实：[MDN vertical-align](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/vertical-align)；[MDN inline formatting context](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Inline_layout/Inline_formatting_context)；[MDN line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-height)。打开 index.html 离线。
+ 单行父font16/20/24、line-height32，参考文字Hg后零高inline-block baseline marker；目标inline-block固定宽64高24/48，有空盒、文字visible、文字hidden三模式。内部文字16px/20px与零高marker；目标baseline为有普通文字visible最后一行基线，否则为底边（本例无margin）。vertical-align baseline、8px、−8px、top、bottom，真实行高、父/内标记、盒顶底、实际对齐差额。虚线根据原生父基线绘制；无伪造布局。固定无padding/border、单行、LTR、非替换、无复杂脚本和字体通用保证；不同P411 line-height继承，此处是inline-block baseline行为。
+ V0预写基线选择/偏移与域Node测试缺模块；V1模型通过；V2双宽180真实原生几何，父/子基线与偏移/上下边对齐精确容差，控件即时更新、正常双宽截图无页面溢出；V3独立Python从原始180组按几何差重新计算全部及行高范围见 evidence/v3-oracle.txt。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

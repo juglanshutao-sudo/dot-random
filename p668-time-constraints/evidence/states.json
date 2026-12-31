@@ -1,0 +1,4421 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 1440,
+      "timezone": "Asia/Shanghai",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "60",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 0,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "22:00",
+        "max": "02:00",
+        "step": "900",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 1,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": true,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "09:00",
+        "max": "17:00",
+        "step": "1800",
+        "base": null,
+        "required": true
+      },
+      "actual": {
+        "i": 2,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": true,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": true,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": "12:00:00",
+        "max": "12:01:00",
+        "step": "15",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 3,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "any",
+        "base": null,
+        "required": false
+      },
+      "actual": {
+        "i": 4,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "bad",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "24:00",
+        "value": "",
+        "num": null,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "00:00",
+        "value": "00:00",
+        "num": 0,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "00:15",
+        "value": "00:15",
+        "num": 900000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "00:30",
+        "value": "00:30",
+        "num": 1800000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "01:00",
+        "value": "01:00",
+        "num": 3600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "02:00",
+        "value": "02:00",
+        "num": 7200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "02:15",
+        "value": "02:15",
+        "num": 8100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "12:00",
+        "value": "12:00",
+        "num": 43200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "21:00",
+        "value": "21:00",
+        "num": 75600000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "22:00",
+        "value": "22:00",
+        "num": 79200000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "22:15",
+        "value": "22:15",
+        "num": 80100000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "23:59",
+        "value": "23:59",
+        "num": 86340000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "12:00:15",
+        "value": "12:00:15",
+        "num": 43215000,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": false,
+        "badInput": false,
+        "valid": true
+      }
+    },
+    {
+      "viewport": 320,
+      "timezone": "America/New_York",
+      "config": {
+        "min": null,
+        "max": null,
+        "step": "7",
+        "base": "12:00:01",
+        "required": false
+      },
+      "actual": {
+        "i": 5,
+        "s": "12:00:00.500",
+        "value": "12:00:00.500",
+        "num": 43200500,
+        "valueMissing": false,
+        "rangeUnderflow": false,
+        "rangeOverflow": false,
+        "stepMismatch": true,
+        "badInput": false,
+        "valid": false
+      }
+    }
+  ]
+}

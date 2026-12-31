@@ -1,7 +1,7 @@
 {
   "batch_id": "20261231-dot-42",
   "base_sha": "66ca67410ab59f9087768ebff9e07fe7ac89d816",
-  "status": "planned_not_accepted",
+  "status": "all_16_source_checkpointed_not_accepted",
   "projects": [
     {
       "id": "P657",
@@ -63,19 +63,25 @@
       "id": "P664",
       "title": "复指数环带",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p664-exp-strip",
+      "entry_sha256": "52edc01cceb6b855f5510f2a02c4961272547e68d254b37c11a90eaa31897c50"
     },
     {
       "id": "P665",
       "title": "行内基线对齐观察台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p665-vertical-align",
+      "entry_sha256": "726105aed05275c8da30714df17d027669a10b3721cf4639a35b1cead0d9e911"
     },
     {
       "id": "P666",
       "title": "SVG端帽轮廓尺",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p666-stroke-linecap",
+      "entry_sha256": "996c23aefba309eaa69eff3f0121f700ff2f90d06a4fe5f20a72fcbe1d8b8f0f"
     },
     {
       "id": "P667",
@@ -89,7 +95,9 @@
       "id": "P668",
       "title": "午夜时间约束观察台",
       "exploration": false,
-      "status": "planned_not_accepted"
+      "status": "source_checkpoint_not_accepted",
+      "path": "p668-time-constraints",
+      "entry_sha256": "52809c42df278e846f72517f283b9802fa5a5ee4c2f5404bc70ce7593f72026a"
     },
     {
       "id": "P669",

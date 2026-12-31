@@ -1,0 +1,3 @@
+[project]/p666-stroke-linecap/browser_test.py:13: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  pix=list(im.getdata());assert all(max(x)-min(x)<=1 for x in pix);pts=[(i%iw,i//iw) for i,x in enumerate(pix) if x[0]<128];bbox=[min(x for x,y in pts),min(y for x,y in pts),max(x for x,y in pts)+1,max(y for x,y in pts)+1] if pts else None;area=sum(255-x[0] for x in pix)/255
+54 native SVG cap raster captures, exact bbox and area bound, dual widths PASS
