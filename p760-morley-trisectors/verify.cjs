@@ -1,0 +1,5 @@
+const a=require('assert'),{solve}=require('./core');let seed=760,count=0,mx=0;const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);for(let i=0;i<1000;i++){let P=Array.from({length:3},()=>Array.from({length:2},()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return (seed/4294967296-.5)*50}));let z=solve(P);if(!z.valid)continue;
+// independent law of cosines and law of sines construction from the base lengths
+let angles=P.map((p,j)=>{let a=dist(p,P[(j+1)%3]),b=dist(p,P[(j+2)%3]),c=dist(P[(j+1)%3],P[(j+2)%3]);return Math.acos(Math.max(-1,Math.min(1,(a*a+b*b-c*c)/(2*a*b))))});
+for(let j=0;j<3;j++){let A=P[j],B=P[(j+1)%3],Q=z.points[j],alpha=angles[j]/3,beta=angles[(j+1)%3]/3,L=dist(A,B),wantA=L*Math.sin(beta)/Math.sin(alpha+beta),wantB=L*Math.sin(alpha)/Math.sin(alpha+beta),err=Math.max(Math.abs(dist(A,Q)-wantA),Math.abs(dist(B,Q)-wantB));mx=Math.max(mx,err);a(err<1e-6*Math.max(1,L))}
+for(let s of z.lengths)a(Math.abs(s-z.theory)<1e-7*Math.max(1,z.theory));count++}console.log(count,'independent cosine/sine rules for adjacent ray intersection lengths; max abs',mx)

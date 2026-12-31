@@ -1,0 +1,3 @@
+const a=require('assert'),{solve}=require('./core');function near(x,y,t=1e-8){a(Math.abs(x-y)<=t*Math.max(1,Math.abs(y)),x+' != '+y)}
+for(let p of [[[0,0],[4,0],[0,3]],[[0,0],[4,0],[2,4]],[[0,0],[4,0],[-1,2]],[[0,3],[4,0],[0,0]],[[0,0],[4,0],[2,.001]]]){let z=solve(p);a(z.valid);for(let s of z.lengths)near(s,z.theory);near(z.angles.reduce((a,b)=>a+b,0),Math.PI);a(z.relSpread<1e-7);for(let q of z.innerAngles)near(q,Math.PI/3,1e-6)}
+a(!solve([[0,0],[4,0],[2,0]]).valid);a(!solve([[0,0],[4,0],[2,1e-12]]).valid);a(!solve([[0,0],[Infinity,0],[0,1]]).valid);console.log('right, acute, obtuse, clockwise, thin triangle, angles and length formula, degeneracy')

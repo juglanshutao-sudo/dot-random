@@ -1,0 +1,5 @@
+let s=initial(),history=[],board=document.getElementById('board'),controls=document.getElementById('columns'),st=document.getElementById('status');const name=p=>p===1?'红方':'黄方';function render(){board.innerHTML='';controls.innerHTML='';for(let c=0;c<7;c++){let q=document.createElement('button');q.id='c'+c;q.textContent='↓ '+(c+1);q.disabled=!!(s.winner||s.draw||dropRow(s.b,c)<0);q.setAttribute('aria-label','落到第 '+(c+1)+' 列');q.onclick=()=>act(c);controls.append(q)}
+for(let i=0;i<42;i++){let q=document.createElement('div');q.className='cell '+(s.b[i]===1?'red':s.b[i]===2?'yellow':'')+(s.line.includes(i)?' win':'')+(s.last===i?' last':'');q.id='p'+i;q.textContent=s.b[i]?'●':'·';q.setAttribute('aria-label','第 '+(Math.floor(i/7)+1)+' 行、第 '+(i%7+1)+' 列 '+['空','红','黄'][s.b[i]]);q.onclick=()=>act(i%7);board.append(q)}
+st.textContent=s.draw?'满盘和棋':s.winner?name(s.winner)+'获胜！':name(s.turn)+'落子 · 第 '+(s.ply+1)+' 手'}
+function act(c){let t=step(s,c);if(t){history.push(s);s=t;render()}}
+document.getElementById('undo').onclick=()=>{if(history.length){s=history.pop();render()}};document.getElementById('reset').onclick=()=>{s=initial();history=[];render()};render()

@@ -1,0 +1,2 @@
+const a=require('assert'),{inspect,ray}=require('./core'),levels=require('./levels.json');a.deepEqual(ray(0,3),[5,10,15]);a.deepEqual(ray(15,7),[10,5,0]);a.deepEqual(ray(0,0),[]);
+for(let l of levels){let solutions=[];for(let m=0;m<65536;m++){let b=Array.from({length:16},(_,i)=>(m>>>i)&1);if(!inspect(b,l).length)solutions.push(b.flatMap((v,i)=>v?[i]:[]))}a.deepEqual(solutions,[l.solution]);a(inspect(Array(16).fill(0),l).length)}console.log('4 unique solutions; 262144 masks; eight-ray direction and clue locks')

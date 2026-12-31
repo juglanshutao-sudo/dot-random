@@ -1,0 +1,10 @@
+const $=id=>document.getElementById(id),inputs=['ax','ay','bx','by','cx','cy'],presets={right:[0,0,4,0,0,3],equilateral:[0,0,4,0,2,3.4641016151377544],obtuse:[0,0,4,0,-1,2],flat:[0,0,4,0,2,0]};
+function render(){let vals=inputs.map(id=>$(id).value.trim()?Number($(id).value):NaN),p=[[vals[0],vals[1]],[vals[2],vals[3]],[vals[4],vals[5]]],z=solve(p),svg=$('diagram');if(!z.valid){$('status').textContent=z.reason;$('metrics').textContent='';svg.innerHTML='<text x="300" y="190" text-anchor="middle" fill="#965d40">无有效三角形</text>';return}
+$('status').textContent='每条边两端邻近该边的三等分线相交，D、E、F 形成莫雷三角形。';let X=p.map(a=>a[0]),Y=p.map(a=>a[1]),xmin=Math.min(...X),xmax=Math.max(...X),ymin=Math.min(...Y),ymax=Math.max(...Y),s=300/Math.max(xmax-xmin,ymax-ymin),tx=x=>300+(x-(xmin+xmax)/2)*s,ty=y=>190-(y-(ymin+ymax)/2)*s,poly=a=>a.map(v=>tx(v[0])+','+ty(v[1])).join(' ');
+let h='<polygon points="'+poly(p)+'" fill="#eae0c9" stroke="#3e5557" stroke-width="2"/>';const cols=['#bd7752','#7775aa','#5b9885'];function line(A,B,col){return '<line x1="'+tx(A[0])+'" y1="'+ty(A[1])+'" x2="'+tx(B[0])+'" y2="'+ty(B[1])+'" stroke="'+col+'" stroke-width="1.7"/>'}
+for(let i=0;i<3;i++){h+=line(p[i],z.points[i],cols[i])+line(p[(i+1)%3],z.points[i],cols[i])}
+h+='<polygon points="'+poly(z.points)+'" fill="#71b89a" fill-opacity=".6" stroke="#147d69" stroke-width="2.4"/>';
+function dot(A,name,col){return '<circle cx="'+tx(A[0])+'" cy="'+ty(A[1])+'" r="3" fill="'+col+'"/><text x="'+(tx(A[0])+7)+'" y="'+(ty(A[1])-6)+'" fill="'+col+'">'+name+'</text>'}
+for(let i=0;i<3;i++){h+=dot(p[i],'ABC'[i],'#354c52');h+=dot(z.points[i],'DEF'[i],cols[i])}
+svg.innerHTML=h;const f=x=>x.toExponential(5),d=x=>(x*180/Math.PI).toFixed(4)+'°';$('metrics').textContent='原角 A/B/C：'+z.angles.map(d).join(' / ')+'；三等分：'+z.angles.map(x=>d(x/3)).join(' / ')+'；内三角 D/E/F：'+z.innerAngles.map(d).join(' / ')+'；边 DE/EF/FD：'+z.lengths.map(f).join(' / ')+'；理论边长='+f(z.theory)+'；相对边长极差='+f(z.relSpread)}
+for(let id of inputs)$(id).oninput=render;$('preset').onchange=()=>{presets[$('preset').value].forEach((v,i)=>$(inputs[i]).value=v);render()};render();
