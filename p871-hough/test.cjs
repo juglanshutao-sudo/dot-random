@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let d=C.data(0,0,5);let e=C.edges(d.img,d.n),s=C.vote(e,d.n,180),t=C.vote(e,d.n,10);a.equal(s.peak.theta,0);a.equal(t.peak.theta,0);a(t.count<s.count);console.log('vertical target normal and vote reduction')

@@ -1,0 +1,29 @@
+{
+  "id": "P865",
+  "batch_id": "20261231-dot-55",
+  "path": "p865-gaussian-optical-beam",
+  "title": "高斯光场：波前相位与束宽",
+  "summary": "二维横向近轴数学场的复 q 参数、强度及相位；独立 FFT 对照。",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 189,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-tests.txt",
+    "evidence/experiment.json",
+    "evidence/oracle-tests.txt",
+    "evidence/reference.csv",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt"
+  ],
+  "entry_sha256": "dc36d0349fb5f7bdfca844044d529bded357e151a98e54cc265c44a928b7e987"
+}

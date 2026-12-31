@@ -1,0 +1,27 @@
+{
+  "id": "P866",
+  "batch_id": "20261231-dot-55",
+  "path": "p866-pointmass-principal",
+  "title": "点质量主惯性轴：质心与转向",
+  "summary": "三点质量不等时的质心移动、平行轴与转动惯量方向。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 146,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-tests-before-visual-review.txt",
+    "evidence/browser-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt"
+  ],
+  "entry_sha256": "0604b29ba4cbd09d08fa208fcfb03656ee77445628049625870ff7bd2acf2a90"
+}

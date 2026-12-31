@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let s=C.calc([[0,0],[1,0],[-1,4],[.3,1]]);a(s.valid);a(s.res.every(x=>Math.abs(x)<1e-8));a(!C.calc([[0,0],[1,0],[-1,4],[1,2]]).valid);a(!C.calc([[0,0],[1,0],[-1,4],[.3,0]]).valid);console.log('common point and parallel/concurrent exclusion')

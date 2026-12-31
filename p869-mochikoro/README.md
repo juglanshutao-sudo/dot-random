@@ -1,0 +1,2 @@
+# 方岛相连 · Mochikoro
+原创4关。规则 [Janko](https://www.janko.at/Raetsel/Mochikoro/index.htm)、[Logic Masters India](https://logicmastersindia.com/lmitests/dl.asp?attachmentid=169)、需求 [Logic Masters Deutschland 玩家谜题](https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?chlang=en&id=0005HJ&print=true)。与 Nurimisaki 不同：白岛必须四邻连通矩形，通过角接触整体八邻连通；仅禁黑色2×2，数字区至多一线索，允许无数字矩形。V0缺核心；V1 JS行回溯；V2 Python全部掩码与独立矩形/连通检查；V3离线标色、检查和撤销。python generate.py; node test.cjs; python build.py; CHROME_BIN=... python browser_test.py。

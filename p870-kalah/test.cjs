@@ -1,0 +1,1 @@
+const a=require('assert'),C=require('./core');let s=C.start();a.equal(s.b.reduce((x,y)=>x+y),48);let t=C.play(s,2);a.equal(t.turn,0);a.equal(t.b[6],1);a.equal(t.b[2],0);a.equal(C.play(s,8),null);console.log('starting 48, extra move and invalid opponent pit')

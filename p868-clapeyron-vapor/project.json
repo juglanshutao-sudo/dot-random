@@ -1,0 +1,26 @@
+{
+  "id": "P868",
+  "batch_id": "20261231-dot-55",
+  "path": "p868-clapeyron-vapor",
+  "title": "饱和蒸汽压：潜热近似的偏差",
+  "summary": "无量纲 Clausius–Clapeyron 对比常潜热与线性变潜热。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "author_tested",
+  "review_status": "pending",
+  "tests_passed": 162,
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-tests.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt"
+  ],
+  "entry_sha256": "6f11bf878040dd530caafdb9193980418cfbc1ef69aee0cbe28eb6104888c692"
+}

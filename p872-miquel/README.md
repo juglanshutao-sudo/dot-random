@@ -1,0 +1,3 @@
+# 四圆共点 · Miquel 四线定理
+四线无平行／无三线共点时，四个三线三角形外接圆共点。第一第二圆共有 P12，关于圆心线反射得到另一个共同点，另外两圆验证。实际需求：[Cut-the-knot 动态数学教学](https://cut-the-knot.org/Curriculum/Geometry/Miquel.shtml)；[MathWorld](https://mathworld.wolfram.com/MiquelsTheorem.html) 定理；[UNM几何文献](https://fs.unm.edu/GeometryOrthologicalTriangles.pdf)；[Analytic Projective Geometry](https://files.znu.edu.ua/files/Bibliobooks/Inshi83/0062408.pdf)。演示三条固定非平行线和第四条参数；极端近退化按数值容差拒绝。V0缺核心；V1 共点/平行/共点退化；V2 Python独立线方程/隐式圆方程检查1000随机；V3 双尺寸离线拖动与退化。node test.cjs; python verify.py; python build.py; CHROME_BIN=... python browser_test.py。
+V3 初始构形视觉检查发现 P 点标签拥挤，改用第四线斜率−0.45、截距1.25 的非退化示例；双尺寸实测重新执行。
