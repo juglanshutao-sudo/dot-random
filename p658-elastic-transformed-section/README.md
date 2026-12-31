@@ -1,0 +1,2 @@
+# 复合梁换算截面
+[Missouri S&T composite theory](https://web.mst.edu/jthomas/classes/2211/lessons/composite/theory/index.html) 换算截面中性轴及惯性；[MST two-material beam](https://web.mst.edu/jthomas/classes/2211/lessons/composite/beam_of_two_materials/index.html) 真实教学需求；[Illinois bending](https://mechref.engr.illinois.edu/sol/bending.html) 连续应变与模量换算。区别P420热弯曲，本项无温差且纯机械弯矩。b=E1=1，h1,h2=.2–3，n=.2–10，M±.05归一化。理想粘结、线弹性平截面、无轴力。独立实际截面应力 Simpson 积分验证轴力和弯矩。最大应变>1%给示意提示，无真实设计。

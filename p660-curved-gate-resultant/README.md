@@ -1,0 +1,2 @@
+# 曲面静水压力合力
+[Iowa hydrostatic curved surfaces](https://user.engineering.uiowa.edu/~me_160/2017/lecture_notes/Chapter2/Chapter2-58160-2017.pdf#page=11) 曲面水平投影、竖向液柱；[UT hydrostatics lab](https://caee.webhost.utexas.edu/prof/kinnas/319LAB/Lab/lab%202-HydroStatic%20Forces/Lab2Statics.htm) 圆弧压力方向教学；[Penn State hydrostatics](https://www.me.psu.edu/cimbala/Learning/Fluid/Hydrostatics/applications.htm) 静水压深度基础。区别P100平面闸板，本项四分之一圆柱曲面压力合力。R=.2–3，d0–3，b=.2–3，γ=.5–5归一化；液面为表压零，曲面内侧上方液体，另一侧表压零。圆弧微元法线方向一致径向外。投影/液柱闭式对照独立 Simpson 圆弧积分。非真实闸门设计或安全。

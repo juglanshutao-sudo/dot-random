@@ -1,0 +1,1 @@
+const G=require('./core'),A=require('node:assert/strict');for(let l of require('./levels.json')){let n=0;for(let m=0;m<65536;m++){let a=Array.from({length:16},(_,i)=>i).filter(i=>(m>>i)&1);if(G.valid(l,a)){n++;A.deepEqual(a,l.black)}}A.equal(n,1);A.ok(!G.valid(l,[]))}console.log('PASS independent 262144 full-board masks four unique domino solutions');

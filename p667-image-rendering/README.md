@@ -1,0 +1,5 @@
+# 像素放大显影实验室 P667 v0.1.0（探索）
+ 真实需求：低分辨率像素素材放大时应区分浏览器auto缩放与pixelated偏好，整数和非整数倍率可能有不同像素混色，不宜只按自写插值算法推断真实渲染。核实：[MDN image-rendering](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/image-rendering)；[MDN crisp pixel art](https://developer.mozilla.org/en-US/docs/Games/Techniques/Crisp_pixel_art_look)；[W3C CSS Images Level3工作草案](https://www.w3.org/TR/css-images-3/#the-image-rendering)。打开 index.html 离线。
+ 3原创4×4不透明像素图由Canvas逐源像素生成PNG，实际原生img+CSS image-rendering auto/pixelated缩放至4,8,12,10,14,17,64,67 CSSpx；两宽DPR=1，共96真实同原点截图。计原色板精确的像素数、非色板混合像素数、唯一颜色数、同图同尺寸逐像素两模式差；原始RGB gzip和未压缩SHA。整数pixelated逐像素与最近邻参考匹配，非整数仅报告实际混色和差别，不把pixelated普遍等同nearest或默认auto插值核。网页用户真实img目标尺寸可切换；源图独立16px格示意非实际缩放输出，不伪造读屏。定量见 evidence/v3-oracle.txt。限定3合成PNG、有限尺寸/DPR1和当前Chromium，非通用图像质量/感知研究或算法性能，不同P487自写重建算法。
+ V0先写整数nearest已知位置与域Node测试缺模块失败；V1参考模型与源图生成通过；V2原生96同原点截图、原图及整数pixelated精确参考，实际色板计数、正常位置恢复及双宽真实截图无横溢出；V3独立Python解压SHA、逐RGB统计每份真实图、整数最近邻重构与模式差，量化混色比例。作者测试非独评。
+ 复现 node build.cjs; node --test model.test.cjs; CHROME_BIN=/path/chromium python browser_test.py; python oracle.py。

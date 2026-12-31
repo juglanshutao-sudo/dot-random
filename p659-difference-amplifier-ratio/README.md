@@ -1,0 +1,2 @@
+# 差分放大器的比值失配
+[UCSB difference amp](https://web.ece.ucsb.edu/yuegroup/Teaching/ECE2C/Lectures/LecNote1.pdf#page=10) 共/差模增益分解；[TAMU instrumentation amps](https://people.engr.tamu.edu/rgutier/lectures/iss/iss_l6.pdf#page=5) 匹配误差影响共模；[HMC analysis](https://pages.hmc.edu/ruye/e84/lectures/ch5/node3.html) 典型差分教学。比值 a,b=.2–10，Vcm±3，Vd±2均归一化。理想线性等输入端电位与虚断，独立分压+反相支路KCL校核。匹配时Acm=0、CMRR无限，未引入任意小量门限替代精确零。仅课堂分析非硬件。

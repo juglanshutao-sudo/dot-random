@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "[project]/p657-pendulum-amplitude-period/browser_test.py", line 13, in <module>
+    assert pg.evaluate('document.documentElement.scrollWidth<=innerWidth')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

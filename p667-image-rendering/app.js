@@ -1,0 +1,5 @@
+const $=id=>document.getElementById(id);let record=null;
+for(let s of M.sizes){let o=document.createElement('option');o.value=s;o.textContent=s+'×'+s+' ('+(s/4)+'×)';$('size').append(o)}$('size').value='67';
+function source(p){let c=document.createElement('canvas');c.width=c.height=4;let q=c.getContext('2d');for(let i=0;i<16;i++){q.fillStyle='rgb('+M.palette[M.patterns[p][i]].join(',')+')';q.fillRect(i%4,Math.floor(i/4),1,1)}return c.toDataURL('image/png')}
+function update(){record=null;$('source').replaceChildren();let p=+$('pattern').value,s=+$('size').value,src=source(p);for(let j of M.patterns[p]){let x=document.createElement('span');x.style.background='rgb('+M.palette[j].join(',')+')';$('source').append(x)}for(let mode of ['auto','pixelated']){let e=$(mode);e.src=src;e.style.width=e.style.height=s+'px';e.style.imageRendering=mode}record={p,s};$('status').textContent='源4×4 · 实际目标 '+s+'×'+s+' CSSpx · '+(s%4?'非整数倍率':'整数倍率')+' · devicePixelRatio '+devicePixelRatio}
+$('size').onchange=update;$('pattern').onchange=update;update()

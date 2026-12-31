@@ -1,0 +1,2 @@
+# 非线性单摆的周期误差
+[Oregon State nonlinear pendulum](https://sites.science.oregonstate.edu/~gibsonn/Teaching/MTH323-010W19/Supplements/nonlin-pendulum.pdf#page=3) 椭圆积分与振幅系列；[Cornell computation exercises](https://cac.cornell.edu/myers/teaching/ComputationalMethods/ComputerExercises/Pendulum/index.html) 周期求积需求；[Utah qualifying exam](https://quals.math.utah.edu/questions/1393/) 周期椭圆积分推导。区别P97数值推进能量，本项周期直接积分。0–179.5°，零振幅取极限，分界180°排除。N16/64/256/1024 Simpson，细参考4096；固定48组独立60位mpmath elliptic integral。振幅展开系数为弧度θ；不是一般振幅或真实摆具准确性声明。

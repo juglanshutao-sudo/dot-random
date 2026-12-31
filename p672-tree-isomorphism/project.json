@@ -1,0 +1,24 @@
+{
+  "id": "P672",
+  "batch_id": "20261231-dot-42",
+  "title": "无根树同构",
+  "summary": "剥叶中心和AHU式规范括号编码",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems28",
+  "path": "p672-tree-isomorphism",
+  "references": [
+    "https://www.cs.rpi.edu/~moorthy/Courses/DA/Lectures/Lec17.html",
+    "https://jgrapht.org/javadoc/org.jgrapht.core/org/jgrapht/alg/isomorphism/AHUUnrootedTreeIsomorphismInspector.html",
+    "https://mathweb.ucsd.edu/~sbuss/ResearchWeb/treeisomorphism/paper.pdf"
+  ],
+  "status": "author_tested_pending_review",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ]
+}

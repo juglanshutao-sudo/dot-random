@@ -1,0 +1,1 @@
+const G=require('./core');let a=[];for(let t of [0,15,20,30,45,60,75,90])for(let w of [.6,1.5])for(let noise of [0,2,8])for(let seed of [7,19])a.push(G.run(t,w,noise,seed));console.log(JSON.stringify(a))

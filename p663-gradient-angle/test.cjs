@@ -1,0 +1,1 @@
+const G=require('./core'),A=require('node:assert/strict');for(let t of [0,90]){let q=G.run(t,1.5,0,7);for(let k of ['sobel','scharr'])A.ok(q[k].mean<1e-10&&q[k].samples.length>0)}let q=G.run(20,.6,0,7);A.ok(q.scharr.mean<q.sobel.mean);console.log('PASS axes and finite oblique example');
