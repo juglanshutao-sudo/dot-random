@@ -1,0 +1,29 @@
+PASS 256 native archived rows SHA and exact RGB stats; max observed edge deviation 1.5 differing pairs 96 mixed {('left', True): 0, ('translate', True): 0, ('left', False): 0, ('translate', False): 280}
+320 1 0 20 0 left actual edge deviation 0 mixed 0
+320 1 0 20 0 translate actual edge deviation 0 mixed 0
+320 1 0.25 20.5 0.5 left actual edge deviation 0.25 mixed 0
+320 1 0.25 20.5 0.5 translate actual edge deviation 1.25 mixed 4
+320 1 0.75 20 1.5 left actual edge deviation 0.25 mixed 0
+320 1 0.75 20 1.5 translate actual edge deviation 0.75 mixed 4
+PASS actual offline 320 DPR 1 6 native visible stage scanlines, actual geometry
+320 2 0 20 0 left actual edge deviation 0 mixed 0
+320 2 0 20 0 translate actual edge deviation 0 mixed 0
+320 2 0.25 20.5 0.5 left actual edge deviation 0.5 mixed 0
+320 2 0.25 20.5 0.5 translate actual edge deviation 1.5 mixed 4
+320 2 0.75 20 1.5 left actual edge deviation 0.5 mixed 0
+320 2 0.75 20 1.5 translate actual edge deviation 0.5 mixed 4
+PASS actual offline 320 DPR 2 6 native visible stage scanlines, actual geometry
+1440 1 0 20 0 left actual edge deviation 0 mixed 0
+1440 1 0 20 0 translate actual edge deviation 0 mixed 0
+1440 1 0.25 20.5 0.5 left actual edge deviation 0.25 mixed 0
+1440 1 0.25 20.5 0.5 translate actual edge deviation 1.25 mixed 4
+1440 1 0.75 20 1.5 left actual edge deviation 0.25 mixed 0
+1440 1 0.75 20 1.5 translate actual edge deviation 0.75 mixed 4
+PASS actual offline 1440 DPR 1 6 native visible stage scanlines, actual geometry
+1440 2 0 20 0 left actual edge deviation 0 mixed 0
+1440 2 0 20 0 translate actual edge deviation 0 mixed 0
+1440 2 0.25 20.5 0.5 left actual edge deviation 0.5 mixed 0
+1440 2 0.25 20.5 0.5 translate actual edge deviation 1.5 mixed 4
+1440 2 0.75 20 1.5 left actual edge deviation 0.5 mixed 0
+1440 2 0.75 20 1.5 translate actual edge deviation 0.5 mixed 4
+PASS actual offline 1440 DPR 2 6 native visible stage scanlines, actual geometry

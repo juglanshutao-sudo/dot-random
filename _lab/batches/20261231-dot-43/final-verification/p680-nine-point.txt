@@ -1,0 +1,15 @@
+$ node --test test.cjs
+880 analytic triangle cases, maximum nine point radial error 3.552713678800501e-15
+✔ test.cjs (365.167205ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 400.795242
+
+$ python browser_test.py
+1440 5 presets invalid/recovery
+320 5 presets invalid/recovery

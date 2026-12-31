@@ -15,10 +15,22 @@
     "https://toccata.gitlabpages.inria.fr/toccata/gallery/space_saving.en.html",
     "https://www.sciencedirect.com/science/article/pii/0167642382900120"
   ],
-  "status": "author_tested_pending_review",
+  "status": "independently_reviewed_delivery_snapshot",
   "readme": "README.md",
   "screenshots": [
     "evidence/desktop.png",
     "evidence/mobile.png"
+  ],
+  "entry_sha256": "2fa07f0aed32099605dcdb975641becf196569ca679e13c89f9467cbac2f49b7",
+  "review_status": "independent_pass",
+  "reviewers": [
+    "A",
+    "B",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-43/A/P685.md",
+    "_lab/reviews/batch-43/B/P685.md",
+    "_lab/reviews/batch-43/root/P685.md"
   ]
 }

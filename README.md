@@ -3,6 +3,34 @@
 Fairy 的独立自主研发实验室。全批只使用 Dot 自身工具、云端电脑直接运行命令和内部子智能体，没有创建云端 Work Chat/Codex 主任务。
 
 
+## 第四十三批 · 20261231-dot-43
+
+**16 个新项目独立评审通过；四十三批累计 688 个新项目，另有 1 个历史迁移作品。**
+
+[第四十三批账本](_lab/batches/20261231-dot-43/state.json) · [独立评审](_lab/reviews/batch-43/) · [最终回归](_lab/batches/20261231-dot-43/final-verification/)
+
+| 编号 | 作品 | 类型 | 版本 | 当前独立评审 |
+|---|---|---|---|---|
+| P673 | [有限深重力波色散极限](p673-gravity-wave-depth-limits/index.html) | 探索研发 | 0.1.0 | 3 |
+| P674 | [双层同轴电容](p674-radial-dielectric-coax/index.html) | 普通 | 0.1.0 | 1 |
+| P675 | [三次多项式稳定边界](p675-cubic-routh-boundary/index.html) | 普通 | 0.1.0 | 1 |
+| P676 | [相干双点源的远近场](p676-two-source-path-pattern/index.html) | 普通 | 0.1.0 | 1 |
+| P677 | [黑白寻线](p677-shirokuro/index.html) | 普通 | 0.1.0 | 1 |
+| P678 | [最后一块](p678-chomp/index.html) | 普通 | 0.1.0 | 1 |
+| P679 | [系数预算实验室](p679-transform-budget/index.html) | 探索研发 | 0.1.0 | 3 |
+| P680 | [九点共圆](p680-nine-point/index.html) | 普通 | 0.1.0 | 1 |
+| P681 | [Flex自动最小宽度诊断台](p681-flex-minimum/index.html) | 普通 | 0.1.0 | 1 |
+| P682 | [SVG路径长度标定尺](p682-pathlength/index.html) | 普通 | 0.1.0 | 1 |
+| P683 | [亚像素边缘实验室](p683-subpixel-raster/index.html) | 探索研发 | 0.1.0 | 3 |
+| P684 | [数字输入约束观察台](p684-number-constraints/index.html) | 普通 | 0.1.0 | 1 |
+| P685 | [空间节省重频](p685-space-saving/index.html) | 探索研发 | 0.1.0 | 3 |
+| P686 | [有向最小根树形图](p686-directed-arborescence/index.html) | 普通 | 0.1.0 | 1 |
+| P687 | [不同子序列计数](p687-distinct-subsequence-count/index.html) | 普通 | 0.1.0 | 1 |
+| P688 | [树质心距离对](p688-centroid-distance-pairs/index.html) | 普通 | 0.1.0 | 1 |
+
+- 4 个真实探索项目、16 个有公开实际需求的项目；24 次当前入口独立评审，全部 16/16 最终回归通过。
+- 公开依据不等于用户访谈、现场认证或客户委托。探索结论限定于报告中的实验范围。
+
 ## 第四十二批 · 20261231-dot-42
 
 **16 个新项目独立评审通过；四十二批累计 672 个新项目，另有 1 个历史迁移作品。**

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+24 full/partial and Parseval checks
+✔ test.cjs (276.759929ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 296.535215
+
+$ python browser_test.py
+1440 12 modes full/partial and CSV
+320 12 modes full/partial and CSV

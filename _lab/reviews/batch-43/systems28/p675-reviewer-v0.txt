@@ -1,0 +1,16 @@
+[project]/p675-cubic-routh-boundary/model.js:2
+function calc(a,b,c){if(![a,b,c].every(Number.isFinite)||a<.2||a>5||b<.2||b>5||c<0||c>30)throw Error('输入超范围');let d=a*b-c,tol=1e-10*Math.max(1,a*b,c),status=c===0?'零根临界':Math.abs(d)<=tol?'虚轴临界附近':d>0?'严格稳定':'不稳定',rs=roots(a,b,c);return{a,b,c,d,tol,status,rs,first:d/a}}return{calc}})();if(typeof module!=='undefined')module.exports=RH;
+                                                                                         ^
+
+Error: 输入超范围
+    at calc ([project]/p675-cubic-routh-boundary/model.js:2:96)
+    at Object.<anonymous> ([reviews]/systems28/P675-independent.cjs:1:1186)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.24.0

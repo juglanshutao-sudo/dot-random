@@ -1,0 +1,15 @@
+$ node --test test.cjs
+248 2233 states/transitions exhaustively checked
+✔ test.cjs (314.016294ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 332.230247
+
+$ python browser_test.py
+1440 both wins undo reset sizes
+320 both wins undo reset sizes

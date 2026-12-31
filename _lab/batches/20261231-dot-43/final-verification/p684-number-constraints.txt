@@ -1,0 +1,13 @@
+$ node --test model.test.cjs
+✔ step base (1.963682ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 410.265509
+
+$ python browser_test.py
+190 native assigned validity states and 8 real typed cases PASS

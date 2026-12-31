@@ -1,0 +1,23 @@
+2459282a98c68290e6fe434b33f03f3df1903000ee5db44b6881aa990261bd76  index.html
+PASS 256 archive hashed native scanlines; independent geometry, border CSS observable snap, contiguous visible extent and integer color strip widths; max physical edge delta 1.5
+mixed pixels grouped {(1, 'left', True): 0, (1, 'translate', True): 0, (1, 'left', False): 0, (1, 'translate', False): 168, (2, 'left', True): 0, (2, 'translate', True): 0, (2, 'left', False): 0, (2, 'translate', False): 112} left/translate differed 96 of 128
+1440 1 0 20 0 left edge 0.0 mixed 0
+1440 1 0.25 20.5 0.5 left edge 0.25 mixed 0
+1440 1 0.75 20 1.5 translate edge 0.75 mixed 4
+1440 1 0.5 20.5 1 translate edge 1.0 mixed 4
+1440 PASS DPR1 4 actual position/border/width modes, native pixel scanline bounds/color widths, restored origin | zero page errors/external requests/whole-page overflow
+1440 2 0 20 0 left edge 0.0 mixed 0
+1440 2 0.25 20.5 0.5 left edge 0.5 mixed 0
+1440 2 0.75 20 1.5 translate edge 0.5 mixed 4
+1440 2 0.5 20.5 1 translate edge 1.0 mixed 0
+1440 PASS DPR2 4 actual position/border/width modes, native pixel scanline bounds/color widths, restored origin | zero page errors/external requests/whole-page overflow
+320 1 0 20 0 left edge 0.0 mixed 0
+320 1 0.25 20.5 0.5 left edge 0.25 mixed 0
+320 1 0.75 20 1.5 translate edge 0.75 mixed 4
+320 1 0.5 20.5 1 translate edge 1.0 mixed 4
+320 PASS DPR1 4 actual position/border/width modes, native pixel scanline bounds/color widths, restored origin | zero page errors/external requests/whole-page overflow
+320 2 0 20 0 left edge 0.0 mixed 0
+320 2 0.25 20.5 0.5 left edge 0.5 mixed 0
+320 2 0.75 20 1.5 translate edge 0.5 mixed 4
+320 2 0.5 20.5 1 translate edge 1.0 mixed 0
+320 PASS DPR2 4 actual position/border/width modes, native pixel scanline bounds/color widths, restored origin | zero page errors/external requests/whole-page overflow

@@ -1,0 +1,15 @@
+$ node --test test.cjs
+240 direct frequency and certified interval checks PASS
+✔ test.cjs (286.325533ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 303.204602
+
+$ python browser_test.py
+desktop PASS
+mobile PASS

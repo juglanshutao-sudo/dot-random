@@ -1,135 +1,382 @@
 {
   "batch_id": "20261231-dot-43",
-  "base_sha": "10b6d5225f068ade8afc39f796e093334d2d2800",
-  "status": "all_16_source_checkpointed_not_accepted",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "independent_review_complete_delivery_snapshot",
+  "baseline": "10b6d5225f068ade8afc39f796e093334d2d2800",
+  "runner": "Dot only",
   "projects": [
     {
       "id": "P673",
-      "title": "有限水深重力波色散极限误差",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p673-gravity-wave-depth-limits",
-      "entry_sha256": "4bde365515660088ec5725d11094cb6e0a5633fdd192e42506b6cf7a24d2b725"
+      "author": "engineering28",
+      "title": "有限深重力波色散极限",
+      "summary": "线性重力波 tanh 色散与浅/深水近似误差、相群速度实测",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "4bde365515660088ec5725d11094cb6e0a5633fdd192e42506b6cf7a24d2b725",
+      "entry_blob_sha": "a3601fbb1501437110c7ca172016308c0cd0b41c",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/A/P673.md",
+        "_lab/reviews/batch-43/B/P673.md",
+        "_lab/reviews/batch-43/root/P673.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P674",
-      "title": "双层同轴电容的径向场与能量",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p674-radial-dielectric-coax",
-      "entry_sha256": "2492fb3a85b919bcbd19a03995f06d3867a1fc04532380f878d0b6dc34103ca8"
+      "author": "engineering28",
+      "title": "双层同轴电容",
+      "summary": "同轴圆柱两径向介质层的 D、E、电势降及储能",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "2492fb3a85b919bcbd19a03995f06d3867a1fc04532380f878d0b6dc34103ca8",
+      "entry_blob_sha": "e127af2c6dda794bef96dda96a5a7086ab916c5e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/systems28/P674.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P675",
-      "title": "三次多项式 Routh–Hurwitz 稳定边界",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p675-cubic-routh-boundary",
-      "entry_sha256": "aae7df1df9bfe92e3861e583a7d67b00998cbe03a47fa67637a85b571cb1a02f"
+      "author": "engineering28",
+      "title": "三次多项式稳定边界",
+      "summary": "抽象三次实多项式 Routh–Hurwitz 判据、根平面与临界",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "aae7df1df9bfe92e3861e583a7d67b00998cbe03a47fa67637a85b571cb1a02f",
+      "entry_blob_sha": "0fcc03d2ff7767eab9695fb6554cf6b2894f6569",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "systems28"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/systems28/P675.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P676",
-      "title": "双点相干声源精确近场与远场",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p676-two-source-path-pattern",
-      "entry_sha256": "093fd87b2479952a390b073a64a5f638f3b72257b790db7b69e68f536edb24a5"
+      "author": "engineering28",
+      "title": "相干双点源的远近场",
+      "summary": "两球面点源的精确路径和远场差程近似，归一化角向强度",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "093fd87b2479952a390b073a64a5f638f3b72257b790db7b69e68f536edb24a5",
+      "entry_blob_sha": "f5d0b5a74559dd603f971ce4f0d9ed58ea575939",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/root/P676.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P677",
-      "title": "黑白连线",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p677-shirokuro",
-      "entry_sha256": "0934d515038f0ad357fac5e4685d7a620c8e113b5dc0d275ad25dbaa43991436"
+      "author": "visual28",
+      "title": "黑白寻线",
+      "summary": "Shirokuro 黑白直连唯一解原创关卡",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "0934d515038f0ad357fac5e4685d7a620c8e113b5dc0d275ad25dbaa43991436",
+      "entry_blob_sha": "31e96489091d15b550d00d4e364b57424f9452cd",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/A/P677.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P678",
-      "title": "毒巧克力",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p678-chomp",
-      "entry_sha256": "f379e06b02576d1cd0a35f40207b3692f4aa20213c2cc1ce41c7143f740bd156"
+      "author": "visual28",
+      "title": "最后一块",
+      "summary": "Chomp 毒巧克力双人组合博弈",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "f379e06b02576d1cd0a35f40207b3692f4aa20213c2cc1ce41c7143f740bd156",
+      "entry_blob_sha": "07350916392f883f6b2ba56f33caccb9e7dc6530",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/A/P678.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P679",
-      "title": "DCT/Haar等预算重建",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p679-transform-budget",
-      "entry_sha256": "9083c01c21c052d563448e7ca9713b5fe65729405dc3bc51b3eaff2446bb4cff"
+      "author": "visual28",
+      "title": "系数预算实验室",
+      "summary": "DCT 与 Haar 正交基等系数预算重建实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "9083c01c21c052d563448e7ca9713b5fe65729405dc3bc51b3eaff2446bb4cff",
+      "entry_blob_sha": "bd431f1d25ed9fbdcbc435a46fbff1804919fb0f",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/A/P679.md",
+        "_lab/reviews/batch-43/B/P679.md",
+        "_lab/reviews/batch-43/root/P679.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P680",
-      "title": "九点圆与欧拉线",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p680-nine-point",
-      "entry_sha256": "ce8f7dad6b8e05cefdaa0c82572ee14d55f0db9731794c7cc6294b8b85ea913c"
+      "author": "visual28",
+      "title": "九点共圆",
+      "summary": "三角形九点圆及欧拉线交互几何",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "ce8f7dad6b8e05cefdaa0c82572ee14d55f0db9731794c7cc6294b8b85ea913c",
+      "entry_blob_sha": "aacbe1e23e125bbeafd70c91568e1a0df6a1ad6d",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "A"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/A/P680.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P681",
-      "title": "Flex自动最小宽度诊断台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p681-flex-minimum",
-      "entry_sha256": "94228107de141d1f31ed6fddb390fe0b1e8f7e2b83f2d892aa335328713e44f3"
+      "author": "utility28",
+      "title": "Flex自动最小宽度诊断台",
+      "summary": "原生长词Flex自动最小宽度与overflow几何诊断",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "94228107de141d1f31ed6fddb390fe0b1e8f7e2b83f2d892aa335328713e44f3",
+      "entry_blob_sha": "93857277e956417ce5423429ef254162831395dc",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/B/P681.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P682",
-      "title": "SVG路径长度标定尺",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p682-pathlength",
-      "entry_sha256": "7543c0100a3834e1f4d5f4992d61a04b9069e6d33bb751e5752e040e6864c3e9"
+      "author": "utility28",
+      "title": "SVG路径长度标定尺",
+      "summary": "原生SVG pathLength标定与虚线实际几何及像素",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "7543c0100a3834e1f4d5f4992d61a04b9069e6d33bb751e5752e040e6864c3e9",
+      "entry_blob_sha": "4a36bac1b3b53d499c9b166221c4615d08a60296",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/B/P682.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P683",
-      "title": "亚像素边缘实验室",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p683-subpixel-raster",
-      "entry_sha256": "2459282a98c68290e6fe434b33f03f3df1903000ee5db44b6881aa990261bd76"
+      "author": "utility28",
+      "title": "亚像素边缘实验室",
+      "summary": "DPR1/2原生小数定位与边框真实扫描线像素实验",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "研究探索",
+      "entry_sha256": "2459282a98c68290e6fe434b33f03f3df1903000ee5db44b6881aa990261bd76",
+      "entry_blob_sha": "6cc553057cb52f9b1cde05420b54104c0ad78f7e",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/A/P683.md",
+        "_lab/reviews/batch-43/B/P683.md",
+        "_lab/reviews/batch-43/root/P683.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P684",
-      "title": "数字输入约束观察台",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p684-number-constraints",
-      "entry_sha256": "e51dae5dc51671eab9358c10bf52fb4bf044124b598013694468c4061b7b5523"
+      "author": "utility28",
+      "title": "数字输入约束观察台",
+      "summary": "原生number输入步基、约束标志与实际键入badInput",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "效率工具",
+      "entry_sha256": "e51dae5dc51671eab9358c10bf52fb4bf044124b598013694468c4061b7b5523",
+      "entry_blob_sha": "5dfcef93d2305d091cbf1ac5ea187ff24e9a6e82",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/B/P684.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P685",
-      "title": "SpaceSaving估计与MG有限流比较",
-      "exploration": true,
-      "status": "source_checkpoint_not_accepted",
       "path": "p685-space-saving",
-      "entry_sha256": "2fa07f0aed32099605dcdb975641becf196569ca679e13c89f9467cbac2f49b7"
+      "author": "systems28",
+      "title": "空间节省重频",
+      "summary": "SpaceSaving与Misra–Gries的频数区间及漂移样本",
+      "version": "0.1.0",
+      "exploration": true,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "2fa07f0aed32099605dcdb975641becf196569ca679e13c89f9467cbac2f49b7",
+      "entry_blob_sha": "973c951f4aec2ae80140dfa09f0f46dd74983cc7",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 3,
+      "reviewers": [
+        "A",
+        "B",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/A/P685.md",
+        "_lab/reviews/batch-43/B/P685.md",
+        "_lab/reviews/batch-43/root/P685.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P686",
-      "title": "有向最小根树形图",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p686-directed-arborescence",
-      "entry_sha256": "d586b8050043d907d3a912427023a68b9bf8573d85ee164ebe00e6ba7dca0ab8"
+      "author": "systems28",
+      "title": "有向最小根树形图",
+      "summary": "Chu–Liu Edmonds环收缩及原始选边恢复",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "d586b8050043d907d3a912427023a68b9bf8573d85ee164ebe00e6ba7dca0ab8",
+      "entry_blob_sha": "bc007b2928a9abaf76cbfdf9cd6bc318f7469259",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/B/P686.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P687",
-      "title": "不同子序列计数",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p687-distinct-subsequence-count",
-      "entry_sha256": "81ce1f94d15c3a87f0d36291c9913595fca7d812099ef37faa5fbc49eef3218f"
+      "author": "systems28",
+      "title": "不同子序列计数",
+      "summary": "重复码点去重的BigInt精确子序列计数",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "81ce1f94d15c3a87f0d36291c9913595fca7d812099ef37faa5fbc49eef3218f",
+      "entry_blob_sha": "3d1cf0643be3e655c779617d8f9bf1d95a48f8bf",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/B/P687.md"
+      ],
+      "historical_review_reports": []
     },
     {
       "id": "P688",
-      "title": "树质心分治距离对",
-      "exploration": false,
-      "status": "source_checkpoint_not_accepted",
       "path": "p688-centroid-distance-pairs",
-      "entry_sha256": "4ed3f39df8948e4278305df7885bd4dbb9193e31ccf2ada366bbb6e63a9fe374"
+      "author": "systems28",
+      "title": "树质心距离对",
+      "summary": "质心分治跨支距离和双指针计数及独立BFS核验",
+      "version": "0.1.0",
+      "exploration": false,
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "4ed3f39df8948e4278305df7885bd4dbb9193e31ccf2ada366bbb6e63a9fe374",
+      "entry_blob_sha": "e48f83e35c7cce9b9a897e12164dc52d0fe8c6e3",
+      "status": "独立评审通过｜主分支交付快照",
+      "review_minimum": 1,
+      "reviewers": [
+        "B"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-43/B/P688.md"
+      ],
+      "historical_review_reports": []
     }
-  ]
+  ],
+  "review_count": 24,
+  "exploration_count": 4,
+  "demand_count": 16,
+  "verification": "16/16 final release project scripts passed; exact entry SHA matched current independent reviews"
 }
