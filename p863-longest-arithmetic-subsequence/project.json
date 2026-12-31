@@ -1,0 +1,25 @@
+{
+  "id": "P863",
+  "batch_id": "20261231-dot-54",
+  "title": "最长等差子序列重建",
+  "summary": "不限公差，保留输入顺序，从差值状态追溯一条最长见证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p863-longest-arithmetic-subsequence",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/longest-arithmetic-subsequence/",
+    "https://leetcode.com/problems/arithmetic-slices-ii-subsequence/",
+    "https://www.cs.toronto.edu/~vassos/c73-notes/Notes.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "c4d72938c678cc95e0319918f30e0683e0fe1016b9aafef6435d6888c070887b"
+}

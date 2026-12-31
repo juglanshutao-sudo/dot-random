@@ -1,0 +1,2 @@
+function solve(a){if(!a.length||a.length>96||a.some(x=>!Number.isInteger(x)||Math.abs(x)>10000))throw Error('1–96个±10000整数');let dp=a.map(()=>new Map()),best={len:1,i:0,d:null};for(let i=0;i<a.length;i++)for(let j=0;j<i;j++){let d=a[i]-a[j],len=(dp[j].get(d)?.len||1)+1;if(len>(dp[i].get(d)?.len||0)){dp[i].set(d,{len,prev:j});if(len>best.len)best={len,i,d}}}let seq=[best.i],i=best.i;while(dp[i].has(best.d)){i=dp[i].get(best.d).prev;seq.unshift(i)}return {...best,seq,dp}}
+if(typeof module!=='undefined')module.exports={solve};

@@ -20,7 +20,7 @@
     },
     {
       "id": "P851",
-      "title": "串联互感线圈",
+      "title": "理想电阻双端口 T/π 参数矩阵",
       "status": "pending",
       "exploration": false
     },
@@ -81,26 +81,34 @@
     {
       "id": "P861",
       "title": "Front coding",
-      "status": "pending",
-      "exploration": true
+      "status": "author_frozen_pending_review",
+      "exploration": true,
+      "path": "p861-front-coded-dictionary",
+      "entry_sha256": "823cf48e80b6c8f8f5e99d885090d5e7ade1d36d7bd5705718ccfe465e9ccc71"
     },
     {
       "id": "P862",
       "title": "LIS计数",
-      "status": "pending",
-      "exploration": false
+      "status": "author_frozen_pending_review",
+      "exploration": false,
+      "path": "p862-lis-index-count",
+      "entry_sha256": "09a19f8019c27d72d2c267eb10bfe74a8fab54a5e865d7c57be14e1ec5aee6ca"
     },
     {
       "id": "P863",
       "title": "等差子序列",
-      "status": "pending",
-      "exploration": false
+      "status": "author_frozen_pending_review",
+      "exploration": false,
+      "path": "p863-longest-arithmetic-subsequence",
+      "entry_sha256": "c4d72938c678cc95e0319918f30e0683e0fe1016b9aafef6435d6888c070887b"
     },
     {
       "id": "P864",
       "title": "定额树独立集",
-      "status": "pending",
-      "exploration": false
+      "status": "author_frozen_pending_review",
+      "exploration": false,
+      "path": "p864-tree-exact-k-independent",
+      "entry_sha256": "71d051394b01dfa26768de18ddd12aa08e36bd7c5bac6d6c2505bc2c2ee6edd4"
     }
   ]
 }

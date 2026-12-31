@@ -1,0 +1,25 @@
+{
+  "id": "P862",
+  "batch_id": "20261231-dot-54",
+  "title": "最长上升子序列计数",
+  "summary": "严格上升，按索引区分同值序列；BigInt 精确计数及见证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p862-lis-index-count",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+    "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html",
+    "https://www.cs.toronto.edu/~vassos/c73-notes/Notes.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "09a19f8019c27d72d2c267eb10bfe74a8fab54a5e865d7c57be14e1ec5aee6ca"
+}

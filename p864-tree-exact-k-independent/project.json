@@ -1,0 +1,25 @@
+{
+  "id": "P864",
+  "batch_id": "20261231-dot-54",
+  "title": "树上定额独立选点",
+  "summary": "恰选 k 个互不相邻顶点，使总权最大：树 DP 卷积 + 见证",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "author": "Dot / systems45",
+  "path": "p864-tree-exact-k-independent",
+  "readme": "README.md",
+  "screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "references": [
+    "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/IntractabilityIII-2x2.pdf",
+    "https://courses.grainger.illinois.edu/cs374al1/fa2026/lectures/tree-dynamic-programming.html",
+    "https://www.cs.cmu.edu/~15451-f24/lectures/lecture09-slides.pdf"
+  ],
+  "status": "author_candidate",
+  "entry_sha256": "71d051394b01dfa26768de18ddd12aa08e36bd7c5bac6d6c2505bc2c2ee6edd4"
+}

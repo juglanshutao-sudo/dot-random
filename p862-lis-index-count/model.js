@@ -1,0 +1,2 @@
+function solve(a){if(!a.length||a.length>128||a.some(x=>!Number.isInteger(x)||Math.abs(x)>10000))throw Error('1–128个±10000整数');let n=a.length,L=Array(n).fill(1),C=Array(n).fill(1n),p=Array(n).fill(-1);for(let i=0;i<n;i++)for(let j=0;j<i;j++)if(a[j]<a[i]){if(L[j]+1>L[i]){L[i]=L[j]+1;C[i]=C[j];p[i]=j}else if(L[j]+1===L[i])C[i]+=C[j]}let len=Math.max(...L),count=0n,end=L.indexOf(len),seq=[];for(let i=0;i<n;i++)if(L[i]===len)count+=C[i];for(let i=end;i>=0;i=p[i])seq.unshift(i);return {len,count,seq,L,C,p}}
+if(typeof module!=='undefined')module.exports={solve};
