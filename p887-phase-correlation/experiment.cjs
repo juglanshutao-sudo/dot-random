@@ -1,0 +1,3 @@
+const C=require('./core.js'),n=16;let results=[];for(let kind of ['texture','spot','periodic','flat'])for(let noise of [0,.2,.4,.8,1.2]){let phase=0,direct=0,ambiguousP=0,ambiguousD=0,err=0;
+for(let s=1;s<=32;s++){let a=C.pattern(n,kind,s*13),dx=s*7%16-8,dy=s*3%16-8,b=C.shift(a,n,dx,dy,1.4,.1,noise,s*97);let p=C.correlate(a,b,n),d=C.direct(a,b,n);phase+=p.ties===1&&!p.flat&&p.best.dx===dx&&p.best.dy===dy;direct+=d.ties===1&&!d.flat&&d.best.dx===dx&&d.best.dy===dy;ambiguousP+=p.ties>1;ambiguousD+=d.ties>1;err=Math.max(err,...p.raw.map((x,i)=>Math.abs(x-d.surface[i])));}
+results.push({kind,noise,phase,direct,ambiguousP,ambiguousD,err})}console.log(JSON.stringify(results,null,2));

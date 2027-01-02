@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'), C=require('./core.js'), L=require('./levels.json');
+for(const level of L){const solutions=C.solve(level,2);assert.equal(solutions.length,1,level.name);assert.equal(C.validate(level,solutions[0].black,solutions[0].edges).ok,true);assert.equal(C.validate(level,solutions[0].black,[]).ok,false);assert.equal(C.validate(level,[0,1],solutions[0].edges).ok,false);assert.equal(C.validate(level,solutions[0].black,[...solutions[0].edges,'0:99']).ok,false);console.log(level.name,'unique',solutions[0].black,solutions[0].edges.length)}
+assert.equal(C.solve({n:2,clues:{}},2).length,1);assert.equal(C.solve({n:2,clues:{0:4}},2).length,0);console.log('puzzle enumeration and malformed inputs pass')

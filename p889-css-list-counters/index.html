@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>编号次序 · CSS 列表计数器实验</title>
+<style>
+:root{color-scheme:light;--ink:#21343d;--paper:#faf6ec;--rule:#bbbdac;--signal:#984027}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:28px clamp(14px,4vw,60px)}header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--ink);gap:16px;padding-bottom:20px}h1{font:700 clamp(29px,4vw,46px)/1.1 Georgia,"Noto Serif CJK SC",serif;margin:8px 0}h2{font-size:17px;margin:0 0 12px}header>div:last-child{font:700 13px/1.3 monospace;text-align:right;color:var(--signal)}.deck{margin:7px 0 0;max-width:65ch}.settings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0;border-bottom:1px solid var(--rule);padding-bottom:20px}label{display:block;font-size:13px;font-weight:600}select,input[type=number]{width:100%;font:inherit;background:#fffdf6;color:var(--ink);border:1px solid var(--rule);padding:9px 8px;border-radius:0;min-height:42px}input[type=checkbox]{accent-color:var(--signal);width:17px;height:17px;vertical-align:middle}small{display:block;color:#586267}.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}.paper{border-top:1px solid var(--rule);padding-top:12px;min-width:0}.paper h2 span{color:var(--signal);font-family:monospace;margin-right:8px}.tape{list-style-position:inside;padding:0;margin:0;background:#fffdf6;min-height:100px;border:1px solid var(--rule);font:16px/1.3 monospace;color:var(--ink)}.tape li{padding:12px 10px;border-bottom:1px solid #e2dfd6;min-height:46px;display:list-item}.tape li:last-child{border-bottom:0}.tape li::marker{color:var(--signal);font-weight:bold;content:counter(list-item) ". "}.tape.oracle li::marker{content:attr(data-expect) ". "}.caption{color:#586267;font-size:12px;line-height:1.6;margin-top:10px}.callout{border-left:4px solid var(--signal);padding:12px;margin:20px 0;background:#f0e8d8}code,pre{font:13px/1.6 monospace}pre{background:#f2eee4;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-top:1px solid var(--rule)}footer{border-top:1px solid var(--rule);padding-top:10px;font-size:12px;color:#586267}a{color:#7e3020}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--signal);outline-offset:2px}@media(max-width:620px){header{align-items:flex-start}header>div:last-child{max-width:65px}.settings{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pair{gap:8px}.tape{font-size:13px}.tape li{padding:9px 6px;min-height:38px}.paper h2{font-size:14px}.caption{font-size:11px}}
+</style>
+<main>
+<header><div><small>浏览器原生行为 / 01</small><h1>编号次序</h1><p class="deck">同一张清单，为什么可以从 7 到 3，或突然跳到 20？对照原生 <code>::marker</code> 与独立计算序列。</p></div><div>CSS<br>LIST-ITEM<br>LAB</div></header>
+<section class="settings" aria-label="计数设置">
+<label>机制<select id="mode"><option value="normal">HTML 正序</option><option value="reverse">HTML reversed</option><option value="css">CSS 自定义步长</option></select></label>
+<label>项目数<input id="n" type="number" min="2" max="7" value="5"></label>
+<label>首值 / reset 初始值<input id="start" type="number" min="-15" max="30" value="7"></label>
+<label><input id="auto" type="checkbox"> reversed 自动首值<small>按清单项目数计数</small></label>
+<label>CSS 步长<input id="step" type="number" min="-5" max="5" value="2" disabled></label>
+<label>HTML 跳号位置<input id="jump" type="number" min="0" max="7" value="3"><small>0 表示不跳号</small></label>
+<label>跳号目标（li value）<input id="value" type="number" min="-30" max="30" value="20"></label>
+</section>
+<div class="pair"><section class="paper"><h2><span>01</span>原生列表</h2><div id="native"></div><p class="caption">浏览器绘制的 marker，非 JS 注入数字。</p></section><section class="paper"><h2><span>02</span>独立预测</h2><div id="expected"></div><p class="caption">纯整数步进模型，使用字面量 marker 并排展示。</p></section></div>
+<p class="callout" id="summary" aria-live="polite"></p>
+<h2>规则输入，直接观察</h2><pre id="snip"></pre>
+<p class="caption">本实验限定同一层级、可见、始终为 <code>display:list-item</code> 的项目。浏览器 CSSOM 的 <code>getComputedStyle(li, "::marker").content</code> 返回生成内容表达式，而不是求值后的数字；右栏是模型预测，肉眼和渲染截图才是原生数字的直接证据。CSS 显式 reset 是计数器初始值，首项再 increment；HTML start 是首项显示值。HTML value 只用于 HTML 模式。</p>
+<footer>参考规范： <a href="https://www.w3.org/TR/css-lists-3/">CSS Lists 3</a> · <a href="https://html.spec.whatwg.org/multipage/rendering.html">HTML Rendering</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Counter_styles/Using_counters">Using CSS counters</a></footer>
+</main><script src="model.js"></script><script>
+const $=id=>document.getElementById(id);
+const labels=['甲 · 读取','乙 · 校正','丙 · 核验','丁 · 归档','戊 · 发布','己 · 追踪','庚 · 回溯'];
+const integer=(id,low,high,fallback)=>{let n=Number($(id).value);return $(id).value!==''&&Number.isFinite(n)?Math.max(low,Math.min(high,Math.trunc(n))):fallback};
+function render(){
+ const mode=$('mode').value,n=integer('n',2,7,5),automatic=mode==='reverse'&&$('auto').checked;
+ const start=automatic?null:integer('start',-15,30,1),step=integer('step',-5,5,1),jump=Math.min(n,integer('jump',0,7,0)),value=integer('value',-30,30,0);
+ $('auto').disabled=mode!=='reverse';$('start').disabled=automatic;$('step').disabled=mode!=='css';$('jump').disabled=$('value').disabled=mode==='css';
+ const q={mode,n,start,step,jump,value},expected=labModel.predict(q);
+ const native=document.createElement('ol'),oracle=document.createElement('ol');
+ native.className='tape';oracle.className='tape oracle';
+ if(mode==='reverse')native.reversed=true;
+ if(mode!=='css'&&start!==null)native.start=start;
+ if(mode==='css')native.style.counterReset='list-item '+start;
+ for(let i=0;i<n;i++){let a=document.createElement('li'),b=document.createElement('li');a.textContent=b.textContent=labels[i];if(mode==='css')a.style.counterIncrement='list-item '+step;else if(jump===i+1)a.value=value;b.dataset.expect=expected[i];native.append(a);oracle.append(b)}
+ $('native').replaceChildren(native);$('expected').replaceChildren(oracle);
+ $('summary').textContent=mode==='css'?'规则预计：每项先加 '+step+'，第一项 '+start+' + ('+step+') = '+expected[0]+'。':'规则预计：'+expected.join(' → ')+'。原生列表由浏览器自行计数。';
+ $('snip').textContent=mode==='css'?'ol { counter-reset: list-item '+start+'; }\nli { counter-increment: list-item '+step+'; }\nli::marker { content: counter(list-item) ". "; }':'<ol'+(mode==='reverse'?' reversed':'')+(start===null?'':' start="'+start+'"')+'>\n  '+(jump?'第 '+jump+' 项：<li value="'+value+'">…</li>':'<li>…</li>')+'\n</ol>';
+ window.numberingState={q,expected};
+}
+document.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',render));render();
+</script></html>

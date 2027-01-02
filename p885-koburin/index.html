@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>黑格巡线</title><style>
+*{box-sizing:border-box}body{margin:0;background:#ebeadf;color:#243e38;font-family:system-ui,"Noto Sans CJK SC",sans-serif;line-height:1.5}main{max-width:1060px;margin:auto;padding:clamp(15px,3vw,38px)}header{border-bottom:2px solid #3a6b61;padding-bottom:18px;margin-bottom:20px}h1{font-size:clamp(30px,6vw,62px);letter-spacing:-.05em;margin:0;font-weight:850}header p{margin:0;font-size:13px;letter-spacing:.10em;color:#466d65}h2{margin:0;font-size:19px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,330px);gap:24px;align-items:start}.boardwrap{background:#f7f6e9;padding:18px;border:1px solid #a9b4a5}.board{position:relative;max-width:580px;margin:auto;aspect-ratio:1;display:grid;gap:0;border:2px solid #345b50}.board button{border:0;border-right:1px solid #9bafa0;border-bottom:1px solid #9bafa0;border-radius:0;background:#f6f7e9;min-width:0;min-height:0;padding:0;color:#345b50;text-align:center;font-weight:800;font-size:clamp(15px,3vw,26px);position:relative}.board button.clue{background:#d6e1c9;border-radius:0;color:#2a584b}.board button.black{background:#26433a}.board button.selected{outline:4px solid #ee9e5a;outline-offset:-5px}.board button:focus-visible{outline:3px solid #a9492a;outline-offset:-3px;z-index:3}#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.mode,.row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.row button,.mode button,#levels button{border:1px solid #8eaaa1;background:#f9f9ef;border-radius:3px;padding:10px 12px;min-height:40px;font-size:14px;color:#25463d;font-weight:650;cursor:pointer}.row button:hover,.mode button:hover,#levels button:hover{background:#dce8d2}.mode button[aria-pressed=true],#levels button[aria-current=true]{background:#254b41;color:white;border-color:#254b41}aside{background:#d9e6d4;padding:18px;border-top:4px solid #355d52}aside p{margin:8px 0;font-size:14px}aside ol{padding-left:20px;margin:8px 0;font-size:14px}#levels{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.status{font-size:15px;border-left:4px solid #a05b33;background:#fff8e7;padding:12px;min-height:65px}.progress{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0;color:#315e52;font-size:13px}.progress b{font-size:25px;color:#25463d}footer{border-top:1px solid #b8c6b6;margin-top:24px;padding-top:12px;font-size:12px;color:#466d65}@media(max-width:700px){.layout{grid-template-columns:1fr;gap:14px}.boardwrap{padding:8px}aside{padding:13px}.row button,.mode button,#levels button{padding:8px;min-height:42px}}button{touch-action:manipulation}
+</style><main><header><p>格路工坊 / KOBURIN · 01—04</p><h1>黑格巡线</h1><div>黑格隔开，余下道路必须合成一条环。</div></header><div class="layout"><section><div id="levels" aria-label="关卡"></div><div class="mode"><button id="ink" aria-pressed="true">■ 黑格</button><button id="line" aria-pressed="false">━ 连线</button></div><div class="boardwrap"><div class="board" id="board" aria-label="谜题棋盘"></div></div><div class="progress"><span>黑格 <b id="bc">0</b></span><span>线段 <b id="ec">0</b></span><span>线索满足 <b id="cc">0</b></span></div><div class="row"><button id="undo">撤销</button><button id="hint">提示下一笔</button><button id="reset">清空</button><button id="check">核对</button></div><div id="status" class="status" role="status">先标黑格，或切到连线模式试着铺路。</div></section><aside><h2>一个闭环的三条规则</h2><ol><li>数字格不可染黑，也不走线。数字是上下左右相邻黑格数量。</li><li>黑格不相邻（对角允许）。</li><li>其余每个格子的中心必须有两条线，且全部白格在唯一的闭环上。</li></ol><p><b>操作：</b>黑格模式点格子染黑或恢复；连线模式依次点相邻白格，添加或擦除连接。提示会修正一项错误标记或加一笔必需连线。</p><p>四个原创题目均经过枚举完整解、去除反向环的重复计数验证；每题只存在一个黑格及环的组合。当前界面不会自动替你完成。</p></aside></div><footer>数字=邻黑格数 · 线段=正交相邻中心 · 本地离线 · 原创关卡</footer></main><script>(function(root){'use strict';
+const key=(a,b)=>a<b?a+':'+b:b+':'+a;
+function nbr(n,i){return [i-n,i+n,i%n?i-1:-1,i%n<n-1?i+1:-1].filter(j=>j>=0&&j<n*n)}
+function validate(l,black,edges){
+ const n=l.n,cl=l.clues,N=n*n,B=new Set(black),E=new Set(edges),issues=[],C=new Set(Object.keys(cl).map(Number));if(B.size!==black.length||[...B].some(i=>!Number.isInteger(i)||i<0||i>=N||C.has(i)))issues.push('黑格非法');if(E.size!==edges.length)issues.push('重复线段');
+ if([...B].some(i=>nbr(n,i).some(j=>B.has(j))))issues.push('相邻黑格');
+ for(const [c,v] of Object.entries(cl))if(nbr(n,+c).filter(j=>B.has(j)).length!==v)issues.push('提示 '+(+c+1)+' 不符');
+ const whites=Array.from({length:N},(_,i)=>i).filter(i=>!B.has(i)&&!C.has(i)),W=new Set(whites),adj=new Map(whites.map(i=>[i,[]]));
+ for(const e of E){if(typeof e!=='string'||!/^\d+:\d+$/.test(e)){issues.push('非法线段');continue}const [a,b]=e.split(':').map(Number);if(key(a,b)!==e||!W.has(a)||!W.has(b)||!nbr(n,a).includes(b)){issues.push('非法线段');continue}adj.get(a).push(b);adj.get(b).push(a)}
+ if(whites.length<4||whites.some(i=>adj.get(i).length!==2))issues.push('每个白格应有两条线');
+ if(whites.length){let seen=new Set([whites[0]]),q=[whites[0]];for(let k=0;k<q.length;k++)for(const v of adj.get(q[k]))if(!seen.has(v)){seen.add(v);q.push(v)}if(seen.size!==whites.length)issues.push('单环未连通')}
+ return {ok:issues.length===0,issues};
+}
+function solve(l,limit=2){
+ const n=l.n,N=n*n,C=new Set(Object.keys(l.clues).map(Number)),stat=Array(N).fill(-1),out=[];for(const c of C)stat[c]=2;
+ const unknown=stat.map((v,i)=>v===-1?i:-1).filter(i=>i>=0).sort((a,b)=>nbr(n,b).filter(i=>C.has(i)).length-nbr(n,a).filter(i=>C.has(i)).length);
+ function viable(){
+  for(const [c,num] of Object.entries(l.clues)){let cnt=0,u=0;for(const j of nbr(n,+c)){if(stat[j]===1)cnt++;if(stat[j]===-1)u++}if(cnt>num||cnt+u<num)return false}
+  for(let i=0;i<N;i++)if(stat[i]===0&&nbr(n,i).filter(j=>stat[j]===0||stat[j]===-1).length<2)return false;
+  return true;
+ }
+ function loops(){
+  const W=stat.map((v,i)=>v===0?i:-1).filter(i=>i>=0);if(W.length<4||W.length%2)return;
+  const wset=new Set(W),adj=new Map(W.map(i=>[i,nbr(n,i).filter(j=>wset.has(j))]));
+  if(W.some(i=>adj.get(i).length<2))return;
+  const start=W[0],path=[start],used=new Set(path);
+  function step(i){
+   if(out.length>=limit)return;
+   if(path.length===W.length){if(adj.get(i).includes(start)&&path[1]<i){const edges=path.map((a,k)=>key(a,path[(k+1)%path.length])).sort();out.push({black:stat.map((v,j)=>v===1?j:-1).filter(j=>j>=0),edges})}return}
+   for(const j of adj.get(i)){if(used.has(j))continue;used.add(j);path.push(j);
+    let dead=false;for(const k of W)if(!used.has(k)&&adj.get(k).filter(t=>!used.has(t)||t===j||t===start).length<2){dead=true;break}
+    if(!dead)step(j);path.pop();used.delete(j);if(out.length>=limit)break;
+   }
+  }step(start);
+ }
+ function rec(k){if(out.length>=limit||!viable())return;if(k===unknown.length){loops();return}const i=unknown[k];stat[i]=0;rec(k+1);if(!nbr(n,i).some(j=>stat[j]===1)){stat[i]=1;rec(k+1)}stat[i]=-1}
+ rec(0);return out;
+}
+const C={nbr,key,validate,solve};root.Koburin=C;if(typeof module!=='undefined')module.exports=C;
+})(typeof globalThis!=='undefined'?globalThis:this);
+</script><script>const LEVELS=[
+  {
+    "n": 4,
+    "clues": {
+      "3": 1,
+      "6": 2,
+      "7": 0,
+      "11": 2,
+      "14": 2
+    },
+    "name": "晨雾"
+  },
+  {
+    "n": 5,
+    "clues": {
+      "1": 2,
+      "3": 2,
+      "8": 1,
+      "9": 1,
+      "14": 1,
+      "15": 1
+    },
+    "name": "竹影"
+  },
+  {
+    "n": 5,
+    "clues": {
+      "1": 2,
+      "3": 1,
+      "4": 1,
+      "8": 1,
+      "20": 1,
+      "23": 1
+    },
+    "name": "潮线"
+  },
+  {
+    "n": 6,
+    "clues": {
+      "1": 1,
+      "2": 0,
+      "5": 0,
+      "6": 1,
+      "7": 1,
+      "8": 0,
+      "11": 1,
+      "12": 2,
+      "19": 2,
+      "24": 1,
+      "30": 0,
+      "35": 0
+    },
+    "name": "星环"
+  }
+]
+;</script><script>(()=>{const C=Koburin,$=id=>document.getElementById(id);let k=0,l=LEVELS[k],black=new Set(),edges=new Set(),mode='ink',sel=null,history=[],solution;
+const say=s=>$('status').textContent=s;
+function snapshot(){history.push([Array.from(black),Array.from(edges)]);}
+function init(i){k=i;l=LEVELS[i];black.clear();edges.clear();sel=null;history=[];solution=C.solve(l,2)[0];render();say('选择黑格或依次点击相邻白格来连线。')}
+function change(m){mode=m;sel=null;render()}
+function click(i){if(i in l.clues)return;if(mode==='ink'){snapshot();if(black.has(i))black.delete(i);else{black.add(i);for(const e of [...edges])if(e.split(':').map(Number).includes(i))edges.delete(e)}sel=null;say('已更新黑格。')}else if(black.has(i)){say('黑格不能连线。先移除黑格。');return}else if(sel===null)sel=i;else if(i===sel)sel=null;else if(C.nbr(l.n,sel).includes(i)){snapshot();let e=C.key(i,sel);edges.has(e)?edges.delete(e):edges.add(e);sel=i;say('可继续点相邻格，或再次点选取消。')}else sel=i;render()}
+function render(){let n=l.n,N=n*n;$('levels').innerHTML='';LEVELS.forEach((a,i)=>{let b=document.createElement('button');b.textContent=a.name+' '+a.n+'×'+a.n;b.setAttribute('aria-current',i===k?'true':'false');b.onclick=()=>init(i);$('levels').append(b)});let board=$('board');board.style.gridTemplateColumns='repeat('+n+',minmax(0,1fr))';board.innerHTML='';for(let i=0;i<N;i++){let b=document.createElement('button');b.dataset.cell=i;let clue=i in l.clues;b.className=(clue?'clue ':'')+(black.has(i)?'black ':'')+(sel===i?'selected':'');b.textContent=clue?l.clues[i]:'';b.setAttribute('aria-label','第'+((i/n|0)+1)+ '行 '+(i%n+1)+'列 '+(clue?'提示 '+l.clues[i]:black.has(i)?'黑格':'白格'));b.disabled=clue;b.onclick=()=>click(i);board.append(b)}
+let ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.id='lines';svg.setAttribute('viewBox','0 0 '+n*100+' '+n*100);svg.setAttribute('aria-hidden','true');for(let e of edges){let [a,b]=e.split(':').map(Number),x=document.createElementNS(ns,'line');for(const [name,v] of Object.entries({x1:(a%n+.5)*100,y1:((a/n|0)+.5)*100,x2:(b%n+.5)*100,y2:((b/n|0)+.5)*100,stroke:'#bb6738','stroke-width':12,'stroke-linecap':'round'}))x.setAttribute(name,v);svg.append(x)}board.append(svg);$('bc').textContent=black.size;$('ec').textContent=edges.size;$('cc').textContent=Object.entries(l.clues).filter(([i,v])=>C.nbr(n,+i).filter(j=>black.has(j)).length===v).length+'/'+Object.keys(l.clues).length;$('ink').setAttribute('aria-pressed',mode==='ink');$('line').setAttribute('aria-pressed',mode==='line');$('undo').disabled=!history.length;}
+$('ink').onclick=()=>change('ink');$('line').onclick=()=>change('line');$('undo').onclick=()=>{if(!history.length)return;let [b,e]=history.pop();black=new Set(b);edges=new Set(e);sel=null;render();say('已撤销。')};$('reset').onclick=()=>init(k);$('check').onclick=()=>{let z=C.validate(l,[...black],[...edges]);say(z.ok?'完成！所有白格形成唯一闭环。':z.issues.slice(0,4).join('；'))};
+$('hint').onclick=()=>{if(!solution)return;snapshot();let B=new Set(solution.black),E=new Set(solution.edges),bad=[...black].find(i=>!B.has(i)),wrong=[...edges].find(e=>!E.has(e)),missing=solution.black.find(i=>!black.has(i)),more=solution.edges.find(e=>!edges.has(e));if(bad!==undefined){black.delete(bad);say('提示：这格不应染黑，已恢复。')}else if(wrong){edges.delete(wrong);say('提示：移除一条错误线段。')}else if(missing!==undefined){black.add(missing);for(const e of [...edges])if(e.split(':').map(Number).includes(missing))edges.delete(e);say('提示：已确定一个必需黑格。')}else if(more){edges.add(more);say('提示：添加一条必需线段。')}else{history.pop();say('已完整解答。')}sel=null;render()};init(0);
+})();
+</script></html>

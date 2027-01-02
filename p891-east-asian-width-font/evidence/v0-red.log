@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "[batch]/p891-east-asian-width-font/font-test.py", line 7, in <module>
+    assert (root/'width-positive.otf').is_file(), 'Missing real positive font asset'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Missing real positive font asset
+exit=1

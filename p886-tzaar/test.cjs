@@ -1,0 +1,8 @@
+const assert=require('node:assert/strict'), C=require('./core.js');
+const initial=C.initial(123);assert.equal(C.CELLS.length,60);assert.equal(Object.keys(initial.board).length,60);assert.deepEqual(C.counts(initial.board,'W'),[6,9,15]);assert.deepEqual(C.counts(initial.board,'B'),[6,9,15]);let s=C.move(initial,C.moves(initial)[0]);assert.equal(s.side,'B');assert.equal(s.phase,1);assert.equal(Object.keys(s.board).length,59);s=C.move(s,C.moves(s)[0]);assert.equal(s.side,'B');assert.equal(s.phase,2);s=C.pass(s);assert.equal(s.side,'W');assert.equal(s.phase,1);assert.throws(()=>C.pass(s));
+function state(board,side='W',phase=1){return{board,side,phase,opening:false,winner:null,reason:''}}
+let x=state({'-2,0':{side:'W',stack:[0]},'2,0':{side:'B',stack:[1]}});assert.equal(C.moves(x).length,0,'center blocks ray');x=state({'-4,1':{side:'W',stack:[0]},'-2,1':{side:'B',stack:[1,1]},'0,1':{side:'B',stack:[2]}});assert.equal(C.moves(x).length,0,'larger stack blocks');
+x=state({'-4,1':{side:'W',stack:[0,0]},'-2,1':{side:'B',stack:[1]},'0,1':{side:'W',stack:[2]},'1,2':{side:'W',stack:[1]},'1,1':{side:'B',stack:[0]},'2,0':{side:'B',stack:[2]}});
+s=C.move(x,C.moves(x).find(m=>m.to==='-2,1'));assert.equal(s.winner,'W','last B type removed');
+for(let seed=1;seed<=70;seed++){let z=C.initial(seed),steps=0;while(!z.winner&&steps++<120){let m=C.moves(z);z=z.phase===2&&(steps%4===0||m.length===0)?C.pass(z):C.move(z,m[(seed+steps)%m.length]);assert.ok(Object.keys(z.board).length<=60)}assert.ok(z.winner,'finite game must finish');}
+console.log('70 seeded games terminate, forced captures, ray blocks, count and end rules pass');

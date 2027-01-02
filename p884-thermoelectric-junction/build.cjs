@@ -1,0 +1,1 @@
+const fs=require('node:fs');let html=fs.readFileSync('index.in.html','utf8');for(const [marker,file]of [['/* MODEL */','model.js'],['/* APP */','app.js']]){if(!html.includes(marker))throw Error('missing '+marker);html=html.replace(marker,()=>fs.readFileSync(file,'utf8'))}fs.writeFileSync('index.html',html);

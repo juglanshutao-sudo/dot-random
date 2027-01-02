@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'); require('./model.js'); const {convolve}=global.labModel;
+assert.equal(typeof convolve,'function','Missing convolution predictor');
+const pix=[[10,20,30,255],[60,80,100,255],[110,130,150,255]].map(p=>p.map(x=>x/255));
+const I=[0,0,0,0,1,0,0,0,0],shift=[0,0,0,0,0,1,0,0,0],blur=Array(9).fill(1);
+const val=(x,k,edge,d=1,bias=0,keep=true)=>convolve(pix,3,1,x,0,k,d,bias,edge,keep).map(x=>Math.round(x*255));
+assert.deepEqual(val(1,I,'duplicate'),[60,80,100,255]);
+assert.deepEqual(val(1,shift,'duplicate'),[10,20,30,255]);
+assert.deepEqual(val(0,shift,'duplicate'),[10,20,30,255]);
+assert.deepEqual(val(0,shift,'wrap'),[110,130,150,255]);
+assert.deepEqual(val(0,shift,'none',1,0,false),[0,0,0,0]);
+assert.deepEqual(val(1,blur,'duplicate',9),[60,77,93,255]);
+assert.deepEqual(val(1,I,'duplicate',1,.2),[111,131,151,255]);
+console.log('7 exact independent edge/orientation/normalization fixtures passed');

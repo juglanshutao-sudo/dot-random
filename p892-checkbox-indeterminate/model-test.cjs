@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');require('./model.js');const {apply}=global.labModel;
+assert.equal(typeof apply,'function','Missing state predictor');
+let s={checked:false,defaultChecked:false,mixed:false,dirty:false};
+s=apply(s,'default');assert.deepEqual(s,{checked:true,defaultChecked:true,mixed:false,dirty:false});
+s=apply(s,'mixed');assert.equal(s.mixed,true);assert.equal(s.dirty,false);
+s=apply(s,'activate');assert.deepEqual(s,{checked:false,defaultChecked:true,mixed:false,dirty:true});
+s=apply(s,'default');assert.equal(s.checked,false);assert.equal(s.defaultChecked,false);
+s=apply(s,'default');assert.equal(s.checked,false);assert.equal(s.defaultChecked,true);
+s=apply(s,'mixed');s=apply(s,'reset');assert.deepEqual(s,{checked:true,defaultChecked:true,mixed:true,dirty:false});
+s=apply(s,'canceled');assert.deepEqual(s,{checked:true,defaultChecked:true,mixed:true,dirty:null});
+console.log('7 logical state transition fixtures passed');

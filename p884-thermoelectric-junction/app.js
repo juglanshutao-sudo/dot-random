@@ -1,0 +1,22 @@
+'use strict';
+const el=id=>document.getElementById(id),num=id=>Number(el(id).value),ids=['ta','tb','curr','alpha','res','cond'],fmt=(x,k=2)=>x.toFixed(k);
+function render(){
+ const [A,B,I,am,R,K]=ids.map(num),alpha=am/1000,d={A,B,I,alpha,R,K},r=Model.solve(d);
+ ids.forEach((id,j)=>el(id+'_out').textContent=[fmt(A,0),fmt(B,0),fmt(I,1),fmt(am,0),fmt(R,1),fmt(K,2)][j]);
+ for(const [id,p]of Object.entries({qa:r.Qa,qb:r.Qb,power:r.P,volt:r.V,entropy:1000*r.entropy}))el(id).textContent=fmt(p);
+ el('cop').textContent=r.cop===null?'不适用':fmt(r.cop,3);
+ el('mode').textContent=r.P<0?'电端净输出；这是发电区域。':r.P>0&&r.Qa>0?'A端净吸热且电端输入。':r.P>0?'输入电能，但 A 端未净吸热。':'无净电输入；纯导热或电压零点。';
+ el('terms').textContent='A端分项：Peltier '+fmt(r.peltierA)+' W，半焦耳损耗 −'+fmt(r.joule/2)+' W，导热项 '+fmt(-r.conduction)+' W。';
+ el('conservation').textContent='能量残差 Qᵦ−Qₐ−P = '+(r.Qb-r.Qa-r.P).toExponential(2)+' W；第二定律检查 Ṡ = '+fmt(r.entropy,7)+' W/K。';
+ const svg='<defs><marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#387c98"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ad5334"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#31715a"/></marker></defs>';
+ function arrow(q,x1,y1,x2,y2,color,mark){if(Math.abs(q)<1e-9)return '<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+color+'" stroke-width="2" stroke-dasharray="4 5"/>';if(q<0)[x1,y1,x2,y2]=[x2,y2,x1,y1];return '<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+color+'" stroke-width="'+(2+Math.min(6,Math.abs(q)/12))+'" marker-end="url(#'+mark+')" stroke-linecap="round"/>'}
+ el('flow').innerHTML=svg+'<rect x="12" y="38" width="155" height="128" rx="12" fill="#d8eaf0" stroke="#387c98"/><rect x="503" y="38" width="155" height="128" rx="12" fill="#f2e1d6" stroke="#ad5334"/><rect x="258" y="38" width="154" height="128" rx="10" fill="#e1eae5" stroke="#31715a"/><g fill="#1a3841" font-size="14" text-anchor="middle"><text x="89" y="71">热库 A</text><text x="89" y="113" font-size="26" font-family="monospace">'+A+'K</text><text x="580" y="71">热库 B</text><text x="580" y="113" font-size="26" font-family="monospace">'+B+'K</text><text x="335" y="72">热电单元</text><text x="335" y="105">α、R、K</text><text x="335" y="132" font-size="12">固定参数</text>'+arrow(r.Qa,172,102,252,102,'#387c98','arrA')+arrow(r.Qb,418,102,497,102,'#ad5334','arrB')+arrow(r.P,335,209,335,172,'#31715a','arrP')+'<text x="211" y="84" fill="#387c98">Qₐ</text><text x="459" y="84" fill="#ad5334">Qᵦ</text><text x="351" y="212" text-anchor="start" fill="#31715a">P</text></g>';
+ const samples=Array.from({length:241},(_,j)=>({i:-6+12*j/240,q:Model.solve({...d,I:-6+12*j/240}).Qa}));
+ const lo=Math.min(0,...samples.map(s=>s.q)),hi=Math.max(0,...samples.map(s=>s.q)),pad=Math.max(2,(hi-lo)*.08),min=lo-pad,max=hi+pad,X=i=>50+(i+6)*50,Y=q=>205-181*(q-min)/(max-min);
+ let grid='';for(let i=-6;i<=6;i+=2)grid+='<path d="M'+X(i)+' 24V205" stroke="#dce5e3"/><text x="'+X(i)+'" y="224" text-anchor="middle">'+i+'</text>';
+ for(let j=0;j<=4;j++){const q=min+(max-min)*j/4;grid+='<path d="M50 '+Y(q)+'H650" stroke="#dce5e3"/><text x="45" y="'+(Y(q)+4)+'" text-anchor="end">'+fmt(q,0)+'</text>'}
+ let path='';samples.forEach((v,j)=>path+=(j?'L':'M')+X(v.i).toFixed(2)+' '+Y(v.q).toFixed(2)+' ');
+ const opt=r.Iopt<=6?'<circle cx="'+X(r.Iopt)+'" cy="'+Y(Model.solve({...d,I:r.Iopt}).Qa)+'" r="5" fill="#31715a"/><text x="'+Math.min(X(r.Iopt),630)+'" y="18" text-anchor="end">最大 Qₐ 的固定温度最优 I</text>':'<text x="650" y="18" text-anchor="end">理论最佳 I 超出显示范围</text>';
+ el('curve').innerHTML='<g fill="#526971" font-size="12">'+grid+'<text x="7" y="15">W</text><text x="650" y="239" text-anchor="end">I / A</text><path d="M50 '+Y(0)+'H650" stroke="#526971" stroke-dasharray="6 4"/><path d="'+path+'" stroke="#387c98" stroke-width="3" fill="none"/>'+opt+'<path d="M'+X(I)+' 24V205" stroke="#ad5334" stroke-width="1.5"/><circle cx="'+X(I)+'" cy="'+Y(r.Qa)+'" r="6" fill="#ad5334" stroke="#f8fcfa" stroke-width="2"/></g>';
+}
+ids.forEach(id=>el(id).addEventListener('input',render));el('off').onclick=()=>{el('curr').value=0;render()};el('reverse').onclick=()=>{el('curr').value=-num('curr');render()};el('reset').onclick=()=>{[290,310,2.5,40,1.5,.5].forEach((v,i)=>el(ids[i]).value=v);render()};render();

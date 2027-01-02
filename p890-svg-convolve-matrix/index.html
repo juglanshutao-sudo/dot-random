@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>卷积探针 · SVG feConvolveMatrix 实验</title>
+<style>
+:root{color-scheme:dark;--bg:#101f26;--panel:#162d35;--grid:#34505a;--text:#ebf4f3;--accent:#a4e6bb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,sans-serif}main{max-width:1080px;padding:24px clamp(14px,4vw,40px);margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--grid);padding-bottom:18px}h1{font-size:clamp(29px,4.5vw,44px);letter-spacing:-.04em;line-height:1.1;margin:5px 0}.kicker{font:12px monospace;color:var(--accent)}h2{font:700 17px/1.3 system-ui;margin:0 0 12px}.mark{display:grid;place-items:center;min-width:55px;width:70px;height:70px;border:1px solid var(--grid);color:var(--accent);font:29px monospace}.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin:24px 0;align-items:start}.frame{background:var(--panel);padding:15px;border-top:3px solid var(--accent);min-width:0}.frame p{font-size:12px;color:#b6cecb;margin:8px 0}.pixels{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;background:#34505a}.pixels button{aspect-ratio:1;padding:0;border:0;min-width:0;position:relative;background:repeating-conic-gradient(#56646a 0 25%,#2d3f45 0 50%) 0 0/14px 14px;cursor:pointer}.pixels button span{display:block;position:absolute;inset:0;pointer-events:none}.pixels button[aria-pressed=true]{outline:2px solid #fff;outline-offset:-2px;z-index:1}.pixels button:focus-visible{outline:2px solid #ffc375;z-index:3}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ctl{display:block;font-size:12px;letter-spacing:.03em;color:#c8dddf}.ctl input:not([type=checkbox]),.ctl select{width:100%;min-height:42px;font:15px monospace;background:#13252c;border:1px solid var(--grid);color:white;padding:7px}label input[type=checkbox]{accent-color:var(--accent);width:18px;height:18px;vertical-align:middle}.matrix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:260px;margin:12px 0}.matrix input{min-width:0;background:#112228;border:1px solid #55747a;color:#eff;min-height:42px;text-align:center;font:16px monospace}.matrix input:nth-child(5){border-color:var(--accent);background:#204047}.probe{margin:15px 0;border:1px solid var(--grid);padding:12px;display:grid;gap:8px}.probe strong{color:var(--accent);font:20px monospace}.probe code{white-space:pre-wrap;overflow-wrap:anywhere;color:#e7ede5}.explain{font-size:13px;color:#c7d6d7;border-left:2px solid var(--accent);padding-left:12px}a{color:#a4e6bb}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px monospace}footer{font-size:12px;color:#bfd1d2;border-top:1px solid var(--grid);padding-top:12px}@media(max-width:650px){.board{gap:7px}.frame{padding:8px}.frame h2{font-size:14px}.frame p{font-size:10px}.controls{gap:8px}header .mark{width:48px;height:48px;min-width:48px}.board .frame{border-top-width:2px}.pixels{gap:1px}}
+</style><main>
+<header><div><div class="kicker">FILTER EFFECTS / NATIVE SVG</div><h1>卷积探针</h1><div>逐像素比较 SVG 渲染与数值模型，观察旋转后的卷积核、边缘和透明度。</div></div><div class="mark">3×3</div></header>
+<div class="board"><section class="frame"><h2>01 输入栅格</h2><div id="source" class="pixels"></div><p>7 × 7 原始 RGBA，点选采样位置</p></section><section class="frame"><h2>02 原生结果</h2><div id="result" class="pixels"></div><p>浏览器 SVG → Canvas 读取；不使用 CSS 模拟</p></section></div>
+<section class="controls">
+<label class="ctl">输入样本<select id="data"><option value="opaque">不透明渐变条</option><option value="alpha">半透明色块</option></select></label>
+<label class="ctl">预设核<select id="preset"><option value="shift">右移 / 非对称核</option><option value="identity">恒等</option><option value="blur">平均 3×3</option><option value="sharpen">锐化</option><option value="edge">边缘差分</option><option value="custom">自定义</option></select></label>
+<label class="ctl">edgeMode<select id="edge"><option>duplicate</option><option>wrap</option><option>none</option></select></label>
+<label class="ctl">divisor<input id="divisor" type="number" step=".5" min="-30" max="30" value="1"></label>
+<label class="ctl">bias（−1 … 1）<input id="bias" type="number" step=".05" min="-1" max="1" value="0"></label>
+<label class="ctl"><input id="keep" type="checkbox" checked> preserveAlpha<small>开启后输出 alpha 取中心输入值</small></label>
+</section>
+<h2 style="margin:18px 0 0">卷积核 / 可编辑</h2><div class="matrix" id="matrix"></div>
+<section class="probe" aria-live="polite">
+<div>选中像素 <strong id="xy">—</strong></div><code id="reading">正在加载原生 SVG...</code><code id="modelReading"></code><code id="diff"></code><div id="notice" class="explain"></div>
+</section>
+<p class="explain">本实验用 <code>color-interpolation-filters="sRGB"</code> 且 7×7 SVG、整数像素单元、targetX=targetY=1。卷积核相对于输入采样旋转180°。模型为连续浮点；Canvas 返回8位量化、非预乘颜色，透明邻域与具体浏览器实现可产生差异。在半透明输入或非零 bias、alpha 改变的情况下不将 RGB 差异当作规范不合格结论，显示实际读数与 alpha 核对即可。透明背景棋盘只用于展示。</p>
+<pre id="snippet"></pre><footer><a href="https://www.w3.org/TR/filter-effects-1/#feConvolveMatrixElement">Filter Effects 1</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feConvolveMatrix">MDN feConvolveMatrix</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/preserveAlpha">MDN preserveAlpha</a></footer></main>
+<script src="model.js"></script><script>
+const $=id=>document.getElementById(id), W=7, presets={shift:[0,0,0,0,0,1,0,0,0],identity:[0,0,0,0,1,0,0,0,0],blur:Array(9).fill(1),sharpen:[0,-1,0,-1,5,-1,0,-1,0],edge:[-1,-1,-1,-1,8,-1,-1,-1,-1]};
+let selected=23,inputs=[],current=null,rev=0;
+for(let j=0;j<9;j++){const e=document.createElement('input');e.type='number';e.min=-9;e.max=9;e.step=1;e.value=presets.shift[j];e.setAttribute('aria-label','卷积核 行'+(1+Math.floor(j/3))+' 列'+(1+j%3));e.addEventListener('input',()=>{$('preset').value='custom';render()});$('matrix').append(e);inputs.push(e)}
+const budget=(el,lo,hi,defaultValue)=>el.value===''||!Number.isFinite(Number(el.value))?defaultValue:Math.max(lo,Math.min(hi,Number(el.value)));
+function source(kind){
+ return Array.from({length:49},(_,i)=>{let x=i%W,y=Math.floor(i/W);return kind==='opaque'?[22+33*x,27+24*y,48+11*x+7*y,255]:[40+25*x,32+25*y,218-12*x,32+32*((x+2*y)%7)]});
+}
+function paint(target,raw){
+ const node=$(target), fragment=document.createDocumentFragment();
+ raw.forEach((p,i)=>{let b=document.createElement('button'),s=document.createElement('span');b.type='button';b.dataset.index=i;b.setAttribute('aria-pressed',String(i===selected));b.setAttribute('aria-label',target+' 像素 '+(i%W)+','+Math.floor(i/W)+' RGBA '+p.join(','));s.style.background='rgba('+p.slice(0,3).join(',')+','+p[3]/255+')';b.append(s);b.addEventListener('click',()=>{selected=i;document.querySelectorAll('.pixels button').forEach(el=>el.setAttribute('aria-pressed',String(+el.dataset.index===selected)));probe()});fragment.append(b)});
+ node.replaceChildren(fragment);
+}
+function probe(){
+ if(!current)return;
+ const {raw,native,params}=current, i=selected,px=native[i], src=raw[i],c=labModel.convolve(raw.map(p=>p.map(x=>x/255)),W,W,i%W,Math.floor(i/W),params.k,params.d,params.b,params.edge,params.keep).map(x=>Math.round(x*255));
+ $('xy').textContent=(i%W)+','+Math.floor(i/W);$('reading').textContent='输入 rgba '+src.join(' · ')+'\n原生 rgba '+px.join(' · ');
+ const full=raw.every(p=>p[3]===255)&&px[3]===255&&c[3]===255;
+ $('modelReading').textContent='模型 '+(full?'RGBA '+c.join(' · '):'alpha '+c[3]+'（此情况不评判 RGB）');
+ $('diff').textContent=full?'|模型 − 原生| RGBA '+px.map((v,j)=>Math.abs(v-c[j])).join(' · '):'|模型 − 原生| alpha '+Math.abs(px[3]-c[3]);
+ $('notice').textContent='原生 SVG 实读，当前 '+params.edge+' / '+(params.keep?'保留透明度':'同时卷积透明度')+'。';
+}
+async function render(){
+ const token=++rev,raw=source($('data').value),k=inputs.map(el=>Math.trunc(budget(el,-9,9,0))),d0=budget($('divisor'),-30,30,1),d=d0===0?1:d0,b=budget($('bias'),-1,1,0),edge=$('edge').value,keep=$('keep').checked;
+ current=null;window.filterState=null;paint('source',raw);$('result').replaceChildren();$('reading').textContent='正在加载原生 SVG…';$('modelReading').textContent=$('diff').textContent='';$('notice').textContent='';
+ const primitive='<feConvolveMatrix order="3" kernelMatrix="'+k.join(' ')+'" divisor="'+d+'" bias="'+b+'" targetX="1" targetY="1" edgeMode="'+edge+'" preserveAlpha="'+keep+'"/>';
+ const pixels=raw.map((p,i)=>'<rect x="'+(i%W)+'" y="'+Math.floor(i/W)+'" width="1" height="1" fill="rgb('+p.slice(0,3).join(',')+')" fill-opacity="'+p[3]/255+'"/>').join('');
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 7"><defs><filter id="f" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="0" y="0" width="7" height="7" color-interpolation-filters="sRGB">'+primitive+'</filter></defs><g filter="url(#f)">'+pixels+'</g></svg>';
+ $('snippet').textContent=primitive+(d0===0?'\ndivisor=0 输入改用 1（避免无效参数）':'');
+ try{const image=new Image();image.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await image.decode();if(rev!==token)return;const canvas=document.createElement('canvas');canvas.width=canvas.height=W;const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0);const bytes=Array.from(ctx.getImageData(0,0,W,W).data),native=Array.from({length:49},(_,i)=>bytes.slice(4*i,4*i+4));current={raw,native,params:{k,d,b,edge,keep}};window.filterState=current;paint('result',native);probe();}
+ catch(err){if(rev!==token)return;current=null;window.filterState=null;$('result').replaceChildren();$('reading').textContent='未取得原生像素：'+err.message;$('notice').textContent='不提供伪造输出。'}
+}
+$('preset').addEventListener('input',()=>{let p=presets[$('preset').value];if(p){inputs.forEach((e,i)=>e.value=p[i]);$('divisor').value=$('preset').value==='blur'?9:1;$('bias').value=$('preset').value==='edge'?0.5:0;}render()});
+document.querySelectorAll('.controls input,.controls select:not(#preset)').forEach(el=>el.addEventListener('input',render));render();
+</script></html>
