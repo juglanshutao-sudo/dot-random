@@ -1,0 +1,125 @@
+{
+  "batch_id": "20270102-dot-56",
+  "mode": "create_batch",
+  "target": 16,
+  "status": "in_progress_source_authoring",
+  "baseline": "d05396bc5c4da2ee9988541846f7f9a8f2da7535",
+  "baseline_tree": "bfe22f3a912a77a444a4c1e923e0505f44f8a7be",
+  "runner": "Dot only",
+  "projects": [
+    {
+      "id": "P881",
+      "path": "p881-acoustic-bilayer-gap",
+      "author": "b56_physics",
+      "exploration": true,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P882",
+      "path": "p882-parabolic-cable",
+      "author": "b56_physics",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P883",
+      "path": "p883-maxwell-bridge",
+      "author": "b56_physics",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P884",
+      "path": "p884-thermoelectric-junction",
+      "author": "b56_physics",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P885",
+      "path": "p885-koburin",
+      "author": "b56_visual",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P886",
+      "path": "p886-tzaar",
+      "author": "b56_visual",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P887",
+      "path": "p887-phase-correlation",
+      "author": "b56_visual",
+      "exploration": true,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P888",
+      "path": "p888-viviani-theorem",
+      "author": "b56_visual",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P889",
+      "path": "p889-css-list-counters",
+      "author": "b56_web",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P890",
+      "path": "p890-svg-convolve-matrix",
+      "author": "b56_web",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P891",
+      "path": "p891-east-asian-width-font",
+      "author": "b56_web",
+      "exploration": true,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P892",
+      "path": "p892-checkbox-indeterminate",
+      "author": "b56_web",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P893",
+      "path": "p893-rle-bitmap-intersection",
+      "author": "b56_algorithms",
+      "exploration": true,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P894",
+      "path": "p894-distinct-lcs",
+      "author": "b56_algorithms",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P895",
+      "path": "p895-k-mismatch-palindrome",
+      "author": "b56_algorithms",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    },
+    {
+      "id": "P896",
+      "path": "p896-tree-distance-two-packing",
+      "author": "b56_algorithms",
+      "exploration": false,
+      "status": "authoring_pending_review"
+    }
+  ],
+  "quality_gate": "Independent current-entry reviewers and real browser final regression required before main merge.",
+  "environment_status": "Browser package obtained, launch blocked by environment socket restriction; no browser pass claimed."
+}
