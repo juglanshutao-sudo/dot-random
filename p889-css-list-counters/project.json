@@ -1,0 +1,35 @@
+{
+  "id": "P889",
+  "batch_id": "20270102-dot-56",
+  "path": "p889-css-list-counters",
+  "title": "编号次序：CSS 列表计数器",
+  "summary": "原生 marker 与平坦 HTML/CSS 隐式计数模型并列观察",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "tests_passed": 6,
+  "screenshots": [],
+  "screenshots_expected": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "9e96f93d730cd3fa386a0448c0e7042a194a9469f6d4d0b440853f3a2e009351",
+  "evidence": [
+    "evidence/v0-red.log",
+    "evidence/v1-green.log",
+    "evidence/v2-static.log",
+    "evidence/browser-pending.txt",
+    "browser-test.py"
+  ],
+  "review_status": "independent_model_static_only_browser_pending",
+  "reviewers": [
+    "a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P889.md"
+  ]
+}

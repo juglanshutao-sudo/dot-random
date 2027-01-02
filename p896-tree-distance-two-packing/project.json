@@ -1,0 +1,37 @@
+{
+  "id": "P896",
+  "batch_id": "20270102-dot-56",
+  "path": "p896-tree-distance-two-packing",
+  "title": "隔邻布点：树上距离2禁选",
+  "summary": "树上带权距离打包：任何两选点距离≥3，四种最近选点状态逐子树合并，与简单贪心对照。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "tests_passed": 605,
+  "screenshots": [],
+  "evidence": [
+    "red.log",
+    "green.log",
+    "test.cjs",
+    "browser_test.py",
+    "evidence/browser-status.txt"
+  ],
+  "author_verification": {
+    "model_cases": 605,
+    "browser": "blocked; no real screenshot",
+    "entry_sha256": "77b6f04c378efce4a74fad2ced46ad3ca8367827fc2a663d7ffc542a0dcd032c",
+    "independent_review": "pending parent verification"
+  },
+  "review_status": "independent_model_static_only_browser_pending",
+  "entry_sha256": "77b6f04c378efce4a74fad2ced46ad3ca8367827fc2a663d7ffc542a0dcd032c",
+  "reviewers": [
+    "a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P896.md"
+  ]
+}

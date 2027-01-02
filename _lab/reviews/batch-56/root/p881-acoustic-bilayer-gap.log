@@ -1,0 +1,10 @@
+$ node test.cjs
+PASS 3412 checks; max absolute numerical comparison error 4.218847493575595e-15
+
+$ node dom_smoke.cjs
+PASS mocked DOM input/click wiring and generated content; NOT a real browser check
+
+$ python oracle.py
+PASS 135 independent linear systems; maximum |matrix power−global solve power| 1.5432100042289676e-14 maximum continuity residual 1.4185244467036104e-15
+
+

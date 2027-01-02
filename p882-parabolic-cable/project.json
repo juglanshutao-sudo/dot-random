@@ -1,0 +1,36 @@
+{
+  "id": "P882",
+  "batch_id": "20270102-dot-56",
+  "path": "p882-parabolic-cable",
+  "title": "悬索的水平力",
+  "summary": "水平投影均布载荷的抛物索、截面拉力与数值弧长对照。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "browser_status": "blocked_pending_actual_run",
+  "tests_passed": 1299,
+  "screenshots": [],
+  "expected_screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-status.txt",
+    "evidence/dom-smoke.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt",
+    "evidence/static-html.txt"
+  ],
+  "entry_sha256": "c9aead459c1397338f1cc5dbb9319a2c7f73f5018962f330c9869d2c5751975c",
+  "review_status": "independent_model_static_only_browser_pending",
+  "reviewers": [
+    "a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P882.md"
+  ]
+}

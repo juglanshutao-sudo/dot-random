@@ -1,0 +1,35 @@
+{
+  "id": "P892",
+  "batch_id": "20270102-dot-56",
+  "path": "p892-checkbox-indeterminate",
+  "title": "半选状态机：原生复选框",
+  "summary": "HTML default/current/dirty、半选、FormData、reset 与事件观察",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "tests_passed": 7,
+  "screenshots": [],
+  "screenshots_expected": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "fcfe7a7583cb1f80295f6937f6534f018a94600417c64a48bc3a2962ccc13856",
+  "evidence": [
+    "evidence/v0-red.log",
+    "evidence/v1-green.log",
+    "evidence/v2-static.log",
+    "evidence/browser-pending.txt",
+    "browser-test.py"
+  ],
+  "review_status": "independent_model_static_only_browser_pending",
+  "reviewers": [
+    "a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P892.md"
+  ]
+}

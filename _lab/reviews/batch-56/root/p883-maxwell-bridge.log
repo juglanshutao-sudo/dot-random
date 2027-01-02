@@ -1,0 +1,7 @@
+$ node test.cjs
+PASS 3602 checks; max absolute numerical comparison error 3.3306690738754696e-16
+
+$ node dom_smoke.cjs
+PASS mocked DOM input/click wiring and generated content; NOT a real browser check
+
+

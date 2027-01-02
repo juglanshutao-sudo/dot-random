@@ -8,8 +8,8 @@ AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 + 'unimplemented'
 - '0'
 
-    at check ([batch]/p893-rle-bitmap-intersection/test.cjs:3:113)
-    at Object.<anonymous> ([batch]/p893-rle-bitmap-intersection/test.cjs:5:68)
+    at check (./test.cjs:3:113)
+    at Object.<anonymous> (./test.cjs:5:68)
     at Module._compile (node:internal/modules/cjs/loader:1941:14)
     at Object..js (node:internal/modules/cjs/loader:2072:10)
     at Module.load (node:internal/modules/cjs/loader:1663:32)

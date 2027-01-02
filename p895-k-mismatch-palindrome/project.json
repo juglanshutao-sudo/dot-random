@@ -1,0 +1,37 @@
+{
+  "id": "P895",
+  "batch_id": "20270102-dot-56",
+  "path": "p895-k-mismatch-palindrome",
+  "title": "镜面检验所：K 对错配回文",
+  "summary": "扫描所有奇偶中心的预算扩张，精确找到允许最多k对镜像失配的最长连续子串，柱状图及配对记录。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "tests_passed": 4334,
+  "screenshots": [],
+  "evidence": [
+    "red.log",
+    "green.log",
+    "test.cjs",
+    "browser_test.py",
+    "evidence/browser-status.txt"
+  ],
+  "author_verification": {
+    "model_cases": 4334,
+    "browser": "blocked; no real screenshot",
+    "entry_sha256": "e553baa48ad54bc75c2c52aa5b85906b21cadb61341ce960ff26bde590b26180",
+    "independent_review": "pending parent verification"
+  },
+  "review_status": "independent_model_static_only_browser_pending",
+  "entry_sha256": "e553baa48ad54bc75c2c52aa5b85906b21cadb61341ce960ff26bde590b26180",
+  "reviewers": [
+    "b"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/b/P895.md"
+  ]
+}

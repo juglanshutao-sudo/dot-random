@@ -1,0 +1,34 @@
+{
+  "id": "P885",
+  "batch_id": "20270102-dot-56",
+  "path": "p885-koburin",
+  "title": "黑格巡线",
+  "summary": "四个唯一解 Koburin 原创谜题与实际闭环编辑",
+  "gallery_category": "游戏与视觉",
+  "exploration": false,
+  "demand_evidence": true,
+  "version": "0.1.0",
+  "status": "source_and_model_verified_browser_pending",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "c65bb1452777a54b152d4cc19a208a579cef97068ab7356f1a8b9a6481ee9d38",
+  "tests_passed": [
+    "node test.cjs",
+    "node --check core.js",
+    "node --check ui.js"
+  ],
+  "screenshots": [],
+  "browser_status": "blocked_pending_supported_browser",
+  "review_status": "independent_model_static_only_browser_pending",
+  "evidence": [
+    "evidence/v0-red.txt",
+    "evidence/v1-model.txt",
+    "evidence/v2-verification.txt"
+  ],
+  "reviewers": [
+    "a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P885.md"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "P893",
+  "batch_id": "20270102-dot-56",
+  "path": "p893-rle-bitmap-intersection",
+  "title": "位流交界：区间 RLE 与位图 AND",
+  "summary": "交互编辑二进制位图，对照1区间端点扫描与32位字 AND；真实操作数、表示载荷和逐位输出，探索适用区间。",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "tests_passed": 1619,
+  "screenshots": [],
+  "evidence": [
+    "red.log",
+    "green.log",
+    "test.cjs",
+    "browser_test.py",
+    "evidence/browser-status.txt",
+    "EXPERIMENT.md",
+    "experiment.cjs",
+    "evidence/experiment.json"
+  ],
+  "author_verification": {
+    "model_cases": 1619,
+    "browser": "blocked; no real screenshot",
+    "entry_sha256": "e5707276be331fbd8ec0bb80cf6adb4b132d9d680aee27f5dfdad02d984109a2",
+    "independent_review": "pending parent verification"
+  },
+  "review_status": "independent_model_static_only_browser_pending",
+  "entry_sha256": "e5707276be331fbd8ec0bb80cf6adb4b132d9d680aee27f5dfdad02d984109a2",
+  "reviewers": [
+    "a",
+    "b",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P893.md",
+    "_lab/reviews/batch-56/b/P893.md",
+    "_lab/reviews/batch-56/root/P893.md"
+  ]
+}

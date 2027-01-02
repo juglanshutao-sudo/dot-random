@@ -13,8 +13,8 @@ AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
 -   right: -1
   }
 
-    at check ([batch]/p895-k-mismatch-palindrome/test.cjs:4:45)
-    at Object.<anonymous> ([batch]/p895-k-mismatch-palindrome/test.cjs:5:66)
+    at check (./test.cjs:4:45)
+    at Object.<anonymous> (./test.cjs:5:66)
     at Module._compile (node:internal/modules/cjs/loader:1941:14)
     at Object..js (node:internal/modules/cjs/loader:2072:10)
     at Module.load (node:internal/modules/cjs/loader:1663:32)

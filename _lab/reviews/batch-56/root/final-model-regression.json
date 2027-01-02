@@ -1,0 +1,627 @@
+[
+  {
+    "id": "P881",
+    "path": "p881-acoustic-bilayer-gap",
+    "entry_sha256": "ce29f91e67d3a84053ef00619e1ea1755b59892c8712bf48751bd8cabddb7465",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "dom_smoke.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "python",
+          "oracle.py"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P882",
+    "path": "p882-parabolic-cable",
+    "entry_sha256": "c9aead459c1397338f1cc5dbb9319a2c7f73f5018962f330c9869d2c5751975c",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "dom_smoke.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P883",
+    "path": "p883-maxwell-bridge",
+    "entry_sha256": "d35a1d7fc066580a501a7519be5a2a4eeede5fc8716cc39b50469862b76c7066",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "dom_smoke.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P884",
+    "path": "p884-thermoelectric-junction",
+    "entry_sha256": "cbbe07d7d751015b1b85ff0934464bb470b31b0da0149e74db492cc8bf352d06",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "dom_smoke.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P885",
+    "path": "p885-koburin",
+    "entry_sha256": "c65bb1452777a54b152d4cc19a208a579cef97068ab7356f1a8b9a6481ee9d38",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-2"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P886",
+    "path": "p886-tzaar",
+    "entry_sha256": "3110a52efa2a70f495802281bd3b50818a581b7c546844a20e0809ed87ee521b",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P887",
+    "path": "p887-phase-correlation",
+    "entry_sha256": "d2c7e573ae989f9e57a4d6b0f77aedd52a0c39f9f1dc1356998aa8ae12571a59",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P888",
+    "path": "p888-viviani-theorem",
+    "entry_sha256": "74617a249a54807679ffadb96f72dd3fac5366ad7fa20ed1b959822ded840431",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P889",
+    "path": "p889-css-list-counters",
+    "entry_sha256": "9e96f93d730cd3fa386a0448c0e7042a194a9469f6d4d0b440853f3a2e009351",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "model-test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [
+        "model.js"
+      ],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P890",
+    "path": "p890-svg-convolve-matrix",
+    "entry_sha256": "9a14f1347399077f993aeaba17acd0f423aec0605f7e84157e720f45f4566b7a",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "model-test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [
+        "model.js"
+      ],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P891",
+    "path": "p891-east-asian-width-font",
+    "entry_sha256": "6dc97fb4aae8d5f5765bb0b8f318e9fb50ccad6815739122a314aee6bcaf768d",
+    "tests": [
+      {
+        "cmd": [
+          "python",
+          "font-test.py"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P892",
+    "path": "p892-checkbox-indeterminate",
+    "entry_sha256": "fcfe7a7583cb1f80295f6937f6534f018a94600417c64a48bc3a2962ccc13856",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "model-test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [
+        "model.js"
+      ],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P893",
+    "path": "p893-rle-bitmap-intersection",
+    "entry_sha256": "e5707276be331fbd8ec0bb80cf6adb4b132d9d680aee27f5dfdad02d984109a2",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P894",
+    "path": "p894-distinct-lcs",
+    "entry_sha256": "f9e355b72fadcb74efd9e8d49244280cc2a0038cb865faab13a4a51710a09589",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P895",
+    "path": "p895-k-mismatch-palindrome",
+    "entry_sha256": "e553baa48ad54bc75c2c52aa5b85906b21cadb61341ce960ff26bde590b26180",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  },
+  {
+    "id": "P896",
+    "path": "p896-tree-distance-two-packing",
+    "entry_sha256": "77b6f04c378efce4a74fad2ced46ad3ca8367827fc2a663d7ffc542a0dcd032c",
+    "tests": [
+      {
+        "cmd": [
+          "node",
+          "test.cjs"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-0"
+        ],
+        "rc": 0
+      },
+      {
+        "cmd": [
+          "node",
+          "--check",
+          "inline-script-1"
+        ],
+        "rc": 0
+      }
+    ],
+    "offline_static": true,
+    "model_and_static_pass": true,
+    "browser_pass": false,
+    "reason": "Chromium process launch blocked by environment socket policy; browser scripts were not executed.",
+    "asset_check": {
+      "actual_references": [],
+      "missing_or_network": []
+    }
+  }
+]

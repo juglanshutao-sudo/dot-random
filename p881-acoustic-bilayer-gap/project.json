@@ -1,0 +1,43 @@
+{
+  "id": "P881",
+  "batch_id": "20270102-dot-56",
+  "path": "p881-acoustic-bilayer-gap",
+  "title": "层间余响：声学周期双层带隙",
+  "summary": "理想声学双层 Bloch 半迹、有限周期透射及全局波连续条件独立验证。",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "browser_status": "blocked_pending_actual_run",
+  "tests_passed": 3547,
+  "screenshots": [],
+  "expected_screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-status.txt",
+    "evidence/dom-smoke.txt",
+    "evidence/experiment.json",
+    "evidence/oracle-tests.txt",
+    "evidence/reference.csv",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt",
+    "evidence/static-html.txt"
+  ],
+  "entry_sha256": "ce29f91e67d3a84053ef00619e1ea1755b59892c8712bf48751bd8cabddb7465",
+  "review_status": "independent_model_static_only_browser_pending",
+  "reviewers": [
+    "a",
+    "b",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P881.md",
+    "_lab/reviews/batch-56/b/P881.md",
+    "_lab/reviews/batch-56/root/P881.md"
+  ]
+}

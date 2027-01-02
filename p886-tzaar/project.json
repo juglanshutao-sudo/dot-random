@@ -1,0 +1,34 @@
+{
+  "id": "P886",
+  "batch_id": "20270102-dot-56",
+  "path": "p886-tzaar",
+  "title": "三族之锋",
+  "summary": "TZAAR 随机标准局本地双人、堆叠强度及强制捕获",
+  "gallery_category": "游戏与视觉",
+  "exploration": false,
+  "demand_evidence": true,
+  "version": "0.1.0",
+  "status": "source_and_model_verified_browser_pending",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "3110a52efa2a70f495802281bd3b50818a581b7c546844a20e0809ed87ee521b",
+  "tests_passed": [
+    "node test.cjs",
+    "node --check core.js",
+    "node --check ui.js"
+  ],
+  "screenshots": [],
+  "browser_status": "blocked_pending_supported_browser",
+  "review_status": "independent_model_static_only_browser_pending",
+  "evidence": [
+    "evidence/v0-red.txt",
+    "evidence/v1-model.txt",
+    "evidence/v2-verification.txt"
+  ],
+  "reviewers": [
+    "b"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/b/P886.md"
+  ]
+}

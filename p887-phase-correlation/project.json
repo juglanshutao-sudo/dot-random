@@ -1,0 +1,39 @@
+{
+  "id": "P887",
+  "batch_id": "20270102-dot-56",
+  "path": "p887-phase-correlation",
+  "title": "错位归航",
+  "summary": "相位相关与空间循环相关的可复现实验与歧义可视化",
+  "gallery_category": "游戏与视觉",
+  "exploration": true,
+  "demand_evidence": true,
+  "version": "0.1.0",
+  "status": "source_and_model_verified_browser_pending",
+  "entry": "index.html",
+  "readme": "README.md",
+  "entry_sha256": "d2c7e573ae989f9e57a4d6b0f77aedd52a0c39f9f1dc1356998aa8ae12571a59",
+  "tests_passed": [
+    "node test.cjs",
+    "node --check core.js",
+    "node --check ui.js"
+  ],
+  "screenshots": [],
+  "browser_status": "blocked_pending_supported_browser",
+  "review_status": "independent_model_static_only_browser_pending",
+  "evidence": [
+    "evidence/v0-red.txt",
+    "evidence/v1-model.txt",
+    "evidence/v2-verification.txt",
+    "evidence/noise-sweep.json"
+  ],
+  "reviewers": [
+    "a",
+    "b",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P887.md",
+    "_lab/reviews/batch-56/b/P887.md",
+    "_lab/reviews/batch-56/root/P887.md"
+  ]
+}

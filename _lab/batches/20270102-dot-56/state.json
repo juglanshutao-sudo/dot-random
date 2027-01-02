@@ -2,830 +2,368 @@
   "batch_id": "20270102-dot-56",
   "mode": "create_batch",
   "target": 16,
-  "status": "source_checkpoint_pending_browser_and_independent_review",
+  "status": "source_model_static_review_complete_browser_blocked_pending_acceptance",
   "baseline": "d05396bc5c4da2ee9988541846f7f9a8f2da7535",
-  "baseline_tree": "bfe22f3a912a77a444a4c1e923e0505f44f8a7be",
   "runner": "Dot only",
   "projects": [
     {
       "id": "P881",
       "path": "p881-acoustic-bilayer-gap",
-      "author": "b56_physics",
+      "title": "层间余响：声学周期双层带隙",
+      "summary": "理想声学双层 Bloch 半迹、有限周期透射及全局波连续条件独立验证。",
+      "version": "0.1.0",
       "exploration": true,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "ce29f91e67d3a84053ef00619e1ea1755b59892c8712bf48751bd8cabddb7465",
+      "review_minimum": 3,
+      "reviewers": [
+        "a",
+        "b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P881.md",
+        "_lab/reviews/batch-56/b/P881.md",
+        "_lab/reviews/batch-56/root/P881.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P882",
       "path": "p882-parabolic-cable",
-      "author": "b56_physics",
+      "title": "悬索的水平力",
+      "summary": "水平投影均布载荷的抛物索、截面拉力与数值弧长对照。",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "c9aead459c1397338f1cc5dbb9319a2c7f73f5018962f330c9869d2c5751975c",
+      "review_minimum": 1,
+      "reviewers": [
+        "a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P882.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P883",
       "path": "p883-maxwell-bridge",
-      "author": "b56_physics",
+      "title": "寻零桥：Maxwell 感抗测量",
+      "summary": "复数电桥开路寻零、R/C 平衡与 RMS 相量教学。",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "d35a1d7fc066580a501a7519be5a2a4eeede5fc8716cc39b50469862b76c7066",
+      "review_minimum": 1,
+      "reviewers": [
+        "b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/b/P883.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P884",
       "path": "p884-thermoelectric-junction",
-      "author": "b56_physics",
+      "title": "热流账簿：理想热电单元",
+      "summary": "有符号热流、电功率、Seebeck 与 Peltier 三项能量、熵账本。",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "工程与研究",
+      "entry_sha256": "cbbe07d7d751015b1b85ff0934464bb470b31b0da0149e74db492cc8bf352d06",
+      "review_minimum": 1,
+      "reviewers": [
+        "b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/b/P884.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P885",
       "path": "p885-koburin",
-      "author": "b56_visual",
+      "title": "黑格巡线",
+      "summary": "四个唯一解 Koburin 原创谜题与实际闭环编辑",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "c65bb1452777a54b152d4cc19a208a579cef97068ab7356f1a8b9a6481ee9d38",
+      "review_minimum": 1,
+      "reviewers": [
+        "a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P885.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P886",
       "path": "p886-tzaar",
-      "author": "b56_visual",
+      "title": "三族之锋",
+      "summary": "TZAAR 随机标准局本地双人、堆叠强度及强制捕获",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "3110a52efa2a70f495802281bd3b50818a581b7c546844a20e0809ed87ee521b",
+      "review_minimum": 1,
+      "reviewers": [
+        "b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/b/P886.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P887",
       "path": "p887-phase-correlation",
-      "author": "b56_visual",
+      "title": "错位归航",
+      "summary": "相位相关与空间循环相关的可复现实验与歧义可视化",
+      "version": "0.1.0",
       "exploration": true,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "d2c7e573ae989f9e57a4d6b0f77aedd52a0c39f9f1dc1356998aa8ae12571a59",
+      "review_minimum": 3,
+      "reviewers": [
+        "a",
+        "b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P887.md",
+        "_lab/reviews/batch-56/b/P887.md",
+        "_lab/reviews/batch-56/root/P887.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P888",
       "path": "p888-viviani-theorem",
-      "author": "b56_visual",
+      "title": "三条垂线，不变的和",
+      "summary": "等边三角形有向距离及外部点反例动态投影",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "游戏与视觉",
+      "entry_sha256": "74617a249a54807679ffadb96f72dd3fac5366ad7fa20ed1b959822ded840431",
+      "review_minimum": 1,
+      "reviewers": [
+        "b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/b/P888.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P889",
       "path": "p889-css-list-counters",
-      "author": "b56_web",
+      "title": "编号次序：CSS 列表计数器",
+      "summary": "原生 marker 与平坦 HTML/CSS 隐式计数模型并列观察",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "9e96f93d730cd3fa386a0448c0e7042a194a9469f6d4d0b440853f3a2e009351",
+      "review_minimum": 1,
+      "reviewers": [
+        "a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P889.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P890",
       "path": "p890-svg-convolve-matrix",
-      "author": "b56_web",
+      "title": "卷积探针：SVG 像素核验",
+      "summary": "原生 SVG Canvas 的7×7像素读回及卷积模型比较",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "9a14f1347399077f993aeaba17acd0f423aec0605f7e84157e720f45f4566b7a",
+      "review_minimum": 1,
+      "reviewers": [
+        "b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/b/P890.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P891",
       "path": "p891-east-asian-width-font",
-      "author": "b56_web",
+      "title": "字幅试样：东亚文字宽度功能",
+      "summary": "真实 OpenType fwid/pwid 与同源无功能对照和独立 shaping 宽度实验",
+      "version": "0.1.0",
       "exploration": true,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "6dc97fb4aae8d5f5765bb0b8f318e9fb50ccad6815739122a314aee6bcaf768d",
+      "review_minimum": 3,
+      "reviewers": [
+        "a",
+        "b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P891.md",
+        "_lab/reviews/batch-56/b/P891.md",
+        "_lab/reviews/batch-56/root/P891.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P892",
       "path": "p892-checkbox-indeterminate",
-      "author": "b56_web",
+      "title": "半选状态机：原生复选框",
+      "summary": "HTML default/current/dirty、半选、FormData、reset 与事件观察",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "实用与创作",
+      "entry_sha256": "fcfe7a7583cb1f80295f6937f6534f018a94600417c64a48bc3a2962ccc13856",
+      "review_minimum": 1,
+      "reviewers": [
+        "a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P892.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P893",
       "path": "p893-rle-bitmap-intersection",
-      "author": "b56_algorithms",
+      "title": "位流交界：区间 RLE 与位图 AND",
+      "summary": "交互编辑二进制位图，对照1区间端点扫描与32位字 AND；真实操作数、表示载荷和逐位输出，探索适用区间。",
+      "version": "0.1.0",
       "exploration": true,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e5707276be331fbd8ec0bb80cf6adb4b132d9d680aee27f5dfdad02d984109a2",
+      "review_minimum": 3,
+      "reviewers": [
+        "a",
+        "b",
+        "root"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P893.md",
+        "_lab/reviews/batch-56/b/P893.md",
+        "_lab/reviews/batch-56/root/P893.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P894",
       "path": "p894-distinct-lcs",
-      "author": "b56_algorithms",
+      "title": "序列校对室：不同 LCS 计数",
+      "summary": "精确统计不同最长公共子序列字符串而非嵌入，后缀矩阵长度/BigInt计数切换与去重枚举。",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "f9e355b72fadcb74efd9e8d49244280cc2a0038cb865faab13a4a51710a09589",
+      "review_minimum": 1,
+      "reviewers": [
+        "a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P894.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P895",
       "path": "p895-k-mismatch-palindrome",
-      "author": "b56_algorithms",
+      "title": "镜面检验所：K 对错配回文",
+      "summary": "扫描所有奇偶中心的预算扩张，精确找到允许最多k对镜像失配的最长连续子串，柱状图及配对记录。",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "e553baa48ad54bc75c2c52aa5b85906b21cadb61341ce960ff26bde590b26180",
+      "review_minimum": 1,
+      "reviewers": [
+        "b"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/b/P895.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     },
     {
       "id": "P896",
       "path": "p896-tree-distance-two-packing",
-      "author": "b56_algorithms",
+      "title": "隔邻布点：树上距离2禁选",
+      "summary": "树上带权距离打包：任何两选点距离≥3，四种最近选点状态逐子树合并，与简单贪心对照。",
+      "version": "0.1.0",
       "exploration": false,
-      "status": "authoring_pending_review"
+      "demand_evidence": true,
+      "gallery_category": "算法与系统",
+      "entry_sha256": "77b6f04c378efce4a74fad2ced46ad3ca8367827fc2a663d7ffc542a0dcd032c",
+      "review_minimum": 1,
+      "reviewers": [
+        "a"
+      ],
+      "review_reports": [
+        "_lab/reviews/batch-56/a/P896.md"
+      ],
+      "status": "模型与静态独立审查完成，待真实浏览器验收",
+      "model_and_static_pass": true,
+      "browser_pass": false
     }
   ],
-  "quality_gate": "Independent current-entry reviewers and real browser final regression required before main merge.",
-  "environment_status": "Browser package obtained, launch blocked by environment socket restriction; no browser pass claimed.",
-  "checkpoint_file_count": 140,
-  "checkpoint_entry_count": 16,
-  "checkpoint_note": "Actual in-progress source snapshot during author and independent review. No completed project, no browser acceptance claimed. Resume from this branch.",
-  "root_review": "Exploration model checks only, browser blocked",
-  "source_manifest": {
-    "p883-maxwell-bridge/index.in.html": {
-      "size": 7474,
-      "sha": "81c2bc5a07ceae56c85e485c3a17b86e88903518",
-      "text": true
-    },
-    "p883-maxwell-bridge/app.js": {
-      "size": 2772,
-      "sha": "3133ecb52e4eb89a0cd762a6811cb3a03ef61b9f",
-      "text": true
-    },
-    "p883-maxwell-bridge/test.cjs": {
-      "size": 1220,
-      "sha": "8458c13b7797667cc727f808a0fd64f77986be7f",
-      "text": true
-    },
-    "p883-maxwell-bridge/index.html": {
-      "size": 11219,
-      "sha": "dbb5ac408fa04b8a3d8f852d13a5ad5b6ef1f536",
-      "text": true
-    },
-    "p883-maxwell-bridge/browser_test.py": {
-      "size": 1694,
-      "sha": "7ed35dac102211abab51dd07df9181cd0a60327a",
-      "text": true
-    },
-    "p883-maxwell-bridge/build.cjs": {
-      "size": 309,
-      "sha": "0ecc5c856ab4ccc35e67bbf9ba68483a6d470ace",
-      "text": true
-    },
-    "p883-maxwell-bridge/model.js": {
-      "size": 993,
-      "sha": "47c9332bd1a831dc717808e47b7e016a02a19e3b",
-      "text": true
-    },
-    "p882-parabolic-cable/index.in.html": {
-      "size": 5595,
-      "sha": "1b2b2729c3547f35cadd8c11afb4ac3972a258f4",
-      "text": true
-    },
-    "p882-parabolic-cable/app.js": {
-      "size": 3956,
-      "sha": "35a5b28c184538fee97189045abae5f4f7e0a757",
-      "text": true
-    },
-    "p882-parabolic-cable/test.cjs": {
-      "size": 1060,
-      "sha": "aaacc9d738080466c18eece78d185347a1dca957",
-      "text": true
-    },
-    "p882-parabolic-cable/index.html": {
-      "size": 10239,
-      "sha": "4ce3f00e53daca9c6ff47f4d8110d8dcd0f9a27a",
-      "text": true
-    },
-    "p882-parabolic-cable/browser_test.py": {
-      "size": 1588,
-      "sha": "dfc5f31cdf8f143ba18e40b404665156adffbd87",
-      "text": true
-    },
-    "p882-parabolic-cable/build.cjs": {
-      "size": 309,
-      "sha": "0ecc5c856ab4ccc35e67bbf9ba68483a6d470ace",
-      "text": true
-    },
-    "p882-parabolic-cable/model.js": {
-      "size": 708,
-      "sha": "14afbbb5eadc89c9d69c23271a9f6508dab9961a",
-      "text": true
-    },
-    "p888-viviani-theorem/core.js": {
-      "size": 521,
-      "sha": "8f2ae4f49d593e4ab8f6ade04b258e1e258f8328",
-      "text": true
-    },
-    "p888-viviani-theorem/build.py": {
-      "size": 286,
-      "sha": "bda31d85774d7063b85090723897dba381c0b378",
-      "text": true
-    },
-    "p888-viviani-theorem/test.cjs": {
-      "size": 738,
-      "sha": "391239968e9bc24e422f5d3dd2295860203034b2",
-      "text": true
-    },
-    "p888-viviani-theorem/index.html": {
-      "size": 8511,
-      "sha": "40688e5a927a830be8f210df53f315d2ff71d0e8",
-      "text": true
-    },
-    "p888-viviani-theorem/shell.html": {
-      "size": 4561,
-      "sha": "628cb679329f0b11fe706fd174978035bb6b313b",
-      "text": true
-    },
-    "p888-viviani-theorem/ui.js": {
-      "size": 3443,
-      "sha": "834f14c0a63492337ec36fb396ab1d52c41054ce",
-      "text": true
-    },
-    "p891-east-asian-width-font/oracle.json": {
-      "size": 1946,
-      "sha": "5de7766a547b7d728f6f702285002ba68aa91510",
-      "text": true
-    },
-    "p891-east-asian-width-font/width-control.otf": {
-      "size": 12292,
-      "sha": "8d5bfe8fec994952abd2cf166668c415ef8b2608",
-      "text": false
-    },
-    "p891-east-asian-width-font/index.html": {
-      "size": 46729,
-      "sha": "74e726cd0a026bee990aa6bcb13603b74d67218b",
-      "text": true
-    },
-    "p891-east-asian-width-font/font-test.py": {
-      "size": 1823,
-      "sha": "77fee975dcb9d2ac0f9b3503fd57768bfe18c20d",
-      "text": true
-    },
-    "p891-east-asian-width-font/FONT-LICENSE.txt": {
-      "size": 14712,
-      "sha": "420b42087079f0595edc4809d382e67dc2b31d38",
-      "text": true
-    },
-    "p891-east-asian-width-font/make-font.py": {
-      "size": 1517,
-      "sha": "648f45610c4e8082e28351f81deca50cec6cdc36",
-      "text": true
-    },
-    "p891-east-asian-width-font/browser-test.py": {
-      "size": 1950,
-      "sha": "acf6d9e1358965bba495e289fb71e5061f014504",
-      "text": true
-    },
-    "p891-east-asian-width-font/width-positive.otf": {
-      "size": 14976,
-      "sha": "406c0b19068d0436642d550d8cb81fa98861d5e6",
-      "text": false
-    },
-    "p881-acoustic-bilayer-gap/oracle.py": {
-      "size": 2745,
-      "sha": "dbfc5291db60a0099501ae3c3b392f403ef6a705",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/index.in.html": {
-      "size": 6176,
-      "sha": "30029972512517ca8e4cec28b48c6d0f9b8640c2",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/app.js": {
-      "size": 3251,
-      "sha": "a2ce523925a9dd6ebfb96ac11167c183907a7371",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/test.cjs": {
-      "size": 1091,
-      "sha": "2935b72d8158f8e7534cb41ddbd91ddb38636fdf",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/index.html": {
-      "size": 10558,
-      "sha": "8bc1083863ca04189b505690316c8cfb8862715d",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/browser_test.py": {
-      "size": 1601,
-      "sha": "ddf0c5cd0c7ed1f71e49b4d10d597a77910687b4",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/build.cjs": {
-      "size": 309,
-      "sha": "0ecc5c856ab4ccc35e67bbf9ba68483a6d470ace",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/model.js": {
-      "size": 1151,
-      "sha": "ea9d1682edb6850baef8a10ac70f387d911733a9",
-      "text": true
-    },
-    "p892-checkbox-indeterminate/index.html": {
-      "size": 9624,
-      "sha": "62dc0e4c2d68c6371976f7bd204ef28f93d08c12",
-      "text": true
-    },
-    "p892-checkbox-indeterminate/model-test.cjs": {
-      "size": 960,
-      "sha": "d8c42c44f54cd9fe5bed949d72480889f7ab64ad",
-      "text": true
-    },
-    "p892-checkbox-indeterminate/browser-test.py": {
-      "size": 2449,
-      "sha": "0003fa9ba58eedf91c131fc1319cd63e3b3f8cc6",
-      "text": true
-    },
-    "p892-checkbox-indeterminate/model.js": {
-      "size": 691,
-      "sha": "8d9865737e9853909baf84fe56b056e1278d427f",
-      "text": true
-    },
-    "p884-thermoelectric-junction/index.in.html": {
-      "size": 6207,
-      "sha": "684b6bfff8f1be58100571e0f2b0fadf0b44fd3d",
-      "text": true
-    },
-    "p884-thermoelectric-junction/app.js": {
-      "size": 4696,
-      "sha": "64f36546d9253debb42720a19cd76050893e2032",
-      "text": true
-    },
-    "p884-thermoelectric-junction/test.cjs": {
-      "size": 1241,
-      "sha": "6cd2bef02560638c760752c8e255f3a66d8ce07b",
-      "text": true
-    },
-    "p884-thermoelectric-junction/index.html": {
-      "size": 11611,
-      "sha": "a3c594f762637cabee6583864c5ccf4cab81c4f0",
-      "text": true
-    },
-    "p884-thermoelectric-junction/browser_test.py": {
-      "size": 1602,
-      "sha": "c1972714c72ae01b5c7e24d414d8ea732db37839",
-      "text": true
-    },
-    "p884-thermoelectric-junction/build.cjs": {
-      "size": 309,
-      "sha": "0ecc5c856ab4ccc35e67bbf9ba68483a6d470ace",
-      "text": true
-    },
-    "p884-thermoelectric-junction/model.js": {
-      "size": 728,
-      "sha": "6d5cd70c3b837bb0f37ab62ca084e09c1e27971c",
-      "text": true
-    },
-    "p890-svg-convolve-matrix/index.html": {
-      "size": 10769,
-      "sha": "0ca5057b61f4183b3e08414e0b6e2498e209afe3",
-      "text": true
-    },
-    "p890-svg-convolve-matrix/model-test.cjs": {
-      "size": 945,
-      "sha": "2c3c2d27dab2a1f7f2243be75c9d7c170c2c70d9",
-      "text": true
-    },
-    "p890-svg-convolve-matrix/browser-test.py": {
-      "size": 2438,
-      "sha": "50e04a6a519d6aafb38f6beebe953727f330f4df",
-      "text": true
-    },
-    "p890-svg-convolve-matrix/model.js": {
-      "size": 864,
-      "sha": "d0c4d4ad00953ec818bf8d6ea5ef88bae4949061",
-      "text": true
-    },
-    "p889-css-list-counters/index.html": {
-      "size": 7402,
-      "sha": "74f6e5c88bf32a8d24fa1e359f6a0c410b6120eb",
-      "text": true
-    },
-    "p889-css-list-counters/model-test.cjs": {
-      "size": 678,
-      "sha": "c824cbdcc55e03533334ff7d8e643687dc97b534",
-      "text": true
-    },
-    "p889-css-list-counters/browser-test.py": {
-      "size": 2630,
-      "sha": "79c14b37c6404176371109ab2b3a5aca68855536",
-      "text": true
-    },
-    "p889-css-list-counters/model.js": {
-      "size": 505,
-      "sha": "62e5c04271bdd5504e0faf3a35a9b91ab069bea9",
-      "text": true
-    },
-    "p886-tzaar/core.js": {
-      "size": 2532,
-      "sha": "e74605f978ac78addc6709a06ba67d49b8cec69b",
-      "text": true
-    },
-    "p886-tzaar/build.py": {
-      "size": 286,
-      "sha": "bda31d85774d7063b85090723897dba381c0b378",
-      "text": true
-    },
-    "p886-tzaar/test.cjs": {
-      "size": 1629,
-      "sha": "8ddc919771bb4e9faaeaafaee04645ac1dccc6d6",
-      "text": true
-    },
-    "p886-tzaar/index.html": {
-      "size": 10440,
-      "sha": "c9969a6353240001d8f9a997fec313570f2f6bb2",
-      "text": true
-    },
-    "p886-tzaar/shell.html": {
-      "size": 4077,
-      "sha": "f449f4de7e85d474ffea35db2e2f1c18b9df1fe9",
-      "text": true
-    },
-    "p886-tzaar/ui.js": {
-      "size": 3845,
-      "sha": "064992ccf23664071c1f685ed50b3b6e61888d31",
-      "text": true
-    },
-    "p887-phase-correlation/core.js": {
-      "size": 2682,
-      "sha": "22caf2745223a640f4d0f84a73e2f4acdc21682c",
-      "text": true
-    },
-    "p887-phase-correlation/build.py": {
-      "size": 286,
-      "sha": "bda31d85774d7063b85090723897dba381c0b378",
-      "text": true
-    },
-    "p887-phase-correlation/test.cjs": {
-      "size": 804,
-      "sha": "861b885f1e88fb037ca74ef2bcb243c783aec1fb",
-      "text": true
-    },
-    "p887-phase-correlation/index.html": {
-      "size": 11371,
-      "sha": "b9212467091f3b8cb019616c938af99592105e3f",
-      "text": true
-    },
-    "p887-phase-correlation/experiment.cjs": {
-      "size": 687,
-      "sha": "0a9a615c31baed9c2a60547798aad8b818081a03",
-      "text": true
-    },
-    "p887-phase-correlation/shell.html": {
-      "size": 5628,
-      "sha": "86556f2c418852e5ff2a0970d9b485e737fad834",
-      "text": true
-    },
-    "p887-phase-correlation/ui.js": {
-      "size": 3075,
-      "sha": "14657afa4e46610c545ebef4dfac056ee679ee97",
-      "text": true
-    },
-    "p895-k-mismatch-palindrome/core.js": {
-      "size": 1108,
-      "sha": "bc70315ca23752b3689c936974b5073de7018b32",
-      "text": true
-    },
-    "p895-k-mismatch-palindrome/green.log": {
-      "size": 47,
-      "sha": "b8aaecb9bea2f86787095bb774916ed9251e6b97",
-      "text": true
-    },
-    "p895-k-mismatch-palindrome/test.cjs": {
-      "size": 1046,
-      "sha": "24b030fc68bca58c48573df52a45b223df70e800",
-      "text": true
-    },
-    "p895-k-mismatch-palindrome/index.html": {
-      "size": 13030,
-      "sha": "8231b03d4c4181b68cfadb5de0c75c488fcf1b2d",
-      "text": true
-    },
-    "p895-k-mismatch-palindrome/red.log": {
-      "size": 1029,
-      "sha": "b105cd01edc41c23c37a09fe09c516ff0ead9fa1",
-      "text": true
-    },
-    "p895-k-mismatch-palindrome/ui.js": {
-      "size": 4433,
-      "sha": "26c3707af1e57d02d3f06cdb43d9af99009c61a9",
-      "text": true
-    },
-    "p895-k-mismatch-palindrome/page.html": {
-      "size": 7503,
-      "sha": "657413032e412baba78c2e50267531b89a43abb9",
-      "text": true
-    },
-    "p896-tree-distance-two-packing/core.js": {
-      "size": 1713,
-      "sha": "670cd80a29872fd27364fa002a6922b05b15e72d",
-      "text": true
-    },
-    "p896-tree-distance-two-packing/green.log": {
-      "size": 52,
-      "sha": "41a690db630724f177b248f924a9d57881139ee0",
-      "text": true
-    },
-    "p896-tree-distance-two-packing/test.cjs": {
-      "size": 1507,
-      "sha": "4f8ed3a7c5b1cc8c716feeb622dba76a22bf63b4",
-      "text": true
-    },
-    "p896-tree-distance-two-packing/index.html": {
-      "size": 14477,
-      "sha": "b74740c1319d0f84e4874f6cb56aed7972c8f088",
-      "text": true
-    },
-    "p896-tree-distance-two-packing/red.log": {
-      "size": 895,
-      "sha": "336bd349225cc9e0db75b26b962b6ef3f6c11ded",
-      "text": true
-    },
-    "p896-tree-distance-two-packing/ui.js": {
-      "size": 5525,
-      "sha": "512715964a87b723a5c01986a56dd3c1b172f48a",
-      "text": true
-    },
-    "p896-tree-distance-two-packing/page.html": {
-      "size": 7253,
-      "sha": "626214b24aca99865eb033289920d9f50cf1d43b",
-      "text": true
-    },
-    "p893-rle-bitmap-intersection/core.js": {
-      "size": 2271,
-      "sha": "06ac3141b02c4912e53f4f54373bae92dc813c23",
-      "text": true
-    },
-    "p893-rle-bitmap-intersection/green.log": {
-      "size": 22,
-      "sha": "3c24a1f9900fb2cf533bdae55807469f85ad1ca0",
-      "text": true
-    },
-    "p893-rle-bitmap-intersection/test.cjs": {
-      "size": 1257,
-      "sha": "23c18dd684c744538eb67ca9626b7c87d4f579c9",
-      "text": true
-    },
-    "p893-rle-bitmap-intersection/index.html": {
-      "size": 14630,
-      "sha": "e7e28ab033e88ee49a16c51c1a22899d31330bf4",
-      "text": true
-    },
-    "p893-rle-bitmap-intersection/red.log": {
-      "size": 929,
-      "sha": "423ed80cb00c399cd5e663ca59eb855f4bdc8acf",
-      "text": true
-    },
-    "p893-rle-bitmap-intersection/ui.js": {
-      "size": 4602,
-      "sha": "37ce3a0af86c35e6dd1e323a7e8eacded1178e81",
-      "text": true
-    },
-    "p893-rle-bitmap-intersection/page.html": {
-      "size": 7771,
-      "sha": "98e8ed95f324b27b87d057625f8fed2ff8484c18",
-      "text": true
-    },
-    "p894-distinct-lcs/core.js": {
-      "size": 1301,
-      "sha": "915af140e36bc74d473d9bc40827a228537205c7",
-      "text": true
-    },
-    "p894-distinct-lcs/green.log": {
-      "size": 43,
-      "sha": "5792c0c4a46566b21fb9f9e73db0a32da2a9d437",
-      "text": true
-    },
-    "p894-distinct-lcs/test.cjs": {
-      "size": 1224,
-      "sha": "a08b9bea731889db8378b0789d22c7b8c70b2ab9",
-      "text": true
-    },
-    "p894-distinct-lcs/index.html": {
-      "size": 12570,
-      "sha": "17598bf904680177797a843353dad055c84da0d7",
-      "text": true
-    },
-    "p894-distinct-lcs/red.log": {
-      "size": 857,
-      "sha": "97ebbaff256161f2ba89a6e289daf7d0849d23e4",
-      "text": true
-    },
-    "p894-distinct-lcs/ui.js": {
-      "size": 4016,
-      "sha": "f6329dbc36c327a525236d84a5821d57fc7bcbd1",
-      "text": true
-    },
-    "p894-distinct-lcs/page.html": {
-      "size": 7267,
-      "sha": "c4625c19ae2378015b322c73f8a01770bc3f71a2",
-      "text": true
-    },
-    "p885-koburin/core.js": {
-      "size": 3278,
-      "sha": "2b1cf695a79bce3184fcc0d63f8f455392def092",
-      "text": true
-    },
-    "p885-koburin/levels.json": {
-      "size": 673,
-      "sha": "b721ef74a683d65f03415eac84f019caafcadbca",
-      "text": true
-    },
-    "p885-koburin/build.py": {
-      "size": 286,
-      "sha": "bda31d85774d7063b85090723897dba381c0b378",
-      "text": true
-    },
-    "p885-koburin/test.cjs": {
-      "size": 733,
-      "sha": "50a8f38602032679b00af692e29a9df4104b1908",
-      "text": true
-    },
-    "p885-koburin/index.html": {
-      "size": 12195,
-      "sha": "7d216fa58e954031b500788b3645156736c970fa",
-      "text": true
-    },
-    "p885-koburin/generate.cjs": {
-      "size": 1586,
-      "sha": "846bde0b9c1be5108f2fdef4716afc38e228e648",
-      "text": true
-    },
-    "p885-koburin/shell.html": {
-      "size": 4449,
-      "sha": "7f6f5a9602de52f76d4ff266364471fb2de429cb",
-      "text": true
-    },
-    "p885-koburin/ui.js": {
-      "size": 3819,
-      "sha": "d3aa043f9d0ed24409d54131c97ea213ea00213b",
-      "text": true
-    },
-    "p883-maxwell-bridge/evidence/unit-tests-initial.txt": {
-      "size": 964,
-      "sha": "5fd0153154731d94bec51c1742fd39e102d616ac",
-      "text": true
-    },
-    "p883-maxwell-bridge/evidence/unit-tests.txt": {
-      "size": 81,
-      "sha": "c1869e0e2c90c9b2f9c42b483e6435ef83af7c77",
-      "text": true
-    },
-    "p882-parabolic-cable/evidence/unit-tests-initial.txt": {
-      "size": 967,
-      "sha": "303e621eaf7b4442b9a6656c1044a4065bd3cccb",
-      "text": true
-    },
-    "p882-parabolic-cable/evidence/unit-tests.txt": {
-      "size": 80,
-      "sha": "3fd49236c5aba47f68e931179fdcf3f0753cbf84",
-      "text": true
-    },
-    "p888-viviani-theorem/evidence/v0-red.txt": {
-      "size": 953,
-      "sha": "bfccaf3d79c3de405887f8682ff3dca32d0bb187",
-      "text": true
-    },
-    "p888-viviani-theorem/evidence/v2-verification.txt": {
-      "size": 105,
-      "sha": "3206e18936b8472bbce382f80dea2b3914f78951",
-      "text": true
-    },
-    "p888-viviani-theorem/evidence/v1-model.txt": {
-      "size": 105,
-      "sha": "3206e18936b8472bbce382f80dea2b3914f78951",
-      "text": true
-    },
-    "p891-east-asian-width-font/evidence/v1-green.log": {
-      "size": 94,
-      "sha": "343a052ef77a0d1bbbd485503e546d7218539018",
-      "text": true
-    },
-    "p891-east-asian-width-font/evidence/v0-red.log": {
-      "size": 303,
-      "sha": "ff9a0801c2dc340c660ce874fe4d29575240d69b",
-      "text": true
-    },
-    "p891-east-asian-width-font/evidence/font-build.log": {
-      "size": 276,
-      "sha": "a2d7c33d37f38a88de0d9326de3cad20326cd19e",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/evidence/reference.csv": {
-      "size": 21069,
-      "sha": "3d0103b11d4eeeaac8864c65307053f00102d110",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/evidence/oracle-tests.txt": {
-      "size": 155,
-      "sha": "76fab45e2b94e2f19e5fca410d50ab1904e604a5",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/evidence/unit-tests-initial.txt": {
-      "size": 982,
-      "sha": "d736cc8476575bb24b2f16032cb67ddd280acabd",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/evidence/experiment.json": {
-      "size": 2289,
-      "sha": "55365a955b74ac917e4734bd8f8ca61e8286add2",
-      "text": true
-    },
-    "p881-acoustic-bilayer-gap/evidence/unit-tests.txt": {
-      "size": 80,
-      "sha": "bb9d1959289b6cb08cd3f2c759064c9884a3155c",
-      "text": true
-    },
-    "p892-checkbox-indeterminate/evidence/v1-green.log": {
-      "size": 43,
-      "sha": "b714447edd87c9296cd83d966d3ed1e809089107",
-      "text": true
-    },
-    "p892-checkbox-indeterminate/evidence/v0-red.log": {
-      "size": 866,
-      "sha": "b0e7ea5122478f042b53e7883a4455833cec6a4d",
-      "text": true
-    },
-    "p884-thermoelectric-junction/evidence/unit-tests-initial.txt": {
-      "size": 991,
-      "sha": "25913fcf2b665f71d8881c6217df86258914f6fb",
-      "text": true
-    },
-    "p884-thermoelectric-junction/evidence/unit-tests.txt": {
-      "size": 81,
-      "sha": "2ca91dfa6bcdfaa8c8bb0b24c148bbb14649cd94",
-      "text": true
-    },
-    "p890-svg-convolve-matrix/evidence/v1-green.log": {
-      "size": 67,
-      "sha": "ea2092ed5e446aa9ea710a962f3d4ace0d34e9f0",
-      "text": true
-    },
-    "p890-svg-convolve-matrix/evidence/v0-red.log": {
-      "size": 869,
-      "sha": "1c41c33d2c3cdbb6ead31e433514973c4110a29a",
-      "text": true
-    },
-    "_lab/reviews/batch-56/root/independent-model-results.txt": {
-      "size": 1071,
-      "sha": "06753ff46363870540d39e6132cc3b6489418354",
-      "text": true
-    },
-    "_lab/reviews/batch-56/root/independent-model-results.json": {
-      "size": 1071,
-      "sha": "06753ff46363870540d39e6132cc3b6489418354",
-      "text": true
-    },
-    "_lab/reviews/batch-56/root/independent-models.py": {
-      "size": 5536,
-      "sha": "04ae25c3ab6410d18f1a89674ae7458243373e8a",
-      "text": true
-    },
-    "p889-css-list-counters/evidence/v1-green.log": {
-      "size": 36,
-      "sha": "9ce239ab391944ce4cb4007962e104141d9712d3",
-      "text": true
-    },
-    "p889-css-list-counters/evidence/v0-red.log": {
-      "size": 865,
-      "sha": "58116427bec7e0a3a1227485a5f79886ae242474",
-      "text": true
-    },
-    "p886-tzaar/evidence/v0-red.txt": {
-      "size": 923,
-      "sha": "28928475f4069753ac2c97553375987a79bc6e3c",
-      "text": true
-    },
-    "p886-tzaar/evidence/v2-verification.txt": {
-      "size": 81,
-      "sha": "4569ea6e15597a67725f686d4218dd519b5f8170",
-      "text": true
-    },
-    "p886-tzaar/evidence/v1-model.txt": {
-      "size": 81,
-      "sha": "4569ea6e15597a67725f686d4218dd519b5f8170",
-      "text": true
-    },
-    "p887-phase-correlation/evidence/noise-sweep.json": {
-      "size": 3156,
-      "sha": "6e8d31adc6339932897a5e6da6f4e15165ede6c0",
-      "text": true
-    },
-    "p887-phase-correlation/evidence/v0-red.txt": {
-      "size": 959,
-      "sha": "43ec35529827450fe3eceb3c340ee52d12ce93ac",
-      "text": true
-    },
-    "p887-phase-correlation/evidence/v2-verification.txt": {
-      "size": 100,
-      "sha": "24a0565eaf8fe7e43b4747f978b3abdbbfbd116e",
-      "text": true
-    },
-    "p887-phase-correlation/evidence/v1-model.txt": {
-      "size": 100,
-      "sha": "24a0565eaf8fe7e43b4747f978b3abdbbfbd116e",
-      "text": true
-    },
-    "p885-koburin/evidence/v0-red.txt": {
-      "size": 929,
-      "sha": "7d8b6adeb8ef0793c2e7cafff4372170ef5b6a3d",
-      "text": true
-    },
-    "p885-koburin/evidence/v2-verification.txt": {
-      "size": 184,
-      "sha": "117793438dfb22d5b9faaa8e91b31f58a7db786f",
-      "text": true
-    },
-    "p885-koburin/evidence/v1-model.txt": {
-      "size": 184,
-      "sha": "117793438dfb22d5b9faaa8e91b31f58a7db786f",
-      "text": true
-    }
-  }
+  "current_main_count": 881,
+  "new_accepted_count": 0,
+  "models_static_verified": 16,
+  "independent_model_static_reports": 24,
+  "browser_verified": 0,
+  "browser_blocker": "Chromium 156 official distribution retrieved; process failed with socket Operation not permitted even after approved smoke attempt. Cloud browser file protocol denied. No screenshots fabricated; no alternate unauthorized deployments. Actual browser tests and responsive screenshots must pass before acceptance.",
+  "next_step": "Resume this same batch. Read exact index SHA and independent reports. Run each browser_test.py / browser-test.py through an authorized real Chromium environment; fix failures, get current-entry independent browser review, then final regression + gallery and merge nonforce. Until then do not modify main/gallery or start a new batch."
 }

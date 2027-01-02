@@ -1,0 +1,36 @@
+{
+  "id": "P884",
+  "batch_id": "20270102-dot-56",
+  "path": "p884-thermoelectric-junction",
+  "title": "热流账簿：理想热电单元",
+  "summary": "有符号热流、电功率、Seebeck 与 Peltier 三项能量、熵账本。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "browser_status": "blocked_pending_actual_run",
+  "tests_passed": 14691,
+  "screenshots": [],
+  "expected_screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-status.txt",
+    "evidence/dom-smoke.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt",
+    "evidence/static-html.txt"
+  ],
+  "entry_sha256": "cbbe07d7d751015b1b85ff0934464bb470b31b0da0149e74db492cc8bf352d06",
+  "review_status": "independent_model_static_only_browser_pending",
+  "reviewers": [
+    "b"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/b/P884.md"
+  ]
+}

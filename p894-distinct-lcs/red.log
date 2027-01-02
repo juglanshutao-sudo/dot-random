@@ -6,8 +6,8 @@ AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 
 -1 !== 0
 
-    at check ([batch]/p894-distinct-lcs/test.cjs:4:187)
-    at Object.<anonymous> ([batch]/p894-distinct-lcs/test.cjs:6:43)
+    at check (./test.cjs:4:187)
+    at Object.<anonymous> (./test.cjs:6:43)
     at Module._compile (node:internal/modules/cjs/loader:1941:14)
     at Object..js (node:internal/modules/cjs/loader:2072:10)
     at Module.load (node:internal/modules/cjs/loader:1663:32)

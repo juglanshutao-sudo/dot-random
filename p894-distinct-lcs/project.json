@@ -1,0 +1,37 @@
+{
+  "id": "P894",
+  "batch_id": "20270102-dot-56",
+  "path": "p894-distinct-lcs",
+  "title": "序列校对室：不同 LCS 计数",
+  "summary": "精确统计不同最长公共子序列字符串而非嵌入，后缀矩阵长度/BigInt计数切换与去重枚举。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "算法与系统",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "tests_passed": 4352,
+  "screenshots": [],
+  "evidence": [
+    "red.log",
+    "green.log",
+    "test.cjs",
+    "browser_test.py",
+    "evidence/browser-status.txt"
+  ],
+  "author_verification": {
+    "model_cases": 4352,
+    "browser": "blocked; no real screenshot",
+    "entry_sha256": "f9e355b72fadcb74efd9e8d49244280cc2a0038cb865faab13a4a51710a09589",
+    "independent_review": "pending parent verification"
+  },
+  "review_status": "independent_model_static_only_browser_pending",
+  "entry_sha256": "f9e355b72fadcb74efd9e8d49244280cc2a0038cb865faab13a4a51710a09589",
+  "reviewers": [
+    "a"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P894.md"
+  ]
+}

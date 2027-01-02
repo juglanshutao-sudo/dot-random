@@ -1,0 +1,42 @@
+{
+  "id": "P891",
+  "batch_id": "20270102-dot-56",
+  "path": "p891-east-asian-width-font",
+  "title": "字幅试样：东亚文字宽度功能",
+  "summary": "真实 OpenType fwid/pwid 与同源无功能对照和独立 shaping 宽度实验",
+  "version": "0.1.0",
+  "exploration": true,
+  "demand_evidence": true,
+  "gallery_category": "实用与创作",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "tests_passed": 48,
+  "screenshots": [],
+  "screenshots_expected": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "entry_sha256": "6dc97fb4aae8d5f5765bb0b8f318e9fb50ccad6815739122a314aee6bcaf768d",
+  "evidence": [
+    "evidence/v0-red.log",
+    "evidence/v1-green.log",
+    "evidence/v2-static.log",
+    "evidence/browser-pending.txt",
+    "browser-test.py",
+    "oracle.json",
+    "evidence/font-build.log",
+    "evidence/embedded-font-hash.log"
+  ],
+  "review_status": "independent_model_static_only_browser_pending",
+  "reviewers": [
+    "a",
+    "b",
+    "root"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/a/P891.md",
+    "_lab/reviews/batch-56/b/P891.md",
+    "_lab/reviews/batch-56/root/P891.md"
+  ]
+}

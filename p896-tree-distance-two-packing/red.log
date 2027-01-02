@@ -6,8 +6,8 @@ AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
 
 Infinity !== 0
 
-    at check ([batch]/p896-tree-distance-two-packing/test.cjs:4:103)
-    at Object.<anonymous> ([batch]/p896-tree-distance-two-packing/test.cjs:5:23)
+    at check (./test.cjs:4:103)
+    at Object.<anonymous> (./test.cjs:5:23)
     at Module._compile (node:internal/modules/cjs/loader:1941:14)
     at Object..js (node:internal/modules/cjs/loader:2072:10)
     at Module.load (node:internal/modules/cjs/loader:1663:32)

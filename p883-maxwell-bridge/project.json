@@ -1,0 +1,36 @@
+{
+  "id": "P883",
+  "batch_id": "20270102-dot-56",
+  "path": "p883-maxwell-bridge",
+  "title": "寻零桥：Maxwell 感抗测量",
+  "summary": "复数电桥开路寻零、R/C 平衡与 RMS 相量教学。",
+  "version": "0.1.0",
+  "exploration": false,
+  "demand_evidence": true,
+  "gallery_category": "工程与研究",
+  "entry": "index.html",
+  "readme": "README.md",
+  "status": "source_and_model_verified_browser_pending",
+  "browser_status": "blocked_pending_actual_run",
+  "tests_passed": 3602,
+  "screenshots": [],
+  "expected_screenshots": [
+    "evidence/desktop.png",
+    "evidence/mobile.png"
+  ],
+  "evidence": [
+    "evidence/browser-status.txt",
+    "evidence/dom-smoke.txt",
+    "evidence/unit-tests-initial.txt",
+    "evidence/unit-tests.txt",
+    "evidence/static-html.txt"
+  ],
+  "entry_sha256": "d35a1d7fc066580a501a7519be5a2a4eeede5fc8716cc39b50469862b76c7066",
+  "review_status": "independent_model_static_only_browser_pending",
+  "reviewers": [
+    "b"
+  ],
+  "review_reports": [
+    "_lab/reviews/batch-56/b/P883.md"
+  ]
+}
